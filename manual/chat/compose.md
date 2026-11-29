@@ -284,6 +284,6 @@ I'm on this settings page. What do I change to turn on two-step sign-in?
 - [Previous: Tour the workspace](https://bearly.ai/docs/manual/workspace-tour.md)
 - [Next: Choose and compare models](https://bearly.ai/docs/manual/chat/models.md)
 - [Related: Tune a chat: settings, style, reasoning, and memory](https://bearly.ai/docs/manual/chat/settings.md)
-- [Related: Talk to Bearly: dictation and voice calls](https://bearly.ai/docs/manual/chat/voice.md)
+- [Related: Talk to Bearly: dictation, voice calls, and the live interpreter](https://bearly.ai/docs/manual/chat/voice.md)
 - [Related: Approvals, permissions, and Full access](https://bearly.ai/docs/manual/capabilities/permissions.md)
 - [Related: Work with answers](https://bearly.ai/docs/manual/chat/answers.md)

@@ -139,6 +139,7 @@ Details: [Voice](https://bearly.ai/docs/manual/chat/voice.md) and [Meetings](htt
 | Block | Takes | Produces | Plan | Where | In Routines | Council experts |
 |---|---|---|---|---|---|---|
 | **Voice call** (**Start voice call**) | Your voice; the call can use the chat's tools | Spoken answers, and a call card in the chat with the transcript (audio isn't saved) | Any; choosing the voice model needs Pro | All, except Firefox | No | — |
+| **Live interpreter** (ask, for example "Interpret for me, English and Spanish") | Two people's voices in two languages | Each line spoken aloud in the other language, and a card in the chat with every line in both languages (audio isn't saved) | Any | Web app, phone browsers (Firefox included), and the desktop app | No | No |
 | **Dictation** (microphone in the composer) | Your voice | Text in the composer, or a message sent right away | Any | All | — | — |
 | **Meetings** (sidebar **Meetings**) | Your microphone; in the desktop app, also the call's computer audio (**Call + microphone**); notes you type in **Your notes** | Live and final transcripts with speaker names, an automatic summary that follows your notes, a Markdown download, and the audio file | Any | All; computer audio needs the desktop app on Windows or macOS 13 or later | — | — |
 
@@ -219,6 +220,7 @@ Each rule names an output type and the blocks that can take it next. These conne
 - **Council of Experts** → experts see only the question, not the chat or its files → name the files and facts they need in the `/council` question.
 - **Any answer** → **Edit in Canvas** to revise it line by line, **Read aloud** to hear it (on answers that are all text), or the **Rerun** menu to get another model's version.
 - **A voice call** → its transcript stays in the chat → later typed turns build on it.
+- **A live interpreter session** → its lines stay in the card in both languages → later typed turns can summarize what was agreed, list next steps, or draft a reply in either language.
 - **Dictation** with **After dictation** set to **Send immediately** → runs a normal turn with all the chat's tools.
 - **Share your screen** → every message carries a fresh capture → step-by-step help that stays current.
 - **A Prompt Template's result** → `/share` turns it into a Page.
@@ -258,7 +260,7 @@ In an organization, an admin's policy can turn off any block. The `/` label then
 - **Sharing** off removes Share. **Public links** and **Share with people and teams** decide who can open a published Page.
 - **Memory Recall** off turns off Recall and **Memories**.
 
-Most other blocks have their own control: **Images**, **Video**, **Transcription**, **Text to speech**, **Voice**, **Dictation**, **Meetings**, **Council**, **Deep Research**, **People Search**, **Charts**, **Routines**, **Work locally**, **Computer Use**, **Browser**, **Chrome extension browser**, **Code Mode**, **MCP Connectors**, **Skills**, **Email notifications**, **Text messages**, and **Chat management**. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
+Most other blocks have their own control: **Images**, **Video**, **Transcription**, **Text to speech**, **Voice**, **Live interpreter** (which also needs **Voice**), **Dictation**, **Meetings**, **Council**, **Deep Research**, **People Search**, **Charts**, **Routines**, **Work locally**, **Computer Use**, **Browser**, **Chrome extension browser**, **Code Mode**, **MCP Connectors**, **Skills**, **Email notifications**, **Text messages**, and **Chat management**. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 
 ### Desktop-only blocks
 
@@ -270,7 +272,7 @@ A scheduled run is a chat with nobody watching, so it gets a fixed set of tools:
 
 - **Can use:** Web Search, Image Search, Read Site, X (but not importing a post's video), Scholar, hotel search, the property, sanctions, and package lookups, the document tools (Search Docs, Read Doc, Scan Doc, and Summarize Doc), Translate Document, View Media, creating, reading, editing, and renaming chat files (including Pages), Send Email, Send SMS, the connectors and skills you add to the routine, and Deep Research through the routine's **Deep Research** plugin.
 - **Only with an explicit routine setting:** Work locally (**Unattended local access**), a skill's scripts (that skill's **Allow scripts**), and Bearly Browser (**Browser access**, on the sites you list).
-- **Can't use:** Run Python, the Document editor, Fix Grammar, images, video, transcription, text to speech, voice, Canvas, charts, Visualize, Share, Council of Experts, YouTube, Best Pick, Get Video, People Search, Maps, Weather, company filings and economic data, the everyday lookups, SEO data, Domain research, Chat management, Recall, prompt templates, remote modules, Computer Use, and Chrome.
+- **Can't use:** Run Python, the Document editor, Fix Grammar, images, video, transcription, text to speech, voice, the live interpreter, Canvas, charts, Visualize, Share, Council of Experts, YouTube, Best Pick, Get Video, People Search, Maps, Weather, company filings and economic data, the everyday lookups, SEO data, Domain research, Chat management, Recall, prompt templates, remote modules, Computer Use, and Chrome.
 
 A routine runs only in the desktop app, on the device it's installed on, while the app is open, and each run stops after 25 minutes. To get numbers or charts from a schedule, have the routine write a CSV or an HTML Page, or continue in the routine's chat afterwards.
 

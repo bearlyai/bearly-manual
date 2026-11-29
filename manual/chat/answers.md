@@ -191,7 +191,7 @@ Long conversations get a map and shortcuts so you can get back to any point quic
 - [Documentation index](https://bearly.ai/docs.md): Browse every Bearly guide.
 - [Previous: Choose and compare models](https://bearly.ai/docs/manual/chat/models.md)
 - [Next: Organize, find, share, and export chats](https://bearly.ai/docs/manual/chat/organize.md)
-- [Related: Talk to Bearly: dictation and voice calls](https://bearly.ai/docs/manual/chat/voice.md)
+- [Related: Talk to Bearly: dictation, voice calls, and the live interpreter](https://bearly.ai/docs/manual/chat/voice.md)
 - [Related: Make Pages and edit in Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md)
 - [Related: Write, attach, and send](https://bearly.ai/docs/manual/chat/compose.md)
 - [Related: Tune a chat: settings, style, reasoning, and memory](https://bearly.ai/docs/manual/chat/settings.md)

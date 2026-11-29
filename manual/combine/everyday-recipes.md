@@ -1,6 +1,6 @@
 ---
 title: "Recipes for everyday life"
-description: "Step-by-step recipes that chain Bearly's Maps, Weather, Best Pick, YouTube, Scholar, voice calls, text to speech, Run Python, Pages, and email for rides, trips, shopping, learning, reading health research, language practice, and splitting bills."
+description: "Step-by-step recipes that chain Bearly's Maps, Weather, Best Pick, YouTube, Scholar, voice calls, the live interpreter, text to speech, Run Python, Pages, and email for rides, trips, shopping, learning, reading health research, language practice, talking with someone in another language, and splitting bills."
 canonical: "https://bearly.ai/docs/manual/combine/everyday-recipes/"
 markdown: "https://bearly.ai/docs/manual/combine/everyday-recipes.md"
 ---
@@ -9,7 +9,7 @@ markdown: "https://bearly.ai/docs/manual/combine/everyday-recipes.md"
 
 HTML: [https://bearly.ai/docs/manual/combine/everyday-recipes/](https://bearly.ai/docs/manual/combine/everyday-recipes/)
 
-> Step-by-step recipes that chain Bearly's Maps, Weather, Best Pick, YouTube, Scholar, voice calls, text to speech, Run Python, Pages, and email for rides, trips, shopping, learning, reading health research, language practice, and splitting bills.
+> Step-by-step recipes that chain Bearly's Maps, Weather, Best Pick, YouTube, Scholar, voice calls, the live interpreter, text to speech, Run Python, Pages, and email for rides, trips, shopping, learning, reading health research, language practice, talking with someone in another language, and splitting bills.
 
 These instructions cover Bearly on the web and desktop, including the web app in a phone browser.
 
@@ -297,6 +297,44 @@ You hold a spoken conversation in another language, then get a list of your mist
 
 **If it stalls:** A call ends after 30 seconds of silence. In Firefox the call button says voice is unavailable; use Chrome or the desktop app. If the button is missing, check that your organization allows **Voice**.
 
+## Talk with someone in another language, then get it in writing
+
+You talk through a repair with a contractor who speaks another language, each of you hearing the other in your own language, and then get a written list of what you agreed in both languages.
+
+**Why it works:** The live interpreter saves every finished line in the chat in both languages. Later typed messages can read that transcript, so Bearly can turn the conversation into a summary in either language.
+**You need:** Any plan; a session uses your plan allowance by the minute of audio, like a voice call. A microphone, and the web app, a phone browser, or the desktop app (Firefox works too). Organization controls: **Voice** and **Live interpreter**.
+
+
+
+1. Ask for the interpreter:
+
+   ```text
+   Interpret for me, English and Spanish. I'm talking with a contractor about a leak in the bathroom ceiling.
+   ```
+
+   — A **Live interpreter** card appears with English as your language and Spanish as theirs.
+
+2. Put the device between you, select **Start interpreting**, and talk through the job: what's wrong, what it will cost, and when they can start. — Each line is spoken aloud in the other language and appears in the card in both.
+
+3. Select **Stop interpreting** (on a phone, **Stop**) when you're done. — The card reads **Interpreted**.
+
+4. Get it in writing:
+
+   ```text
+   From the interpreter transcript, list what we agreed: the work, the price, the start date, and anything still open. Write it in English, then in Spanish so I can show it to the contractor.
+   ```
+
+   — Bearly works from the saved lines and writes the list in both languages.
+
+
+
+**Swap in:**
+- **Another conversation:** a landlord walking through a lease, a doctor's receptionist booking a follow-up, a relative on a visit. Name both languages in step 1.
+- **Questions to ask first:** before step 2, ask "What should I ask a contractor before agreeing to this job?" and keep the list on screen while you talk.
+- **A copy for later:** ask "Email me the list." Needs the **Email notifications** organization control.
+
+**If it stalls:** If the card has the languages the wrong way round, select **Swap languages**; it works mid-session. If Bearly says it doesn't speak a language, choose another one you share. A session ends after 10 minutes muted; ask for a new one, and the first card's lines stay in the chat for step 4.
+
 ## Split a restaurant bill from a photo
 
 You photograph a receipt and get each person's exact share with tip, then a Page where you can reassign items and change the tip.
@@ -335,7 +373,7 @@ You photograph a receipt and get each person's exact share with tip, then a Page
 
 - [Research](https://bearly.ai/docs/manual/capabilities/research.md) for Maps, Weather, Best Pick, and Scholar
 - [Videos and posts](https://bearly.ai/docs/manual/capabilities/videos-and-posts.md) for YouTube cards and cuts
-- [Voice](https://bearly.ai/docs/manual/chat/voice.md) for voice calls and dictation
+- [Voice](https://bearly.ai/docs/manual/chat/voice.md) for voice calls, the live interpreter, and dictation
 - [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md) for Pages you can keep and publish
 
 ## Continue through the documentation
@@ -347,4 +385,4 @@ You photograph a receipt and get each person's exact share with tip, then a Page
 - [Related: Building blocks: how Bearly's features connect](https://bearly.ai/docs/manual/combine/building-blocks.md)
 - [Related: Research the web, papers, people, products, and places](https://bearly.ai/docs/manual/capabilities/research.md)
 - [Related: Learn from YouTube, online video, and posts on X](https://bearly.ai/docs/manual/capabilities/videos-and-posts.md)
-- [Related: Talk to Bearly: dictation and voice calls](https://bearly.ai/docs/manual/chat/voice.md)
+- [Related: Talk to Bearly: dictation, voice calls, and the live interpreter](https://bearly.ai/docs/manual/chat/voice.md)

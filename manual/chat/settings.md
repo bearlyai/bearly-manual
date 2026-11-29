@@ -240,7 +240,7 @@ When a question needs the exact time, such as "how long until 5 pm?", the AI che
 - [Manual index](https://bearly.ai/docs/manual.md): Browse every page of the Bearly Manual.
 - [Documentation index](https://bearly.ai/docs.md): Browse every Bearly guide.
 - [Previous: Organize, find, share, and export chats](https://bearly.ai/docs/manual/chat/organize.md)
-- [Next: Talk to Bearly: dictation and voice calls](https://bearly.ai/docs/manual/chat/voice.md)
+- [Next: Talk to Bearly: dictation, voice calls, and the live interpreter](https://bearly.ai/docs/manual/chat/voice.md)
 - [Related: Approvals, permissions, and Full access](https://bearly.ai/docs/manual/capabilities/permissions.md)
 - [Related: Projects: shared context, files, and settings](https://bearly.ai/docs/manual/projects.md)
 - [Related: Choose and compare models](https://bearly.ai/docs/manual/chat/models.md)

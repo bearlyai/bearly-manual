@@ -21,7 +21,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 - [Work with answers](https://bearly.ai/docs/manual/chat/answers.md): How to copy, edit, delete, rerun, and compare versions of messages in Bearly, read answers aloud or open them in Canvas, follow what Bearly is doing and read an answer's steps and citations, what answers can display, what to do when an answer fails, and how to move around long chats with the timeline and chapters.
 - [Organize, find, share, and export chats](https://bearly.ai/docs/manual/chat/organize.md): How to start, rename, pin, archive, delete, select, and move chats into projects in Bearly, read the sidebar and its Needs attention section, pin chats and projects, group projects into folders, search chats and files, use the command menu, download a chat as Markdown, share a chat as a Page, ask Bearly to manage chats for you, and open What's New.
 - [Tune a chat: settings, style, reasoning, and memory](https://bearly.ai/docs/manual/chat/settings.md): Every Bearly chat setting explained, including This chat versus New chats, which setting wins when projects and organizations set their own, Response Style, Reasoning Effort, Execution Mode (Classic or Code Mode), Temperature, Instructions, Language, Web Search, how long conversations are kept, Memories, Personalization, and how Bearly tells the AI today's date.
-- [Talk to Bearly: dictation and voice calls](https://bearly.ai/docs/manual/chat/voice.md): How to speak to Bearly instead of typing, with push-to-talk dictation into the message box and live voice calls that can run actions, plus Read aloud, every Dictation and Voice setting, plan and platform requirements, and limits.
+- [Talk to Bearly: dictation, voice calls, and the live interpreter](https://bearly.ai/docs/manual/chat/voice.md): How to speak to Bearly instead of typing, with push-to-talk dictation into the message box, live voice calls that can run actions, and a live interpreter for a spoken conversation between two languages, plus Read aloud, every Dictation and Voice setting, plan and platform requirements, and limits.
 - [Keyboard shortcuts](https://bearly.ai/docs/manual/chat/shortcuts.md): Every Bearly keyboard shortcut for macOS and for Windows and Linux, covering sending, new lines, the / and @ picker, the command menu, search, the sidebar, new and deleted chats, jumping between prompts, Settings, meeting mode, dialogs, dictation, and the desktop app's global shortcut.
 
 ### Capabilities
@@ -46,7 +46,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 - [Recipes for writing, content, and media](https://bearly.ai/docs/manual/combine/creative-recipes.md): Step-by-step recipes that chain Bearly's image, video, text-to-speech, transcription, YouTube, grammar, and Run Python tools to make narrated clips, product visuals, show notes, trailers, quote cuts, and proofread drafts in one chat.
 - [Recipes for founders, sales, and operations](https://bearly.ai/docs/manual/combine/business-recipes.md): Step-by-step recipes that chain Bearly's Domain research, SEO data, People Search, Council of Experts, Document editor, Run Python, charts, Pages, and email for naming a product, meeting prep, contact lists, contract redlines, shareable dashboards, and search-gap content plans.
 - [Recipes for automation and agents](https://bearly.ai/docs/manual/combine/automation-recipes.md): Step-by-step recipes that combine Routines, Bearly Browser, Chrome control, Work locally, Computer Use, connectors, Deep Research, and email or text delivery, including what scheduled runs can and can't use and which steps need the desktop app.
-- [Recipes for everyday life](https://bearly.ai/docs/manual/combine/everyday-recipes.md): Step-by-step recipes that chain Bearly's Maps, Weather, Best Pick, YouTube, Scholar, voice calls, text to speech, Run Python, Pages, and email for rides, trips, shopping, learning, reading health research, language practice, and splitting bills.
+- [Recipes for everyday life](https://bearly.ai/docs/manual/combine/everyday-recipes.md): Step-by-step recipes that chain Bearly's Maps, Weather, Best Pick, YouTube, Scholar, voice calls, the live interpreter, text to speech, Run Python, Pages, and email for rides, trips, shopping, learning, reading health research, language practice, talking with someone in another language, and splitting bills.
 - [Recipes for teams and projects](https://bearly.ai/docs/manual/combine/team-recipes.md): Step-by-step recipes that combine projects, Always search documents, meeting transcripts, project sharing and locked settings, organization policies, Memories and chat management, Code Mode for totaling a figure across a project's chats, Prompt templates, email to teammates, and restricted Pages for shared knowledge bases, meeting recaps, and team rollouts.
 
 ### Workspace & Control
@@ -60,7 +60,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 
 - [Guide for AI assistants](https://bearly.ai/docs/manual/for-ai-assistants.md): How an AI assistant, including Bearly's own, should use this manual to answer questions about Bearly, check what a user's plan and device allow, and walk them through a task or a new combination of features.
 - [Use Bearly from scripts and agents](https://bearly.ai/docs/manual/api-and-agents.md): How developers and AI agents use Bearly programmatically, including API keys, the Bearly API's endpoints, authentication, models, limits, and errors, the Bearly AI Models skill for scripts inside Bearly, links that open Bearly with a prompt, the Markdown versions of this manual, remote modules, and guidance for agents that operate Bearly's interface for a person.
-- [Fix common problems](https://bearly.ai/docs/manual/troubleshooting.md): What a Bearly message or symptom means and what to do about it — upload and PDF password errors, failed answers, a paused queue, slow many-step tasks and Code Mode, usage limits and out-of-credits notices, hidden models, missing features, desktop-only tools, locked encrypted chats, routines that didn't run, connectors, email and text, Deep Research, Full access, Chrome control, voice, dictation, meetings, sharing, and sign-in.
+- [Fix common problems](https://bearly.ai/docs/manual/troubleshooting.md): What a Bearly message or symptom means and what to do about it — upload and PDF password errors, failed answers, a paused queue, slow many-step tasks and Code Mode, usage limits and out-of-credits notices, hidden models, missing features, desktop-only tools, locked encrypted chats, routines that didn't run, connectors, email and text, Deep Research, Full access, Chrome control, voice, the live interpreter, dictation, meetings, sharing, and sign-in.
 - [Glossary](https://bearly.ai/docs/manual/glossary.md): Plain definitions of the Bearly terms you meet in the app and in this manual, from Bearly Fast and Chat (Dynamic) to Full access, Routines, Voice Studio, and Zero Data Retention only, each with a link to the page that covers it.
 
 ---
@@ -97,6 +97,7 @@ New to Bearly? Read [What Bearly is](https://bearly.ai/docs/manual/what-is-bearl
 | Make an image, a video, a voiceover, or a transcript | [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md) |
 | Record a meeting and use what was said | [Meetings](https://bearly.ai/docs/manual/capabilities/meetings.md) |
 | Dictate, or talk to Bearly out loud | [Talk to Bearly](https://bearly.ai/docs/manual/chat/voice.md) |
+| Talk with someone who speaks another language | [Live interpreter](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter) |
 | Let Bearly use a browser, a folder of files, or my screen | [Browser and computer](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md) |
 | Connect Notion, Linear, GitHub, or my own server | [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md) |
 | Run something every morning without asking | [Routines](https://bearly.ai/docs/manual/capabilities/routines.md) |
@@ -162,7 +163,7 @@ People use Bearly for real work: editors, founders, engineers, researchers, anal
 | Data and code | Run Python on your files, and turn prepared data into charts. | [Data and code](https://bearly.ai/docs/manual/capabilities/data-and-code.md) |
 | Publishing | Build Pages (documents, dashboards, small interactive tools) and publish them at a stable link. | [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md) |
 | Media | Generate and edit images, upscale photos, cut out a photo's subject on a transparent background, make short videos with sound, turn text into speech, and transcribe audio and video. | [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md) |
-| Voice and meetings | Dictate into the composer, talk with Bearly on a voice call, and record meetings with your notes, transcripts, and summaries. | [Talk to Bearly](https://bearly.ai/docs/manual/chat/voice.md), [Meetings](https://bearly.ai/docs/manual/capabilities/meetings.md) |
+| Voice and meetings | Dictate into the composer, talk with Bearly on a voice call, have Bearly interpret a conversation between two languages, and record meetings with your notes, transcripts, and summaries. | [Talk to Bearly](https://bearly.ai/docs/manual/chat/voice.md), [Meetings](https://bearly.ai/docs/manual/capabilities/meetings.md) |
 | Agents | In the desktop app, Bearly can work in a browser, in a folder you choose, and on your screen, with your approval. | [Browser and computer](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md) |
 | Your other apps | Connect services such as Notion, Linear, and GitHub, or your own servers, and add skills. | [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md) |
 | Automation | Routines run a saved prompt on a schedule in the desktop app and can email or text you the result. | [Routines](https://bearly.ai/docs/manual/capabilities/routines.md) |
@@ -2115,24 +2116,25 @@ When a question needs the exact time, such as "how long until 5 pm?", the AI che
 ---
 
 ---
-title: "Talk to Bearly: dictation and voice calls"
-description: "How to speak to Bearly instead of typing, with push-to-talk dictation into the message box and live voice calls that can run actions, plus Read aloud, every Dictation and Voice setting, plan and platform requirements, and limits."
+title: "Talk to Bearly: dictation, voice calls, and the live interpreter"
+description: "How to speak to Bearly instead of typing, with push-to-talk dictation into the message box, live voice calls that can run actions, and a live interpreter for a spoken conversation between two languages, plus Read aloud, every Dictation and Voice setting, plan and platform requirements, and limits."
 canonical: "https://bearly.ai/docs/manual/chat/voice/"
 markdown: "https://bearly.ai/docs/manual/chat/voice.md"
 ---
 
-# Talk to Bearly: dictation and voice calls
+# Talk to Bearly: dictation, voice calls, and the live interpreter
 
 HTML: [https://bearly.ai/docs/manual/chat/voice/](https://bearly.ai/docs/manual/chat/voice/)
 
-> How to speak to Bearly instead of typing, with push-to-talk dictation into the message box and live voice calls that can run actions, plus Read aloud, every Dictation and Voice setting, plan and platform requirements, and limits.
+> How to speak to Bearly instead of typing, with push-to-talk dictation into the message box, live voice calls that can run actions, and a live interpreter for a spoken conversation between two languages, plus Read aloud, every Dictation and Voice setting, plan and platform requirements, and limits.
 
-You can talk to Bearly in two ways. **Dictation** turns what you say into text in the message box, so you can check it before sending. A **voice call** is a live spoken conversation in which Bearly answers out loud and can run the chat's tools while you talk. **Read aloud** works the other way and plays an answer to you.
+You can talk to Bearly in two ways. **Dictation** turns what you say into text in the message box, so you can check it before sending. A **voice call** is a live spoken conversation in which Bearly answers out loud and can run the chat's tools while you talk. The **live interpreter** is for talking with another person: Bearly says each of your lines aloud in their language, and each of theirs in yours. **Read aloud** works the other way and plays an answer to you.
 
 | You want | Use | Control |
 | --- | --- | --- |
 | To speak a message and review it before it's sent | [Dictation](#dictation) | Microphone icon in the top-right corner of the message box, or hold <kbd>Right Shift</kbd> |
 | A back-and-forth conversation out loud, hands-free | [Voice call](#voice-calls) | **Start voice call** (sound-wave icon) next to Send |
+| To talk with someone who speaks another language | [Live interpreter](#live-interpreter) | Ask in the chat, for example "Interpret for me, English and Spanish" |
 | To hear an answer | [Read aloud](#read-aloud) | **Read aloud** under the answer |
 
 ## Dictation
@@ -2236,6 +2238,51 @@ Open **Settings** → **Voice** (in the **Chats** section). It reads "Voice call
 - On iOS the screen stays awake during a call, and the call doesn't continue in the background.
 - If the button is unavailable, its tooltip says why: "Voice isn't available in this app.", "Voice needs a secure connection.", or "No microphone is available." Older desktop app versions without microphone support show no button; update the app.
 - Voice calls don't run in [Routines](https://bearly.ai/docs/manual/capabilities/routines.md).
+
+## Live interpreter
+
+The live interpreter lets you hold a spoken conversation with someone who speaks another language. Each of you talks in your own language. Bearly says every line aloud in the other language and writes both versions into a card in the chat, so you can read along.
+
+**Use it when:** talking with a contractor, a landlord, a doctor's receptionist, a shop, or a relative, in person with one device between you.
+
+**You need:** any plan. A session uses your plan allowance by the minute of audio, the same way voice calls do; nothing is used until you start it. Admin controls: **Voice** and **Live interpreter** (under **Media & Creativity**). A microphone and a secure connection. Works in the web app, phone browsers, and the desktop app, including Firefox, where voice calls don't run.
+
+
+
+1. In a chat, ask for it and name the two languages, for example `Interpret for me, English and Spanish`. — A **Live interpreter** card appears with your language on the left and theirs on the right. If you name only the other person's language, Bearly assumes yours is the one you're writing in.
+2. Check the pair. Before you start, select either language to pick another from the list, or select **Swap languages** if Bearly has them the wrong way round.
+3. Select **Start interpreting** and allow microphone access if asked. — The card reads **Connecting**, then **Interpreting** with a timer: "Speak either language. Bearly says each line in the other."
+4. Talk in turns. — Whoever is speaking is highlighted. Bearly says each line aloud in the other language, and the line appears in the card in both languages as it's said.
+5. Use **Mute microphone** to pause without ending the session; while muted, the card reads "Your microphone is off. Unmute to keep interpreting."
+6. Select **Stop interpreting**, the red button at the end of the card's controls, when you're done. — Lines Bearly was still saying finish, and the card reads **Interpreted** with the session's length and the two languages.
+
+
+
+<ThemeScreenshot
+  lightSrc="/images/docs/manual/chat/voice/interpreter-live-light.png"
+  darkSrc="/images/docs/manual/chat/voice/interpreter-live-dark.png"
+  alt="A Live interpreter card under the request Interpret for me, English and Spanish. The header reads Interpreting with a timer, then the English and Spanish pair with the swap arrows, a microphone button, and a red stop button. Below are You, English, and Them, Spanish, with Them highlighted as speaking. The transcript has an English column and a Spanish column: what each person said in their own language, and what Bearly spoke aloud in the other."
+/>
+
+On a computer, the card shows the two languages side by side: what each person said, marked **You said** or **They said**, and what Bearly said, marked **Spoken aloud**. In a narrow window or on a phone, it shows one conversation: each line in the listener's language in large text with what was said under it, and **Mute** and **Stop** buttons that stay in view at the bottom of the chat while you talk. The status line under the microphone says what's happening, such as "Hearing Spanish · speaking English next".
+
+**What you get:** a card in the chat with every finished line in both languages. Bearly doesn't keep the audio. Later typed messages in the chat can read the transcript, so you can ask for a summary, a list of what was agreed, or a reply to send.
+
+**Privacy:** the audio goes to a speech translation model that runs with zero data retention, so the model's provider keeps nothing once the session ends. This doesn't depend on **Zero Data Retention only**; every session works this way. Bearly doesn't record the audio. The transcript is saved in the chat like the rest of the conversation, and when you ask about it later, the chat's model reads it like any other message.
+
+**Limits:**
+
+- Two languages per session, chosen from 78, among them English, Spanish, French, German, Portuguese (Brazil or Portugal), Chinese (Simplified or Traditional), Japanese, Korean, Hindi, Arabic, Vietnamese, Filipino, Ukrainian, and Russian. If you ask for a language it doesn't speak, Bearly says so and opens nothing. The two can't be versions of one language, such as Brazilian and European Portuguese. Once people have spoken, the pair can't change; ask for a new session.
+- **Swap languages** works at any point, even mid-session: it only relabels who is "You" and who is "Them".
+- Sometimes the original line under a translation is shorter than what was said. The translation spoken aloud isn't affected.
+- Bearly plays both directions through the same speaker, so use the device's speaker rather than headphones when you're sharing one device.
+- A session ends after 60 minutes, after 10 minutes muted, or when it reaches its usage limit, which is the same as a voice call's. In ordinary conversation that's about 20 minutes on Pro and about 5 on Free; higher plans reach the 60-minute limit first. At a limit the card reads "This session reached its limit. Start a fresh one anytime."; ask for a new session to keep going.
+- If the connection drops, the card reads "The connection dropped. Try again to keep going; the transcript stays." **Try again** continues in the same card.
+- One session or voice call runs at a time. Starting a voice call, or a session in another chat, ends the one that's running.
+- If your organization has turned off **Live interpreter** or **Voice**, Bearly doesn't offer the interpreter, and **Start interpreting** on an earlier card shows "Your organization turned off the live interpreter."
+- The interpreter doesn't run in [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), and Council experts can't open it.
+
+For a worked example that ends with a written summary, see [Talk with someone in another language, then get it in writing](https://bearly.ai/docs/manual/combine/everyday-recipes.md#talk-with-someone-in-another-language-then-get-it-in-writing).
 
 ## Read aloud
 
@@ -6798,6 +6845,7 @@ Details: [Voice](https://bearly.ai/docs/manual/chat/voice.md) and [Meetings](htt
 | Block | Takes | Produces | Plan | Where | In Routines | Council experts |
 |---|---|---|---|---|---|---|
 | **Voice call** (**Start voice call**) | Your voice; the call can use the chat's tools | Spoken answers, and a call card in the chat with the transcript (audio isn't saved) | Any; choosing the voice model needs Pro | All, except Firefox | No | — |
+| **Live interpreter** (ask, for example "Interpret for me, English and Spanish") | Two people's voices in two languages | Each line spoken aloud in the other language, and a card in the chat with every line in both languages (audio isn't saved) | Any | Web app, phone browsers (Firefox included), and the desktop app | No | No |
 | **Dictation** (microphone in the composer) | Your voice | Text in the composer, or a message sent right away | Any | All | — | — |
 | **Meetings** (sidebar **Meetings**) | Your microphone; in the desktop app, also the call's computer audio (**Call + microphone**); notes you type in **Your notes** | Live and final transcripts with speaker names, an automatic summary that follows your notes, a Markdown download, and the audio file | Any | All; computer audio needs the desktop app on Windows or macOS 13 or later | — | — |
 
@@ -6878,6 +6926,7 @@ Each rule names an output type and the blocks that can take it next. These conne
 - **Council of Experts** → experts see only the question, not the chat or its files → name the files and facts they need in the `/council` question.
 - **Any answer** → **Edit in Canvas** to revise it line by line, **Read aloud** to hear it (on answers that are all text), or the **Rerun** menu to get another model's version.
 - **A voice call** → its transcript stays in the chat → later typed turns build on it.
+- **A live interpreter session** → its lines stay in the card in both languages → later typed turns can summarize what was agreed, list next steps, or draft a reply in either language.
 - **Dictation** with **After dictation** set to **Send immediately** → runs a normal turn with all the chat's tools.
 - **Share your screen** → every message carries a fresh capture → step-by-step help that stays current.
 - **A Prompt Template's result** → `/share` turns it into a Page.
@@ -6917,7 +6966,7 @@ In an organization, an admin's policy can turn off any block. The `/` label then
 - **Sharing** off removes Share. **Public links** and **Share with people and teams** decide who can open a published Page.
 - **Memory Recall** off turns off Recall and **Memories**.
 
-Most other blocks have their own control: **Images**, **Video**, **Transcription**, **Text to speech**, **Voice**, **Dictation**, **Meetings**, **Council**, **Deep Research**, **People Search**, **Charts**, **Routines**, **Work locally**, **Computer Use**, **Browser**, **Chrome extension browser**, **Code Mode**, **MCP Connectors**, **Skills**, **Email notifications**, **Text messages**, and **Chat management**. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
+Most other blocks have their own control: **Images**, **Video**, **Transcription**, **Text to speech**, **Voice**, **Live interpreter** (which also needs **Voice**), **Dictation**, **Meetings**, **Council**, **Deep Research**, **People Search**, **Charts**, **Routines**, **Work locally**, **Computer Use**, **Browser**, **Chrome extension browser**, **Code Mode**, **MCP Connectors**, **Skills**, **Email notifications**, **Text messages**, and **Chat management**. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 
 ### Desktop-only blocks
 
@@ -6929,7 +6978,7 @@ A scheduled run is a chat with nobody watching, so it gets a fixed set of tools:
 
 - **Can use:** Web Search, Image Search, Read Site, X (but not importing a post's video), Scholar, hotel search, the property, sanctions, and package lookups, the document tools (Search Docs, Read Doc, Scan Doc, and Summarize Doc), Translate Document, View Media, creating, reading, editing, and renaming chat files (including Pages), Send Email, Send SMS, the connectors and skills you add to the routine, and Deep Research through the routine's **Deep Research** plugin.
 - **Only with an explicit routine setting:** Work locally (**Unattended local access**), a skill's scripts (that skill's **Allow scripts**), and Bearly Browser (**Browser access**, on the sites you list).
-- **Can't use:** Run Python, the Document editor, Fix Grammar, images, video, transcription, text to speech, voice, Canvas, charts, Visualize, Share, Council of Experts, YouTube, Best Pick, Get Video, People Search, Maps, Weather, company filings and economic data, the everyday lookups, SEO data, Domain research, Chat management, Recall, prompt templates, remote modules, Computer Use, and Chrome.
+- **Can't use:** Run Python, the Document editor, Fix Grammar, images, video, transcription, text to speech, voice, the live interpreter, Canvas, charts, Visualize, Share, Council of Experts, YouTube, Best Pick, Get Video, People Search, Maps, Weather, company filings and economic data, the everyday lookups, SEO data, Domain research, Chat management, Recall, prompt templates, remote modules, Computer Use, and Chrome.
 
 A routine runs only in the desktop app, on the device it's installed on, while the app is open, and each run stops after 25 minutes. To get numbers or charts from a schedule, have the routine write a CSV or an HTML Page, or continue in the routine's chat afterwards.
 
@@ -8365,7 +8414,7 @@ Every Friday a Routine pulls the week's closed issues from a connected app, writ
 
 ---
 title: "Recipes for everyday life"
-description: "Step-by-step recipes that chain Bearly's Maps, Weather, Best Pick, YouTube, Scholar, voice calls, text to speech, Run Python, Pages, and email for rides, trips, shopping, learning, reading health research, language practice, and splitting bills."
+description: "Step-by-step recipes that chain Bearly's Maps, Weather, Best Pick, YouTube, Scholar, voice calls, the live interpreter, text to speech, Run Python, Pages, and email for rides, trips, shopping, learning, reading health research, language practice, talking with someone in another language, and splitting bills."
 canonical: "https://bearly.ai/docs/manual/combine/everyday-recipes/"
 markdown: "https://bearly.ai/docs/manual/combine/everyday-recipes.md"
 ---
@@ -8374,7 +8423,7 @@ markdown: "https://bearly.ai/docs/manual/combine/everyday-recipes.md"
 
 HTML: [https://bearly.ai/docs/manual/combine/everyday-recipes/](https://bearly.ai/docs/manual/combine/everyday-recipes/)
 
-> Step-by-step recipes that chain Bearly's Maps, Weather, Best Pick, YouTube, Scholar, voice calls, text to speech, Run Python, Pages, and email for rides, trips, shopping, learning, reading health research, language practice, and splitting bills.
+> Step-by-step recipes that chain Bearly's Maps, Weather, Best Pick, YouTube, Scholar, voice calls, the live interpreter, text to speech, Run Python, Pages, and email for rides, trips, shopping, learning, reading health research, language practice, talking with someone in another language, and splitting bills.
 
 These instructions cover Bearly on the web and desktop, including the web app in a phone browser.
 
@@ -8662,6 +8711,44 @@ You hold a spoken conversation in another language, then get a list of your mist
 
 **If it stalls:** A call ends after 30 seconds of silence. In Firefox the call button says voice is unavailable; use Chrome or the desktop app. If the button is missing, check that your organization allows **Voice**.
 
+## Talk with someone in another language, then get it in writing
+
+You talk through a repair with a contractor who speaks another language, each of you hearing the other in your own language, and then get a written list of what you agreed in both languages.
+
+**Why it works:** The live interpreter saves every finished line in the chat in both languages. Later typed messages can read that transcript, so Bearly can turn the conversation into a summary in either language.
+**You need:** Any plan; a session uses your plan allowance by the minute of audio, like a voice call. A microphone, and the web app, a phone browser, or the desktop app (Firefox works too). Organization controls: **Voice** and **Live interpreter**.
+
+
+
+1. Ask for the interpreter:
+
+   ```text
+   Interpret for me, English and Spanish. I'm talking with a contractor about a leak in the bathroom ceiling.
+   ```
+
+   — A **Live interpreter** card appears with English as your language and Spanish as theirs.
+
+2. Put the device between you, select **Start interpreting**, and talk through the job: what's wrong, what it will cost, and when they can start. — Each line is spoken aloud in the other language and appears in the card in both.
+
+3. Select **Stop interpreting** (on a phone, **Stop**) when you're done. — The card reads **Interpreted**.
+
+4. Get it in writing:
+
+   ```text
+   From the interpreter transcript, list what we agreed: the work, the price, the start date, and anything still open. Write it in English, then in Spanish so I can show it to the contractor.
+   ```
+
+   — Bearly works from the saved lines and writes the list in both languages.
+
+
+
+**Swap in:**
+- **Another conversation:** a landlord walking through a lease, a doctor's receptionist booking a follow-up, a relative on a visit. Name both languages in step 1.
+- **Questions to ask first:** before step 2, ask "What should I ask a contractor before agreeing to this job?" and keep the list on screen while you talk.
+- **A copy for later:** ask "Email me the list." Needs the **Email notifications** organization control.
+
+**If it stalls:** If the card has the languages the wrong way round, select **Swap languages**; it works mid-session. If Bearly says it doesn't speak a language, choose another one you share. A session ends after 10 minutes muted; ask for a new one, and the first card's lines stay in the chat for step 4.
+
 ## Split a restaurant bill from a photo
 
 You photograph a receipt and get each person's exact share with tip, then a Page where you can reassign items and change the tip.
@@ -8700,7 +8787,7 @@ You photograph a receipt and get each person's exact share with tip, then a Page
 
 - [Research](https://bearly.ai/docs/manual/capabilities/research.md) for Maps, Weather, Best Pick, and Scholar
 - [Videos and posts](https://bearly.ai/docs/manual/capabilities/videos-and-posts.md) for YouTube cards and cuts
-- [Voice](https://bearly.ai/docs/manual/chat/voice.md) for voice calls and dictation
+- [Voice](https://bearly.ai/docs/manual/chat/voice.md) for voice calls, the live interpreter, and dictation
 - [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md) for Pages you can keep and publish
 
 ---
@@ -9576,11 +9663,12 @@ Model access, spending limits, and **Developer API access** are enforced by Bear
 | **Charts** | Allow chats to create KPI, bar, and line views from prepared CSV assets. | Charts in chat | — | Follows default |
 | **Images** | Allow members to generate and edit images. | Image generation and editing | — | Follows default |
 | **Video** | Allow members to generate videos. | Video generation | — | Follows default |
-| **Voice** | Allow members to start voice calls. | Voice calls and the **Voice** pane in Settings | — | Follows default |
+| **Voice** | Allow members to start voice calls. | Voice calls, the **Voice** pane in Settings, and the live interpreter | — | Follows default |
 | **Dictation** | Allow members to dictate into Bearly. | Dictation and the **Dictation** pane in Settings | — | Follows default |
 | **Cloud dictation** | Allow members to send microphone audio to Bearly's cloud transcription provider. | Cloud transcription of dictated audio | Dictation | Follows default |
 | **Transcription** | Allow members to transcribe audio and video. | Transcribing files | — | Follows default |
 | **Text to speech** | Allow members to create spoken audio from text. | Spoken audio | — | Follows default |
+| **Live interpreter** | Allow members to interpret spoken conversations between two languages. | The [live interpreter](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter) | Voice | Follows default |
 
 ### Code & Automation
 
@@ -9789,6 +9877,7 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 - It also covers text to speech: Read aloud and Voice Studio use only the **OpenAI** voice engine, which has zero data retention, and the other engines are refused. If your organization's policy doesn't allow that engine either, speech isn't made: "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created."
 - It also covers image and video models. Image tools and the image editor use only zero-retention models: if you or Bearly name one that isn't, such as GPT Image, the image is made with a zero-retention model and the reply says why, and the image editor names the model: "GPT Image 2.6 Flare doesn't meet your Zero Data Retention only setting. Choose another model for this action." Only GPT Image makes a transparent background, so with the setting on Bearly says "No image model that meets your Zero Data Retention only setting can make a transparent background." and offers a plain background. Changing just part of an image (Change area, Extend edges, or a masked edit in the chat) also needs GPT Image, so with the setting on Bearly says no model that meets it can do that. Remove background still works.
 - It doesn't cover transcription, text extraction from files, voice calls, or other tool services. Deep Research, People Search, Scholar's academic web search, YouTube search, and reading web pages also reach their usual services.
+- The [live interpreter](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter) doesn't need it: every session runs on a zero-retention model, with the setting on or off.
 - If settings can't sync, Bearly keeps the rule on and the switch is unavailable: "Settings sync is unavailable. Zero Data Retention routes remain required until Bearly reconnects." The banner reads **ZDR on until settings sync**.
 - If your organization also limits models, you see only models allowed by both, and the banner notes **managed account**.
 
@@ -10599,7 +10688,7 @@ An outside agent that answers "how do I…" questions about Bearly from the manu
 
 ---
 title: "Fix common problems"
-description: "What a Bearly message or symptom means and what to do about it — upload and PDF password errors, failed answers, a paused queue, slow many-step tasks and Code Mode, usage limits and out-of-credits notices, hidden models, missing features, desktop-only tools, locked encrypted chats, routines that didn't run, connectors, email and text, Deep Research, Full access, Chrome control, voice, dictation, meetings, sharing, and sign-in."
+description: "What a Bearly message or symptom means and what to do about it — upload and PDF password errors, failed answers, a paused queue, slow many-step tasks and Code Mode, usage limits and out-of-credits notices, hidden models, missing features, desktop-only tools, locked encrypted chats, routines that didn't run, connectors, email and text, Deep Research, Full access, Chrome control, voice, the live interpreter, dictation, meetings, sharing, and sign-in."
 canonical: "https://bearly.ai/docs/manual/troubleshooting/"
 markdown: "https://bearly.ai/docs/manual/troubleshooting.md"
 ---
@@ -10608,7 +10697,7 @@ markdown: "https://bearly.ai/docs/manual/troubleshooting.md"
 
 HTML: [https://bearly.ai/docs/manual/troubleshooting/](https://bearly.ai/docs/manual/troubleshooting/)
 
-> What a Bearly message or symptom means and what to do about it — upload and PDF password errors, failed answers, a paused queue, slow many-step tasks and Code Mode, usage limits and out-of-credits notices, hidden models, missing features, desktop-only tools, locked encrypted chats, routines that didn't run, connectors, email and text, Deep Research, Full access, Chrome control, voice, dictation, meetings, sharing, and sign-in.
+> What a Bearly message or symptom means and what to do about it — upload and PDF password errors, failed answers, a paused queue, slow many-step tasks and Code Mode, usage limits and out-of-credits notices, hidden models, missing features, desktop-only tools, locked encrypted chats, routines that didn't run, connectors, email and text, Deep Research, Full access, Chrome control, voice, the live interpreter, dictation, meetings, sharing, and sign-in.
 
 These instructions cover Bearly on the web and desktop, including the web app in a phone browser.
 
@@ -10918,6 +11007,13 @@ See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browse
 | "Voice can start once this reply finishes." on **Start voice call** | In most chats, a call can't start while an answer runs or messages wait to send | Wait for the answer, or select **Stop**, then start the call |
 | "Voice hit its action limit for this turn." | A single turn can run a limited number of tool steps, and the call ends when it runs out | Start a new call and ask again, or continue by typing |
 | A spoken "yes" doesn't approve a card | Some voice models can't take a spoken answer, and some cards, such as routine permissions, must be answered on screen | Answer the card on screen |
+| Bearly won't open the live interpreter, or **Start interpreting** shows "Your organization turned off the live interpreter." | Your organization has turned off **Live interpreter** or **Voice** | Ask your admin |
+| "The interpreter doesn't speak one of these languages yet. Pick another pair and try again." | One of the two languages isn't available | Select a language on the card to pick another, then **Try again** |
+| "Microphone access is off. Turn it on in your browser or system settings, then try again." on the interpreter card | The browser or system blocked the microphone | Allow the microphone for Bearly, then select **Try again** |
+| "The connection dropped. Try again to keep going; the transcript stays." | The interpreter lost its connection | Select **Try again**; new lines join the same card |
+| "This session reached its limit. Start a fresh one anytime." on the interpreter card | A session ends after 60 minutes or at its usage limit | Ask Bearly for a new session |
+| The interpreter card reads **Interpreted** before you stopped it | A session ends after 10 minutes muted, or when you start a voice call or a session in another chat | Ask Bearly for a new session |
+| The original line under a translation is cut short | The written original sometimes stops before the speaker did | Nothing to fix: the translation isn't affected |
 | The dictation microphone opens **Settings** | Dictation is off by default | Turn on **Enable dictation** in **Settings** → **Chats** → **Dictation** |
 | "Microphone access failed. Check your browser or system permission." | The browser or system blocked the microphone | Allow the microphone for Bearly in your browser or system settings; in the iOS app, in iOS Settings |
 | "Transcription is unavailable. Try again." or "Dictation could not finish. Try again." | Dictation failed | Try again |
@@ -11138,6 +11234,8 @@ Every term below is written the way the app shows it. Each definition links to t
 **Kind of action**: What an approval answer covers: **Read files**, **Change files**, **Run commands**, **Control your computer**, **Use websites in your browser**, **Use connected apps**, **Send messages**, or **Spend from your plan**. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md#kinds-of-action).
 
 **Launcher**: The screen a new chat opens on, with a headline, the message box, a project chip, and daily tips. See [Tour the workspace](https://bearly.ai/docs/manual/workspace-tour.md#the-new-chat-launcher).
+
+**Live interpreter**: Interprets a spoken conversation between two languages: each person talks in their own, and Bearly says each line aloud in the other and shows both in a card in the chat. Ask for it in a chat, such as "Interpret for me, English and Spanish". The transcript is saved in the chat, the audio isn't. See [Voice](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter).
 
 **Local key encryption**: The lock label on new chats when your organization's policy requires local key encryption. You can't switch it off for those chats. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
 

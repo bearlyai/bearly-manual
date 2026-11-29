@@ -68,6 +68,7 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 - It also covers text to speech: Read aloud and Voice Studio use only the **OpenAI** voice engine, which has zero data retention, and the other engines are refused. If your organization's policy doesn't allow that engine either, speech isn't made: "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created."
 - It also covers image and video models. Image tools and the image editor use only zero-retention models: if you or Bearly name one that isn't, such as GPT Image, the image is made with a zero-retention model and the reply says why, and the image editor names the model: "GPT Image 2.6 Flare doesn't meet your Zero Data Retention only setting. Choose another model for this action." Only GPT Image makes a transparent background, so with the setting on Bearly says "No image model that meets your Zero Data Retention only setting can make a transparent background." and offers a plain background. Changing just part of an image (Change area, Extend edges, or a masked edit in the chat) also needs GPT Image, so with the setting on Bearly says no model that meets it can do that. Remove background still works.
 - It doesn't cover transcription, text extraction from files, voice calls, or other tool services. Deep Research, People Search, Scholar's academic web search, YouTube search, and reading web pages also reach their usual services.
+- The [live interpreter](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter) doesn't need it: every session runs on a zero-retention model, with the setting on or off.
 - If settings can't sync, Bearly keeps the rule on and the switch is unavailable: "Settings sync is unavailable. Zero Data Retention routes remain required until Bearly reconnects." The banner reads **ZDR on until settings sync**.
 - If your organization also limits models, you see only models allowed by both, and the banner notes **managed account**.
 
@@ -302,6 +303,6 @@ On a managed organization, admins can set these for members in a policy. The ful
 - [Previous: Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md)
 - [Next: Settings reference](https://bearly.ai/docs/manual/settings-reference.md)
 - [Related: How Bearly handles your chats](https://bearly.ai/docs/privacy-security.md)
+- [Related: Talk to Bearly: dictation, voice calls, and the live interpreter](https://bearly.ai/docs/manual/chat/voice.md)
 - [Related: Choose and compare models](https://bearly.ai/docs/manual/chat/models.md)
 - [Related: Projects: shared context, files, and settings](https://bearly.ai/docs/manual/projects.md)
-- [Related: Automate with Routines](https://bearly.ai/docs/manual/capabilities/routines.md)

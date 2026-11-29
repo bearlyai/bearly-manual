@@ -102,7 +102,7 @@ With **Auto-hide** on in the same pane, Bearly hides when it loses focus, and th
 
 - [Manual index](https://bearly.ai/docs/manual.md): Browse every page of the Bearly Manual.
 - [Documentation index](https://bearly.ai/docs.md): Browse every Bearly guide.
-- [Previous: Talk to Bearly: dictation and voice calls](https://bearly.ai/docs/manual/chat/voice.md)
+- [Previous: Talk to Bearly: dictation, voice calls, and the live interpreter](https://bearly.ai/docs/manual/chat/voice.md)
 - [Next: Research the web, papers, people, products, and places](https://bearly.ai/docs/manual/capabilities/research.md)
 - [Related: Write, attach, and send](https://bearly.ai/docs/manual/chat/compose.md)
 - [Related: Record and use meetings](https://bearly.ai/docs/manual/capabilities/meetings.md)

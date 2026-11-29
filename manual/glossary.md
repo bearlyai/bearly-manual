@@ -145,6 +145,8 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **Launcher**: The screen a new chat opens on, with a headline, the message box, a project chip, and daily tips. See [Tour the workspace](https://bearly.ai/docs/manual/workspace-tour.md#the-new-chat-launcher).
 
+**Live interpreter**: Interprets a spoken conversation between two languages: each person talks in their own, and Bearly says each line aloud in the other and shows both in a card in the chat. Ask for it in a chat, such as "Interpret for me, English and Spanish". The transcript is saved in the chat, the audio isn't. See [Voice](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter).
+
 **Local key encryption**: The lock label on new chats when your organization's policy requires local key encryption. You can't switch it off for those chats. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
 
 ## M

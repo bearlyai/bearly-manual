@@ -1,22 +1,23 @@
 ---
-title: "Talk to Bearly: dictation and voice calls"
-description: "How to speak to Bearly instead of typing, with push-to-talk dictation into the message box and live voice calls that can run actions, plus Read aloud, every Dictation and Voice setting, plan and platform requirements, and limits."
+title: "Talk to Bearly: dictation, voice calls, and the live interpreter"
+description: "How to speak to Bearly instead of typing, with push-to-talk dictation into the message box, live voice calls that can run actions, and a live interpreter for a spoken conversation between two languages, plus Read aloud, every Dictation and Voice setting, plan and platform requirements, and limits."
 canonical: "https://bearly.ai/docs/manual/chat/voice/"
 markdown: "https://bearly.ai/docs/manual/chat/voice.md"
 ---
 
-# Talk to Bearly: dictation and voice calls
+# Talk to Bearly: dictation, voice calls, and the live interpreter
 
 HTML: [https://bearly.ai/docs/manual/chat/voice/](https://bearly.ai/docs/manual/chat/voice/)
 
-> How to speak to Bearly instead of typing, with push-to-talk dictation into the message box and live voice calls that can run actions, plus Read aloud, every Dictation and Voice setting, plan and platform requirements, and limits.
+> How to speak to Bearly instead of typing, with push-to-talk dictation into the message box, live voice calls that can run actions, and a live interpreter for a spoken conversation between two languages, plus Read aloud, every Dictation and Voice setting, plan and platform requirements, and limits.
 
-You can talk to Bearly in two ways. **Dictation** turns what you say into text in the message box, so you can check it before sending. A **voice call** is a live spoken conversation in which Bearly answers out loud and can run the chat's tools while you talk. **Read aloud** works the other way and plays an answer to you.
+You can talk to Bearly in two ways. **Dictation** turns what you say into text in the message box, so you can check it before sending. A **voice call** is a live spoken conversation in which Bearly answers out loud and can run the chat's tools while you talk. The **live interpreter** is for talking with another person: Bearly says each of your lines aloud in their language, and each of theirs in yours. **Read aloud** works the other way and plays an answer to you.
 
 | You want | Use | Control |
 | --- | --- | --- |
 | To speak a message and review it before it's sent | [Dictation](#dictation) | Microphone icon in the top-right corner of the message box, or hold <kbd>Right Shift</kbd> |
 | A back-and-forth conversation out loud, hands-free | [Voice call](#voice-calls) | **Start voice call** (sound-wave icon) next to Send |
+| To talk with someone who speaks another language | [Live interpreter](#live-interpreter) | Ask in the chat, for example "Interpret for me, English and Spanish" |
 | To hear an answer | [Read aloud](#read-aloud) | **Read aloud** under the answer |
 
 ## Dictation
@@ -121,6 +122,51 @@ Open **Settings** → **Voice** (in the **Chats** section). It reads "Voice call
 - If the button is unavailable, its tooltip says why: "Voice isn't available in this app.", "Voice needs a secure connection.", or "No microphone is available." Older desktop app versions without microphone support show no button; update the app.
 - Voice calls don't run in [Routines](https://bearly.ai/docs/manual/capabilities/routines.md).
 
+## Live interpreter
+
+The live interpreter lets you hold a spoken conversation with someone who speaks another language. Each of you talks in your own language. Bearly says every line aloud in the other language and writes both versions into a card in the chat, so you can read along.
+
+**Use it when:** talking with a contractor, a landlord, a doctor's receptionist, a shop, or a relative, in person with one device between you.
+
+**You need:** any plan. A session uses your plan allowance by the minute of audio, the same way voice calls do; nothing is used until you start it. Admin controls: **Voice** and **Live interpreter** (under **Media & Creativity**). A microphone and a secure connection. Works in the web app, phone browsers, and the desktop app, including Firefox, where voice calls don't run.
+
+
+
+1. In a chat, ask for it and name the two languages, for example `Interpret for me, English and Spanish`. — A **Live interpreter** card appears with your language on the left and theirs on the right. If you name only the other person's language, Bearly assumes yours is the one you're writing in.
+2. Check the pair. Before you start, select either language to pick another from the list, or select **Swap languages** if Bearly has them the wrong way round.
+3. Select **Start interpreting** and allow microphone access if asked. — The card reads **Connecting**, then **Interpreting** with a timer: "Speak either language. Bearly says each line in the other."
+4. Talk in turns. — Whoever is speaking is highlighted. Bearly says each line aloud in the other language, and the line appears in the card in both languages as it's said.
+5. Use **Mute microphone** to pause without ending the session; while muted, the card reads "Your microphone is off. Unmute to keep interpreting."
+6. Select **Stop interpreting**, the red button at the end of the card's controls, when you're done. — Lines Bearly was still saying finish, and the card reads **Interpreted** with the session's length and the two languages.
+
+
+
+<ThemeScreenshot
+  lightSrc="/images/docs/manual/chat/voice/interpreter-live-light.png"
+  darkSrc="/images/docs/manual/chat/voice/interpreter-live-dark.png"
+  alt="A Live interpreter card under the request Interpret for me, English and Spanish. The header reads Interpreting with a timer, then the English and Spanish pair with the swap arrows, a microphone button, and a red stop button. Below are You, English, and Them, Spanish, with Them highlighted as speaking. The transcript has an English column and a Spanish column: what each person said in their own language, and what Bearly spoke aloud in the other."
+/>
+
+On a computer, the card shows the two languages side by side: what each person said, marked **You said** or **They said**, and what Bearly said, marked **Spoken aloud**. In a narrow window or on a phone, it shows one conversation: each line in the listener's language in large text with what was said under it, and **Mute** and **Stop** buttons that stay in view at the bottom of the chat while you talk. The status line under the microphone says what's happening, such as "Hearing Spanish · speaking English next".
+
+**What you get:** a card in the chat with every finished line in both languages. Bearly doesn't keep the audio. Later typed messages in the chat can read the transcript, so you can ask for a summary, a list of what was agreed, or a reply to send.
+
+**Privacy:** the audio goes to a speech translation model that runs with zero data retention, so the model's provider keeps nothing once the session ends. This doesn't depend on **Zero Data Retention only**; every session works this way. Bearly doesn't record the audio. The transcript is saved in the chat like the rest of the conversation, and when you ask about it later, the chat's model reads it like any other message.
+
+**Limits:**
+
+- Two languages per session, chosen from 78, among them English, Spanish, French, German, Portuguese (Brazil or Portugal), Chinese (Simplified or Traditional), Japanese, Korean, Hindi, Arabic, Vietnamese, Filipino, Ukrainian, and Russian. If you ask for a language it doesn't speak, Bearly says so and opens nothing. The two can't be versions of one language, such as Brazilian and European Portuguese. Once people have spoken, the pair can't change; ask for a new session.
+- **Swap languages** works at any point, even mid-session: it only relabels who is "You" and who is "Them".
+- Sometimes the original line under a translation is shorter than what was said. The translation spoken aloud isn't affected.
+- Bearly plays both directions through the same speaker, so use the device's speaker rather than headphones when you're sharing one device.
+- A session ends after 60 minutes, after 10 minutes muted, or when it reaches its usage limit, which is the same as a voice call's. In ordinary conversation that's about 20 minutes on Pro and about 5 on Free; higher plans reach the 60-minute limit first. At a limit the card reads "This session reached its limit. Start a fresh one anytime."; ask for a new session to keep going.
+- If the connection drops, the card reads "The connection dropped. Try again to keep going; the transcript stays." **Try again** continues in the same card.
+- One session or voice call runs at a time. Starting a voice call, or a session in another chat, ends the one that's running.
+- If your organization has turned off **Live interpreter** or **Voice**, Bearly doesn't offer the interpreter, and **Start interpreting** on an earlier card shows "Your organization turned off the live interpreter."
+- The interpreter doesn't run in [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), and Council experts can't open it.
+
+For a worked example that ends with a written summary, see [Talk with someone in another language, then get it in writing](https://bearly.ai/docs/manual/combine/everyday-recipes.md#talk-with-someone-in-another-language-then-get-it-in-writing).
+
 ## Read aloud
 
 Under any answer that's all text, select **Read aloud** to hear it. It skips the source markers shown in the answer. It uses a standard voice unless you turn on **Use for Read Aloud** in Voice Studio, which switches Read aloud to the voice, engine, and delivery you picked there.
@@ -222,5 +268,5 @@ You hear your own draft read back, which makes clumsy sentences easier to catch.
 - [Next: Keyboard shortcuts](https://bearly.ai/docs/manual/chat/shortcuts.md)
 - [Related: Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md)
 - [Related: Automate with Routines](https://bearly.ai/docs/manual/capabilities/routines.md)
+- [Related: Recipes for everyday life](https://bearly.ai/docs/manual/combine/everyday-recipes.md)
 - [Related: Make images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md)
-- [Related: Work with files and documents](https://bearly.ai/docs/manual/capabilities/documents.md)

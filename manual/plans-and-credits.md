@@ -237,4 +237,4 @@ If an organization admin set a spending limit for you, the limit shown here can 
 - [Related: Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md)
 - [Related: Automate with Routines](https://bearly.ai/docs/manual/capabilities/routines.md)
 - [Related: Research the web, papers, people, products, and places](https://bearly.ai/docs/manual/capabilities/research.md)
-- [Related: Talk to Bearly: dictation and voice calls](https://bearly.ai/docs/manual/chat/voice.md)
+- [Related: Talk to Bearly: dictation, voice calls, and the live interpreter](https://bearly.ai/docs/manual/chat/voice.md)

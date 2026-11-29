@@ -1,6 +1,6 @@
 ---
 title: "Fix common problems"
-description: "What a Bearly message or symptom means and what to do about it — upload and PDF password errors, failed answers, a paused queue, slow many-step tasks and Code Mode, usage limits and out-of-credits notices, hidden models, missing features, desktop-only tools, locked encrypted chats, routines that didn't run, connectors, email and text, Deep Research, Full access, Chrome control, voice, dictation, meetings, sharing, and sign-in."
+description: "What a Bearly message or symptom means and what to do about it — upload and PDF password errors, failed answers, a paused queue, slow many-step tasks and Code Mode, usage limits and out-of-credits notices, hidden models, missing features, desktop-only tools, locked encrypted chats, routines that didn't run, connectors, email and text, Deep Research, Full access, Chrome control, voice, the live interpreter, dictation, meetings, sharing, and sign-in."
 canonical: "https://bearly.ai/docs/manual/troubleshooting/"
 markdown: "https://bearly.ai/docs/manual/troubleshooting.md"
 ---
@@ -9,7 +9,7 @@ markdown: "https://bearly.ai/docs/manual/troubleshooting.md"
 
 HTML: [https://bearly.ai/docs/manual/troubleshooting/](https://bearly.ai/docs/manual/troubleshooting/)
 
-> What a Bearly message or symptom means and what to do about it — upload and PDF password errors, failed answers, a paused queue, slow many-step tasks and Code Mode, usage limits and out-of-credits notices, hidden models, missing features, desktop-only tools, locked encrypted chats, routines that didn't run, connectors, email and text, Deep Research, Full access, Chrome control, voice, dictation, meetings, sharing, and sign-in.
+> What a Bearly message or symptom means and what to do about it — upload and PDF password errors, failed answers, a paused queue, slow many-step tasks and Code Mode, usage limits and out-of-credits notices, hidden models, missing features, desktop-only tools, locked encrypted chats, routines that didn't run, connectors, email and text, Deep Research, Full access, Chrome control, voice, the live interpreter, dictation, meetings, sharing, and sign-in.
 
 These instructions cover Bearly on the web and desktop, including the web app in a phone browser.
 
@@ -319,6 +319,13 @@ See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browse
 | "Voice can start once this reply finishes." on **Start voice call** | In most chats, a call can't start while an answer runs or messages wait to send | Wait for the answer, or select **Stop**, then start the call |
 | "Voice hit its action limit for this turn." | A single turn can run a limited number of tool steps, and the call ends when it runs out | Start a new call and ask again, or continue by typing |
 | A spoken "yes" doesn't approve a card | Some voice models can't take a spoken answer, and some cards, such as routine permissions, must be answered on screen | Answer the card on screen |
+| Bearly won't open the live interpreter, or **Start interpreting** shows "Your organization turned off the live interpreter." | Your organization has turned off **Live interpreter** or **Voice** | Ask your admin |
+| "The interpreter doesn't speak one of these languages yet. Pick another pair and try again." | One of the two languages isn't available | Select a language on the card to pick another, then **Try again** |
+| "Microphone access is off. Turn it on in your browser or system settings, then try again." on the interpreter card | The browser or system blocked the microphone | Allow the microphone for Bearly, then select **Try again** |
+| "The connection dropped. Try again to keep going; the transcript stays." | The interpreter lost its connection | Select **Try again**; new lines join the same card |
+| "This session reached its limit. Start a fresh one anytime." on the interpreter card | A session ends after 60 minutes or at its usage limit | Ask Bearly for a new session |
+| The interpreter card reads **Interpreted** before you stopped it | A session ends after 10 minutes muted, or when you start a voice call or a session in another chat | Ask Bearly for a new session |
+| The original line under a translation is cut short | The written original sometimes stops before the speaker did | Nothing to fix: the translation isn't affected |
 | The dictation microphone opens **Settings** | Dictation is off by default | Turn on **Enable dictation** in **Settings** → **Chats** → **Dictation** |
 | "Microphone access failed. Check your browser or system permission." | The browser or system blocked the microphone | Allow the microphone for Bearly in your browser or system settings; in the iOS app, in iOS Settings |
 | "Transcription is unavailable. Try again." or "Dictation could not finish. Try again." | Dictation failed | Try again |

@@ -302,4 +302,4 @@ You get a structured draft from a spoken idea, ready to polish.
 - [Related: Send email and texts](https://bearly.ai/docs/manual/capabilities/email-and-text.md)
 - [Related: Make Pages and edit in Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md)
 - [Related: Work with files and documents](https://bearly.ai/docs/manual/capabilities/documents.md)
-- [Related: Talk to Bearly: dictation and voice calls](https://bearly.ai/docs/manual/chat/voice.md)
+- [Related: Talk to Bearly: dictation, voice calls, and the live interpreter](https://bearly.ai/docs/manual/chat/voice.md)

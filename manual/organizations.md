@@ -287,11 +287,12 @@ Model access, spending limits, and **Developer API access** are enforced by Bear
 | **Charts** | Allow chats to create KPI, bar, and line views from prepared CSV assets. | Charts in chat | — | Follows default |
 | **Images** | Allow members to generate and edit images. | Image generation and editing | — | Follows default |
 | **Video** | Allow members to generate videos. | Video generation | — | Follows default |
-| **Voice** | Allow members to start voice calls. | Voice calls and the **Voice** pane in Settings | — | Follows default |
+| **Voice** | Allow members to start voice calls. | Voice calls, the **Voice** pane in Settings, and the live interpreter | — | Follows default |
 | **Dictation** | Allow members to dictate into Bearly. | Dictation and the **Dictation** pane in Settings | — | Follows default |
 | **Cloud dictation** | Allow members to send microphone audio to Bearly's cloud transcription provider. | Cloud transcription of dictated audio | Dictation | Follows default |
 | **Transcription** | Allow members to transcribe audio and video. | Transcribing files | — | Follows default |
 | **Text to speech** | Allow members to create spoken audio from text. | Spoken audio | — | Follows default |
+| **Live interpreter** | Allow members to interpret spoken conversations between two languages. | The [live interpreter](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter) | Voice | Follows default |
 
 ### Code & Automation
 
@@ -437,4 +438,4 @@ Select **Export CSV** to download the entries that match the current filters, ne
 - [Related: Approvals, permissions, and Full access](https://bearly.ai/docs/manual/capabilities/permissions.md)
 - [Related: Connect Microsoft Entra to an organization](https://bearly.ai/docs/teams/microsoft-entra.md)
 - [Related: Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md)
-- [Related: Recipes for teams and projects](https://bearly.ai/docs/manual/combine/team-recipes.md)
+- [Related: Talk to Bearly: dictation, voice calls, and the live interpreter](https://bearly.ai/docs/manual/chat/voice.md)
