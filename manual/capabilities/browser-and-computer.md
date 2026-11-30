@@ -70,7 +70,7 @@ Two reset actions sit at the bottom of the Browser settings. **Reset open tabs**
 With the Bearly Companion extension installed, a desktop chat can work in your everyday Chrome: list and switch tabs, open pages, read them and their console output, take screenshots, click, type, fill in forms, answer page dialogs, scroll, and, with the highest approval, inspect network activity and run DevTools commands. It uses your Chrome profile, so sites you're signed in to stay signed in.
 
 **Use it when:** the work is in a site you're already signed in to, you want to point at a tab you have open, or you're debugging a page with the console and network log.
-**You need:** the desktop app, Chrome itself (not another browser) with the Bearly Companion extension, and your organization allows **Chrome extension browser**. The extension doesn't need to be signed in to Bearly for this.
+**You need:** the desktop app, Chrome itself (not another browser) with the Bearly Companion extension, and your organization allows **Chrome extension browser**. On Windows, the desktop app must be version 5.2.14 or later. The extension doesn't need to be signed in to Bearly for this.
 
 
 
@@ -107,7 +107,7 @@ Tabs Bearly opens sit together in one tab group in each Chrome window. Tabs you 
 
 ### Install the Chrome extension from chat
 
-When the extension isn't connected on your computer, Bearly may show **Let Bearly work in your Chrome** in a desktop chat if your signed-in sites or an open tab would change the task's outcome. The card explains what Bearly could do for that task. It isn't suggested for public pages Bearly can read another way.
+When the extension isn't connected on your computer, Bearly may show **Let Bearly work in your Chrome** in a desktop chat if your signed-in sites or an open tab would change the task's outcome. The card explains what Bearly could do for that task. It isn't suggested for public pages Bearly can read another way, or on a Windows desktop app older than 5.2.14, which can't connect to Chrome.
 
 - **Install Chrome extension** opens the extension's Chrome Web Store page. Add it in Chrome; if the page opened in another browser, open it in Chrome. The card changes to **Waiting for Chrome**, with **Open Chrome Web Store** to reopen the page.
 - **Not now** collapses the card to "You can add the Chrome extension later in Settings." Select **Settings** there to open **Chrome extension** settings.

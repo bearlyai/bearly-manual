@@ -267,10 +267,10 @@ Organization admins manage members, groups, policies, and billing. Being an admi
 | The title, owners, groups, and creation date of each project shared with the organization or its groups | Yes, on **Projects**, without the project's content |
 | Each member's name, email, role, policy, and spending limit | Yes, on **Members** |
 | Each managed-domain member's spend and number of calls, by model and month | Yes, on **Usage**, on a managed organization. |
-| Changes to members, groups, policies, settings, billing, and project access | Yes, on **Activity**, which they can filter and export as a CSV. It doesn't record what anyone does in chats. |
-| Whether you accepted the organization's access banner, when, and on which kind of device (web, desktop, or iPhone) | Yes, under **Access banner** on **Overview**, and in **Activity**. |
+| Changes to members, groups, policies, settings, billing, and project access | Yes, in the **Audit log**, which they can filter and export as a CSV. It doesn't record what anyone does in chats. |
+| Whether you accepted the organization's access banner, when, and on which kind of device (web, desktop, or iPhone) | Yes, under **Access banner** on **Overview**, and in the **Audit log**. |
 
-- **Access comes from sharing, not from the admin role.** An admin sees a project only when it's shared with the organization or with a group they belong to. Admins can add themselves to a group, which gives them that group's shared projects like any other group member, and the change appears in **Activity**.
+- **Access comes from sharing, not from the admin role.** An admin sees a project only when it's shared with the organization or with a group they belong to. Admins can add themselves to a group, which gives them that group's shared projects like any other group member, and the change appears in the **Audit log**.
 - **Admins can change access without reading anything.** They can remove the organization's access to a shared project, and delete a project once none of its owners is still a member; its chats go back to the people who started them. Policies decide which models and features you can use, and **Lock existing chats** makes members' chats open only on the device that holds their key. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md).
 - **No admin export.** Admins have no way to export or download members' chats.
 - **Group admins** manage their own group's members and policy, and on a managed organization see the group's **Usage**.
@@ -300,9 +300,9 @@ On a managed organization, admins can set these for members in a policy. The ful
 
 - [Manual index](https://bearly.ai/docs/manual.md): Browse every page of the Bearly Manual.
 - [Documentation index](https://bearly.ai/docs.md): Browse every Bearly guide.
-- [Previous: Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md)
+- [Previous: Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md)
 - [Next: Settings reference](https://bearly.ai/docs/manual/settings-reference.md)
 - [Related: How Bearly handles your chats](https://bearly.ai/docs/privacy-security.md)
 - [Related: Talk to Bearly: dictation, voice calls, and the live interpreter](https://bearly.ai/docs/manual/chat/voice.md)
 - [Related: Choose and compare models](https://bearly.ai/docs/manual/chat/models.md)
-- [Related: Projects: shared context, files, and settings](https://bearly.ai/docs/manual/projects.md)
+- [Related: Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md)

@@ -145,20 +145,21 @@ Details: [Voice](https://bearly.ai/docs/manual/chat/voice.md) and [Meetings](htt
 
 ### Agents and automation
 
-Details: [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md), and [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md).
+Details: [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md), [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md), and [Bearly Platform](https://bearly.ai/docs/manual/platform.md).
 
 | Block | Takes | Produces | Plan | Where | In Routines | Council experts |
 |---|---|---|---|---|---|---|
 | **Routines** (sidebar **Routines**, or ask in a chat) | A prompt, a schedule, and the tools you allow | One run per scheduled time in the routine's own chat, optionally emailed or texted to you | Pro | Manage anywhere; runs only in the desktop app | — | — |
-| **Connectors** (**Connectors** chip in the composer) | A service you connect, turned on for this chat | That service's tool results, such as issues, pages, or records | Any | All; services that need a sign-in can't be set up in the iOS app; npm servers need the desktop app | Yes, the ones you add to the routine | No |
+| **Connectors** (**Connectors** chip in the composer) | A service you connect, turned on for this chat | That service's tool results, such as issues, pages, records, messages, or calendar events | Any | All; services that need a sign-in can't be set up in the iOS app; npm servers need the desktop app | Selected connectors only. Gmail & Google Calendar, Google Docs & Drive, and Outlook Mail & Calendar are chat-only | No |
 | **Skills** (`/skill-<name>`; built-ins **Visualize** and **Bearly AI Models**) | A skill's instructions, files, and scripts | Whatever the skill makes; its scripts run on your computer | Any | Installed skills: Desktop; built-ins: All | Yes, the ones you add to the routine | No |
 | **Bearly Browser** | Sites you approve | Page text, screenshots, clicks, typing, form submissions, and downloads saved to the chat (one file up to 50 MiB) | Any | Desktop | Only with the routine's **Browser access**, on the sites you list | No |
-| **Chrome control** | Your open Chrome tabs | Page text, screenshots, clicks, typing and form fills, console and network detail | Any | Desktop app, with Chrome and the Bearly extension | No | No |
+| **Chrome control** | Your open Chrome tabs | Page text, screenshots, clicks, typing and form fills, console and network detail | Any | Desktop app (5.2.14 or later on Windows), with Chrome and the Bearly extension | No | No |
 | **Computer Use** `/computer` | A task in an app that's open on screen | The task done by clicking and typing, and a **Computer Use** step listing the actions | Any | Desktop; a Mac needs macOS 13 or later | No | No |
 | **Chat management** (ask in any chat) | A request to list, read, create, rename, move, or delete chats, to create a project, or to check your plan and models | Your chat list, an earlier chat's contents, the change, or your plan and the models this chat can use; listing, reading, and deleting ask you first | Any | All | No | No |
 | **Prompt templates** (sidebar **Prompt templates**; run from `/` → **Skills**) | Values for the template's fields, and optional files | A filled form in the chat that runs as a prompt and can run again with new values | Any | All | No | No |
 | **Code Mode** (sliders menu → **Execution Mode**) | A task that needs many tool calls, such as reading many chats, pages, or files, then counting, matching, or totaling what they say | The same results as the tools it calls, worked through together in one step; in **Steps**, one row per step with its call count | Any | All; on a device that can't run the code, such as an iPhone in Lockdown Mode, tools are looked up and called one at a time | No; routines use Classic | No |
 | **Remote modules** (tools labeled `fn-…`) | Tools from a server you or your admin add | That server's results | Any | Web app and desktop app; servers on a private network need the desktop app | No | No |
+| **Organization API keys** (Bearly Platform → **Keys & access**) | Requests from your own code, sent with a key an organization admin creates for a service account or a person | Model responses in the Chat Completions, Responses, or Messages format; usage on Platform's **Usage** page by key and service account | Any; organization admin to create | Your code, anywhere it runs | — | — |
 
 ### Organize and share
 
@@ -259,6 +260,7 @@ In an organization, an admin's policy can turn off any block. The `/` label then
 - **Run Python** off removes both `/python` and `/document`. Charts then work only on a CSV that's already prepared, or one made with **Work locally** in the desktop app.
 - **Sharing** off removes Share. **Public links** and **Share with people and teams** decide who can open a published Page.
 - **Memory Recall** off turns off Recall and **Memories**.
+- **Bearly API** off stops members' and service accounts' API keys; **Bearly CLI** off stops signed-in CLI devices. In Bearly Platform, these two are switches at the top of **Policies**.
 
 Most other blocks have their own control: **Images**, **Video**, **Transcription**, **Text to speech**, **Voice**, **Live interpreter** (which also needs **Voice**), **Dictation**, **Meetings**, **Council**, **Deep Research**, **People Search**, **Charts**, **Routines**, **Work locally**, **Computer Use**, **Browser**, **Chrome extension browser**, **Code Mode**, **MCP Connectors**, **Skills**, **Email notifications**, **Text messages**, and **Chat management**. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 

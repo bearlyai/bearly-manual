@@ -1,6 +1,6 @@
 ---
 title: "Recipes for teams and projects"
-description: "Step-by-step recipes that combine projects, Always search documents, meeting transcripts, project sharing and locked settings, organization policies, Memories and chat management, Code Mode for totaling a figure across a project's chats, Prompt templates, email to teammates, and restricted Pages for shared knowledge bases, meeting recaps, and team rollouts."
+description: "Step-by-step recipes that combine projects, Bearly Platform service-account keys, Always search documents, meeting transcripts, project sharing and locked settings, organization policies, Memories and chat management, Code Mode for totaling a figure across a project's chats, Prompt templates, email to teammates, and restricted Pages for shared knowledge bases, meeting recaps, and team rollouts."
 canonical: "https://bearly.ai/docs/manual/combine/team-recipes/"
 markdown: "https://bearly.ai/docs/manual/combine/team-recipes.md"
 ---
@@ -9,7 +9,7 @@ markdown: "https://bearly.ai/docs/manual/combine/team-recipes.md"
 
 HTML: [https://bearly.ai/docs/manual/combine/team-recipes/](https://bearly.ai/docs/manual/combine/team-recipes/)
 
-> Step-by-step recipes that combine projects, Always search documents, meeting transcripts, project sharing and locked settings, organization policies, Memories and chat management, Code Mode for totaling a figure across a project's chats, Prompt templates, email to teammates, and restricted Pages for shared knowledge bases, meeting recaps, and team rollouts.
+> Step-by-step recipes that combine projects, Bearly Platform service-account keys, Always search documents, meeting transcripts, project sharing and locked settings, organization policies, Memories and chat management, Code Mode for totaling a figure across a project's chats, Prompt templates, email to teammates, and restricted Pages for shared knowledge bases, meeting recaps, and team rollouts.
 
 These recipes use projects, meetings, sharing, and organization policies to make Bearly work the same way for a whole team. A project's files, instructions, and settings apply to every chat in it, so what one person adds, everyone in the project can use. Sharing a project needs an organization; emailing teammates and organization policies need a managed organization. For what each block takes in and gives back, see [Building blocks](https://bearly.ai/docs/manual/combine/building-blocks.md).
 
@@ -150,7 +150,7 @@ As an organization admin, you give one group a policy that allows only chat mode
 
 
 
-1. Open the account menu → **Organizations** → your organization → **Policies**, and select **Add policy**. Enter a **Policy name**.
+1. Open the account menu → **Bearly Platform** → **Policies**, and select **Add policy**. Enter a **Policy name**.
 
 2. Under **Models** → **Model access**, choose **Allow-list**. Type "ZDR" in **Filter available models**, and add the models you want to **Allowed models**. — Members on this policy can pick only these chat models.
 
@@ -160,7 +160,7 @@ As an organization admin, you give one group a policy that allows only chat mode
 
 5. Select **Save**, which returns you to the policy list. Open the new policy again, select **Summarize policy**, read the **AI policy summary**, and select **Email me a copy**. — **Summarize policy** appears only on a policy that has been saved.
 
-6. Open **Groups**, choose the group, and under **Policy and settings** set **Policy** to the new policy, then select **Save**. — Everyone in the group gets it, unless they have their own individual policy or belong to a group with a higher **Priority**.
+6. Open **Groups** in Bearly Platform, choose the group, and under **Policy and settings** set **Policy** to the new policy, then select **Save**. — Everyone in the group gets it, unless they have their own individual policy or belong to a group with a higher **Priority**.
 
 7. Ask a member of the group to open the model picker. — It shows "Managed account · Some models hidden" and lists only the allowed models.
 
@@ -279,10 +279,15 @@ A saved Prompt Template turns a few filled-in fields into a full write-up, such 
 
 **If it stalls:** Prompt templates are saved to your account and sync across your devices, but not to teammates. Share the template text so each person can save their own copy.
 
+## Give a script its own key and monthly budget
+
+A service account for a scheduled job, with its own key, cap, and rate limit, paid from the organization's API credit. The steps are in [Give a nightly script its own budget](https://bearly.ai/docs/manual/platform.md#give-a-nightly-script-its-own-budget).
+
 ## Related
 
 - [Projects](https://bearly.ai/docs/manual/projects.md) for project settings, roles, sharing, and project files
 - [Organizations](https://bearly.ai/docs/manual/organizations.md) for members, groups, and policies
+- [Bearly Platform](https://bearly.ai/docs/manual/platform.md) for keys, API credit, spending limits, and usage
 - [Meetings](https://bearly.ai/docs/manual/capabilities/meetings.md) for recording and transcripts
 - [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md) for publishing audiences
 
@@ -295,4 +300,4 @@ A saved Prompt Template turns a few filled-in fields into a full write-up, such 
 - [Related: Building blocks: how Bearly's features connect](https://bearly.ai/docs/manual/combine/building-blocks.md)
 - [Related: Analyze data and run code](https://bearly.ai/docs/manual/capabilities/data-and-code.md)
 - [Related: Make Pages and edit in Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md)
-- [Related: Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md)
+- [Related: Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md)

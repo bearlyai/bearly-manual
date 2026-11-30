@@ -78,6 +78,22 @@ Tokens and header values you enter are stored in this Bearly profile on this dev
 
 You can also ask Bearly to find and connect a service for you, in a typed chat or a voice call: "connect Linear and show my open issues". Bearly asks with a card such as **Connect Linear?**, and that card always asks, even in Full access. If the service needs a sign-in, Bearly then shows **Continue sign-in**.
 
+### Google Docs & Drive
+
+Connect **Google Docs & Drive** under **Settings** → **Connectors**, then make it **Active** in your chat. Bearly sees only the files you pick in Google's file picker and the files it creates. Select **Choose files** on the card Bearly shows in the chat, or beside the connector in **Settings** → **Connectors**, then pick up to 50 files in the window that opens.
+
+**What you get:** read Docs, spreadsheet tabs and ranges, slide text and speaker notes, and the text of text files and PDFs; edit Docs, update cells, add spreadsheet rows, and add slides; and create new Docs, spreadsheets, and presentations.
+
+**Limits:** Google Docs & Drive works in interactive chats only, and choosing files needs Bearly on the web or the desktop app. Every edit asks first in **Ask first**, with a card such as **Edit Google Doc?** that shows the file and the change. Files you picked in the current chat are read without another card. See the [Google Docs & Drive guide](https://bearly.ai/docs/features/connectors.md#connect-google-docs--drive) for approval choices and how to remove Bearly's access.
+
+### Outlook Mail & Calendar
+
+Connect **Outlook Mail & Calendar** under **Settings** → **Connectors**, then make it **Active** in your chat. Use a personal Microsoft account or a work or school account with an Outlook mailbox. If your organization requires approval, ask your IT admin to approve Bearly for Outlook, then try connecting again.
+
+**What you get:** search and read mail, list folders and drafts, save unsent drafts, move messages to **Archive** or **Deleted Items**, and read calendar events. Bearly can also create timed, one-time events without attendees, and update or delete them when you're the organizer.
+
+**Limits:** Outlook works in interactive chats only. Send drafts from Outlook. If Bearly detects an event changed since it was read, ask it to read the event before trying the update or deletion again. See the [Outlook connection guide](https://bearly.ai/docs/features/connectors.md#connect-outlook-mail--calendar) for action limits, approval choices, and how to revoke access.
+
 ### Sign in on each device
 
 A connection belongs to the Bearly profile where you set it up: this browser, the desktop app, or the iOS app. It isn't copied to your other devices. Connect the service again on each one you use. Routines use the connections on the device that runs them; if a selected connector isn't connected there, the run says so.
@@ -236,5 +252,5 @@ A `labels.csv` that tags hundreds of text files, made by a script that calls Bea
 - [Next: Automate with Routines](https://bearly.ai/docs/manual/capabilities/routines.md)
 - [Related: Make Pages and edit in Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md)
 - [Related: Send email and texts](https://bearly.ai/docs/manual/capabilities/email-and-text.md)
+- [Related: Connect services and MCP servers](https://bearly.ai/docs/features/connectors.md)
 - [Related: Projects: shared context, files, and settings](https://bearly.ai/docs/manual/projects.md)
-- [Related: Approvals, permissions, and Full access](https://bearly.ai/docs/manual/capabilities/permissions.md)

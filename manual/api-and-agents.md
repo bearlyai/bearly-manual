@@ -1,6 +1,6 @@
 ---
 title: "Use Bearly from scripts and agents"
-description: "How developers and AI agents use Bearly programmatically, including API keys, the Bearly API's endpoints, authentication, models, limits, and errors, the Bearly AI Models skill for scripts inside Bearly, links that open Bearly with a prompt, the Markdown versions of this manual, remote modules, and guidance for agents that operate Bearly's interface for a person."
+description: "How developers and AI agents use Bearly programmatically, including personal API keys, organization keys and service accounts from Bearly Platform, the Bearly API's endpoints, authentication, models, limits, and errors, the Bearly AI Models skill for scripts inside Bearly, links that open Bearly with a prompt, the Markdown versions of this manual, remote modules, and guidance for agents that operate Bearly's interface for a person."
 canonical: "https://bearly.ai/docs/manual/api-and-agents/"
 markdown: "https://bearly.ai/docs/manual/api-and-agents.md"
 ---
@@ -9,13 +9,14 @@ markdown: "https://bearly.ai/docs/manual/api-and-agents.md"
 
 HTML: [https://bearly.ai/docs/manual/api-and-agents/](https://bearly.ai/docs/manual/api-and-agents/)
 
-> How developers and AI agents use Bearly programmatically, including API keys, the Bearly API's endpoints, authentication, models, limits, and errors, the Bearly AI Models skill for scripts inside Bearly, links that open Bearly with a prompt, the Markdown versions of this manual, remote modules, and guidance for agents that operate Bearly's interface for a person.
+> How developers and AI agents use Bearly programmatically, including personal API keys, organization keys and service accounts from Bearly Platform, the Bearly API's endpoints, authentication, models, limits, and errors, the Bearly AI Models skill for scripts inside Bearly, links that open Bearly with a prompt, the Markdown versions of this manual, remote modules, and guidance for agents that operate Bearly's interface for a person.
 
 Bearly has a few doors for code and agents. Your own programs can call Bearly's models with an API key. Scripts that Bearly writes and runs for you can call the same models without a key. And this manual is available as plain Markdown, so an agent can read it directly.
 
 | You want to | Use |
 |---|---|
 | Call Bearly's models from your own code or a coding tool | [The Bearly API](#the-bearly-api) with an [API key](#api-keys) |
+| Give an organization's script or service its own key, cap, and rate limit | [Organization keys](#organization-keys) from Bearly Platform |
 | Have a script Bearly writes in a chat call Bearly's models | The built-in [Bearly AI Models](#scripts-inside-bearly) skill |
 | Read this manual from an agent or a script | The [Markdown versions](#read-this-manual-as-markdown) |
 | Add your own tools to chats from your server | [Remote modules](#remote-modules), an advanced feature that's off by default |
@@ -25,7 +26,7 @@ Bearly has a few doors for code and agents. Your own programs can call Bearly's 
 
 An API key lets your code call the Bearly API as your account.
 
-**You need:** a Bearly account. On a managed organization, the policy must allow **Developer API access**; if it doesn't, **Developers** is missing from the account menu and **API keys** from Settings.
+**You need:** a Bearly account. On a managed organization, the policy must allow the **Bearly API**; if it doesn't, **Developers** is missing from the account menu and **API keys** from Settings.
 
 
 
@@ -40,6 +41,16 @@ An API key lets your code call the Bearly API as your account.
 **Limits:** keys have no scopes or expiry. A key can call models only: it can't read or create chats, projects, files, or settings. Keep keys out of browser code, public repositories, and email.
 
 To revoke a key, select **Delete** on its row, or open **Settings** → **Devices** → **Browser extension and API keys** and select **Remove**. Deleting takes effect on the next request. The browser extension's own key is listed there too, as **Browser extension**.
+
+### Organization keys
+
+Organization admins create keys in [Bearly Platform](https://bearly.ai/docs/manual/platform.md#give-a-script-or-service-its-own-key) under **Keys & access**. They call the same API with the same base URLs.
+
+- A **Service account** key belongs to a script or service, not a person. Its spend comes from the organization's prepaid API credit and counts against the service account's monthly cap.
+- A **Personal** key acts as the admin who made it, with their policy and limits.
+- An **Admin** key manages the organization through the API and can't call models.
+
+Admins can limit each key to chosen models, a monthly cap, a number of requests per minute, and an expiry date, rotate it with up to 24 hours of overlap, and revoke it. Its usage shows on Platform's **Usage** page by key.
 
 ## The Bearly API
 
@@ -72,12 +83,12 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 
 ### Billing and limits
 
-- Usage is billed to your account like chat: your plan's allowance, your credits, and your organization's limits and model policy all apply.
+- Usage on a personal key is billed to your account like chat: your plan's allowance, your credits, and your organization's limits and model policy all apply. A service-account key spends the organization's API credit instead.
 - If your code stops reading a stream early, the model still finishes and the full response is billed.
 - Up to 10 requests can run at once per account, and the next one gets `429`. If you need more at once, email support@bearly.ai; Bearly can raise the limit for your account.
 - Only tools your own code defines and runs work. Tools hosted by a model provider, background mode, and priority processing return `400`.
 - Continuing from an earlier response with `previous_response_id`, or retrieving a past response, isn't available. Send the conversation history with each request.
-- The API covers model calls only. It doesn't offer embeddings, image, audio, or file endpoints. Bearly doesn't offer a hosted MCP server, webhooks, or a command-line tool.
+- The API covers model calls only. It doesn't offer embeddings, image, audio, or file endpoints. Bearly doesn't offer a hosted MCP server or webhooks.
 
 ### Errors
 
@@ -85,10 +96,10 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 |---|---|
 | `400` | The request uses an option the Bearly API doesn't support; the message names it |
 | `401` | The key is missing, wrong, or deleted |
-| `402` | Your plan doesn't include the model, your allowance or credits can't cover the request, or a Free-plan check refused it |
-| `403` | Your organization turned off **Developer API access** for you, or its model policy blocks the model |
+| `402` | Your plan doesn't include the model, your allowance or credits can't cover the request, or a Free-plan check refused it. For a service-account key: your organization's API credit has run out, or the request is a kind API credit doesn't cover yet |
+| `403` | Your organization turned off the **Bearly API** for you, or its model policy or the key's model list blocks the model |
 | `404` | `model_not_found`: the model name is wrong, doesn't support that format, or isn't offered any more |
-| `429` | Your account already has its limit of requests running: 10, unless Bearly raised it |
+| `429` | Your account already has its limit of requests running: 10, unless Bearly raised it. For an organization key: it reached its requests per minute, or it, its service account, its group, or the organization reached a monthly spending limit, which resets on the 1st |
 
 Other errors come from the model provider, passed through unchanged. Full examples are in [Use the Bearly API](https://bearly.ai/docs/api-access.md).
 
@@ -155,7 +166,7 @@ Before sending an email or text for someone, confirm the recipient and the conte
 Your editor's AI assistant, or any tool that accepts a custom base URL, running on Bearly's models and billed to your Bearly plan.
 
 **Why it works:** the Bearly API speaks the Chat Completions, Responses, and Messages formats, so a tool built for one of them only needs a new base URL and key.
-**You need:** an API key; on a managed organization, **Developer API access** allowed.
+**You need:** an API key; on a managed organization, the **Bearly API** allowed.
 
 
 
@@ -191,6 +202,7 @@ An outside agent that answers "how do I…" questions about Bearly from the manu
 
 - [Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md) — a first call with the OpenAI or Anthropic SDK, model discovery, and errors.
 - [Use the Bearly API](https://bearly.ai/docs/api-access.md) — full SDK examples and the current model table.
+- [Bearly Platform](https://bearly.ai/docs/manual/platform.md) — organization keys, service accounts, API credit, and usage.
 - [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md) — connectors and skills inside Bearly.
 - [Guide for AI assistants](https://bearly.ai/docs/manual/for-ai-assistants.md) — how an assistant should use this manual to help people.
 
@@ -200,7 +212,7 @@ An outside agent that answers "how do I…" questions about Bearly from the manu
 - [Documentation index](https://bearly.ai/docs.md): Browse every Bearly guide.
 - [Previous: Guide for AI assistants](https://bearly.ai/docs/manual/for-ai-assistants.md)
 - [Next: Fix common problems](https://bearly.ai/docs/manual/troubleshooting.md)
+- [Related: Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md)
 - [Related: Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md)
 - [Related: Use the Bearly API](https://bearly.ai/docs/api-access.md)
 - [Related: Let Bearly use a browser, your files, and your computer](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md)
-- [Related: Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md)

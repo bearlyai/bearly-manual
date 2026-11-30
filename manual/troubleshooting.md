@@ -291,6 +291,7 @@ Bearly may also offer an [install card in a desktop chat](https://bearly.ai/docs
 | You see | Why | What to do |
 |---|---|---|
 | "Chrome extension not connected" in **Settings** → **Chrome extension** | Chrome control needs the Bearly extension in Chrome | Select **Install Chrome extension**, then keep Chrome and the desktop app open until it says "Connected to Chrome". The extension doesn't need its own sign-in for this |
+| "Chrome extension not connected" stays on a Windows PC with the extension installed | Windows desktop versions 5.2.13 and earlier can't connect to Chrome | Update the desktop app to 5.2.14 or later, then keep Chrome and the desktop app open |
 | "Finishing secure connection…" | Pairing is in progress | Wait; the status updates on its own |
 | **Update Bearly** in the Chrome pane | This desktop version can't manage the connection | Update the desktop app |
 | Chrome steps fail in a chat with Full access, and Bearly says the extension needs an update | The extension is too old for Full access | Update the extension in Chrome, or switch the chat to **Ask first** |

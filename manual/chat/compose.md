@@ -236,7 +236,7 @@ In most chats, if a running answer stops updating for 2 minutes, a notice above 
 **PII Blocker** is an organization setting. When an admin turns it on, Bearly finds email addresses, phone numbers in 10-digit North American format, credit card numbers written as one run of digits, and US Social Security numbers in your message text and replaces each with a placeholder such as `[REDACTED: Email Address]` before the message is sent. A notice, **Personal Information Redacted**, names what it found: "Detected Email Address. Information has been automatically redacted."
 
 **Use it when:** your organization wants a guard against people pasting personal or payment details into chats.
-**You need:** A managed organization. An admin turns it on in **Organizations** → organization name → **Policies** → policy name → **Privacy & Security** → **PII Blocker**. It's off by default.
+**You need:** A managed organization. An admin turns it on in [Bearly Platform](https://bearly.ai/docs/platform.md) → **Policies** → policy name → **Privacy & Security** → **PII Blocker**. It's off by default.
 
 **What you get:** The message still sends, with the details replaced. Messages waiting in **Up next** show the redacted text.
 **Limits:** It replaces at most five matches of each kind in a message, and card numbers broken up by spaces or dashes aren't recognized as cards, so check long pastes yourself.

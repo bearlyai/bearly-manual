@@ -1,6 +1,6 @@
 ---
 title: "Run Bearly for an organization"
-description: "How to create and run a Bearly organization, including managed and unmanaged organizations, every console tab and setting (Overview, Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, Projects, Policies, Billing seats, Usage, Activity with filters and CSV export), the complete policy control catalog, and what admins can and can't see."
+description: "How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see."
 canonical: "https://bearly.ai/docs/manual/organizations/"
 markdown: "https://bearly.ai/docs/manual/organizations.md"
 ---
@@ -9,9 +9,13 @@ markdown: "https://bearly.ai/docs/manual/organizations.md"
 
 HTML: [https://bearly.ai/docs/manual/organizations/](https://bearly.ai/docs/manual/organizations/)
 
-> How to create and run a Bearly organization, including managed and unmanaged organizations, every console tab and setting (Overview, Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, Projects, Policies, Billing seats, Usage, Activity with filters and CSV export), the complete policy control catalog, and what admins can and can't see.
+> How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see.
 
 An organization holds your members, groups, and policies in one place. Admins add people, share projects with the whole organization or a group, buy seats, and, on a managed organization, decide which models and features members can use. Admins can't open members' chats; see [What organization admins can see](https://bearly.ai/docs/manual/privacy-and-security.md#what-organization-admins-can-see).
+
+> **Note — Admins manage organizations in Bearly Platform**
+> Organization and group admins manage their organization at [platform.bearly.ai](https://platform.bearly.ai): account menu → **Bearly Platform**. In Chat, an organization admin's organization page shows this month's spend, members, seats, API keys, and plan, the top spenders, recent activity, whether the API and CLI are on, and an **Add member** form, with **Go to Platform** for the rest; see [Your organization's page in Bearly](https://bearly.ai/docs/manual/platform.md#your-organizations-page-in-bearly). Members who aren't admins keep the pages described here in Chat. The sections below describe each setting; [Bearly Platform](https://bearly.ai/docs/manual/platform.md) covers the pages only Platform has, such as keys, API credit, and spending limits.
+
 
 ## Managed and unmanaged organizations
 
@@ -19,7 +23,7 @@ An organization holds your members, groups, and policies in one place. Admins ad
 | --- | --- | --- |
 | Who sets it up | Anyone can create one | Bearly sets it up for your email domain after you request it with **Upgrade to Managed** |
 | Members | Added by an admin, active right away | Same, plus people on your email domain can join automatically |
-| Groups, shared projects, access banner, activity log | Yes | Yes |
+| Groups, shared projects, access banner, audit log | Yes | Yes |
 | Seat billing | Yes, when offered | Yes, unless Bearly provides your plan directly |
 | Policies, spending limits, usage reports | No (**Policies** shows **Managed only**) | Yes |
 | Member directory, managed-domain access, member suspension | No | Yes |
@@ -37,7 +41,7 @@ Consumer email domains can't be managed. On a managed organization, most policy,
 
 
 
-While you're on an organization's pages, the settings list stays on the left: pick another organization there to switch, select a settings pane to open it over the page, or use the back arrow (**Back to chats**) to return to your chats. Members of a managed organization who aren't its admins can't create organizations.
+While you're on an organization's pages, the settings list stays on the left: pick another organization there to switch, select a setting such as **Devices** to open it as a page beside the list, or use the back arrow (**Back to chats**) to return to your chats. Members of a managed organization who aren't its admins can't create organizations.
 
 ### Tabs and who sees them
 
@@ -47,7 +51,9 @@ While you're on an organization's pages, the settings list stays on the left: pi
 | **Billing** | Admins, when seat billing is offered and Bearly doesn't already provide the organization's plan |
 | **Usage** | Admins of a managed organization |
 | **Policies**, **Projects** | Admins |
-| **Activity** | Admins |
+| **Audit log** | Admins |
+
+In Bearly Platform, the same settings sit on its pages: **Projects** and **Skills** are under **Shared resources**, and the organization settings below are on **Settings**. See [Bearly Platform](https://bearly.ai/docs/manual/platform.md#pages).
 
 ## Overview
 
@@ -74,7 +80,7 @@ Members see **Your membership** with their **Role** and **Policy**. **Leave orga
 
 ### Settings
 
-On a managed organization, admins see a **Settings** section:
+On a managed organization, admins see a **Settings** section. In Bearly Platform, it's the **Settings** page, which also lists the organization's **Domains**:
 
 - **Managed-domain access** (managed): how people with your domain join. **Automatically add anyone with @_domain_** (the default) or **Require an organization administrator to add each person**. Turning off automatic access doesn't remove current members, and the new rule reaches all of Bearly within ten minutes. With the second option, someone on your domain who isn't a member is told to contact an administrator.
 - **Member directory** (managed): whether ordinary members can find managed-domain teammates by name or email. **All managed members** or **Disabled for members**. It never shows roles, policies, spending limits, or invite status. It affects teammate search in project sharing and the **Members** tab.
@@ -107,11 +113,11 @@ While the banner is on, **Who accepted version _N_** appears below it: "Counts t
 - Each list shows ten people; **Show all** shows the rest.
 - **Export CSV** downloads both lists with **Name**, **Email**, **Status**, **Accepted at (UTC)**, and **Device**.
 
-A new version's list starts empty. Each person's first acceptance of a version also appears in [Activity](#activity) as "Accepted the access banner (version _N_)". If the list doesn't load, it reads "Couldn't load acceptances." with **Retry**.
+A new version's list starts empty. Each person's first acceptance of a version also appears in the [Audit log](#audit-log) as "Accepted the access banner (version _N_)". If the list doesn't load, it reads "Couldn't load acceptances." with **Retry**.
 
 **Limits:** the list counts acceptances from when it was added to Bearly. A member who accepted before then is listed the next time the banner asks them. An acceptance made while the device couldn't reach Bearly may not be listed, though the member still gets in.
 
-**Who accepted:** while a saved banner is on, its settings show **Who accepted version _N_** ("Counts this version only. Editing the banner starts a new version."): the members who accepted, with the time and device, and a **Not yet accepted** list. **Export CSV** downloads both lists. A person's first acceptance of each version also appears in **Activity**.
+**Who accepted:** while a saved banner is on, its settings show **Who accepted version _N_** ("Counts this version only. Editing the banner starts a new version."): the members who accepted, with the time and device, and a **Not yet accepted** list. **Export CSV** downloads both lists. A person's first acceptance of each version also appears in the **Audit log**.
 
 ## Agent access
 
@@ -125,7 +131,7 @@ Agent access decides who on your managed domain may use Full access, which lets 
 
 A member who can't use Full access also can't answer approval cards with **This chat** or **Always**: their cards offer only **Once**, with "Your team requires asking each time." Answers they saved earlier stop applying.
 
-Only organization admins can change these. Group admins and policies can't grant Full access, and allowing it doesn't turn on tools a policy has turned off. Changes appear in **Activity**.
+Only organization admins can change these. Group admins and policies can't grant Full access, and allowing it doesn't turn on tools a policy has turned off. Changes appear in the **Audit log**.
 
 ## Microsoft Entra and provisioning
 
@@ -144,7 +150,7 @@ Only organization admins can change these. Group admins and policies can't grant
 
 You only provide the tenant ID, never an application secret. Microsoft sign-in works only for a verified email that exactly matches the managed domain. The card shows **Enabled** once it's set up. Members then sign in with **Continue with Microsoft (work or school)** on the sign-in screen. The iOS app doesn't offer that button and signs in with an emailed code.
 
-For one-click access from your intranet, SharePoint page, or Microsoft app tile, link to `https://bearly.ai/dashboard/sign-in/microsoft`. A member already signed in to Microsoft lands in Bearly without choosing an account, and someone already signed in to Bearly goes straight to the app. Microsoft doesn't let you change the address of the Bearly app it added to your tenant, so add a **Linked** app pointing at this link and hide the original; the [Microsoft Entra guide](https://bearly.ai/docs/teams/microsoft-entra.md#open-bearly-in-one-click-from-your-portal) has the steps.
+For one-click access from your intranet, SharePoint page, or Microsoft app tile, link to `https://bearly.ai/dashboard/sign-in/microsoft`. A member already signed in to Microsoft lands in Bearly without choosing an account, and someone already signed in to Bearly goes straight to the app. Microsoft doesn't let you change the address of the Bearly app it added to your tenant, so add a **Linked** app pointing at this link and hide the original; the [Microsoft Entra guide](https://bearly.ai/docs/platform/microsoft-entra.md#open-bearly-in-one-click-from-your-portal) has the steps.
 
 ### User and group provisioning
 
@@ -210,7 +216,7 @@ Groups split an organization into departments or teams, each with its own member
 
 - **Members**: "Membership grants access to projects shared with this group." Organization admins search "Find an organization member to add…". Group admins type an existing member's exact email. Each member's ⋯ menu has **Make group admin** or **Remove admin role** (organization admins only) and **Remove from group**. Members marked **Synced** can't be removed by hand.
 - **Policy and settings**: **Policy** (organization default or a policy from your list), **Priority**, and **Active** ("Inactive groups do not grant policy or project access."). A group admin can customize an assigned policy, which makes a copy for that group, but can't change its spending limit. Group policies apply only on a managed organization; on an unmanaged one the policy controls are replaced by **Managed only**. Leaving the editor with unsaved changes asks "Discard unsaved policy changes?" with **Keep editing**.
-- **Usage** (managed): the same report as the organization's **Usage** tab, limited to the group. It isn't a bill.
+- **Usage** (managed): the organization's usage report, limited to the group. It isn't a bill.
 - **Shared projects**: "Projects shared with this group that you can access. Project owners manage sharing in project settings."
 
 Members who don't manage a group see only its **Shared projects**. Deleting a group removes the access it granted right away. Organization-wide and individual access stay.
@@ -222,7 +228,7 @@ The **Projects** tab lists every project shared with the whole organization or o
 - **Remove organization access** (in the project's ⋯ menu) takes away the organization's and its groups' access. People the owner shared with directly keep access, and chats people started in the project stay in their chat lists.
 - **Delete project** appears in the same menu once none of the project's owners is still an active member. Its chats move back to the people who started them.
 
-Both actions appear in **Activity**. Admins see project titles, owners, and sharing here, not project content. To share a project, its owner uses the project's **Sharing** tab. See [Projects](https://bearly.ai/docs/manual/projects.md).
+Both actions appear in the **Audit log**. Admins see project titles, owners, and sharing here, not project content. To share a project, its owner uses the project's **Sharing** tab. See [Projects](https://bearly.ai/docs/manual/projects.md).
 
 ## Policies
 
@@ -240,7 +246,7 @@ Both actions appear in **Activity**. Admins see project titles, owners, and shar
 | **Feature access** | **New feature default**: **Enabled by default** ("Features added later are available automatically.") or **Disabled by default** ("Features added later must be enabled here."), then the feature switches in the catalog below |
 | **Skills** extras | **Policy Skills**: "Skills available in free chats for users on this policy. Project skills add to these." |
 | **Code & Automation** extras | **Team MCP servers**: "Servers added here appear automatically for members on this policy. Members provide their own authentication values." **Add server** takes an HTTPS address or an npm package. |
-| **Developer** extras | **Remote modules**: **Add module** with an endpoint, module name, and secret key |
+| **Access** extras | **Remote modules**: **Add module** with an endpoint, module name, and secret key |
 
 **Summarize policy** writes a plain-language **AI policy summary**, and **Email me a copy** sends it to you. The footer has **Make default** ("Everyone who joins the organization from now on gets this policy."), **Delete**, **Unsaved changes** with the sections you changed, **Cancel**, and **Save**.
 
@@ -254,7 +260,7 @@ A member's **Individual monthly spend limit** beats the policy's limit. When a m
 
 **Model access** also covers image, video, text-to-speech, and transcription models. A deny-list applies to them, and a provider group in it covers the media models that provider serves. An allow-list limits one of those tools only when it names one of its models, so an allow-list of chat models leaves images, video, speech, and transcription available. When the default voice engine isn't allowed, Read aloud and Voice Studio use the first allowed one; when none is, they say "Your organization's model policy doesn't allow any speech model, so audio can't be created."
 
-Model access, spending limits, and **Developer API access** are enforced by Bearly's servers. Most feature switches are enforced in the Bearly app.
+Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced by Bearly's servers. Most feature switches are enforced in the Bearly app.
 
 ## Policy control catalog
 
@@ -355,11 +361,14 @@ Turning on **Lock existing chats** asks "This will lock all existing chats to lo
 | **Project collaboration** | Allow members to invite other people to projects. | **Share** and the role pickers on a project's **Sharing** tab | — | Follows default |
 | **Project documents and data** | Allow members to add, remove, and sync project files. | Project file changes and folder sync | — | Follows default |
 
-### Developer
+### Access
+
+On Bearly Platform, the first two controls are also the switches at the top of **Policies**; see [Turn the API and CLI on or off](https://bearly.ai/docs/manual/platform.md#turn-the-api-and-cli-on-or-off).
 
 | Control | Description in the editor | What it changes | Needs | Starts |
 | --- | --- | --- | --- | --- |
-| **Developer API access** | Allow members to create API keys and call Bearly models from their own code. | The **API keys** pane, and Bearly API requests from managed-domain members (enforced by Bearly's servers) | — | Follows default |
+| **Bearly API** | Members and service accounts can create API keys and call Bearly from their own code. | The **API keys** pane, and Bearly API requests from members and service accounts (enforced by Bearly's servers) | — | Follows default |
+| **Bearly CLI** | Members can sign in to the Bearly CLI on their computers. | CLI sign-in and signed-in CLI devices (enforced by Bearly's servers) | — | Follows default |
 | **Personal remote modules** | Allow members to configure their own remote modules. | The **Modules** pane | — | Off |
 | **Unified settings resolution** | Use the current chat settings resolver. Turn this off only when Bearly support asks. | Leave it on | — | On |
 
@@ -385,26 +394,26 @@ Once active, the tab shows the **Subscription** (billed monthly or yearly, with 
 - **Change plan** — the prompt shows the new plan's price per seat. An upgrade applies now with a prorated charge, and a downgrade is scheduled for renewal.
 - **End at renewal** or **Reinstate**.
 
-Seats go only to active members. A person uses the higher of their personal plan and their seat, and the allowances never add together. If payment fails, **Payment is past due** appears with a fix action, and seat access is blocked until it's paid. Every billing change emails all admins and appears in **Activity**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
+Seats go only to active members. A person uses the higher of their personal plan and their seat, and the allowances never add together. If payment fails, **Payment is past due** appears with a fix action, and seat access is blocked until it's paid. Every billing change emails all admins and appears in the **Audit log**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
 ## Usage
 
-**You need:** a managed organization and the admin role.
+**You need:** the admin role.
 
-**Usage** ("Managed-domain usage by member, model, and month.") covers **1 mo**, **3 mo**, **6 mo**, or **12 mo**. It shows **Spend**, **Calls**, **Active members**, and **Top model**, then a **Members** table, with a **Total** row, that you can search and expand into **Models** and **Months**. It counts successful, charged usage by current active members on your managed domain.
+Usage is on Bearly Platform's **Usage** page: spend and requests across Chat, the API, and the CLI, split by source, member, group, service account, key, or model, with CSV export, spending limits, and API credit. See [See usage](https://bearly.ai/docs/manual/platform.md#see-usage).
 
-## Activity
+## Audit log
 
 **You need:** the admin role.
 
-**Activity** ("Changes people made to this organization, newest first.") is the organization's audit log. It lists changes to the organization, settings, agent access, policies, members (added, edited, removed, suspended, resumed), billing, identity, groups, and projects (access removed or deleted), with **Load more** for older entries. Entries show what changed, such as a spending limit or feature controls, with before and after values. On a computer, hover over a time for the full date. History starts from when Activity was added, so older changes aren't listed. An empty log reads "No organization changes recorded yet."
+The **Audit log** ("Changes people made to this organization, newest first.") is a tab in Chat and a page in Bearly Platform. It lists changes to the organization, settings, agent access, policies, members (added, edited, removed, suspended, resumed), billing, identity, groups, and projects (access removed or deleted), with **Load more** for older entries. Entries show what changed, such as a spending limit or feature controls, with before and after values. On a computer, hover over a time for the full date. History starts from when the log was added, so older changes aren't listed. An empty log reads "No organization changes recorded yet."
 
-Activity also lists two things that aren't settings changes:
+The log also lists two things that aren't settings changes:
 
 - A member's first acceptance of each [access banner](#see-who-accepted-the-banner) version: "Accepted the access banner (version 3)".
 - Each export: "Exported the audit log (214 entries)". When the export was filtered, expand the entry to see its filters.
 
-### Filter Activity
+### Filter the audit log
 
 The filters above the list narrow it, and **Load more** keeps to them:
 
@@ -413,29 +422,30 @@ The filters above the list narrow it, and **Load more** keeps to them:
 - **Category**: **All activity**, **Members**, **Groups**, **Policies and access**, **Settings**, **Projects**, **Access banner**, or **Exports**.
 - **Search activity**: matches the entry's text, what it acted on, and the email of the person who made it.
 
-When nothing matches, Activity reads "No activity matches these filters." with **Clear filters**.
+When nothing matches, the log reads "No activity matches these filters." with **Clear filters**.
 
-### Export Activity
+### Export the audit log
 
 Select **Export CSV** to download the entries that match the current filters, newest first. The file has **Time (UTC)**, **Person**, **Action**, **Target**, **Summary**, and **Details** columns, and it's named for the organization and the day.
 
-**Limits:** an export holds at most the newest 10,000 matching entries. When there are more, Activity says "Exported the newest 10,000 entries. Narrow the dates to export older ones." A cell that a spreadsheet would read as a formula starts with an apostrophe (`'`), so it opens as text. The export adds its own entry to Activity, which isn't in that file. If it fails, Activity says "Couldn't export. Try again."
+**Limits:** an export holds at most the newest 10,000 matching entries. When there are more, the log says "Exported the newest 10,000 entries. Narrow the dates to export older ones." A cell that a spreadsheet would read as a formula starts with an apostrophe (`'`), so it opens as text. The export adds its own entry to the log, which isn't in that file. If it fails, the log says "Couldn't export. Try again."
 
 ## Related
 
+- [Bearly Platform](https://bearly.ai/docs/manual/platform.md) — keys, service accounts, API credit, spending limits, and usage
 - [Projects](https://bearly.ai/docs/manual/projects.md) — sharing with people, groups, and whole organizations
 - [Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md) — what members control themselves
 - [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) — seats, spending limits, and what happens at a limit
 - [Team recipes](https://bearly.ai/docs/manual/combine/team-recipes.md)
-- Feature guides: [Policies](https://bearly.ai/docs/teams/policies.md), [Members](https://bearly.ai/docs/teams/members.md), [Microsoft Entra](https://bearly.ai/docs/teams/microsoft-entra.md)
+- Feature guides: [Policies](https://bearly.ai/docs/platform/policies.md), [Members](https://bearly.ai/docs/platform/members.md), [Microsoft Entra](https://bearly.ai/docs/platform/microsoft-entra.md)
 
 ## Continue through the documentation
 
 - [Manual index](https://bearly.ai/docs/manual.md): Browse every page of the Bearly Manual.
 - [Documentation index](https://bearly.ai/docs.md): Browse every Bearly guide.
 - [Previous: Projects: shared context, files, and settings](https://bearly.ai/docs/manual/projects.md)
-- [Next: Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md)
+- [Next: Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md)
+- [Related: Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md)
 - [Related: Approvals, permissions, and Full access](https://bearly.ai/docs/manual/capabilities/permissions.md)
-- [Related: Connect Microsoft Entra to an organization](https://bearly.ai/docs/teams/microsoft-entra.md)
+- [Related: Connect Microsoft Entra to your organization](https://bearly.ai/docs/platform/microsoft-entra.md)
 - [Related: Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md)
-- [Related: Talk to Bearly: dictation, voice calls, and the live interpreter](https://bearly.ai/docs/manual/chat/voice.md)

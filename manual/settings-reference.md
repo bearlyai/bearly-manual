@@ -47,7 +47,7 @@ Changes save on their own. The header shows **Saving...**, then **Saved**. If a 
 | Desktop app | **Desktop**, **Runtime** | In the desktop app |
 | Desktop app | **Browser** | In the desktop app, when Bearly Browser is available to you |
 | Desktop app | **Get desktop app** | On the web, a phone browser, or the iOS app |
-| Developer | **API keys** | Your organization allows Developer API access (on unless an admin turns it off) |
+| Developer | **API keys** | Your organization allows the **Bearly API** (on unless an admin turns it off) |
 | Developer | **Modules** | Your organization's policy turns on **Personal remote modules** |
 
 There's no notifications pane and no setting for the app's display language. Reply language is under **Language** in **This chat** and **New chats**.
@@ -213,7 +213,7 @@ The list refreshes on its own while it's open.
 | --- | --- |
 | **Your connectors** | "Connect services and MCP servers to use their tools in chats and Routines." Servers your organization supplies show "Managed by your team policy". |
 | **Add custom MCP server** | Adds a server by HTTPS address, or an npm package in the desktop app |
-| **Built-in connectors** | "Add a preconfigured service, then connect your account." Includes Notion, Linear, GitHub, and more, each with **Add** |
+| **Built-in connectors** | "Add a preconfigured service, then connect your account." Includes Notion, Linear, GitHub, Google Docs & Drive, Outlook Mail & Calendar, and more, each with **Add**. Google Docs & Drive also has **Choose files** once connected |
 
 See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
@@ -229,7 +229,7 @@ See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connector
 | **Update Bearly** | This desktop version can't manage the connection. Update the app. |
 | **Disabled by your workspace** | "Your workspace policy does not allow Chrome control." |
 
-This pane appears only in the desktop app. Chrome control connects on your computer and doesn't need the extension's own Bearly sign-in. Bearly Browser is a separate, isolated browser.
+This pane appears only in the desktop app. Chrome control connects on your computer and doesn't need the extension's own Bearly sign-in. On Windows, connecting needs desktop version 5.2.14 or later. Bearly Browser is a separate, isolated browser.
 
 Bearly may also offer an [install card in a desktop chat](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#install-the-chrome-extension-from-chat).
 
@@ -293,7 +293,8 @@ Appears only when your organization's policy turns on **Personal remote modules*
 | **Execution Mode** for one chat: **Classic** (default), "Bearly calls tools one at a time.", or **Code Mode**, "Bearly writes code that runs many tool calls at once." Applies from the next message. | The sliders icon beside the composer. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode). |
 | **Permissions** (**Ask first** or Full access, and **This chat** answers) for one chat | **Permissions** at the foot of the composer. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md). |
 | Project defaults and skills | The project's **Settings** tab. Sharing and passwords are on its **Sharing** tab, and folder sync on its **Files** tab. See [Projects](https://bearly.ai/docs/manual/projects.md). |
-| Organization members, policies, seats | Account menu → **Organizations**, or the organization's row in Settings. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md). |
+| Organization members, policies, seats | Admins: account menu → **Bearly Platform**. Members: account menu → **Organizations**, or the organization's row in Settings. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md). |
+| Organization API keys, service accounts, API credit, spending limits, and usage | Bearly Platform, for organization admins. See [Bearly Platform](https://bearly.ai/docs/manual/platform.md). |
 
 > **Note — Where settings are saved**
 > **Appearance**, **Start new chats in Full access**, and the desktop panes are saved on each device. **New chats**, **Personalization**, **Voice**, **Dictation**, and **Zero Data Retention only** are saved to your account and follow you to every device.

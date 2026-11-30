@@ -50,7 +50,7 @@ These tools run in Bearly chats in the web app, phone browsers, the desktop app,
 - **Approve paid work on cards.** Deep Research and People Search show cards and prompts. Nothing paid starts until you select the button or approve the prompt, and People Search's lookup cards ask every time. Best Pick, SEO data, X, hotel search, the property, sanctions, and package lookups, and Scholar's journal-site search ask after 5 paid lookups in one answer, and Council of Experts after one council; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
 
 > **Note — Admin controls**
-> In a managed organization, administrators switch these tools on or off under **Organizations** → organization name → **Policies** → policy name. Most live in the **Web & Research** group; **Council** is under **Collaboration**, and **File uploads** is under **Privacy & Security**. Hotel search, company filings and economic data, the property, sanctions, and package lookups, and the everyday lookups have no control of their own; they follow **Web**. A control nobody has set follows the policy's default. Each section below names the controls its tool needs. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
+> In a managed organization, administrators switch these tools on or off under [Bearly Platform](https://bearly.ai/docs/platform.md) → **Policies** → policy name. Most live in the **Web & Research** group; **Council** is under **Collaboration**, and **File uploads** is under **Privacy & Security**. Hotel search, company filings and economic data, the property, sanctions, and package lookups, and the everyday lookups have no control of their own; they follow **Web**. A control nobody has set follows the policy's default. Each section below names the controls its tool needs. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 
 
 > **Note — Zero Data Retention only and research tools**
@@ -851,4 +851,4 @@ You get a route with a stop along the way and a forecast for when you'll be out.
 - [Related: Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md)
 - [Related: Write, attach, and send](https://bearly.ai/docs/manual/chat/compose.md)
 - [Related: Approvals, permissions, and Full access](https://bearly.ai/docs/manual/capabilities/permissions.md)
-- [Related: Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md)
+- [Related: Get started with Bearly Platform](https://bearly.ai/docs/platform.md)

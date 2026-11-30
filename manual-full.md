@@ -47,19 +47,20 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 - [Recipes for founders, sales, and operations](https://bearly.ai/docs/manual/combine/business-recipes.md): Step-by-step recipes that chain Bearly's Domain research, SEO data, People Search, Council of Experts, Document editor, Run Python, charts, Pages, and email for naming a product, meeting prep, contact lists, contract redlines, shareable dashboards, and search-gap content plans.
 - [Recipes for automation and agents](https://bearly.ai/docs/manual/combine/automation-recipes.md): Step-by-step recipes that combine Routines, Bearly Browser, Chrome control, Work locally, Computer Use, connectors, Deep Research, and email or text delivery, including what scheduled runs can and can't use and which steps need the desktop app.
 - [Recipes for everyday life](https://bearly.ai/docs/manual/combine/everyday-recipes.md): Step-by-step recipes that chain Bearly's Maps, Weather, Best Pick, YouTube, Scholar, voice calls, the live interpreter, text to speech, Run Python, Pages, and email for rides, trips, shopping, learning, reading health research, language practice, talking with someone in another language, and splitting bills.
-- [Recipes for teams and projects](https://bearly.ai/docs/manual/combine/team-recipes.md): Step-by-step recipes that combine projects, Always search documents, meeting transcripts, project sharing and locked settings, organization policies, Memories and chat management, Code Mode for totaling a figure across a project's chats, Prompt templates, email to teammates, and restricted Pages for shared knowledge bases, meeting recaps, and team rollouts.
+- [Recipes for teams and projects](https://bearly.ai/docs/manual/combine/team-recipes.md): Step-by-step recipes that combine projects, Bearly Platform service-account keys, Always search documents, meeting transcripts, project sharing and locked settings, organization policies, Memories and chat management, Code Mode for totaling a figure across a project's chats, Prompt templates, email to teammates, and restricted Pages for shared knowledge bases, meeting recaps, and team rollouts.
 
 ### Workspace & Control
 
 - [Projects: shared context, files, and settings](https://bearly.ai/docs/manual/projects.md): How Bearly projects work, including creating one, the project page and its Chats, Files, Sharing, and Settings tabs, roles and sharing, every project setting, project files and desktop folder sync, how project chats inherit settings and memory, password protection, archiving, and tested setups.
-- [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md): How to create and run a Bearly organization, including managed and unmanaged organizations, every console tab and setting (Overview, Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, Projects, Policies, Billing seats, Usage, Activity with filters and CSV export), the complete policy control catalog, and what admins can and can't see.
+- [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md): How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see.
+- [Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md): How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export.
 - [Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md): Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
 - [Settings reference](https://bearly.ai/docs/manual/settings-reference.md): Every pane and control in Bearly's Settings window, in the order the app shows them, with options, defaults, and what each control does, plus how to open Settings, read its save status, and find the panes that only appear on some platforms or plans.
 
 ### For AI & Agents
 
 - [Guide for AI assistants](https://bearly.ai/docs/manual/for-ai-assistants.md): How an AI assistant, including Bearly's own, should use this manual to answer questions about Bearly, check what a user's plan and device allow, and walk them through a task or a new combination of features.
-- [Use Bearly from scripts and agents](https://bearly.ai/docs/manual/api-and-agents.md): How developers and AI agents use Bearly programmatically, including API keys, the Bearly API's endpoints, authentication, models, limits, and errors, the Bearly AI Models skill for scripts inside Bearly, links that open Bearly with a prompt, the Markdown versions of this manual, remote modules, and guidance for agents that operate Bearly's interface for a person.
+- [Use Bearly from scripts and agents](https://bearly.ai/docs/manual/api-and-agents.md): How developers and AI agents use Bearly programmatically, including personal API keys, organization keys and service accounts from Bearly Platform, the Bearly API's endpoints, authentication, models, limits, and errors, the Bearly AI Models skill for scripts inside Bearly, links that open Bearly with a prompt, the Markdown versions of this manual, remote modules, and guidance for agents that operate Bearly's interface for a person.
 - [Fix common problems](https://bearly.ai/docs/manual/troubleshooting.md): What a Bearly message or symptom means and what to do about it — upload and PDF password errors, failed answers, a paused queue, slow many-step tasks and Code Mode, usage limits and out-of-credits notices, hidden models, missing features, desktop-only tools, locked encrypted chats, routines that didn't run, connectors, email and text, Deep Research, Full access, Chrome control, voice, the live interpreter, dictation, meetings, sharing, and sign-in.
 - [Glossary](https://bearly.ai/docs/manual/glossary.md): Plain definitions of the Bearly terms you meet in the app and in this manual, from Bearly Fast and Chat (Dynamic) to Full access, Routines, Voice Studio, and Zero Data Retention only, each with a link to the page that covers it.
 
@@ -854,7 +855,7 @@ Every page keeps the same sidebar.
 - **Routines.** Your routines, with **New routine**. With none yet, the page opens on **New routine**. Each routine has its own page with its next run, a run timeline, **Run now**, **Pause**, and past runs. See [Routines](https://bearly.ai/docs/manual/capabilities/routines.md).
 - **Meetings and recordings.** A recorder with **Start recording** (in the desktop app, a menu next to it picks **Call + microphone** or **Microphone only**), and your recordings, each with **Your notes**, its **Summary**, **Ask about this meeting**, and the transcript. See [Meetings](https://bearly.ai/docs/manual/capabilities/meetings.md).
 - **A project's page.** Select a project in the sidebar. Its tabs are **Chats** (with **Ask in this project**), **Files**, **Sharing**, and **Settings**. See [Projects](https://bearly.ai/docs/manual/projects.md).
-- **Organizations.** The account menu → **Organizations**, or an organization's row in Settings. Everyone sees **Overview**, **Members**, and **Groups**. Admins also see **Policies**, **Projects**, and **Activity**, plus **Billing** and **Usage** where they apply. The settings list stays on the left, with a back arrow to your chats. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
+- **Organizations.** The account menu → **Organizations**, or an organization's row in Settings. Members see **Overview**, **Members**, and **Groups**. Admins manage the organization in Bearly Platform: the account menu → **Bearly Platform** opens [platform.bearly.ai](https://platform.bearly.ai) in your browser. The settings list stays on the left, with a back arrow to your chats. See [Organizations](https://bearly.ai/docs/manual/organizations.md) and [Bearly Platform](https://bearly.ai/docs/manual/platform.md).
 
 ## In the desktop app
 
@@ -1145,7 +1146,7 @@ In most chats, if a running answer stops updating for 2 minutes, a notice above 
 **PII Blocker** is an organization setting. When an admin turns it on, Bearly finds email addresses, phone numbers in 10-digit North American format, credit card numbers written as one run of digits, and US Social Security numbers in your message text and replaces each with a placeholder such as `[REDACTED: Email Address]` before the message is sent. A notice, **Personal Information Redacted**, names what it found: "Detected Email Address. Information has been automatically redacted."
 
 **Use it when:** your organization wants a guard against people pasting personal or payment details into chats.
-**You need:** A managed organization. An admin turns it on in **Organizations** → organization name → **Policies** → policy name → **Privacy & Security** → **PII Blocker**. It's off by default.
+**You need:** A managed organization. An admin turns it on in [Bearly Platform](https://bearly.ai/docs/platform.md) → **Policies** → policy name → **Privacy & Security** → **PII Blocker**. It's off by default.
 
 **What you get:** The message still sends, with the details replaced. Messages waiting in **Up next** show the redacted text.
 **Limits:** It replaces at most five matches of each kind in a message, and card numbers broken up by spaces or dashes aren't recognized as cards, so check long pastes yourself.
@@ -1970,7 +1971,7 @@ On a phone-sized screen, 480 pixels wide or less, Bearly also asks the AI to kee
 
 | Option | What it does |
 |---|---|
-| **Default** | Low when the chat is on Bearly Pro as your plan's default model; otherwise the model's own default |
+| **Default** | Low on Bearly Pro and GPT 6 Luna; otherwise the model's own default |
 | **None**, **Low**, **Medium**, **High**, **Extra High** | Asks the model for that level of reasoning |
 
 While the model reasons, the line under the answer reads "Thinking", and the reasoning itself is in the answer's **Steps**; see [Work with answers](https://bearly.ai/docs/manual/chat/answers.md#thinking-steps).
@@ -2533,7 +2534,7 @@ These tools run in Bearly chats in the web app, phone browsers, the desktop app,
 - **Approve paid work on cards.** Deep Research and People Search show cards and prompts. Nothing paid starts until you select the button or approve the prompt, and People Search's lookup cards ask every time. Best Pick, SEO data, X, hotel search, the property, sanctions, and package lookups, and Scholar's journal-site search ask after 5 paid lookups in one answer, and Council of Experts after one council; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
 
 > **Note — Admin controls**
-> In a managed organization, administrators switch these tools on or off under **Organizations** → organization name → **Policies** → policy name. Most live in the **Web & Research** group; **Council** is under **Collaboration**, and **File uploads** is under **Privacy & Security**. Hotel search, company filings and economic data, the property, sanctions, and package lookups, and the everyday lookups have no control of their own; they follow **Web**. A control nobody has set follows the policy's default. Each section below names the controls its tool needs. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
+> In a managed organization, administrators switch these tools on or off under [Bearly Platform](https://bearly.ai/docs/platform.md) → **Policies** → policy name. Most live in the **Web & Research** group; **Council** is under **Collaboration**, and **File uploads** is under **Privacy & Security**. Hotel search, company filings and economic data, the property, sanctions, and package lookups, and the everyday lookups have no control of their own; they follow **Web**. A control nobody has set follows the policy's default. Each section below names the controls its tool needs. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 
 
 > **Note — Zero Data Retention only and research tools**
@@ -5483,7 +5484,7 @@ Two reset actions sit at the bottom of the Browser settings. **Reset open tabs**
 With the Bearly Companion extension installed, a desktop chat can work in your everyday Chrome: list and switch tabs, open pages, read them and their console output, take screenshots, click, type, fill in forms, answer page dialogs, scroll, and, with the highest approval, inspect network activity and run DevTools commands. It uses your Chrome profile, so sites you're signed in to stay signed in.
 
 **Use it when:** the work is in a site you're already signed in to, you want to point at a tab you have open, or you're debugging a page with the console and network log.
-**You need:** the desktop app, Chrome itself (not another browser) with the Bearly Companion extension, and your organization allows **Chrome extension browser**. The extension doesn't need to be signed in to Bearly for this.
+**You need:** the desktop app, Chrome itself (not another browser) with the Bearly Companion extension, and your organization allows **Chrome extension browser**. On Windows, the desktop app must be version 5.2.14 or later. The extension doesn't need to be signed in to Bearly for this.
 
 
 
@@ -5520,7 +5521,7 @@ Tabs Bearly opens sit together in one tab group in each Chrome window. Tabs you 
 
 ### Install the Chrome extension from chat
 
-When the extension isn't connected on your computer, Bearly may show **Let Bearly work in your Chrome** in a desktop chat if your signed-in sites or an open tab would change the task's outcome. The card explains what Bearly could do for that task. It isn't suggested for public pages Bearly can read another way.
+When the extension isn't connected on your computer, Bearly may show **Let Bearly work in your Chrome** in a desktop chat if your signed-in sites or an open tab would change the task's outcome. The card explains what Bearly could do for that task. It isn't suggested for public pages Bearly can read another way, or on a Windows desktop app older than 5.2.14, which can't connect to Chrome.
 
 - **Install Chrome extension** opens the extension's Chrome Web Store page. Add it in Chrome; if the page opened in another browser, open it in Chrome. The card changes to **Waiting for Chrome**, with **Open Chrome Web Store** to reopen the page.
 - **Not now** collapses the card to "You can add the Chrome extension later in Settings." Select **Settings** there to open **Chrome extension** settings.
@@ -5794,6 +5795,22 @@ Tokens and header values you enter are stored in this Bearly profile on this dev
 
 You can also ask Bearly to find and connect a service for you, in a typed chat or a voice call: "connect Linear and show my open issues". Bearly asks with a card such as **Connect Linear?**, and that card always asks, even in Full access. If the service needs a sign-in, Bearly then shows **Continue sign-in**.
 
+### Google Docs & Drive
+
+Connect **Google Docs & Drive** under **Settings** → **Connectors**, then make it **Active** in your chat. Bearly sees only the files you pick in Google's file picker and the files it creates. Select **Choose files** on the card Bearly shows in the chat, or beside the connector in **Settings** → **Connectors**, then pick up to 50 files in the window that opens.
+
+**What you get:** read Docs, spreadsheet tabs and ranges, slide text and speaker notes, and the text of text files and PDFs; edit Docs, update cells, add spreadsheet rows, and add slides; and create new Docs, spreadsheets, and presentations.
+
+**Limits:** Google Docs & Drive works in interactive chats only, and choosing files needs Bearly on the web or the desktop app. Every edit asks first in **Ask first**, with a card such as **Edit Google Doc?** that shows the file and the change. Files you picked in the current chat are read without another card. See the [Google Docs & Drive guide](https://bearly.ai/docs/features/connectors.md#connect-google-docs--drive) for approval choices and how to remove Bearly's access.
+
+### Outlook Mail & Calendar
+
+Connect **Outlook Mail & Calendar** under **Settings** → **Connectors**, then make it **Active** in your chat. Use a personal Microsoft account or a work or school account with an Outlook mailbox. If your organization requires approval, ask your IT admin to approve Bearly for Outlook, then try connecting again.
+
+**What you get:** search and read mail, list folders and drafts, save unsent drafts, move messages to **Archive** or **Deleted Items**, and read calendar events. Bearly can also create timed, one-time events without attendees, and update or delete them when you're the organizer.
+
+**Limits:** Outlook works in interactive chats only. Send drafts from Outlook. If Bearly detects an event changed since it was read, ask it to read the event before trying the update or deletion again. See the [Outlook connection guide](https://bearly.ai/docs/features/connectors.md#connect-outlook-mail--calendar) for action limits, approval choices, and how to revoke access.
+
 ### Sign in on each device
 
 A connection belongs to the Bearly profile where you set it up: this browser, the desktop app, or the iOS app. It isn't copied to your other devices. Connect the service again on each one you use. Routines use the connections on the device that runs them; if a selected connector isn't connected there, the run says so.
@@ -6036,7 +6053,7 @@ Under **Repeats**, choose **Weekly** and pick the days, or **Monthly** and a **D
 Give each routine only what it needs. Under **Tools**, select **Plugin**:
 
 - **Bearly** → **Deep Research** ("Uses plan allowance") — each run does one full Deep Research report on the instructions and emails you the PDF. Choose the **Tier**: **Standard** needs the Analyst plan or higher, **Ultra** needs Research. The plan is checked when the run starts. See [Research](https://bearly.ai/docs/manual/capabilities/research.md).
-- **Connectors** — pick connected services. Each has a **Tools** setting: **All**, or **Read-only** to keep the run to tools that only look things up. Selected connectors are used without asking during runs. Connect them on the device that runs the routine; a run notes when one isn't connected there.
+- **Connectors** — pick connected services. Each has a **Tools** setting: **All**, or **Read-only** to keep the run to tools that only look things up. Gmail & Google Calendar, Google Docs & Drive, and Outlook Mail & Calendar are available only in chats. Selected connectors are used without asking during runs. Connect them on the device that runs the routine; a run notes when one isn't connected there.
 - **Skills** — pick installed skills. A skill with scripts has **Allow scripts** ("Runs this skill's scripts unattended, with your Bearly token."). Leave it off unless you trust the skill to run without you.
 - **Manage connectors…** and **Manage skills…** open their settings. See [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
@@ -6502,7 +6519,7 @@ Each action still shows in **Steps** as it happens. Cards that always ask, and t
 | **Run commands** | "Run shell commands and skill scripts on your computer." | Work locally commands, shown on the card; [skill scripts](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#skills), on a card titled with the skill and the script's path |
 | **Control your computer** | "Move the pointer, type and click in your apps." | [Computer Use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#computer-use): **Use your computer**, **Confirm this computer action** before a consequential step your request didn't cover, and **Use your keyboard and pointer briefly** |
 | **Use websites in your browser** | "Open sites, fill in forms and click in your signed-in browser." | [Bearly Browser](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#bearly-browser): **Let this chat use this site?**, **Confirm this Browser action**, **Allow this visual Browser action?**, **Save this website file to chat?**, **Run this website tool?**. [Chrome](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#control-chrome): **Read your Chrome tabs**, **Control Chrome**, **Use Chrome DevTools**; a higher level covers the lower ones |
-| **Use connected apps** | "Read and change data in Gmail, Calendar and your other connected apps." | [Connectors](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#connectors): **Allow** plus the connector's name; Gmail and Google Calendar cards such as **Create this Gmail draft?** |
+| **Use connected apps** | "Read and change data in Gmail, Calendar and your other connected apps." | [Connectors](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#connectors): **Allow** plus the connector's name; Gmail, Google Calendar, Google Docs & Drive, and Outlook Mail & Calendar cards such as **Create this Gmail draft?**, **Edit Google Doc?**, or **Create this Outlook draft?** |
 | **Send messages** | "Send email and texts beyond 3 in one reply." | **Send more messages?**; see [Per-reply limits](#per-reply-limits) |
 | **Spend from your plan** | "Paid lookups, images, speech, video and model runs beyond a reply's allowance." | The per-reply limit cards |
 
@@ -6581,7 +6598,7 @@ Full access lets a chat use its enabled tools without asking each time. It cover
 **Limits:** "Organization rules, operating-system permissions, and required safety checks still apply." Per-reply limits and People Search still ask. It's one chat on one device; other chats, other devices, and copies of the chat don't inherit it.
 **Combines with:** [Routines](https://bearly.ai/docs/manual/capabilities/routines.md#permission-mode), which have their own, separate Full access.
 
-The tools Full access can cover appear as "Local files and commands", "Enabled skill scripts", "Computer control", "Bearly Browser", "Connected Chrome", "Connected tools" (connectors), "Connected Gmail accounts", and "Connected Google Calendar accounts". With nothing enabled it says "Enable an external tool in this chat to use Full Access."
+The tools Full access can cover appear as "Local files and commands", "Enabled skill scripts", "Computer control", "Bearly Browser", "Connected Chrome", "Connected tools" (connectors), "Connected Gmail accounts", "Connected Google Calendar accounts", and "Connected Outlook Mail & Calendar accounts". With nothing enabled it says "Enable an external tool in this chat to use Full Access."
 
 > **Caution — Full access acts without checking with you**
 > In Full access, Bearly can change or delete files, run programs, and act in signed-in apps and sites without a card. Instructions hidden in a web page, file, or email can steer it. Use it in chats where you know what the task will touch.
@@ -6851,20 +6868,21 @@ Details: [Voice](https://bearly.ai/docs/manual/chat/voice.md) and [Meetings](htt
 
 ### Agents and automation
 
-Details: [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md), and [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md).
+Details: [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md), [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md), and [Bearly Platform](https://bearly.ai/docs/manual/platform.md).
 
 | Block | Takes | Produces | Plan | Where | In Routines | Council experts |
 |---|---|---|---|---|---|---|
 | **Routines** (sidebar **Routines**, or ask in a chat) | A prompt, a schedule, and the tools you allow | One run per scheduled time in the routine's own chat, optionally emailed or texted to you | Pro | Manage anywhere; runs only in the desktop app | — | — |
-| **Connectors** (**Connectors** chip in the composer) | A service you connect, turned on for this chat | That service's tool results, such as issues, pages, or records | Any | All; services that need a sign-in can't be set up in the iOS app; npm servers need the desktop app | Yes, the ones you add to the routine | No |
+| **Connectors** (**Connectors** chip in the composer) | A service you connect, turned on for this chat | That service's tool results, such as issues, pages, records, messages, or calendar events | Any | All; services that need a sign-in can't be set up in the iOS app; npm servers need the desktop app | Selected connectors only. Gmail & Google Calendar, Google Docs & Drive, and Outlook Mail & Calendar are chat-only | No |
 | **Skills** (`/skill-<name>`; built-ins **Visualize** and **Bearly AI Models**) | A skill's instructions, files, and scripts | Whatever the skill makes; its scripts run on your computer | Any | Installed skills: Desktop; built-ins: All | Yes, the ones you add to the routine | No |
 | **Bearly Browser** | Sites you approve | Page text, screenshots, clicks, typing, form submissions, and downloads saved to the chat (one file up to 50 MiB) | Any | Desktop | Only with the routine's **Browser access**, on the sites you list | No |
-| **Chrome control** | Your open Chrome tabs | Page text, screenshots, clicks, typing and form fills, console and network detail | Any | Desktop app, with Chrome and the Bearly extension | No | No |
+| **Chrome control** | Your open Chrome tabs | Page text, screenshots, clicks, typing and form fills, console and network detail | Any | Desktop app (5.2.14 or later on Windows), with Chrome and the Bearly extension | No | No |
 | **Computer Use** `/computer` | A task in an app that's open on screen | The task done by clicking and typing, and a **Computer Use** step listing the actions | Any | Desktop; a Mac needs macOS 13 or later | No | No |
 | **Chat management** (ask in any chat) | A request to list, read, create, rename, move, or delete chats, to create a project, or to check your plan and models | Your chat list, an earlier chat's contents, the change, or your plan and the models this chat can use; listing, reading, and deleting ask you first | Any | All | No | No |
 | **Prompt templates** (sidebar **Prompt templates**; run from `/` → **Skills**) | Values for the template's fields, and optional files | A filled form in the chat that runs as a prompt and can run again with new values | Any | All | No | No |
 | **Code Mode** (sliders menu → **Execution Mode**) | A task that needs many tool calls, such as reading many chats, pages, or files, then counting, matching, or totaling what they say | The same results as the tools it calls, worked through together in one step; in **Steps**, one row per step with its call count | Any | All; on a device that can't run the code, such as an iPhone in Lockdown Mode, tools are looked up and called one at a time | No; routines use Classic | No |
 | **Remote modules** (tools labeled `fn-…`) | Tools from a server you or your admin add | That server's results | Any | Web app and desktop app; servers on a private network need the desktop app | No | No |
+| **Organization API keys** (Bearly Platform → **Keys & access**) | Requests from your own code, sent with a key an organization admin creates for a service account or a person | Model responses in the Chat Completions, Responses, or Messages format; usage on Platform's **Usage** page by key and service account | Any; organization admin to create | Your code, anywhere it runs | — | — |
 
 ### Organize and share
 
@@ -6965,6 +6983,7 @@ In an organization, an admin's policy can turn off any block. The `/` label then
 - **Run Python** off removes both `/python` and `/document`. Charts then work only on a CSV that's already prepared, or one made with **Work locally** in the desktop app.
 - **Sharing** off removes Share. **Public links** and **Share with people and teams** decide who can open a published Page.
 - **Memory Recall** off turns off Recall and **Memories**.
+- **Bearly API** off stops members' and service accounts' API keys; **Bearly CLI** off stops signed-in CLI devices. In Bearly Platform, these two are switches at the top of **Policies**.
 
 Most other blocks have their own control: **Images**, **Video**, **Transcription**, **Text to speech**, **Voice**, **Live interpreter** (which also needs **Voice**), **Dictation**, **Meetings**, **Council**, **Deep Research**, **People Search**, **Charts**, **Routines**, **Work locally**, **Computer Use**, **Browser**, **Chrome extension browser**, **Code Mode**, **MCP Connectors**, **Skills**, **Email notifications**, **Text messages**, and **Chat management**. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 
@@ -8794,7 +8813,7 @@ You photograph a receipt and get each person's exact share with tip, then a Page
 
 ---
 title: "Recipes for teams and projects"
-description: "Step-by-step recipes that combine projects, Always search documents, meeting transcripts, project sharing and locked settings, organization policies, Memories and chat management, Code Mode for totaling a figure across a project's chats, Prompt templates, email to teammates, and restricted Pages for shared knowledge bases, meeting recaps, and team rollouts."
+description: "Step-by-step recipes that combine projects, Bearly Platform service-account keys, Always search documents, meeting transcripts, project sharing and locked settings, organization policies, Memories and chat management, Code Mode for totaling a figure across a project's chats, Prompt templates, email to teammates, and restricted Pages for shared knowledge bases, meeting recaps, and team rollouts."
 canonical: "https://bearly.ai/docs/manual/combine/team-recipes/"
 markdown: "https://bearly.ai/docs/manual/combine/team-recipes.md"
 ---
@@ -8803,7 +8822,7 @@ markdown: "https://bearly.ai/docs/manual/combine/team-recipes.md"
 
 HTML: [https://bearly.ai/docs/manual/combine/team-recipes/](https://bearly.ai/docs/manual/combine/team-recipes/)
 
-> Step-by-step recipes that combine projects, Always search documents, meeting transcripts, project sharing and locked settings, organization policies, Memories and chat management, Code Mode for totaling a figure across a project's chats, Prompt templates, email to teammates, and restricted Pages for shared knowledge bases, meeting recaps, and team rollouts.
+> Step-by-step recipes that combine projects, Bearly Platform service-account keys, Always search documents, meeting transcripts, project sharing and locked settings, organization policies, Memories and chat management, Code Mode for totaling a figure across a project's chats, Prompt templates, email to teammates, and restricted Pages for shared knowledge bases, meeting recaps, and team rollouts.
 
 These recipes use projects, meetings, sharing, and organization policies to make Bearly work the same way for a whole team. A project's files, instructions, and settings apply to every chat in it, so what one person adds, everyone in the project can use. Sharing a project needs an organization; emailing teammates and organization policies need a managed organization. For what each block takes in and gives back, see [Building blocks](https://bearly.ai/docs/manual/combine/building-blocks.md).
 
@@ -8944,7 +8963,7 @@ As an organization admin, you give one group a policy that allows only chat mode
 
 
 
-1. Open the account menu → **Organizations** → your organization → **Policies**, and select **Add policy**. Enter a **Policy name**.
+1. Open the account menu → **Bearly Platform** → **Policies**, and select **Add policy**. Enter a **Policy name**.
 
 2. Under **Models** → **Model access**, choose **Allow-list**. Type "ZDR" in **Filter available models**, and add the models you want to **Allowed models**. — Members on this policy can pick only these chat models.
 
@@ -8954,7 +8973,7 @@ As an organization admin, you give one group a policy that allows only chat mode
 
 5. Select **Save**, which returns you to the policy list. Open the new policy again, select **Summarize policy**, read the **AI policy summary**, and select **Email me a copy**. — **Summarize policy** appears only on a policy that has been saved.
 
-6. Open **Groups**, choose the group, and under **Policy and settings** set **Policy** to the new policy, then select **Save**. — Everyone in the group gets it, unless they have their own individual policy or belong to a group with a higher **Priority**.
+6. Open **Groups** in Bearly Platform, choose the group, and under **Policy and settings** set **Policy** to the new policy, then select **Save**. — Everyone in the group gets it, unless they have their own individual policy or belong to a group with a higher **Priority**.
 
 7. Ask a member of the group to open the model picker. — It shows "Managed account · Some models hidden" and lists only the allowed models.
 
@@ -9073,10 +9092,15 @@ A saved Prompt Template turns a few filled-in fields into a full write-up, such 
 
 **If it stalls:** Prompt templates are saved to your account and sync across your devices, but not to teammates. Share the template text so each person can save their own copy.
 
+## Give a script its own key and monthly budget
+
+A service account for a scheduled job, with its own key, cap, and rate limit, paid from the organization's API credit. The steps are in [Give a nightly script its own budget](https://bearly.ai/docs/manual/platform.md#give-a-nightly-script-its-own-budget).
+
 ## Related
 
 - [Projects](https://bearly.ai/docs/manual/projects.md) for project settings, roles, sharing, and project files
 - [Organizations](https://bearly.ai/docs/manual/organizations.md) for members, groups, and policies
+- [Bearly Platform](https://bearly.ai/docs/manual/platform.md) for keys, API credit, spending limits, and usage
 - [Meetings](https://bearly.ai/docs/manual/capabilities/meetings.md) for recording and transcripts
 - [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md) for publishing audiences
 
@@ -9376,7 +9400,7 @@ Recall stays within one client's chats, and nothing about you rides along.
 
 ---
 title: "Run Bearly for an organization"
-description: "How to create and run a Bearly organization, including managed and unmanaged organizations, every console tab and setting (Overview, Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, Projects, Policies, Billing seats, Usage, Activity with filters and CSV export), the complete policy control catalog, and what admins can and can't see."
+description: "How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see."
 canonical: "https://bearly.ai/docs/manual/organizations/"
 markdown: "https://bearly.ai/docs/manual/organizations.md"
 ---
@@ -9385,9 +9409,13 @@ markdown: "https://bearly.ai/docs/manual/organizations.md"
 
 HTML: [https://bearly.ai/docs/manual/organizations/](https://bearly.ai/docs/manual/organizations/)
 
-> How to create and run a Bearly organization, including managed and unmanaged organizations, every console tab and setting (Overview, Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, Projects, Policies, Billing seats, Usage, Activity with filters and CSV export), the complete policy control catalog, and what admins can and can't see.
+> How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see.
 
 An organization holds your members, groups, and policies in one place. Admins add people, share projects with the whole organization or a group, buy seats, and, on a managed organization, decide which models and features members can use. Admins can't open members' chats; see [What organization admins can see](https://bearly.ai/docs/manual/privacy-and-security.md#what-organization-admins-can-see).
+
+> **Note — Admins manage organizations in Bearly Platform**
+> Organization and group admins manage their organization at [platform.bearly.ai](https://platform.bearly.ai): account menu → **Bearly Platform**. In Chat, an organization admin's organization page shows this month's spend, members, seats, API keys, and plan, the top spenders, recent activity, whether the API and CLI are on, and an **Add member** form, with **Go to Platform** for the rest; see [Your organization's page in Bearly](https://bearly.ai/docs/manual/platform.md#your-organizations-page-in-bearly). Members who aren't admins keep the pages described here in Chat. The sections below describe each setting; [Bearly Platform](https://bearly.ai/docs/manual/platform.md) covers the pages only Platform has, such as keys, API credit, and spending limits.
+
 
 ## Managed and unmanaged organizations
 
@@ -9395,7 +9423,7 @@ An organization holds your members, groups, and policies in one place. Admins ad
 | --- | --- | --- |
 | Who sets it up | Anyone can create one | Bearly sets it up for your email domain after you request it with **Upgrade to Managed** |
 | Members | Added by an admin, active right away | Same, plus people on your email domain can join automatically |
-| Groups, shared projects, access banner, activity log | Yes | Yes |
+| Groups, shared projects, access banner, audit log | Yes | Yes |
 | Seat billing | Yes, when offered | Yes, unless Bearly provides your plan directly |
 | Policies, spending limits, usage reports | No (**Policies** shows **Managed only**) | Yes |
 | Member directory, managed-domain access, member suspension | No | Yes |
@@ -9413,7 +9441,7 @@ Consumer email domains can't be managed. On a managed organization, most policy,
 
 
 
-While you're on an organization's pages, the settings list stays on the left: pick another organization there to switch, select a settings pane to open it over the page, or use the back arrow (**Back to chats**) to return to your chats. Members of a managed organization who aren't its admins can't create organizations.
+While you're on an organization's pages, the settings list stays on the left: pick another organization there to switch, select a setting such as **Devices** to open it as a page beside the list, or use the back arrow (**Back to chats**) to return to your chats. Members of a managed organization who aren't its admins can't create organizations.
 
 ### Tabs and who sees them
 
@@ -9423,7 +9451,9 @@ While you're on an organization's pages, the settings list stays on the left: pi
 | **Billing** | Admins, when seat billing is offered and Bearly doesn't already provide the organization's plan |
 | **Usage** | Admins of a managed organization |
 | **Policies**, **Projects** | Admins |
-| **Activity** | Admins |
+| **Audit log** | Admins |
+
+In Bearly Platform, the same settings sit on its pages: **Projects** and **Skills** are under **Shared resources**, and the organization settings below are on **Settings**. See [Bearly Platform](https://bearly.ai/docs/manual/platform.md#pages).
 
 ## Overview
 
@@ -9450,7 +9480,7 @@ Members see **Your membership** with their **Role** and **Policy**. **Leave orga
 
 ### Settings
 
-On a managed organization, admins see a **Settings** section:
+On a managed organization, admins see a **Settings** section. In Bearly Platform, it's the **Settings** page, which also lists the organization's **Domains**:
 
 - **Managed-domain access** (managed): how people with your domain join. **Automatically add anyone with @_domain_** (the default) or **Require an organization administrator to add each person**. Turning off automatic access doesn't remove current members, and the new rule reaches all of Bearly within ten minutes. With the second option, someone on your domain who isn't a member is told to contact an administrator.
 - **Member directory** (managed): whether ordinary members can find managed-domain teammates by name or email. **All managed members** or **Disabled for members**. It never shows roles, policies, spending limits, or invite status. It affects teammate search in project sharing and the **Members** tab.
@@ -9483,11 +9513,11 @@ While the banner is on, **Who accepted version _N_** appears below it: "Counts t
 - Each list shows ten people; **Show all** shows the rest.
 - **Export CSV** downloads both lists with **Name**, **Email**, **Status**, **Accepted at (UTC)**, and **Device**.
 
-A new version's list starts empty. Each person's first acceptance of a version also appears in [Activity](#activity) as "Accepted the access banner (version _N_)". If the list doesn't load, it reads "Couldn't load acceptances." with **Retry**.
+A new version's list starts empty. Each person's first acceptance of a version also appears in the [Audit log](#audit-log) as "Accepted the access banner (version _N_)". If the list doesn't load, it reads "Couldn't load acceptances." with **Retry**.
 
 **Limits:** the list counts acceptances from when it was added to Bearly. A member who accepted before then is listed the next time the banner asks them. An acceptance made while the device couldn't reach Bearly may not be listed, though the member still gets in.
 
-**Who accepted:** while a saved banner is on, its settings show **Who accepted version _N_** ("Counts this version only. Editing the banner starts a new version."): the members who accepted, with the time and device, and a **Not yet accepted** list. **Export CSV** downloads both lists. A person's first acceptance of each version also appears in **Activity**.
+**Who accepted:** while a saved banner is on, its settings show **Who accepted version _N_** ("Counts this version only. Editing the banner starts a new version."): the members who accepted, with the time and device, and a **Not yet accepted** list. **Export CSV** downloads both lists. A person's first acceptance of each version also appears in the **Audit log**.
 
 ## Agent access
 
@@ -9501,7 +9531,7 @@ Agent access decides who on your managed domain may use Full access, which lets 
 
 A member who can't use Full access also can't answer approval cards with **This chat** or **Always**: their cards offer only **Once**, with "Your team requires asking each time." Answers they saved earlier stop applying.
 
-Only organization admins can change these. Group admins and policies can't grant Full access, and allowing it doesn't turn on tools a policy has turned off. Changes appear in **Activity**.
+Only organization admins can change these. Group admins and policies can't grant Full access, and allowing it doesn't turn on tools a policy has turned off. Changes appear in the **Audit log**.
 
 ## Microsoft Entra and provisioning
 
@@ -9520,7 +9550,7 @@ Only organization admins can change these. Group admins and policies can't grant
 
 You only provide the tenant ID, never an application secret. Microsoft sign-in works only for a verified email that exactly matches the managed domain. The card shows **Enabled** once it's set up. Members then sign in with **Continue with Microsoft (work or school)** on the sign-in screen. The iOS app doesn't offer that button and signs in with an emailed code.
 
-For one-click access from your intranet, SharePoint page, or Microsoft app tile, link to `https://bearly.ai/dashboard/sign-in/microsoft`. A member already signed in to Microsoft lands in Bearly without choosing an account, and someone already signed in to Bearly goes straight to the app. Microsoft doesn't let you change the address of the Bearly app it added to your tenant, so add a **Linked** app pointing at this link and hide the original; the [Microsoft Entra guide](https://bearly.ai/docs/teams/microsoft-entra.md#open-bearly-in-one-click-from-your-portal) has the steps.
+For one-click access from your intranet, SharePoint page, or Microsoft app tile, link to `https://bearly.ai/dashboard/sign-in/microsoft`. A member already signed in to Microsoft lands in Bearly without choosing an account, and someone already signed in to Bearly goes straight to the app. Microsoft doesn't let you change the address of the Bearly app it added to your tenant, so add a **Linked** app pointing at this link and hide the original; the [Microsoft Entra guide](https://bearly.ai/docs/platform/microsoft-entra.md#open-bearly-in-one-click-from-your-portal) has the steps.
 
 ### User and group provisioning
 
@@ -9586,7 +9616,7 @@ Groups split an organization into departments or teams, each with its own member
 
 - **Members**: "Membership grants access to projects shared with this group." Organization admins search "Find an organization member to add…". Group admins type an existing member's exact email. Each member's ⋯ menu has **Make group admin** or **Remove admin role** (organization admins only) and **Remove from group**. Members marked **Synced** can't be removed by hand.
 - **Policy and settings**: **Policy** (organization default or a policy from your list), **Priority**, and **Active** ("Inactive groups do not grant policy or project access."). A group admin can customize an assigned policy, which makes a copy for that group, but can't change its spending limit. Group policies apply only on a managed organization; on an unmanaged one the policy controls are replaced by **Managed only**. Leaving the editor with unsaved changes asks "Discard unsaved policy changes?" with **Keep editing**.
-- **Usage** (managed): the same report as the organization's **Usage** tab, limited to the group. It isn't a bill.
+- **Usage** (managed): the organization's usage report, limited to the group. It isn't a bill.
 - **Shared projects**: "Projects shared with this group that you can access. Project owners manage sharing in project settings."
 
 Members who don't manage a group see only its **Shared projects**. Deleting a group removes the access it granted right away. Organization-wide and individual access stay.
@@ -9598,7 +9628,7 @@ The **Projects** tab lists every project shared with the whole organization or o
 - **Remove organization access** (in the project's ⋯ menu) takes away the organization's and its groups' access. People the owner shared with directly keep access, and chats people started in the project stay in their chat lists.
 - **Delete project** appears in the same menu once none of the project's owners is still an active member. Its chats move back to the people who started them.
 
-Both actions appear in **Activity**. Admins see project titles, owners, and sharing here, not project content. To share a project, its owner uses the project's **Sharing** tab. See [Projects](https://bearly.ai/docs/manual/projects.md).
+Both actions appear in the **Audit log**. Admins see project titles, owners, and sharing here, not project content. To share a project, its owner uses the project's **Sharing** tab. See [Projects](https://bearly.ai/docs/manual/projects.md).
 
 ## Policies
 
@@ -9616,7 +9646,7 @@ Both actions appear in **Activity**. Admins see project titles, owners, and shar
 | **Feature access** | **New feature default**: **Enabled by default** ("Features added later are available automatically.") or **Disabled by default** ("Features added later must be enabled here."), then the feature switches in the catalog below |
 | **Skills** extras | **Policy Skills**: "Skills available in free chats for users on this policy. Project skills add to these." |
 | **Code & Automation** extras | **Team MCP servers**: "Servers added here appear automatically for members on this policy. Members provide their own authentication values." **Add server** takes an HTTPS address or an npm package. |
-| **Developer** extras | **Remote modules**: **Add module** with an endpoint, module name, and secret key |
+| **Access** extras | **Remote modules**: **Add module** with an endpoint, module name, and secret key |
 
 **Summarize policy** writes a plain-language **AI policy summary**, and **Email me a copy** sends it to you. The footer has **Make default** ("Everyone who joins the organization from now on gets this policy."), **Delete**, **Unsaved changes** with the sections you changed, **Cancel**, and **Save**.
 
@@ -9630,7 +9660,7 @@ A member's **Individual monthly spend limit** beats the policy's limit. When a m
 
 **Model access** also covers image, video, text-to-speech, and transcription models. A deny-list applies to them, and a provider group in it covers the media models that provider serves. An allow-list limits one of those tools only when it names one of its models, so an allow-list of chat models leaves images, video, speech, and transcription available. When the default voice engine isn't allowed, Read aloud and Voice Studio use the first allowed one; when none is, they say "Your organization's model policy doesn't allow any speech model, so audio can't be created."
 
-Model access, spending limits, and **Developer API access** are enforced by Bearly's servers. Most feature switches are enforced in the Bearly app.
+Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced by Bearly's servers. Most feature switches are enforced in the Bearly app.
 
 ## Policy control catalog
 
@@ -9731,11 +9761,14 @@ Turning on **Lock existing chats** asks "This will lock all existing chats to lo
 | **Project collaboration** | Allow members to invite other people to projects. | **Share** and the role pickers on a project's **Sharing** tab | — | Follows default |
 | **Project documents and data** | Allow members to add, remove, and sync project files. | Project file changes and folder sync | — | Follows default |
 
-### Developer
+### Access
+
+On Bearly Platform, the first two controls are also the switches at the top of **Policies**; see [Turn the API and CLI on or off](https://bearly.ai/docs/manual/platform.md#turn-the-api-and-cli-on-or-off).
 
 | Control | Description in the editor | What it changes | Needs | Starts |
 | --- | --- | --- | --- | --- |
-| **Developer API access** | Allow members to create API keys and call Bearly models from their own code. | The **API keys** pane, and Bearly API requests from managed-domain members (enforced by Bearly's servers) | — | Follows default |
+| **Bearly API** | Members and service accounts can create API keys and call Bearly from their own code. | The **API keys** pane, and Bearly API requests from members and service accounts (enforced by Bearly's servers) | — | Follows default |
+| **Bearly CLI** | Members can sign in to the Bearly CLI on their computers. | CLI sign-in and signed-in CLI devices (enforced by Bearly's servers) | — | Follows default |
 | **Personal remote modules** | Allow members to configure their own remote modules. | The **Modules** pane | — | Off |
 | **Unified settings resolution** | Use the current chat settings resolver. Turn this off only when Bearly support asks. | Leave it on | — | On |
 
@@ -9761,26 +9794,26 @@ Once active, the tab shows the **Subscription** (billed monthly or yearly, with 
 - **Change plan** — the prompt shows the new plan's price per seat. An upgrade applies now with a prorated charge, and a downgrade is scheduled for renewal.
 - **End at renewal** or **Reinstate**.
 
-Seats go only to active members. A person uses the higher of their personal plan and their seat, and the allowances never add together. If payment fails, **Payment is past due** appears with a fix action, and seat access is blocked until it's paid. Every billing change emails all admins and appears in **Activity**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
+Seats go only to active members. A person uses the higher of their personal plan and their seat, and the allowances never add together. If payment fails, **Payment is past due** appears with a fix action, and seat access is blocked until it's paid. Every billing change emails all admins and appears in the **Audit log**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
 ## Usage
 
-**You need:** a managed organization and the admin role.
+**You need:** the admin role.
 
-**Usage** ("Managed-domain usage by member, model, and month.") covers **1 mo**, **3 mo**, **6 mo**, or **12 mo**. It shows **Spend**, **Calls**, **Active members**, and **Top model**, then a **Members** table, with a **Total** row, that you can search and expand into **Models** and **Months**. It counts successful, charged usage by current active members on your managed domain.
+Usage is on Bearly Platform's **Usage** page: spend and requests across Chat, the API, and the CLI, split by source, member, group, service account, key, or model, with CSV export, spending limits, and API credit. See [See usage](https://bearly.ai/docs/manual/platform.md#see-usage).
 
-## Activity
+## Audit log
 
 **You need:** the admin role.
 
-**Activity** ("Changes people made to this organization, newest first.") is the organization's audit log. It lists changes to the organization, settings, agent access, policies, members (added, edited, removed, suspended, resumed), billing, identity, groups, and projects (access removed or deleted), with **Load more** for older entries. Entries show what changed, such as a spending limit or feature controls, with before and after values. On a computer, hover over a time for the full date. History starts from when Activity was added, so older changes aren't listed. An empty log reads "No organization changes recorded yet."
+The **Audit log** ("Changes people made to this organization, newest first.") is a tab in Chat and a page in Bearly Platform. It lists changes to the organization, settings, agent access, policies, members (added, edited, removed, suspended, resumed), billing, identity, groups, and projects (access removed or deleted), with **Load more** for older entries. Entries show what changed, such as a spending limit or feature controls, with before and after values. On a computer, hover over a time for the full date. History starts from when the log was added, so older changes aren't listed. An empty log reads "No organization changes recorded yet."
 
-Activity also lists two things that aren't settings changes:
+The log also lists two things that aren't settings changes:
 
 - A member's first acceptance of each [access banner](#see-who-accepted-the-banner) version: "Accepted the access banner (version 3)".
 - Each export: "Exported the audit log (214 entries)". When the export was filtered, expand the entry to see its filters.
 
-### Filter Activity
+### Filter the audit log
 
 The filters above the list narrow it, and **Load more** keeps to them:
 
@@ -9789,21 +9822,230 @@ The filters above the list narrow it, and **Load more** keeps to them:
 - **Category**: **All activity**, **Members**, **Groups**, **Policies and access**, **Settings**, **Projects**, **Access banner**, or **Exports**.
 - **Search activity**: matches the entry's text, what it acted on, and the email of the person who made it.
 
-When nothing matches, Activity reads "No activity matches these filters." with **Clear filters**.
+When nothing matches, the log reads "No activity matches these filters." with **Clear filters**.
 
-### Export Activity
+### Export the audit log
 
 Select **Export CSV** to download the entries that match the current filters, newest first. The file has **Time (UTC)**, **Person**, **Action**, **Target**, **Summary**, and **Details** columns, and it's named for the organization and the day.
 
-**Limits:** an export holds at most the newest 10,000 matching entries. When there are more, Activity says "Exported the newest 10,000 entries. Narrow the dates to export older ones." A cell that a spreadsheet would read as a formula starts with an apostrophe (`'`), so it opens as text. The export adds its own entry to Activity, which isn't in that file. If it fails, Activity says "Couldn't export. Try again."
+**Limits:** an export holds at most the newest 10,000 matching entries. When there are more, the log says "Exported the newest 10,000 entries. Narrow the dates to export older ones." A cell that a spreadsheet would read as a formula starts with an apostrophe (`'`), so it opens as text. The export adds its own entry to the log, which isn't in that file. If it fails, the log says "Couldn't export. Try again."
 
 ## Related
 
+- [Bearly Platform](https://bearly.ai/docs/manual/platform.md) — keys, service accounts, API credit, spending limits, and usage
 - [Projects](https://bearly.ai/docs/manual/projects.md) — sharing with people, groups, and whole organizations
 - [Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md) — what members control themselves
 - [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) — seats, spending limits, and what happens at a limit
 - [Team recipes](https://bearly.ai/docs/manual/combine/team-recipes.md)
-- Feature guides: [Policies](https://bearly.ai/docs/teams/policies.md), [Members](https://bearly.ai/docs/teams/members.md), [Microsoft Entra](https://bearly.ai/docs/teams/microsoft-entra.md)
+- Feature guides: [Policies](https://bearly.ai/docs/platform/policies.md), [Members](https://bearly.ai/docs/platform/members.md), [Microsoft Entra](https://bearly.ai/docs/platform/microsoft-entra.md)
+
+---
+
+---
+title: "Run your organization in Bearly Platform"
+description: "How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export."
+canonical: "https://bearly.ai/docs/manual/platform/"
+markdown: "https://bearly.ai/docs/manual/platform.md"
+---
+
+# Run your organization in Bearly Platform
+
+HTML: [https://bearly.ai/docs/manual/platform/](https://bearly.ai/docs/manual/platform/)
+
+> How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export.
+
+These instructions cover Bearly Platform in a web browser on a computer or phone.
+
+Bearly Platform, at [platform.bearly.ai](https://platform.bearly.ai), is where admins run an organization: members, groups, policies, usage, billing, the audit log, and the keys that let scripts and services call Bearly. People keep chatting in Bearly as before; Platform is only for the people who manage the organization. For what an organization is and what each policy control does, see [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md).
+
+## Open Bearly Platform
+
+**Use it when:** you're an organization admin or a group admin and want to add people, change a policy, check spend, or give a script its own key.
+**You need:** an admin role in an organization. Organization admins see every page. Group admins see **Overview**, **Members**, **Groups**, and **Usage** for the groups they manage.
+
+
+
+1. Go to [platform.bearly.ai](https://platform.bearly.ai) and select **Sign in on bearly.ai** — you sign in with the same Bearly account you use for chat, then come back to Platform.
+2. If you're in more than one organization, choose one from the switcher at the top of the left-hand menu. On a phone, select **Open navigation** first.
+
+
+
+From Bearly Chat, open the account menu at the bottom of the sidebar and select **Bearly Platform**; it opens in your browser. Links to an organization's old Chat tabs open the matching Platform page.
+
+**What other people see:** a member who isn't an admin sees "Bearly Platform is for organization and group admins" with **Open in Bearly Chat**, and keeps their organization's page in Chat. Someone with no organization sees "You're not in an organization yet" with **Create an organization**.
+
+### Your organization's page in Bearly
+
+Organization admins who open their organization's page in Bearly see a summary, with Platform a click away:
+
+- A card for managing your organization on Bearly Platform, with **Go to Platform**.
+- **This month**: **Spend this month**, **Members**, **Seats**, **API keys**, and **Plan**. Select a tile to open its page on Platform. **Seats** and **Plan** open **Billing** when your organization buys seats; otherwise they only show the number.
+- **Top spenders this month**: the five biggest spenders, such as members or service accounts, with **See usage on Platform**. With no spend yet: "No spending yet this month."
+- **Recent activity**: the last five audit log entries, with **See audit log on Platform**.
+- **Access**: whether the API and CLI are on. Select it to open the switches on **Policies**.
+- **Invite**: **Add member** adds someone by email.
+
+Each section loads on its own. If one can't load, it says so, with **Try again**. Group admins and members don't see this summary.
+
+## Pages
+
+| Page | What's on it | Who sees it |
+| --- | --- | --- |
+| **Overview** | This month's spend, members, seats, and API keys; your access settings (Zero Data Retention, Microsoft Entra sign-in, the default policy, and whether the API and CLI are on); and quick actions | Org and group admins |
+| **Members** | Add, edit, suspend, and remove members; bulk add | Org and group admins |
+| **Groups** | Groups, their admins, and their policies | Org and group admins |
+| **Policies** | The **Access** switches and the policy editor | Org admins |
+| **Usage** | Spend and requests by source, member, group, service account, key, and model; API credit; spending limits | Org admins; group admins for their groups |
+| **Keys & access** | **API keys**, **Service accounts**, **CLI devices**, and **Provider keys** | Org admins |
+| **Shared resources** | Projects and skills shared with the organization or its groups | Org admins |
+| **Billing** | Seats and payment, when your organization buys seats | Org admins |
+| **Audit log** | Changes people made to the organization, with filters and CSV export | Org admins |
+| **Settings** | Domains, member directory, access banner, agent access, Zero Data Retention, Microsoft Entra, and the danger zone | Org admins |
+
+**Members**, **Groups**, **Policies**, **Billing**, **Audit log**, and **Settings** work as described in [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md).
+
+Chat apps are available by arrangement; email support@bearly.ai.
+
+## Turn the API and CLI on or off
+
+The **Access** section at the top of **Policies** has two switches for your organization:
+
+| Switch | When it's on |
+| --- | --- |
+| **Bearly API** | "Members and service accounts can create API keys and call Bearly from their own code." |
+| **Bearly CLI** | "Members can sign in to the Bearly CLI on their computers." |
+
+Turning a switch on saves right away. Turning one off asks first, such as **Turn off the Bearly API?** ("Active API keys and service accounts stop working right away. Nothing is deleted; turn it back on to restore them."), with **Keep it on** and **Turn off**. The API and CLI switches are separate: turning off one doesn't stop the other. While the policy editor below has unsaved changes, the switches wait: "Save or discard your policy changes first."
+
+The switches set your default policy. The same two controls appear in the policy editor under **Access**, so a group's policy can turn them off for that group.
+
+## Give a script or service its own key
+
+**Keys & access** ("Let scripts, services and the Bearly CLI use your organization's models, within limits you set.") holds the organization's keys. If the page reads "Organization keys aren't turned on", contact Bearly to turn them on for your organization.
+
+### Service accounts
+
+A service account is a non-person identity for one script, service, or integration. Every key it holds shares its monthly cap and policy, and its spend is the organization's, paid from [API credit](#api-credit).
+
+
+
+1. Open **Keys & access** → **Service accounts** and select **Add service account**.
+2. Enter a **Name**, such as "Support ticket triage", and an optional **Description**.
+3. Set a **Monthly cap** above $0 ("Calls stop for the rest of the month once its keys spend this much."), and choose a **Policy**, or keep **Organization default**, for which models and tools its keys can use.
+4. Select **Add service account** — it appears with **Active**. Its menu has **Edit**, **Create key**, **Disable** ("Its keys stop working until you enable it"), and **Remove**.
+
+
+
+Removing a service account stops its keys right away and keeps its usage history; you can't undo it.
+
+### API keys
+
+
+
+1. Open **Keys & access** → **API keys** and select **Create key**.
+2. Choose a **Type**:
+   - **Service account**: "For scripts and services. Spend counts against the service account's cap." Then choose the service account.
+   - **Personal**: "Acts as you, with your policy and limits."
+   - **Admin**: "Manages this organization through the API, such as reading usage or adding members. It can't call models." Choose what **It can** do: **Read usage**, **Read the audit log**, **Read members**, **Add and change members**, or **Create and revoke keys**. If Admin can't be chosen, the form says why.
+3. Enter a **Name** that says where the key runs, such as "Nightly report job".
+4. Optionally narrow the key: **Models** (**Every model its policy allows** or **Only models I choose**, still within its policy), a **Monthly cap**, **Requests per minute**, **Expires** (**Never**, **In 7 days**, **In 30 days**, **In 90 days**, or **In a year**), and a **Group** whose budget its spend also counts toward. Empty limits mean no limit of the key's own.
+5. Select **Create key** — **Copy the key for _name_** shows the key, the API base URL `https://api.bearly.ai/v1`, and a first `curl` command, each with a copy button. "You won't see this key again." Store it in your secrets manager before you close the dialog.
+
+
+
+**What you get:** a key listed with its type, who it acts as, its limits, when it was last used, and its status: **Active**, **Replaced**, **At cap**, **Expired**, or **Revoked**. **Show revoked** lists revoked keys too.
+
+- **Edit** changes the name and limits.
+- **Rotate** makes a new key with the same settings. Choose how long the current one keeps working: **Stop it now**, **Keep it for 1 hour**, or **Keep it for 24 hours**.
+- **Revoke** stops the key right away. "You can't undo this."
+
+Members still create their own personal keys in Chat: account menu → **Developers** → **API keys**. See [API keys](https://bearly.ai/docs/manual/api-and-agents.md#api-keys).
+
+### CLI devices
+
+**CLI devices** lists the computers where members signed in to the Bearly CLI. Sign out one device, all of one member's devices, or every device at once; they'll need to sign in again on each computer.
+
+### Provider keys
+
+**Provider keys** reads "Provider keys are coming soon." Nothing can be added yet.
+
+**Limits:** keys call the Bearly API's model endpoints only. Admin keys can't call models. A service-account key is refused when its key, its service account, its group, or the organization reaches a monthly limit, until the 1st; when its requests per minute are used up, until the minute passes; and when the organization's API credit runs out, until an admin adds more. See [Errors](https://bearly.ai/docs/manual/api-and-agents.md#errors).
+**Combines with:** [the Bearly API](https://bearly.ai/docs/manual/api-and-agents.md#the-bearly-api), [spending limits](#spending-limits), and [Usage](#see-usage).
+
+## API credit
+
+Service-account requests spend the organization's prepaid API credit. Org admins see the **API credit** panel on **Usage** with the **Balance**: "Service-account API requests spend this. When it runs out, they're refused until an admin adds more."
+
+
+
+1. On **Usage**, select **Add credit**.
+2. Under **Amount to add**, choose **$50**, **$100**, **$500**, or **Other** for any whole-dollar amount from $10 to $10,000, and select **Continue to payment** — you pay on a secure checkout page.
+3. Back on **Usage**, **Credit added** confirms it, and the purchase appears in the panel's recent purchases. If the payment is still being confirmed, the panel says so.
+
+
+
+API credit pays only for service-account requests. Organizations whose contract includes pooled usage have it set up by Bearly, and their **Usage** page shows the pool instead of API credit.
+
+## Spending limits
+
+A spending limit caps a month's spend for the whole organization or for one group. Limits count spend in each UTC calendar month, and admins are emailed at 50%, 80%, and 100%.
+
+
+
+1. On **Usage**, select **Add limit**.
+2. Under **Applies to**, choose **Company** or a group, and enter the **Monthly limit**.
+3. Under **At the limit**, choose:
+   - **Pause**: service accounts and seat-billed members' API keys stop until the 1st, and seat-billed members' chat switches to **Bearly Fast**.
+   - **Alert only**: spending continues, and admins get an email.
+4. Select **Save**.
+
+
+
+Each limit shows **Paused**, **Near limit**, or **Over limit** as the month goes.
+
+## See usage
+
+**Usage** shows spend and requests across Chat, the API, and the CLI, with days and months in UTC:
+
+- **Period**: **This month**, **30 days**, **3 months**, or **12 months**, by day or by month, as spend or requests.
+- **Spend**, **Requests**, and the **Company limit this month**.
+- **Split by** **By source** (**Chat**, **API**, **CLI**, **Custom apps**, **Browser extension**), **By member**, **By group**, **By service account**, **By key**, or **By model**. Select a row in the breakdown to show only its usage; **Clear filters** shows everything again.
+- **Export CSV** downloads what you're looking at. A very large export holds the first rows and says how many; choose a shorter period or add filters to export the rest.
+
+Usage from before Platform has no source, key, or service account recorded; the page notes the date where that starts. When nothing was used in the period: "No usage in this period."
+
+## Settings
+
+**Settings** collects the organization-wide settings that used to sit on Chat's **Overview**: domains and who joins automatically, the member directory, the access banner, agent access, Zero Data Retention, Microsoft Entra sign-in and provisioning, and the danger zone. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md#settings). If adding your own domain isn't available for your organization, **Domains** says "Set up by Bearly"; email support@bearly.ai to add one.
+
+## Try this
+
+### Give a nightly script its own budget
+
+A scheduled job that calls Bearly with its own key, a $50 monthly cap, and a 30-requests-a-minute limit, so a bug in the script can't run up your bill.
+
+**Why it works:** a service account's cap covers every key it holds, and the key's own limits narrow it further. Service-account spend comes from API credit, and **Usage** splits it out by service account and key.
+**You need:** org admin; **Bearly API** on under **Policies** → **Access**; API credit.
+
+
+
+1. On **Usage**, select **Add credit** and add $50 or more.
+2. In **Keys & access** → **Service accounts**, add "Nightly report" with a **Monthly cap** of 50.
+3. In **API keys**, select **Create key**, choose **Service account** and Nightly report, name it "Nightly report job", set **Requests per minute** to 30 and **Expires** to **In 90 days**, and select **Create key**.
+4. Copy the key into the job's secrets, and run the first `curl` command from the dialog to check it.
+5. The next day, open **Usage** and set **Split by** to **By service account** — the job's spend is its own row.
+
+
+
+**Swap in:** **Only models I choose** with `bearly-fast` for a cheap summarizer; a **Group** on the key so its spend also counts toward that team's budget; a spending limit with **Alert only** to hear about a runaway month without stopping anything.
+**If it stalls:** `402` with "Your organization's API credit has run out" means add credit. `429` with "This service account reached its monthly spending limit" resets on the 1st, or raise the cap. "This key sent too many requests this minute" means slow the job or raise **Requests per minute**. `403` "Your organization's policy doesn't allow API keys" means **Bearly API** is off.
+
+## Related
+
+- [Bearly Platform guides](https://bearly.ai/docs/platform.md) — step-by-step guides for each admin task, from adding members to creating API keys.
+- [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md) — members, groups, the policy control catalog, billing, and the audit log.
+- [Use Bearly from scripts and agents](https://bearly.ai/docs/manual/api-and-agents.md) — the Bearly API, models, and errors.
+- [Recipes for teams and projects](https://bearly.ai/docs/manual/combine/team-recipes.md) — team setups that combine these pages.
 
 ---
 
@@ -10076,10 +10318,10 @@ Organization admins manage members, groups, policies, and billing. Being an admi
 | The title, owners, groups, and creation date of each project shared with the organization or its groups | Yes, on **Projects**, without the project's content |
 | Each member's name, email, role, policy, and spending limit | Yes, on **Members** |
 | Each managed-domain member's spend and number of calls, by model and month | Yes, on **Usage**, on a managed organization. |
-| Changes to members, groups, policies, settings, billing, and project access | Yes, on **Activity**, which they can filter and export as a CSV. It doesn't record what anyone does in chats. |
-| Whether you accepted the organization's access banner, when, and on which kind of device (web, desktop, or iPhone) | Yes, under **Access banner** on **Overview**, and in **Activity**. |
+| Changes to members, groups, policies, settings, billing, and project access | Yes, in the **Audit log**, which they can filter and export as a CSV. It doesn't record what anyone does in chats. |
+| Whether you accepted the organization's access banner, when, and on which kind of device (web, desktop, or iPhone) | Yes, under **Access banner** on **Overview**, and in the **Audit log**. |
 
-- **Access comes from sharing, not from the admin role.** An admin sees a project only when it's shared with the organization or with a group they belong to. Admins can add themselves to a group, which gives them that group's shared projects like any other group member, and the change appears in **Activity**.
+- **Access comes from sharing, not from the admin role.** An admin sees a project only when it's shared with the organization or with a group they belong to. Admins can add themselves to a group, which gives them that group's shared projects like any other group member, and the change appears in the **Audit log**.
 - **Admins can change access without reading anything.** They can remove the organization's access to a shared project, and delete a project once none of its owners is still a member; its chats go back to the people who started them. Policies decide which models and features you can use, and **Lock existing chats** makes members' chats open only on the device that holds their key. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md).
 - **No admin export.** Admins have no way to export or download members' chats.
 - **Group admins** manage their own group's members and policy, and on a managed organization see the group's **Usage**.
@@ -10156,7 +10398,7 @@ Changes save on their own. The header shows **Saving...**, then **Saved**. If a 
 | Desktop app | **Desktop**, **Runtime** | In the desktop app |
 | Desktop app | **Browser** | In the desktop app, when Bearly Browser is available to you |
 | Desktop app | **Get desktop app** | On the web, a phone browser, or the iOS app |
-| Developer | **API keys** | Your organization allows Developer API access (on unless an admin turns it off) |
+| Developer | **API keys** | Your organization allows the **Bearly API** (on unless an admin turns it off) |
 | Developer | **Modules** | Your organization's policy turns on **Personal remote modules** |
 
 There's no notifications pane and no setting for the app's display language. Reply language is under **Language** in **This chat** and **New chats**.
@@ -10322,7 +10564,7 @@ The list refreshes on its own while it's open.
 | --- | --- |
 | **Your connectors** | "Connect services and MCP servers to use their tools in chats and Routines." Servers your organization supplies show "Managed by your team policy". |
 | **Add custom MCP server** | Adds a server by HTTPS address, or an npm package in the desktop app |
-| **Built-in connectors** | "Add a preconfigured service, then connect your account." Includes Notion, Linear, GitHub, and more, each with **Add** |
+| **Built-in connectors** | "Add a preconfigured service, then connect your account." Includes Notion, Linear, GitHub, Google Docs & Drive, Outlook Mail & Calendar, and more, each with **Add**. Google Docs & Drive also has **Choose files** once connected |
 
 See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
@@ -10338,7 +10580,7 @@ See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connector
 | **Update Bearly** | This desktop version can't manage the connection. Update the app. |
 | **Disabled by your workspace** | "Your workspace policy does not allow Chrome control." |
 
-This pane appears only in the desktop app. Chrome control connects on your computer and doesn't need the extension's own Bearly sign-in. Bearly Browser is a separate, isolated browser.
+This pane appears only in the desktop app. Chrome control connects on your computer and doesn't need the extension's own Bearly sign-in. On Windows, connecting needs desktop version 5.2.14 or later. Bearly Browser is a separate, isolated browser.
 
 Bearly may also offer an [install card in a desktop chat](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#install-the-chrome-extension-from-chat).
 
@@ -10402,7 +10644,8 @@ Appears only when your organization's policy turns on **Personal remote modules*
 | **Execution Mode** for one chat: **Classic** (default), "Bearly calls tools one at a time.", or **Code Mode**, "Bearly writes code that runs many tool calls at once." Applies from the next message. | The sliders icon beside the composer. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode). |
 | **Permissions** (**Ask first** or Full access, and **This chat** answers) for one chat | **Permissions** at the foot of the composer. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md). |
 | Project defaults and skills | The project's **Settings** tab. Sharing and passwords are on its **Sharing** tab, and folder sync on its **Files** tab. See [Projects](https://bearly.ai/docs/manual/projects.md). |
-| Organization members, policies, seats | Account menu → **Organizations**, or the organization's row in Settings. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md). |
+| Organization members, policies, seats | Admins: account menu → **Bearly Platform**. Members: account menu → **Organizations**, or the organization's row in Settings. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md). |
+| Organization API keys, service accounts, API credit, spending limits, and usage | Bearly Platform, for organization admins. See [Bearly Platform](https://bearly.ai/docs/manual/platform.md). |
 
 > **Note — Where settings are saved**
 > **Appearance**, **Start new chats in Full access**, and the desktop panes are saved on each device. **New chats**, **Personalization**, **Voice**, **Dictation**, and **Zero Data Retention only** are saved to your account and follow you to every device.
@@ -10490,7 +10733,7 @@ Prefer the shortest chain that reaches the result. When you show a combination, 
 
 ---
 title: "Use Bearly from scripts and agents"
-description: "How developers and AI agents use Bearly programmatically, including API keys, the Bearly API's endpoints, authentication, models, limits, and errors, the Bearly AI Models skill for scripts inside Bearly, links that open Bearly with a prompt, the Markdown versions of this manual, remote modules, and guidance for agents that operate Bearly's interface for a person."
+description: "How developers and AI agents use Bearly programmatically, including personal API keys, organization keys and service accounts from Bearly Platform, the Bearly API's endpoints, authentication, models, limits, and errors, the Bearly AI Models skill for scripts inside Bearly, links that open Bearly with a prompt, the Markdown versions of this manual, remote modules, and guidance for agents that operate Bearly's interface for a person."
 canonical: "https://bearly.ai/docs/manual/api-and-agents/"
 markdown: "https://bearly.ai/docs/manual/api-and-agents.md"
 ---
@@ -10499,13 +10742,14 @@ markdown: "https://bearly.ai/docs/manual/api-and-agents.md"
 
 HTML: [https://bearly.ai/docs/manual/api-and-agents/](https://bearly.ai/docs/manual/api-and-agents/)
 
-> How developers and AI agents use Bearly programmatically, including API keys, the Bearly API's endpoints, authentication, models, limits, and errors, the Bearly AI Models skill for scripts inside Bearly, links that open Bearly with a prompt, the Markdown versions of this manual, remote modules, and guidance for agents that operate Bearly's interface for a person.
+> How developers and AI agents use Bearly programmatically, including personal API keys, organization keys and service accounts from Bearly Platform, the Bearly API's endpoints, authentication, models, limits, and errors, the Bearly AI Models skill for scripts inside Bearly, links that open Bearly with a prompt, the Markdown versions of this manual, remote modules, and guidance for agents that operate Bearly's interface for a person.
 
 Bearly has a few doors for code and agents. Your own programs can call Bearly's models with an API key. Scripts that Bearly writes and runs for you can call the same models without a key. And this manual is available as plain Markdown, so an agent can read it directly.
 
 | You want to | Use |
 |---|---|
 | Call Bearly's models from your own code or a coding tool | [The Bearly API](#the-bearly-api) with an [API key](#api-keys) |
+| Give an organization's script or service its own key, cap, and rate limit | [Organization keys](#organization-keys) from Bearly Platform |
 | Have a script Bearly writes in a chat call Bearly's models | The built-in [Bearly AI Models](#scripts-inside-bearly) skill |
 | Read this manual from an agent or a script | The [Markdown versions](#read-this-manual-as-markdown) |
 | Add your own tools to chats from your server | [Remote modules](#remote-modules), an advanced feature that's off by default |
@@ -10515,7 +10759,7 @@ Bearly has a few doors for code and agents. Your own programs can call Bearly's 
 
 An API key lets your code call the Bearly API as your account.
 
-**You need:** a Bearly account. On a managed organization, the policy must allow **Developer API access**; if it doesn't, **Developers** is missing from the account menu and **API keys** from Settings.
+**You need:** a Bearly account. On a managed organization, the policy must allow the **Bearly API**; if it doesn't, **Developers** is missing from the account menu and **API keys** from Settings.
 
 
 
@@ -10530,6 +10774,16 @@ An API key lets your code call the Bearly API as your account.
 **Limits:** keys have no scopes or expiry. A key can call models only: it can't read or create chats, projects, files, or settings. Keep keys out of browser code, public repositories, and email.
 
 To revoke a key, select **Delete** on its row, or open **Settings** → **Devices** → **Browser extension and API keys** and select **Remove**. Deleting takes effect on the next request. The browser extension's own key is listed there too, as **Browser extension**.
+
+### Organization keys
+
+Organization admins create keys in [Bearly Platform](https://bearly.ai/docs/manual/platform.md#give-a-script-or-service-its-own-key) under **Keys & access**. They call the same API with the same base URLs.
+
+- A **Service account** key belongs to a script or service, not a person. Its spend comes from the organization's prepaid API credit and counts against the service account's monthly cap.
+- A **Personal** key acts as the admin who made it, with their policy and limits.
+- An **Admin** key manages the organization through the API and can't call models.
+
+Admins can limit each key to chosen models, a monthly cap, a number of requests per minute, and an expiry date, rotate it with up to 24 hours of overlap, and revoke it. Its usage shows on Platform's **Usage** page by key.
 
 ## The Bearly API
 
@@ -10562,12 +10816,12 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 
 ### Billing and limits
 
-- Usage is billed to your account like chat: your plan's allowance, your credits, and your organization's limits and model policy all apply.
+- Usage on a personal key is billed to your account like chat: your plan's allowance, your credits, and your organization's limits and model policy all apply. A service-account key spends the organization's API credit instead.
 - If your code stops reading a stream early, the model still finishes and the full response is billed.
 - Up to 10 requests can run at once per account, and the next one gets `429`. If you need more at once, email support@bearly.ai; Bearly can raise the limit for your account.
 - Only tools your own code defines and runs work. Tools hosted by a model provider, background mode, and priority processing return `400`.
 - Continuing from an earlier response with `previous_response_id`, or retrieving a past response, isn't available. Send the conversation history with each request.
-- The API covers model calls only. It doesn't offer embeddings, image, audio, or file endpoints. Bearly doesn't offer a hosted MCP server, webhooks, or a command-line tool.
+- The API covers model calls only. It doesn't offer embeddings, image, audio, or file endpoints. Bearly doesn't offer a hosted MCP server or webhooks.
 
 ### Errors
 
@@ -10575,10 +10829,10 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 |---|---|
 | `400` | The request uses an option the Bearly API doesn't support; the message names it |
 | `401` | The key is missing, wrong, or deleted |
-| `402` | Your plan doesn't include the model, your allowance or credits can't cover the request, or a Free-plan check refused it |
-| `403` | Your organization turned off **Developer API access** for you, or its model policy blocks the model |
+| `402` | Your plan doesn't include the model, your allowance or credits can't cover the request, or a Free-plan check refused it. For a service-account key: your organization's API credit has run out, or the request is a kind API credit doesn't cover yet |
+| `403` | Your organization turned off the **Bearly API** for you, or its model policy or the key's model list blocks the model |
 | `404` | `model_not_found`: the model name is wrong, doesn't support that format, or isn't offered any more |
-| `429` | Your account already has its limit of requests running: 10, unless Bearly raised it |
+| `429` | Your account already has its limit of requests running: 10, unless Bearly raised it. For an organization key: it reached its requests per minute, or it, its service account, its group, or the organization reached a monthly spending limit, which resets on the 1st |
 
 Other errors come from the model provider, passed through unchanged. Full examples are in [Use the Bearly API](https://bearly.ai/docs/api-access.md).
 
@@ -10645,7 +10899,7 @@ Before sending an email or text for someone, confirm the recipient and the conte
 Your editor's AI assistant, or any tool that accepts a custom base URL, running on Bearly's models and billed to your Bearly plan.
 
 **Why it works:** the Bearly API speaks the Chat Completions, Responses, and Messages formats, so a tool built for one of them only needs a new base URL and key.
-**You need:** an API key; on a managed organization, **Developer API access** allowed.
+**You need:** an API key; on a managed organization, the **Bearly API** allowed.
 
 
 
@@ -10681,6 +10935,7 @@ An outside agent that answers "how do I…" questions about Bearly from the manu
 
 - [Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md) — a first call with the OpenAI or Anthropic SDK, model discovery, and errors.
 - [Use the Bearly API](https://bearly.ai/docs/api-access.md) — full SDK examples and the current model table.
+- [Bearly Platform](https://bearly.ai/docs/manual/platform.md) — organization keys, service accounts, API credit, and usage.
 - [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md) — connectors and skills inside Bearly.
 - [Guide for AI assistants](https://bearly.ai/docs/manual/for-ai-assistants.md) — how an assistant should use this manual to help people.
 
@@ -10979,6 +11234,7 @@ Bearly may also offer an [install card in a desktop chat](https://bearly.ai/docs
 | You see | Why | What to do |
 |---|---|---|
 | "Chrome extension not connected" in **Settings** → **Chrome extension** | Chrome control needs the Bearly extension in Chrome | Select **Install Chrome extension**, then keep Chrome and the desktop app open until it says "Connected to Chrome". The extension doesn't need its own sign-in for this |
+| "Chrome extension not connected" stays on a Windows PC with the extension installed | Windows desktop versions 5.2.13 and earlier can't connect to Chrome | Update the desktop app to 5.2.14 or later, then keep Chrome and the desktop app open |
 | "Finishing secure connection…" | Pairing is in progress | Wait; the status updates on its own |
 | **Update Bearly** in the Chrome pane | This desktop version can't manage the connection | Update the desktop app |
 | Chrome steps fail in a chat with Full access, and Bearly says the extension needs an update | The extension is too old for Full access | Update the extension in Chrome, or switch the chat to **Ask first** |

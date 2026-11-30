@@ -88,7 +88,7 @@ Under **Repeats**, choose **Weekly** and pick the days, or **Monthly** and a **D
 Give each routine only what it needs. Under **Tools**, select **Plugin**:
 
 - **Bearly** → **Deep Research** ("Uses plan allowance") — each run does one full Deep Research report on the instructions and emails you the PDF. Choose the **Tier**: **Standard** needs the Analyst plan or higher, **Ultra** needs Research. The plan is checked when the run starts. See [Research](https://bearly.ai/docs/manual/capabilities/research.md).
-- **Connectors** — pick connected services. Each has a **Tools** setting: **All**, or **Read-only** to keep the run to tools that only look things up. Selected connectors are used without asking during runs. Connect them on the device that runs the routine; a run notes when one isn't connected there.
+- **Connectors** — pick connected services. Each has a **Tools** setting: **All**, or **Read-only** to keep the run to tools that only look things up. Gmail & Google Calendar, Google Docs & Drive, and Outlook Mail & Calendar are available only in chats. Selected connectors are used without asking during runs. Connect them on the device that runs the routine; a run notes when one isn't connected there.
 - **Skills** — pick installed skills. A skill with scripts has **Allow scripts** ("Runs this skill's scripts unattended, with your Bearly token."). Leave it off unless you trust the skill to run without you.
 - **Manage connectors…** and **Manage skills…** open their settings. See [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
