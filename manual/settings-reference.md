@@ -252,7 +252,7 @@ Bearly may also offer an [install card in a desktop chat](https://bearly.ai/docs
 | Control | What it does |
 | --- | --- |
 | **Managed runtimes** | "Desktop tools Bearly installs and verifies for local work." Each shows **Ready**, **Installing**, **Not installed**, **Error**, or **Verifying**, when it installs, and a verify button. **Refresh runtimes** checks again. |
-| **Windows Computer Use helper** | Windows only. An optional helper installed for everyone on the PC; Computer Use works without it. The section has **Install** or **Update**, and the trash icon labelled **Remove Computer Use helper**. Installing, updating, or removing it asks for administrator approval. |
+| **Windows Computer Use helper** | Windows only, and only on a PC that still has the helper. Bearly no longer installs or uses it; Computer Use works without it. **Remove** uninstalls it for everyone on the PC, and Windows asks for administrator approval. |
 | **Environment variables** | "Inherited by local commands, skills, video downloads, and runtime checks." **Add variable**, then **Save**, or **Reset** to discard. Values are hidden until you reveal them. Saved on this device only. |
 
 ### Browser
@@ -290,7 +290,7 @@ Appears only when your organization's policy turns on **Personal remote modules*
 | Setting | Where |
 | --- | --- |
 | Web, Scholar, Style, Reasoning, Memories, History for one chat | The sliders icon beside the composer. See [Chat settings](https://bearly.ai/docs/manual/chat/settings.md). |
-| **Execution Mode** for one chat: **Classic** (default), "Bearly calls tools one at a time.", or **Code Mode**, "Bearly writes code that runs many tool calls at once." Applies from the next message. | The sliders icon beside the composer. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode). |
+| **Execution Mode** for one chat: **Classic** (default in most accounts), "Bearly calls tools one at a time.", or **Code Mode**, "Bearly writes code that runs many tool calls at once." Applies from the next message. | The sliders icon beside the composer. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode). |
 | **Permissions** (**Ask first** or Full access, and **This chat** answers) for one chat | **Permissions** at the foot of the composer. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md). |
 | Project defaults and skills | The project's **Settings** tab. Sharing and passwords are on its **Sharing** tab, and folder sync on its **Files** tab. See [Projects](https://bearly.ai/docs/manual/projects.md). |
 | Organization members, policies, seats | Admins: account menu → **Bearly Platform**. Members: account menu → **Organizations**, or the organization's row in Settings. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md). |

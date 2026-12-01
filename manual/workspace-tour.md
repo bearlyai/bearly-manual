@@ -171,7 +171,7 @@ What each pane holds:
 - **Connectors**: **Your connectors**, **Built-in connectors**, and **Add custom MCP server**.
 - **Chrome extension**: **Control Chrome from chat** and the connection status.
 - **Desktop**: **Keyboard shortcut**, **Always on top**, **Auto-hide**, **Launch on boot**, and **Latest version**.
-- **Runtime**: tools the desktop app installs for local work, the Windows Computer Use helper, and environment variables for local commands.
+- **Runtime**: tools the desktop app installs for local work and environment variables for local commands. A Windows PC that still has the Computer Use helper also gets a section to remove it.
 - **Browser**: **Enable Browser**, **Allow chats to use Browser**, **Block ads and trackers**, **Import browser cookies**, **Reset open tabs**, and **Delete browser data**.
 - **Get desktop app**: downloads for Mac, Windows, and Linux.
 - **API keys**: keys for calling Bearly models from your own code. **Modules**: remote modules that add tools from your own server.

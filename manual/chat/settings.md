@@ -106,10 +106,12 @@ While the model reasons, the line under the answer reads "Thinking", and the rea
 
 | Option | What it does |
 |---|---|
-| **Classic** (default) | "Bearly calls tools one at a time." The model asks for each call, sometimes several together, and reads every result before it decides the next step. |
+| **Classic** (default in most accounts) | "Bearly calls tools one at a time." The model asks for each call, sometimes several together, and reads every result before it decides the next step. |
 | **Code Mode** | "Bearly writes code that runs many tool calls at once." The code makes the calls, then counts, matches, or adds up their results, and only what it works out goes back to the model. |
 
 Code Mode makes a difference when a task needs many tool calls, such as reading 20 chats, pages, or files and then totaling, comparing, or listing what they say. Bearly finishes those tasks in far fewer model steps, so they take less time and use less of your plan. For a question that needs one or two tool calls, the two modes work about the same. How often Bearly writes code for a task also depends on the chat's model.
+
+New chats start in **Classic**. On some personal accounts they start in **Code Mode** instead, because Bearly is introducing Code Mode as the default a few accounts at a time. Either way, the mode you select in a chat is saved for that chat. Accounts that an organization manages start in Classic.
 
 
 
@@ -131,6 +133,7 @@ Approvals work the same way in both modes. When a step needs actions that ask fi
 - On a device that can't run this kind of code, such as an iPhone or iPad in Lockdown Mode, Code Mode still works, but Bearly looks up and calls tools one at a time.
 - If your organization turns **Code Mode** off, **Execution Mode** shows **Classic** with a lock and can't be changed. You can't change it in a chat you can only read.
 - **Execution Mode** appears in most chats. A chat that doesn't show it uses Classic.
+- Where new chats start in Code Mode, chats you created before that keep **Classic** until you change them, and a device that can't run this kind of code starts new chats in **Classic**.
 
 **Combines with:** [Ask Bearly to manage your chats](https://bearly.ai/docs/manual/chat/organize.md#ask-bearly-to-manage-your-chats) to read many chats in one step; [Projects](https://bearly.ai/docs/manual/projects.md) to work across a project's chats and files.
 

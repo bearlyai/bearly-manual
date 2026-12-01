@@ -58,6 +58,7 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | An answer has no web sources | The chat's **Web** setting is **Off**, which also removes `/web-search` | Open the sliders button and set **Web** to **Auto** |
 | Bearly seems to forget the start of a long chat | Once a chat is long, Bearly shortens older tool results and long earlier messages, then drops the oldest messages if that isn't enough | Restate the key facts, or start a new chat with a short summary of this one. If this chat's sliders menu shows **History**, you can also choose **Agentic (Compaction)**; "Conversation compacted so you can keep going" is normal there. See [Long conversations and History](https://bearly.ai/docs/manual/chat/settings.md#long-conversations-and-history) |
 | A task that reads or checks many things, such as every chat in a project, takes a long time, with one tool call after another in **Steps** | The chat's **Execution Mode** is **Classic**, which calls tools one at a time | Open the sliders button, set **Execution Mode** to **Code Mode**, and send the request again. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode) |
+| A new chat shows **Code Mode** under **Execution Mode** and you didn't select it | Bearly is introducing Code Mode as the default for new chats, a few personal accounts at a time | Nothing to fix. To use Classic in a chat, open the sliders button and set **Execution Mode** to **Classic**; the choice is saved for that chat. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode) |
 | **Execution Mode** shows a lock and can't be changed | Your organization turned off **Code Mode**; hover the lock to see "Set by your team's policy" | Ask your organization's admin |
 | The AI used a different file or tool than you meant | It chose on its own | Name the file with `@` and the tool with `/` or `@`. See [Write, attach, and send](https://bearly.ai/docs/manual/chat/compose.md#reference-tools-files-and-skills) |
 
@@ -303,7 +304,8 @@ Bearly may also offer an [install card in a desktop chat](https://bearly.ai/docs
 | "Computer Use needs Accessibility and Screen Recording access. Open System Settings → Privacy & Security and enable Bearly in Accessibility and Screen Recording, then try again." The message can name only one of them | macOS hasn't granted Bearly those permissions | Turn on Bearly in each place the message names, then ask again |
 | "Computer Use is already working on another task." | One Computer Use task runs per chat | Wait, or select **Stop** on the **Computer** chip |
 | Bearly says Computer Use needs macOS 13 or later, and names the macOS version this Mac has | Computer Use doesn't run on macOS 12 or older | Update macOS, then ask again |
-| **Not installed** under **Settings** → **Runtime** → **Windows Computer Use helper** | The optional Windows helper isn't installed | Nothing to fix. Computer Use works without the helper |
+| No **Windows Computer Use helper** section under **Settings** → **Runtime** | The helper isn't on this PC, and Bearly no longer installs it | Nothing to fix. Computer Use works without the helper |
+| "Windows did not remove the Computer Use helper. Administrator approval may have been cancelled." | The Windows administrator prompt was declined, or Windows couldn't finish removing it | Select **Remove** again under **Settings** → **Runtime** → **Windows Computer Use helper** and approve the prompt. Computer Use works either way |
 | A message that Computer Use's models are blocked by your workspace's model policy | Your organization allows none of the models Computer Use needs | Ask your admin |
 
 See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md).
@@ -331,6 +333,8 @@ See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browse
 | "Microphone access failed. Check your browser or system permission." | The browser or system blocked the microphone | Allow the microphone for Bearly in your browser or system settings; in the iOS app, in iOS Settings |
 | "Transcription is unavailable. Try again." or "Dictation could not finish. Try again." | Dictation failed | Try again |
 | Dictation stops on its own | Dictation stops after 10 minutes | Start it again |
+| "Some of your words may be missing." with "What Bearly heard is in your message." | The connection dropped during dictation and hadn't come back when you stopped. Bearly puts what it heard in the composer and doesn't send it, even with **Send immediately** | Read the draft, then add what's missing |
+| "Transcription reached its usage limit." with "What Bearly heard is in your message." | Dictation hit a usage limit. What it heard is in the composer, not sent | Read the draft and send it yourself |
 | The push-to-talk key does nothing in other apps | Dictation works only while Bearly is focused | Click into Bearly first |
 
 See [Voice](https://bearly.ai/docs/manual/chat/voice.md).

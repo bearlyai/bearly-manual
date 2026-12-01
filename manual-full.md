@@ -840,7 +840,7 @@ What each pane holds:
 - **Connectors**: **Your connectors**, **Built-in connectors**, and **Add custom MCP server**.
 - **Chrome extension**: **Control Chrome from chat** and the connection status.
 - **Desktop**: **Keyboard shortcut**, **Always on top**, **Auto-hide**, **Launch on boot**, and **Latest version**.
-- **Runtime**: tools the desktop app installs for local work, the Windows Computer Use helper, and environment variables for local commands.
+- **Runtime**: tools the desktop app installs for local work and environment variables for local commands. A Windows PC that still has the Computer Use helper also gets a section to remove it.
 - **Browser**: **Enable Browser**, **Allow chats to use Browser**, **Block ads and trackers**, **Import browser cookies**, **Reset open tabs**, and **Delete browser data**.
 - **Get desktop app**: downloads for Mac, Windows, and Linux.
 - **API keys**: keys for calling Bearly models from your own code. **Modules**: remote modules that add tools from your own server.
@@ -1985,10 +1985,12 @@ While the model reasons, the line under the answer reads "Thinking", and the rea
 
 | Option | What it does |
 |---|---|
-| **Classic** (default) | "Bearly calls tools one at a time." The model asks for each call, sometimes several together, and reads every result before it decides the next step. |
+| **Classic** (default in most accounts) | "Bearly calls tools one at a time." The model asks for each call, sometimes several together, and reads every result before it decides the next step. |
 | **Code Mode** | "Bearly writes code that runs many tool calls at once." The code makes the calls, then counts, matches, or adds up their results, and only what it works out goes back to the model. |
 
 Code Mode makes a difference when a task needs many tool calls, such as reading 20 chats, pages, or files and then totaling, comparing, or listing what they say. Bearly finishes those tasks in far fewer model steps, so they take less time and use less of your plan. For a question that needs one or two tool calls, the two modes work about the same. How often Bearly writes code for a task also depends on the chat's model.
+
+New chats start in **Classic**. On some personal accounts they start in **Code Mode** instead, because Bearly is introducing Code Mode as the default a few accounts at a time. Either way, the mode you select in a chat is saved for that chat. Accounts that an organization manages start in Classic.
 
 
 
@@ -2010,6 +2012,7 @@ Approvals work the same way in both modes. When a step needs actions that ask fi
 - On a device that can't run this kind of code, such as an iPhone or iPad in Lockdown Mode, Code Mode still works, but Bearly looks up and calls tools one at a time.
 - If your organization turns **Code Mode** off, **Execution Mode** shows **Classic** with a lock and can't be changed. You can't change it in a chat you can only read.
 - **Execution Mode** appears in most chats. A chat that doesn't show it uses Classic.
+- Where new chats start in Code Mode, chats you created before that keep **Classic** until you change them, and a device that can't run this kind of code starts new chats in **Classic**.
 
 **Combines with:** [Ask Bearly to manage your chats](https://bearly.ai/docs/manual/chat/organize.md#ask-bearly-to-manage-your-chats) to read many chats in one step; [Projects](https://bearly.ai/docs/manual/projects.md) to work across a project's chats and files.
 
@@ -3478,7 +3481,7 @@ Get Video saves videos from a link into the chat as MP4 files you can play and d
 
 **What you get:** a playable video file for each link that worked. When some links fail, the files that worked stay in the chat.
 
-**Limits:** YouTube downloads need the desktop app and don't work in end-to-end encrypted chats. In an end-to-end encrypted chat, each saved video can be up to 100 MB. In the desktop app, downloads outside end-to-end encrypted chats run on your own connection, and most failures fall back to Bearly's servers. A site can refuse a download; paste the link to a single video page, and try one link at a time.
+**Limits:** YouTube downloads need the desktop app and don't work in end-to-end encrypted chats. Each video can be up to 300 MB, or 100 MB in an end-to-end encrypted chat. In the desktop app, downloads outside end-to-end encrypted chats run on your own connection, and most failures fall back to Bearly's servers. A site can refuse a download; paste the link to a single video page, and try one link at a time.
 
 **Runs in:** the web app, phone browsers, the desktop app, and the iOS app; YouTube only in the desktop app. Routines: no. Council experts: no.
 
@@ -5595,7 +5598,7 @@ Computer Use lets Bearly complete a task in the apps on your screen. It takes sc
 **Limits:** one Computer Use task at a time per chat. A Computer Use task counts as a model run, so a second one in the same answer, or one after a council, asks **Start another model run?** first; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits). Bearly's own windows are never a target. Routines never see or control your screen. Before a consequential action your request didn't already authorize, such as sending, publishing, buying, deleting, or changing account or security settings, Bearly asks **Confirm this computer action**; Full access covers this one. A safety check raised during the task also shows **Confirm this computer action**, and that one always asks, even with Full access; its **Stop** button ends the task.
 **Combines with:** [Run Python and charts](https://bearly.ai/docs/manual/capabilities/data-and-code.md) after it reports what it read; [email](https://bearly.ai/docs/manual/capabilities/email-and-text.md) to send the result.
 
-On a Mac, if a permission is missing, Bearly says "Computer Use needs Accessibility and Screen Recording access." Turn on **Bearly** under both in **System Settings** → **Privacy & Security**, then send the request again. On Windows, Computer Use works without the optional helper. If the helper is on your PC, update or remove it in **Settings** → **Runtime** → **Windows Computer Use helper**; Windows asks for administrator approval.
+On a Mac, if a permission is missing, Bearly says "Computer Use needs Accessibility and Screen Recording access." Turn on **Bearly** under both in **System Settings** → **Privacy & Security**, then send the request again. On Windows, Computer Use works without the Computer Use helper, and Bearly no longer installs it. If the helper is still on your PC, select **Remove** in **Settings** → **Runtime** → **Windows Computer Use helper**; Windows asks for administrator approval.
 
 If your organization's model policy blocks every model Computer Use supports, Bearly says so instead of starting.
 
@@ -6164,7 +6167,7 @@ The Routines page lists your routines, with **New routine** at the top. Each row
 - **Delete** asks to confirm: "The schedule stops everywhere. Its chat and past runs stay in your history." Select **Delete routine**.
 - If you delete a routine's chat, its next run starts a new chat with the routine's name. If that fails, the routine pauses with "Paused because its chat was deleted."
 
-A skipped run says why: "Skipped — previous run was still going", "Skipped — device was away", "Skipped — another device took this routine over", "Skipped — the chat is locked on this device", "Skipped — the chat was deleted", "Skipped — turned off by your team's policy", "Skipped — plan no longer covers routines", "Skipped — device was offline", or "Skipped — signed out".
+A skipped run says why: "Skipped — previous run was still going", "Skipped — device was away", "Skipped — another device took this routine over", "Skipped — the chat is locked on this device", "Skipped — the chat was deleted", "Skipped — turned off by your team's policy", "Skipped — plan no longer covers routines", "Skipped — device was offline", "Skipped — signed out", "Skipped — the chat couldn't be loaded", or "Skipped — the chat was busy on another device" (another device was still answering in the routine's chat after a two-minute wait).
 
 ## Try this
 
@@ -10603,7 +10606,7 @@ Bearly may also offer an [install card in a desktop chat](https://bearly.ai/docs
 | Control | What it does |
 | --- | --- |
 | **Managed runtimes** | "Desktop tools Bearly installs and verifies for local work." Each shows **Ready**, **Installing**, **Not installed**, **Error**, or **Verifying**, when it installs, and a verify button. **Refresh runtimes** checks again. |
-| **Windows Computer Use helper** | Windows only. An optional helper installed for everyone on the PC; Computer Use works without it. The section has **Install** or **Update**, and the trash icon labelled **Remove Computer Use helper**. Installing, updating, or removing it asks for administrator approval. |
+| **Windows Computer Use helper** | Windows only, and only on a PC that still has the helper. Bearly no longer installs or uses it; Computer Use works without it. **Remove** uninstalls it for everyone on the PC, and Windows asks for administrator approval. |
 | **Environment variables** | "Inherited by local commands, skills, video downloads, and runtime checks." **Add variable**, then **Save**, or **Reset** to discard. Values are hidden until you reveal them. Saved on this device only. |
 
 ### Browser
@@ -10641,7 +10644,7 @@ Appears only when your organization's policy turns on **Personal remote modules*
 | Setting | Where |
 | --- | --- |
 | Web, Scholar, Style, Reasoning, Memories, History for one chat | The sliders icon beside the composer. See [Chat settings](https://bearly.ai/docs/manual/chat/settings.md). |
-| **Execution Mode** for one chat: **Classic** (default), "Bearly calls tools one at a time.", or **Code Mode**, "Bearly writes code that runs many tool calls at once." Applies from the next message. | The sliders icon beside the composer. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode). |
+| **Execution Mode** for one chat: **Classic** (default in most accounts), "Bearly calls tools one at a time.", or **Code Mode**, "Bearly writes code that runs many tool calls at once." Applies from the next message. | The sliders icon beside the composer. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode). |
 | **Permissions** (**Ask first** or Full access, and **This chat** answers) for one chat | **Permissions** at the foot of the composer. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md). |
 | Project defaults and skills | The project's **Settings** tab. Sharing and passwords are on its **Sharing** tab, and folder sync on its **Files** tab. See [Projects](https://bearly.ai/docs/manual/projects.md). |
 | Organization members, policies, seats | Admins: account menu → **Bearly Platform**. Members: account menu → **Organizations**, or the organization's row in Settings. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md). |
@@ -11001,6 +11004,7 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | An answer has no web sources | The chat's **Web** setting is **Off**, which also removes `/web-search` | Open the sliders button and set **Web** to **Auto** |
 | Bearly seems to forget the start of a long chat | Once a chat is long, Bearly shortens older tool results and long earlier messages, then drops the oldest messages if that isn't enough | Restate the key facts, or start a new chat with a short summary of this one. If this chat's sliders menu shows **History**, you can also choose **Agentic (Compaction)**; "Conversation compacted so you can keep going" is normal there. See [Long conversations and History](https://bearly.ai/docs/manual/chat/settings.md#long-conversations-and-history) |
 | A task that reads or checks many things, such as every chat in a project, takes a long time, with one tool call after another in **Steps** | The chat's **Execution Mode** is **Classic**, which calls tools one at a time | Open the sliders button, set **Execution Mode** to **Code Mode**, and send the request again. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode) |
+| A new chat shows **Code Mode** under **Execution Mode** and you didn't select it | Bearly is introducing Code Mode as the default for new chats, a few personal accounts at a time | Nothing to fix. To use Classic in a chat, open the sliders button and set **Execution Mode** to **Classic**; the choice is saved for that chat. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode) |
 | **Execution Mode** shows a lock and can't be changed | Your organization turned off **Code Mode**; hover the lock to see "Set by your team's policy" | Ask your organization's admin |
 | The AI used a different file or tool than you meant | It chose on its own | Name the file with `@` and the tool with `/` or `@`. See [Write, attach, and send](https://bearly.ai/docs/manual/chat/compose.md#reference-tools-files-and-skills) |
 
@@ -11246,7 +11250,8 @@ Bearly may also offer an [install card in a desktop chat](https://bearly.ai/docs
 | "Computer Use needs Accessibility and Screen Recording access. Open System Settings → Privacy & Security and enable Bearly in Accessibility and Screen Recording, then try again." The message can name only one of them | macOS hasn't granted Bearly those permissions | Turn on Bearly in each place the message names, then ask again |
 | "Computer Use is already working on another task." | One Computer Use task runs per chat | Wait, or select **Stop** on the **Computer** chip |
 | Bearly says Computer Use needs macOS 13 or later, and names the macOS version this Mac has | Computer Use doesn't run on macOS 12 or older | Update macOS, then ask again |
-| **Not installed** under **Settings** → **Runtime** → **Windows Computer Use helper** | The optional Windows helper isn't installed | Nothing to fix. Computer Use works without the helper |
+| No **Windows Computer Use helper** section under **Settings** → **Runtime** | The helper isn't on this PC, and Bearly no longer installs it | Nothing to fix. Computer Use works without the helper |
+| "Windows did not remove the Computer Use helper. Administrator approval may have been cancelled." | The Windows administrator prompt was declined, or Windows couldn't finish removing it | Select **Remove** again under **Settings** → **Runtime** → **Windows Computer Use helper** and approve the prompt. Computer Use works either way |
 | A message that Computer Use's models are blocked by your workspace's model policy | Your organization allows none of the models Computer Use needs | Ask your admin |
 
 See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md).
@@ -11274,6 +11279,8 @@ See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browse
 | "Microphone access failed. Check your browser or system permission." | The browser or system blocked the microphone | Allow the microphone for Bearly in your browser or system settings; in the iOS app, in iOS Settings |
 | "Transcription is unavailable. Try again." or "Dictation could not finish. Try again." | Dictation failed | Try again |
 | Dictation stops on its own | Dictation stops after 10 minutes | Start it again |
+| "Some of your words may be missing." with "What Bearly heard is in your message." | The connection dropped during dictation and hadn't come back when you stopped. Bearly puts what it heard in the composer and doesn't send it, even with **Send immediately** | Read the draft, then add what's missing |
+| "Transcription reached its usage limit." with "What Bearly heard is in your message." | Dictation hit a usage limit. What it heard is in the composer, not sent | Read the draft and send it yourself |
 | The push-to-talk key does nothing in other apps | Dictation works only while Bearly is focused | Click into Bearly first |
 
 See [Voice](https://bearly.ai/docs/manual/chat/voice.md).
@@ -11419,7 +11426,7 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **Chrome control**: In the desktop app, Bearly can read and act in your regular Chrome tabs through the Bearly extension, with your approval. See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#control-chrome).
 
-**Classic (Execution Mode)**: The default **Execution Mode**: "Bearly calls tools one at a time." Not the same as the **Classic** response style. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+**Classic (Execution Mode)**: The **Execution Mode** new chats start in on most accounts: "Bearly calls tools one at a time." Not the same as the **Classic** response style. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
 **Code Mode**: The **Execution Mode** choice where "Bearly writes code that runs many tool calls at once", so tasks that read or check many things finish in fewer model steps. Set per chat in the sliders menu; an organization can turn it off. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
@@ -11461,7 +11468,7 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **End-to-end encryption**: An opt-in setting, labeled Beta, for new chats. Turn on end-to-end encryption and your new chats are encrypted on your devices. Bearly stores and syncs only the locked copies, and each message still goes to the model to be answered. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#end-to-end-encryption).
 
-**Execution Mode**: A per-chat setting in the sliders menu: **Classic** (default) or **Code Mode**. It applies from the next message. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+**Execution Mode**: A per-chat setting in the sliders menu: **Classic** (default in most accounts) or **Code Mode**. It applies from the next message. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
 ## F
 

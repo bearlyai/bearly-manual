@@ -199,7 +199,7 @@ The Routines page lists your routines, with **New routine** at the top. Each row
 - **Delete** asks to confirm: "The schedule stops everywhere. Its chat and past runs stay in your history." Select **Delete routine**.
 - If you delete a routine's chat, its next run starts a new chat with the routine's name. If that fails, the routine pauses with "Paused because its chat was deleted."
 
-A skipped run says why: "Skipped — previous run was still going", "Skipped — device was away", "Skipped — another device took this routine over", "Skipped — the chat is locked on this device", "Skipped — the chat was deleted", "Skipped — turned off by your team's policy", "Skipped — plan no longer covers routines", "Skipped — device was offline", or "Skipped — signed out".
+A skipped run says why: "Skipped — previous run was still going", "Skipped — device was away", "Skipped — another device took this routine over", "Skipped — the chat is locked on this device", "Skipped — the chat was deleted", "Skipped — turned off by your team's policy", "Skipped — plan no longer covers routines", "Skipped — device was offline", "Skipped — signed out", "Skipped — the chat couldn't be loaded", or "Skipped — the chat was busy on another device" (another device was still answering in the routine's chat after a two-minute wait).
 
 ## Try this
 

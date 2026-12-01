@@ -148,7 +148,7 @@ Get Video saves videos from a link into the chat as MP4 files you can play and d
 
 **What you get:** a playable video file for each link that worked. When some links fail, the files that worked stay in the chat.
 
-**Limits:** YouTube downloads need the desktop app and don't work in end-to-end encrypted chats. In an end-to-end encrypted chat, each saved video can be up to 100 MB. In the desktop app, downloads outside end-to-end encrypted chats run on your own connection, and most failures fall back to Bearly's servers. A site can refuse a download; paste the link to a single video page, and try one link at a time.
+**Limits:** YouTube downloads need the desktop app and don't work in end-to-end encrypted chats. Each video can be up to 300 MB, or 100 MB in an end-to-end encrypted chat. In the desktop app, downloads outside end-to-end encrypted chats run on your own connection, and most failures fall back to Bearly's servers. A site can refuse a download; paste the link to a single video page, and try one link at a time.
 
 **Runs in:** the web app, phone browsers, the desktop app, and the iOS app; YouTube only in the desktop app. Routines: no. Council experts: no.
 
