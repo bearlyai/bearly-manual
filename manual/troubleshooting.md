@@ -350,7 +350,7 @@ See [Voice](https://bearly.ai/docs/manual/chat/voice.md).
 | "Microphone is blocked for this site." with steps for your browser | The browser blocked the microphone for Bearly | Follow the steps in the message to allow the microphone, then select **Try again**. The steps for each browser are in [Meetings](https://bearly.ai/docs/manual/capabilities/meetings.md#if-the-microphone-is-blocked) |
 | "Microphone is off for Bearly. Turn it on in your phone’s Settings, under Bearly, then try again." | The iOS app doesn't have microphone access | Turn on **Microphone** in iOS **Settings** → **Bearly**, then select **Try again** |
 | "Your microphone couldn’t start." or "Bearly couldn’t find a microphone." | Another app is using the microphone, or none is connected | Close the other app or pick another input in your system settings, or connect a microphone, then select **Try again** |
-| "Recording stopped at the 1 hr 15 min limit." | Recordings are capped at 75 minutes; everything recorded is kept | Start a new recording to continue |
+| "Recording stopped at 3 hours, the longest a recording can run." | Recordings are capped at 3 hours; everything recorded is kept | Start a new recording to continue |
 | "This device needs at least 250 MB free before starting a recording." | Recording needs at least 250 MB free on the device | Free up space, then start again |
 | "Live transcript paused at the account limit. Audio recording continues." | Your allowance ran out | Keep recording; the audio is saved. Add credits or wait for the reset before the next recording |
 | **Retry upload** on a recording | The upload didn't finish; the audio is still on this device | Select **Retry upload** |

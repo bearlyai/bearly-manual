@@ -46,7 +46,7 @@ While you record, the recorder shows the elapsed time and an editable title, and
 
 **Limits:**
 
-- A recording can run up to 1 hour 15 minutes. At the limit Bearly stops and keeps everything ("Recording stopped at the 1 hr 15 min limit.").
+- A recording can run up to 3 hours. At the limit Bearly stops and keeps everything ("Recording stopped at 3 hours, the longest a recording can run.").
 - Bearly needs at least 250 MB of free storage on the device before it starts.
 - If your allowance runs out mid-meeting, the audio keeps recording and the transcript pauses: "Live transcript paused at the account limit. Audio recording continues."
 - In the desktop app, recording continues while you move around Bearly or the window reloads. In a browser, keep the tab open: a refresh stops the capture, but audio already saved survives.

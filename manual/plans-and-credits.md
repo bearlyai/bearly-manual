@@ -65,6 +65,7 @@ Each request uses credits according to the work it takes. A long answer from a l
 
 - **Paid plans** have a monthly allowance equal to the plan's price in AI credits. There is no separate daily limit.
 - **Free** has a daily allowance that resets every day and a monthly allowance. Whichever you're closer to using up sets the percentage in the account menu.
+- Free accounts on the same email inbox share one Free allowance, including addresses that differ only by a `+tag` or, in Gmail, by dots.
 - **Personal plans** (bought on the web or in the iOS app) reset on the first day of each calendar month (UTC), not on your billing date. The **Usage** pane shows the exact reset date.
 - **Organization seats** follow the seat's billing period instead.
 - If you move from a paid plan to Free partway through a month, what you used earlier that month counts toward Free's monthly allowance. Free can then stay unavailable until the next month.

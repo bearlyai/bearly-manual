@@ -52,7 +52,7 @@ Every call you record goes into one project, and any chat in that project answer
 - **Your team for just you:** share the project (see the next recipe) as **Writer**, so teammates can start their own chats in it.
 - **Past chats as well as files:** set **Memories** to **Project Only** in the sliders menu, and ask with `/recall` to search earlier chats in the project.
 
-**If it stalls:** **Always search documents** does nothing in end-to-end encrypted chats, which can't search documents. **Add to project** needs write access. A recording stops at 1 hour 15 minutes and keeps everything up to then. If the live transcript pauses at your account limit, the audio keeps recording.
+**If it stalls:** **Always search documents** does nothing in end-to-end encrypted chats, which can't search documents. **Add to project** needs write access. A recording stops at 3 hours and keeps everything up to then. If the live transcript pauses at your account limit, the audio keeps recording.
 
 ## Set up a shared research desk with locked settings
 

@@ -502,6 +502,7 @@ Each request uses credits according to the work it takes. A long answer from a l
 
 - **Paid plans** have a monthly allowance equal to the plan's price in AI credits. There is no separate daily limit.
 - **Free** has a daily allowance that resets every day and a monthly allowance. Whichever you're closer to using up sets the percentage in the account menu.
+- Free accounts on the same email inbox share one Free allowance, including addresses that differ only by a `+tag` or, in Gmail, by dots.
 - **Personal plans** (bought on the web or in the iOS app) reset on the first day of each calendar month (UTC), not on your billing date. The **Usage** pane shows the exact reset date.
 - **Organization seats** follow the seat's billing period instead.
 - If you move from a paid plan to Free partway through a month, what you used earlier that month counts toward Free's monthly allowance. Free can then stay unavailable until the next month.
@@ -5166,7 +5167,7 @@ While you record, the recorder shows the elapsed time and an editable title, and
 
 **Limits:**
 
-- A recording can run up to 1 hour 15 minutes. At the limit Bearly stops and keeps everything ("Recording stopped at the 1 hr 15 min limit.").
+- A recording can run up to 3 hours. At the limit Bearly stops and keeps everything ("Recording stopped at 3 hours, the longest a recording can run.").
 - Bearly needs at least 250 MB of free storage on the device before it starts.
 - If your allowance runs out mid-meeting, the audio keeps recording and the transcript pauses: "Live transcript paused at the account limit. Audio recording continues."
 - In the desktop app, recording continues while you move around Bearly or the window reloads. In a browser, keep the tab open: a refresh stops the capture, but audio already saved survives.
@@ -8868,7 +8869,7 @@ Every call you record goes into one project, and any chat in that project answer
 - **Your team for just you:** share the project (see the next recipe) as **Writer**, so teammates can start their own chats in it.
 - **Past chats as well as files:** set **Memories** to **Project Only** in the sliders menu, and ask with `/recall` to search earlier chats in the project.
 
-**If it stalls:** **Always search documents** does nothing in end-to-end encrypted chats, which can't search documents. **Add to project** needs write access. A recording stops at 1 hour 15 minutes and keeps everything up to then. If the live transcript pauses at your account limit, the audio keeps recording.
+**If it stalls:** **Always search documents** does nothing in end-to-end encrypted chats, which can't search documents. **Add to project** needs write access. A recording stops at 3 hours and keeps everything up to then. If the live transcript pauses at your account limit, the audio keeps recording.
 
 ## Set up a shared research desk with locked settings
 
@@ -11296,7 +11297,7 @@ See [Voice](https://bearly.ai/docs/manual/chat/voice.md).
 | "Microphone is blocked for this site." with steps for your browser | The browser blocked the microphone for Bearly | Follow the steps in the message to allow the microphone, then select **Try again**. The steps for each browser are in [Meetings](https://bearly.ai/docs/manual/capabilities/meetings.md#if-the-microphone-is-blocked) |
 | "Microphone is off for Bearly. Turn it on in your phone’s Settings, under Bearly, then try again." | The iOS app doesn't have microphone access | Turn on **Microphone** in iOS **Settings** → **Bearly**, then select **Try again** |
 | "Your microphone couldn’t start." or "Bearly couldn’t find a microphone." | Another app is using the microphone, or none is connected | Close the other app or pick another input in your system settings, or connect a microphone, then select **Try again** |
-| "Recording stopped at the 1 hr 15 min limit." | Recordings are capped at 75 minutes; everything recorded is kept | Start a new recording to continue |
+| "Recording stopped at 3 hours, the longest a recording can run." | Recordings are capped at 3 hours; everything recorded is kept | Start a new recording to continue |
 | "This device needs at least 250 MB free before starting a recording." | Recording needs at least 250 MB free on the device | Free up space, then start again |
 | "Live transcript paused at the account limit. Audio recording continues." | Your allowance ran out | Keep recording; the audio is saved. Add credits or wait for the reset before the next recording |
 | **Retry upload** on a recording | The upload didn't finish; the audio is still on this device | Select **Retry upload** |
