@@ -66,9 +66,11 @@ The Bearly API accepts requests in the Chat Completions, Responses, and Messages
 | Create a chat completion | `POST /v1/chat/completions` |
 | Create a response | `POST /v1/responses` |
 | Create a message | `POST /v1/messages` |
+| Ask Jev a question | `POST /typesafe/v1/systemone` |
+| Read a document with Mistral OCR | `POST /mistral/v1/ocr` |
 | List models | `GET /v1/models` |
 
-Send the key as `Authorization: Bearer YOUR_KEY` or `X-Api-Key: YOUR_KEY`. Listing models needs no key. Every API request goes to a zero-retention route. For a first call with each SDK, follow [Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md).
+Send the key as `Authorization: Bearer YOUR_KEY` or `X-Api-Key: YOUR_KEY`. Jev and Mistral OCR use their makers' own formats; see [Jev and Mistral OCR](https://bearly.ai/docs/api-access.md#jev-and-mistral-ocr) for examples. Listing models needs no key. Every API request goes to a zero-retention route. For a first call with each SDK, follow [Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md).
 
 ```bash
 curl https://api.bearly.ai/v1/chat/completions \
@@ -88,7 +90,9 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 - Up to 10 requests can run at once per account, and the next one gets `429`. If you need more at once, email support@bearly.ai; Bearly can raise the limit for your account.
 - Only tools your own code defines and runs work. Tools hosted by a model provider, background mode, and priority processing return `400`.
 - Continuing from an earlier response with `previous_response_id`, or retrieving a past response, isn't available. Send the conversation history with each request.
-- The API covers model calls only. It doesn't offer embeddings, image, audio, or file endpoints. Bearly doesn't offer a hosted MCP server or webhooks.
+- A team's list of allowed models doesn't cover Jev or Mistral OCR. Turning off **Bearly API** does.
+- Organization API credit doesn't cover Jev or Mistral OCR yet.
+- The API covers model calls only. It doesn't offer embeddings, image generation, audio, or file endpoints. Bearly doesn't offer a hosted MCP server or webhooks.
 
 ### Errors
 
@@ -213,6 +217,6 @@ An outside agent that answers "how do I…" questions about Bearly from the manu
 - [Previous: Guide for AI assistants](https://bearly.ai/docs/manual/for-ai-assistants.md)
 - [Next: Fix common problems](https://bearly.ai/docs/manual/troubleshooting.md)
 - [Related: Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md)
-- [Related: Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md)
 - [Related: Use the Bearly API](https://bearly.ai/docs/api-access.md)
+- [Related: Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md)
 - [Related: Let Bearly use a browser, your files, and your computer](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md)

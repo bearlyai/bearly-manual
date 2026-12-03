@@ -34,7 +34,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 - [Make images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md): How to generate and edit images, upscale a photo, remove a photo's background, make and edit short videos, turn text into speech with Read aloud and Voice Studio, make sound effects, transcribe audio and video, and have Bearly look at images and video, with each tool's options, limits, and admin controls.
 - [Record and use meetings](https://bearly.ai/docs/manual/capabilities/meetings.md): How to record calls, in-person meetings, and voice notes in Bearly's Meetings page, take notes while you record, get an automatic summary and speaker names, ask about a meeting, copy or download it, hand it to a chat or project, and hide chat names on a call with meeting mode.
 - [Let Bearly use a browser, your files, and your computer](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md): How a Bearly desktop chat browses sites in Bearly Browser, works in your signed-in Chrome tabs, offers to install the Chrome extension in chat, reads and edits files and runs commands with Work locally, and operates apps with Computer Use, including the approvals each asks for and how to choose between them.
-- [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md): How to connect services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and install and run skills, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
+- [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md): How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and install and run skills, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
 - [Automate with Routines](https://bearly.ai/docs/manual/capabilities/routines.md): How to create, schedule, equip, and deliver Bearly routines, including the Pro requirement, where routines run, exactly which tools a scheduled run can use, connectors, skills, Deep Research, permission mode, unattended local access, browser access, the notification filter, email and text delivery, and run history.
 - [Send email and texts](https://bearly.ai/docs/manual/capabilities/email-and-text.md): How Bearly emails you or your teammates and texts your verified phone from a chat or a routine, how to set up Phone and SMS, who can receive messages, attachment and rate limits, and what to do when a send fails.
 - [Approvals, permissions, and Full access](https://bearly.ai/docs/manual/capabilities/permissions.md): How Bearly asks before it acts outside the chat, answering a card Once, This chat, or Always for each kind of action, the one card that covers a whole Code Mode step, the per-reply limits on sending and spending, what always asks, reviewing and changing answers in the Permissions panel and Settings, Full access, organization Agent access, routine permission mode, and spoken approvals.
@@ -5721,7 +5721,7 @@ A chart of numbers that only exist in a native app's window.
 
 ---
 title: "Connect apps and add skills"
-description: "How to connect services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and install and run skills, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals."
+description: "How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and install and run skills, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals."
 canonical: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills/"
 markdown: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md"
 ---
@@ -5730,7 +5730,7 @@ markdown: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md"
 
 HTML: [https://bearly.ai/docs/manual/capabilities/connectors-and-skills/](https://bearly.ai/docs/manual/capabilities/connectors-and-skills/)
 
-> How to connect services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and install and run skills, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
+> How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and install and run skills, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
 
 Connectors give a chat another app's own tools: find a page in your workspace, read an issue, check a deployment. Skills give Bearly a reusable method for a kind of work, with instructions and, sometimes, scripts it can run on your computer. Both are set up once in **Settings** and then used by name in chats and routines.
 
@@ -5749,7 +5749,7 @@ A connector goes through three states:
 
 ### Add a built-in connector
 
-The **Built-in connectors** list offers Notion, Linear, Calendly, Vercel, Cloudflare, GitHub, Stripe, Webflow, Atlassian, Sentry, and Intercom.
+The **Built-in connectors** list offers Google Docs & Drive, Gmail & Google Calendar, Outlook Mail & Calendar, Notion, Linear, Calendly, Vercel, Cloudflare, GitHub, Stripe, Webflow, Atlassian, Sentry, and Intercom.
 
 
 
@@ -9836,12 +9836,13 @@ Select **Export CSV** to download the entries that match the current filters, ne
 
 ## Related
 
+- [Bearly for companies](/enterprise) and [Bearly for higher education](/higher-education) — what Bearly offers an organization, and how to ask for a demo
 - [Bearly Platform](https://bearly.ai/docs/manual/platform.md) — keys, service accounts, API credit, spending limits, and usage
 - [Projects](https://bearly.ai/docs/manual/projects.md) — sharing with people, groups, and whole organizations
 - [Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md) — what members control themselves
 - [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) — seats, spending limits, and what happens at a limit
 - [Team recipes](https://bearly.ai/docs/manual/combine/team-recipes.md)
-- Feature guides: [Policies](https://bearly.ai/docs/platform/policies.md), [Members](https://bearly.ai/docs/platform/members.md), [Microsoft Entra](https://bearly.ai/docs/platform/microsoft-entra.md)
+- Feature guides: [Roll out an approved AI tool](https://bearly.ai/docs/platform/roll-out.md), [Policies](https://bearly.ai/docs/platform/policies.md), [Members](https://bearly.ai/docs/platform/members.md), [Microsoft Entra](https://bearly.ai/docs/platform/microsoft-entra.md)
 
 ---
 
@@ -10803,9 +10804,11 @@ The Bearly API accepts requests in the Chat Completions, Responses, and Messages
 | Create a chat completion | `POST /v1/chat/completions` |
 | Create a response | `POST /v1/responses` |
 | Create a message | `POST /v1/messages` |
+| Ask Jev a question | `POST /typesafe/v1/systemone` |
+| Read a document with Mistral OCR | `POST /mistral/v1/ocr` |
 | List models | `GET /v1/models` |
 
-Send the key as `Authorization: Bearer YOUR_KEY` or `X-Api-Key: YOUR_KEY`. Listing models needs no key. Every API request goes to a zero-retention route. For a first call with each SDK, follow [Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md).
+Send the key as `Authorization: Bearer YOUR_KEY` or `X-Api-Key: YOUR_KEY`. Jev and Mistral OCR use their makers' own formats; see [Jev and Mistral OCR](https://bearly.ai/docs/api-access.md#jev-and-mistral-ocr) for examples. Listing models needs no key. Every API request goes to a zero-retention route. For a first call with each SDK, follow [Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md).
 
 ```bash
 curl https://api.bearly.ai/v1/chat/completions \
@@ -10825,7 +10828,9 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 - Up to 10 requests can run at once per account, and the next one gets `429`. If you need more at once, email support@bearly.ai; Bearly can raise the limit for your account.
 - Only tools your own code defines and runs work. Tools hosted by a model provider, background mode, and priority processing return `400`.
 - Continuing from an earlier response with `previous_response_id`, or retrieving a past response, isn't available. Send the conversation history with each request.
-- The API covers model calls only. It doesn't offer embeddings, image, audio, or file endpoints. Bearly doesn't offer a hosted MCP server or webhooks.
+- A team's list of allowed models doesn't cover Jev or Mistral OCR. Turning off **Bearly API** does.
+- Organization API credit doesn't cover Jev or Mistral OCR yet.
+- The API covers model calls only. It doesn't offer embeddings, image generation, audio, or file endpoints. Bearly doesn't offer a hosted MCP server or webhooks.
 
 ### Errors
 

@@ -432,12 +432,13 @@ Select **Export CSV** to download the entries that match the current filters, ne
 
 ## Related
 
+- [Bearly for companies](/enterprise) and [Bearly for higher education](/higher-education) — what Bearly offers an organization, and how to ask for a demo
 - [Bearly Platform](https://bearly.ai/docs/manual/platform.md) — keys, service accounts, API credit, spending limits, and usage
 - [Projects](https://bearly.ai/docs/manual/projects.md) — sharing with people, groups, and whole organizations
 - [Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md) — what members control themselves
 - [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) — seats, spending limits, and what happens at a limit
 - [Team recipes](https://bearly.ai/docs/manual/combine/team-recipes.md)
-- Feature guides: [Policies](https://bearly.ai/docs/platform/policies.md), [Members](https://bearly.ai/docs/platform/members.md), [Microsoft Entra](https://bearly.ai/docs/platform/microsoft-entra.md)
+- Feature guides: [Roll out an approved AI tool](https://bearly.ai/docs/platform/roll-out.md), [Policies](https://bearly.ai/docs/platform/policies.md), [Members](https://bearly.ai/docs/platform/members.md), [Microsoft Entra](https://bearly.ai/docs/platform/microsoft-entra.md)
 
 ## Continue through the documentation
 

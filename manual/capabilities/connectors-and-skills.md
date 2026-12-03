@@ -1,6 +1,6 @@
 ---
 title: "Connect apps and add skills"
-description: "How to connect services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and install and run skills, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals."
+description: "How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and install and run skills, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals."
 canonical: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills/"
 markdown: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md"
 ---
@@ -9,7 +9,7 @@ markdown: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md"
 
 HTML: [https://bearly.ai/docs/manual/capabilities/connectors-and-skills/](https://bearly.ai/docs/manual/capabilities/connectors-and-skills/)
 
-> How to connect services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and install and run skills, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
+> How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and install and run skills, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
 
 Connectors give a chat another app's own tools: find a page in your workspace, read an issue, check a deployment. Skills give Bearly a reusable method for a kind of work, with instructions and, sometimes, scripts it can run on your computer. Both are set up once in **Settings** and then used by name in chats and routines.
 
@@ -28,7 +28,7 @@ A connector goes through three states:
 
 ### Add a built-in connector
 
-The **Built-in connectors** list offers Notion, Linear, Calendly, Vercel, Cloudflare, GitHub, Stripe, Webflow, Atlassian, Sentry, and Intercom.
+The **Built-in connectors** list offers Google Docs & Drive, Gmail & Google Calendar, Outlook Mail & Calendar, Notion, Linear, Calendly, Vercel, Cloudflare, GitHub, Stripe, Webflow, Atlassian, Sentry, and Intercom.
 
 
 
