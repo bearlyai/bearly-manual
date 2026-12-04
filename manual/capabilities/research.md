@@ -1,6 +1,6 @@
 ---
 title: "Research the web, papers, people, products, and places"
-description: "Which Bearly research tool fits a job, and how to start, steer, and limit Web Search, Read Site, Image Search, Deep Research, Scholar, Council of Experts, Best Pick, People Search, SEO data, Domain research, Maps (including gas prices and EV chargers), Weather, hotel search, company filings and economic data, property, sanctions, and package lookups, everyday lookups (events, food, medicines, vehicles, podcasts), and X, with plans, admin controls, Routines support, and tested combinations."
+description: "Which Bearly research tool fits a job, and how to start, steer, and limit Web Search, Read Site, Image Search, Deep Research, Scholar, Council of Experts, Best Pick, People Search, SEO data, Domain research, Maps (including gas prices and EV chargers), Weather, hotel search, company filings and economic data, property, sanctions, and package lookups, everyday lookups (events, food, medicines, vehicles, podcasts, US airport delays, federal rules and executive orders, and federal spending), and X, with plans, admin controls, Routines support, and tested combinations."
 canonical: "https://bearly.ai/docs/manual/capabilities/research/"
 markdown: "https://bearly.ai/docs/manual/capabilities/research.md"
 ---
@@ -9,11 +9,11 @@ markdown: "https://bearly.ai/docs/manual/capabilities/research.md"
 
 HTML: [https://bearly.ai/docs/manual/capabilities/research/](https://bearly.ai/docs/manual/capabilities/research/)
 
-> Which Bearly research tool fits a job, and how to start, steer, and limit Web Search, Read Site, Image Search, Deep Research, Scholar, Council of Experts, Best Pick, People Search, SEO data, Domain research, Maps (including gas prices and EV chargers), Weather, hotel search, company filings and economic data, property, sanctions, and package lookups, everyday lookups (events, food, medicines, vehicles, podcasts), and X, with plans, admin controls, Routines support, and tested combinations.
+> Which Bearly research tool fits a job, and how to start, steer, and limit Web Search, Read Site, Image Search, Deep Research, Scholar, Council of Experts, Best Pick, People Search, SEO data, Domain research, Maps (including gas prices and EV chargers), Weather, hotel search, company filings and economic data, property, sanctions, and package lookups, everyday lookups (events, food, medicines, vehicles, podcasts, US airport delays, federal rules and executive orders, and federal spending), and X, with plans, admin controls, Routines support, and tested combinations.
 
 These instructions cover Bearly on the web and desktop, including the web app in a phone browser.
 
-Bearly can search the web, read a page or file at a link, run a long investigation that ends in a cited report, read academic papers, put one question to several AI models, pick a product to buy, research a person, pull search-engine data, check domain names, plan routes, find gas prices and EV chargers, read the weather, price hotels for your dates, read company filings and economic data, look up property values, sanctions lists, and packages, and answer everyday questions about events, food, medicines, cars, and podcasts. Most of these start from an ordinary request. This page says which tool fits which job, how to start each one on purpose, and what each one needs.
+Bearly can search the web, read a page or file at a link, run a long investigation that ends in a cited report, read academic papers, put one question to several AI models, pick a product to buy, research a person, pull search-engine data, check domain names, plan routes, find gas prices and EV chargers, read the weather, price hotels for your dates, read company filings and economic data, look up property values, sanctions lists, and packages, and answer everyday questions about events, food, medicines, cars, podcasts, US airport delays, federal rules, and federal spending. Most of these start from an ordinary request. This page says which tool fits which job, how to start each one on purpose, and what each one needs.
 
 ## Which research tool for which job
 
@@ -35,7 +35,7 @@ Bearly can search the web, read a page or file at a link, run a long investigati
 | Hotels with nightly prices for your dates | [Hotel search](#hotel-search) | Ask | Every plan |
 | A US-listed company's filings and reported financials, US economic data, or exchange rates | [Company filings and economic data](#company-filings-and-economic-data) | Ask | Every plan |
 | A US property's value or rent, a sanctions check on a person or company, or where a package is | [Property, sanctions, and package lookups](#property-sanctions-and-package-lookups) | Ask | Every plan |
-| Events near a place, a food by barcode or its nutrition, a medicine's label, a car's VIN, or a podcast | [Everyday lookups](#everyday-lookups) | Ask | Every plan |
+| Events near a place, a food by barcode or its nutrition, a medicine's label, a car's VIN, a podcast, US airport delays, federal rules and executive orders, or federal spending | [Everyday lookups](#everyday-lookups) | Ask | Every plan |
 | What people are posting on X, or one post, thread, or profile | [X](#x) | Paste a post link, or `/search-x`, `/read-x`, `/x-profile` | Every plan |
 
 "Every plan" tools use your plan allowance like any other reply. Plans are compared in [Plans and credits](https://bearly.ai/docs/manual/plans-and-credits.md). On a plan below a tool's minimum, the chat shows an upgrade card instead of running it.
@@ -579,7 +579,7 @@ Three kinds of paid lookups: US property records, value and rent estimates, and 
 
 ## Everyday lookups
 
-Free lookups in public reference data: events and tickets, food and nutrition, medicines, vehicles, and podcasts. Each item comes with its source link. The lookups themselves are free; the reply uses your plan allowance like any other.
+Free lookups in public reference data: events and tickets, food and nutrition, medicines, vehicles, podcasts, US airport delays, the Federal Register, and federal spending. Each item comes with its source link. The lookups themselves are free; the reply uses your plan allowance like any other.
 
 | Lookup | Ask with | You get |
 | --- | --- | --- |
@@ -588,8 +588,11 @@ Free lookups in public reference data: events and tickets, food and nutrition, m
 | Medicines | A brand or generic name, even misspelled | The active ingredient, brands, strengths, and drug class; the FDA-approved label, such as uses, dosing, warnings, side effects, and interactions; how many side-effect reports the FDA has received and the most-reported reactions; and FDA recalls since 2004 |
 | Vehicles | A VIN, or a make, model, and year | Make, model, year, trim, body, engine, fuel, drive, transmission, where it was built, and safety equipment; a make's models for a year; and US safety recalls with the risk and the free fix |
 | Podcasts | A topic, show title, or host | Matching shows with description, language, categories, and links; a show's latest episodes; and what's trending, optionally by language and category |
+| Airport delays | Nothing, for every affected US airport, or airport codes such as PHX or KPHX | The FAA's live ground stops, ground delay programs, arrival and departure delays, and closure notices, with reasons and, for ground stops, expected end times, plus delay programs for en-route airspace |
+| Federal Register | An agency name or abbreviation, a document type, keywords, and dates | Final rules, proposed rules, notices, and presidential documents such as executive orders since 1994, with publication, signing, and effective dates, comment deadlines, dockets, and the total number of matches so a list can be complete |
+| Federal spending | A company or organization, or an agency or sub-agency, and a fiscal year | How much the federal government obligated to each matching recipient and in total, an agency's top recipients, or the largest contracts, grants, or loans, either all those active in the year or only those first made that year, with award IDs and links to USAspending.gov |
 
-**Use it when:** you're planning a night out, checking what's in a snack or whether it has an allergen, counting the calories or fiber in a food, reading a medicine's label, checking a used car's VIN and recalls before you buy, or looking for a podcast on a topic.
+**Use it when:** you're planning a night out, checking what's in a snack or whether it has an allergen, counting the calories or fiber in a food, reading a medicine's label, checking a used car's VIN and recalls before you buy, looking for a podcast on a topic, checking whether your airport has a ground stop, listing every executive order or rule an agency published, or totaling the federal contracts a company won.
 
 **You need:** any plan. Admin control: **Web**.
 
@@ -609,6 +612,14 @@ Free lookups in public reference data: events and tickets, food and nutrition, m
    What does the label for Lexapro say about interactions and side effects?
    ```
 
+   ```text
+   List every executive order signed since September 1, with its number and signing date.
+   ```
+
+   ```text
+   How much did the federal government obligate to Palantir in contracts in fiscal year 2026?
+   ```
+
 
 
 **What you get:** results in the reply, with a source link for each item.
@@ -620,6 +631,9 @@ Free lookups in public reference data: events and tickets, food and nutrition, m
 - **Medicines:** US reference data, not medical advice. Bearly quotes the label rather than adding its own dosing and points you to a doctor or pharmacist for decisions about your care. Side-effect reports show what people reported, not how likely a side effect is. For interactions, Bearly reads each drug's label; that's the label's list, not a complete interaction check.
 - **Vehicles:** vehicles sold in the US. A VIN is 17 characters without I, O, or Q; a partial VIN of at least 11 characters decodes the model. No ownership, accident, or title history.
 - **Podcasts:** up to 40 shows per search and 50 episodes per show.
+- **Airport delays:** whole US airports only. It doesn't track single flights; for a flight's own status, Bearly searches the web. Closure notices often close an airport only to some traffic, and Bearly says which.
+- **Federal Register:** up to 100 documents per page and 50 pages per search; for longer lists, narrow the dates.
+- **Federal spending:** a fiscal year runs October 1 to September 30. The current year is still filling in, and Defense spending is reported about 90 days late. A company name matches each of its legal entities separately, and Bearly says which ones it counted. Up to 50 recipients or 100 awards per page.
 
 **Runs in:** every app platform. Routines: no. Council experts: no.
 

@@ -47,7 +47,7 @@ Mac, Windows, Linux, iOS, web, and Chrome. There is no Android app; on Android, 
 
 ## Plans
 
-- Free to start with a personal email: a free plan with a small daily allowance and no credit card.
+- Free to start with a personal email: your first answer is free, then you get a Pro offer or a small daily allowance, depending on your account.
 - Pro is $20 a month or $200 a year. Analyst is $60 a month, and Research is $100 a month (prices as of October 2026). Each paid plan gives you its price in AI credits every month, with no rate limits.
 - Some features need a plan: Routines, Best Pick, and Council of Experts need Pro; Deep Research and People Search need Analyst; Deep Research's deeper Ultra tier needs Research.
 - Organizations buy plan seats for their members on one company billing account.

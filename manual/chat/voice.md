@@ -95,7 +95,7 @@ If the connection fails before the call starts, Bearly sends what you said as a 
 
 ### What Bearly can do during a call
 
-- **Run actions.** It works through the chat's tools one at a time. Each spoken turn can take up to 12 action rounds; past that you'll see "Voice hit its action limit for this turn."
+- **Run actions.** It works through the chat's tools one at a time. Each question can take up to 12 action rounds; past that Bearly answers with what it has, and the call stays open for your next question.
 - **Ask for approval.** The call bar shows "Approval needed". Some voice models accept spoken answers: "yes", "no", "don't ask me again" (the same as **This chat**), or "stop". Others need you to select the on-screen approval card. Connector sign-in always happens on screen.
 - **Use the chat so far.** A call starts with the chat's recent turns as background, so you can pick up a typed conversation by voice.
 - **Name its sources.** When Bearly looks something up during a call, it says where the information came from, such as "according to the planning memo", instead of reading out source markers or links.
@@ -105,7 +105,7 @@ If the connection fails before the call starts, Bearly sends what you said as a 
 Open **Settings** → **Voice** (in the **Chats** section). It reads "Voice calls use this model to listen, answer, and run actions. Calls use your plan allowance."
 
 - On paid plans, pick a model under **Model** ("Takes effect on your next call.").
-- On the Free plan, calls use **GPT-Live 1** and the list shows "Choosing a voice model needs a paid plan." See [Plans and credits](https://bearly.ai/docs/manual/plans-and-credits.md).
+- On the Free plan, calls use **GPT-Live 1.1** and the list shows "Choosing a voice model needs a paid plan." See [Plans and credits](https://bearly.ai/docs/manual/plans-and-credits.md).
 - Each model speaks in its own voice; there's no separate voice picker.
 - If a call switches to a backup model, the call bar adds "· fallback" after the model name.
 

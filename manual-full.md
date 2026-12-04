@@ -26,7 +26,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 
 ### Capabilities
 
-- [Research the web, papers, people, products, and places](https://bearly.ai/docs/manual/capabilities/research.md): Which Bearly research tool fits a job, and how to start, steer, and limit Web Search, Read Site, Image Search, Deep Research, Scholar, Council of Experts, Best Pick, People Search, SEO data, Domain research, Maps (including gas prices and EV chargers), Weather, hotel search, company filings and economic data, property, sanctions, and package lookups, everyday lookups (events, food, medicines, vehicles, podcasts), and X, with plans, admin controls, Routines support, and tested combinations.
+- [Research the web, papers, people, products, and places](https://bearly.ai/docs/manual/capabilities/research.md): Which Bearly research tool fits a job, and how to start, steer, and limit Web Search, Read Site, Image Search, Deep Research, Scholar, Council of Experts, Best Pick, People Search, SEO data, Domain research, Maps (including gas prices and EV chargers), Weather, hotel search, company filings and economic data, property, sanctions, and package lookups, everyday lookups (events, food, medicines, vehicles, podcasts, US airport delays, federal rules and executive orders, and federal spending), and X, with plans, admin controls, Routines support, and tested combinations.
 - [Learn from YouTube, online video, and posts on X](https://bearly.ai/docs/manual/capabilities/videos-and-posts.md): How to open, summarize, cut, quote, and fact-check YouTube videos in Bearly, save videos from YouTube and other sites into a chat with Get Video, and search and read public posts, threads, videos, and profiles on X.
 - [Work with files and documents](https://bearly.ai/docs/manual/capabilities/documents.md): How Bearly opens, previews, searches, cites, summarizes, edits, converts, translates, and proofreads files in a chat or project, including supported file types, size limits, password-protected PDFs, Always search documents, the Document editor, and what changes in end-to-end encrypted chats.
 - [Analyze data and run code](https://bearly.ai/docs/manual/capabilities/data-and-code.md): How to analyze spreadsheets and files with Run Python, draw KPI, bar, and line charts with Charts, and pick the right visual with Visualize in Bearly, including what the Python sandbox includes, file inputs and outputs, chart limits, and how these combine with documents and Pages.
@@ -185,7 +185,7 @@ Mac, Windows, Linux, iOS, web, and Chrome. There is no Android app; on Android, 
 
 ## Plans
 
-- Free to start with a personal email: a free plan with a small daily allowance and no credit card.
+- Free to start with a personal email: your first answer is free, then you get a Pro offer or a small daily allowance, depending on your account.
 - Pro is $20 a month or $200 a year. Analyst is $60 a month, and Research is $100 a month (prices as of October 2026). Each paid plan gives you its price in AI credits every month, with no rate limits.
 - Some features need a plan: Routines, Best Pick, and Council of Experts need Pro; Deep Research and People Search need Analyst; Deep Research's deeper Ultra tier needs Research.
 - Organizations buy plan seats for their members on one company billing account.
@@ -484,7 +484,7 @@ A seat bought at an earlier price keeps renewing at that price. Seats you add ar
 | [Routines](https://bearly.ai/docs/manual/capabilities/routines.md) (scheduled chats) | Pro | Free accounts see the Routines page with an upgrade prompt |
 | [Best Pick](https://bearly.ai/docs/manual/capabilities/research.md) (product research) | Pro | An upgrade card appears in the chat |
 | [Council](https://bearly.ai/docs/manual/capabilities/research.md) (ask several models at once) | Pro | The chat shows "Council of Experts requires Pro or higher." with **Upgrade to Pro** |
-| Choosing a voice model for [voice calls](https://bearly.ai/docs/manual/chat/voice.md) | Pro | Free calls use GPT-Live 1, and the **Model** menu reads "Choosing a voice model needs a paid plan." |
+| Choosing a voice model for [voice calls](https://bearly.ai/docs/manual/chat/voice.md) | Pro | Free calls use GPT-Live 1.1, and the **Model** menu reads "Choosing a voice model needs a paid plan." |
 | [Deep Research](https://bearly.ai/docs/manual/capabilities/research.md), standard tier | Analyst | **Create Plan** opens the upgrade prompt: "Deep Research (Standard) needs the Analyst plan or higher. Upgrade to unlock it." |
 | Deep Research, **Ultra** tier | Research | **Run Research** opens the upgrade flow |
 | [People Search](https://bearly.ai/docs/manual/capabilities/research.md) | Analyst | An upgrade card appears in the chat |
@@ -501,7 +501,7 @@ If you belong to an organization, its policy can still turn a feature off even w
 Each request uses credits according to the work it takes. A long answer from a large model, a big file, or a research tool uses more than a short reply from a fast model. The percentage meter is a better guide than counting messages.
 
 - **Paid plans** have a monthly allowance equal to the plan's price in AI credits. There is no separate daily limit.
-- **Free** has a daily allowance that resets every day and a monthly allowance. Whichever you're closer to using up sets the percentage in the account menu.
+- **Free** has a daily allowance and a monthly allowance. The daily allowance resets at 04:00 UTC every day, and the monthly one at 00:00 UTC on the 1st. Bearly shows both times in your own time zone. Whichever you're closer to using up sets the percentage in the account menu.
 - Free accounts on the same email inbox share one Free allowance, including addresses that differ only by a `+tag` or, in Gmail, by dots.
 - **Personal plans** (bought on the web or in the iOS app) reset on the first day of each calendar month (UTC), not on your billing date. The **Usage** pane shows the exact reset date.
 - **Organization seats** follow the seat's billing period instead.
@@ -519,11 +519,19 @@ Free accounts start new chats on **Bearly Fast**. Paid accounts start on **Bearl
 
 When a request can't run, the chat shows a message and a button.
 
+On Free, when you've used up an allowance, the chat says when free AI comes back, in your time zone: "Free AI is back at 11:00 PM." If that's on the next day, it says "tomorrow at 1:00 PM". For the monthly allowance it says "Free AI is back on December 31 at 7:00 PM." A daily limit also shows how long is left, such as "3h 12m to go". Under that, the card says what Pro adds: "Pro keeps going now: Claude Opus, GPT, Gemini and Grok, image making, transcription and Council, with no daily cap."
+
+The card has two buttons. **Go Pro** opens **Billing**. **Wait until 11:00 PM** shrinks the card to one line with a **Go Pro** link: "Free AI is back at 11:00 PM. Your question stays here." Once the time has passed, the card says "Free AI is back. Ask again to keep going." Send your question again from the composer. Nothing reruns on its own.
+
+Once you've used three quarters of the day's free allowance, a line under the composer warns you, once a day: "You've used most of today's free AI. It's back at 11:00 PM." It doesn't show when the monthly allowance will run out first. The **Go Pro** link opens **Billing**.
+
 | Situation | Message | Button |
 | --- | --- | --- |
 | A feature needs a higher plan | "_Feature_ requires _Plan_ or higher." | **Upgrade to _Plan_** (or **View plans**) |
-| Free monthly allowance used up | "You've used this month's free allowance. It resets on _date_. Go Pro to keep going now." | **Go Pro** |
-| Free daily allowance used up | "You've used today's free allowance. It resets tomorrow. Go Pro to keep going now." | **Go Pro** |
+| Free monthly allowance used up (organizations and older versions) | "You've used this month's free allowance. It resets on _date_. Go Pro to keep going now." | **Go Pro** |
+| Free daily allowance used up (organizations and older versions) | "You've used today's free allowance. It resets tomorrow. Go Pro to keep going now." | **Go Pro** |
+| Free daily allowance used up (current version) | "Free AI is back at _time_." or "Free AI is back tomorrow at _time_.", with the time left and the Pro line | **Go Pro** or **Wait until _time_** (or **Wait until tomorrow at _time_**) |
+| Free monthly allowance used up (current version) | "Free AI is back on _date_ at _time_.", with the Pro line | **Go Pro** or **Wait until _date_, _time_** |
 | A Free account signed up with an email address Free doesn't cover, such as a work address | "Free AI works with personal email addresses like Gmail, iCloud, Outlook and Proton. Go Pro for $20 a month to use Bearly with this address." | **Go Pro** |
 | A Free request comes from a VPN or cloud network | "Free AI doesn't work over a VPN or cloud network. Turn off your VPN to keep going free, or go Pro to use Bearly from any network." | **Go Pro** |
 | A Free account's email address uses a "+" | "Free AI doesn't work with email addresses that use a "+". Sign in with your main address to keep going free, or go Pro to use this one." | **Go Pro** |
@@ -2217,7 +2225,7 @@ If the connection fails before the call starts, Bearly sends what you said as a 
 
 ### What Bearly can do during a call
 
-- **Run actions.** It works through the chat's tools one at a time. Each spoken turn can take up to 12 action rounds; past that you'll see "Voice hit its action limit for this turn."
+- **Run actions.** It works through the chat's tools one at a time. Each question can take up to 12 action rounds; past that Bearly answers with what it has, and the call stays open for your next question.
 - **Ask for approval.** The call bar shows "Approval needed". Some voice models accept spoken answers: "yes", "no", "don't ask me again" (the same as **This chat**), or "stop". Others need you to select the on-screen approval card. Connector sign-in always happens on screen.
 - **Use the chat so far.** A call starts with the chat's recent turns as background, so you can pick up a typed conversation by voice.
 - **Name its sources.** When Bearly looks something up during a call, it says where the information came from, such as "according to the planning memo", instead of reading out source markers or links.
@@ -2227,7 +2235,7 @@ If the connection fails before the call starts, Bearly sends what you said as a 
 Open **Settings** → **Voice** (in the **Chats** section). It reads "Voice calls use this model to listen, answer, and run actions. Calls use your plan allowance."
 
 - On paid plans, pick a model under **Model** ("Takes effect on your next call.").
-- On the Free plan, calls use **GPT-Live 1** and the list shows "Choosing a voice model needs a paid plan." See [Plans and credits](https://bearly.ai/docs/manual/plans-and-credits.md).
+- On the Free plan, calls use **GPT-Live 1.1** and the list shows "Choosing a voice model needs a paid plan." See [Plans and credits](https://bearly.ai/docs/manual/plans-and-credits.md).
 - Each model speaks in its own voice; there's no separate voice picker.
 - If a call switches to a backup model, the call bar adds "· fallback" after the model name.
 
@@ -2488,7 +2496,7 @@ With **Auto-hide** on in the same pane, Bearly hides when it loses focus, and th
 
 ---
 title: "Research the web, papers, people, products, and places"
-description: "Which Bearly research tool fits a job, and how to start, steer, and limit Web Search, Read Site, Image Search, Deep Research, Scholar, Council of Experts, Best Pick, People Search, SEO data, Domain research, Maps (including gas prices and EV chargers), Weather, hotel search, company filings and economic data, property, sanctions, and package lookups, everyday lookups (events, food, medicines, vehicles, podcasts), and X, with plans, admin controls, Routines support, and tested combinations."
+description: "Which Bearly research tool fits a job, and how to start, steer, and limit Web Search, Read Site, Image Search, Deep Research, Scholar, Council of Experts, Best Pick, People Search, SEO data, Domain research, Maps (including gas prices and EV chargers), Weather, hotel search, company filings and economic data, property, sanctions, and package lookups, everyday lookups (events, food, medicines, vehicles, podcasts, US airport delays, federal rules and executive orders, and federal spending), and X, with plans, admin controls, Routines support, and tested combinations."
 canonical: "https://bearly.ai/docs/manual/capabilities/research/"
 markdown: "https://bearly.ai/docs/manual/capabilities/research.md"
 ---
@@ -2497,11 +2505,11 @@ markdown: "https://bearly.ai/docs/manual/capabilities/research.md"
 
 HTML: [https://bearly.ai/docs/manual/capabilities/research/](https://bearly.ai/docs/manual/capabilities/research/)
 
-> Which Bearly research tool fits a job, and how to start, steer, and limit Web Search, Read Site, Image Search, Deep Research, Scholar, Council of Experts, Best Pick, People Search, SEO data, Domain research, Maps (including gas prices and EV chargers), Weather, hotel search, company filings and economic data, property, sanctions, and package lookups, everyday lookups (events, food, medicines, vehicles, podcasts), and X, with plans, admin controls, Routines support, and tested combinations.
+> Which Bearly research tool fits a job, and how to start, steer, and limit Web Search, Read Site, Image Search, Deep Research, Scholar, Council of Experts, Best Pick, People Search, SEO data, Domain research, Maps (including gas prices and EV chargers), Weather, hotel search, company filings and economic data, property, sanctions, and package lookups, everyday lookups (events, food, medicines, vehicles, podcasts, US airport delays, federal rules and executive orders, and federal spending), and X, with plans, admin controls, Routines support, and tested combinations.
 
 These instructions cover Bearly on the web and desktop, including the web app in a phone browser.
 
-Bearly can search the web, read a page or file at a link, run a long investigation that ends in a cited report, read academic papers, put one question to several AI models, pick a product to buy, research a person, pull search-engine data, check domain names, plan routes, find gas prices and EV chargers, read the weather, price hotels for your dates, read company filings and economic data, look up property values, sanctions lists, and packages, and answer everyday questions about events, food, medicines, cars, and podcasts. Most of these start from an ordinary request. This page says which tool fits which job, how to start each one on purpose, and what each one needs.
+Bearly can search the web, read a page or file at a link, run a long investigation that ends in a cited report, read academic papers, put one question to several AI models, pick a product to buy, research a person, pull search-engine data, check domain names, plan routes, find gas prices and EV chargers, read the weather, price hotels for your dates, read company filings and economic data, look up property values, sanctions lists, and packages, and answer everyday questions about events, food, medicines, cars, podcasts, US airport delays, federal rules, and federal spending. Most of these start from an ordinary request. This page says which tool fits which job, how to start each one on purpose, and what each one needs.
 
 ## Which research tool for which job
 
@@ -2523,7 +2531,7 @@ Bearly can search the web, read a page or file at a link, run a long investigati
 | Hotels with nightly prices for your dates | [Hotel search](#hotel-search) | Ask | Every plan |
 | A US-listed company's filings and reported financials, US economic data, or exchange rates | [Company filings and economic data](#company-filings-and-economic-data) | Ask | Every plan |
 | A US property's value or rent, a sanctions check on a person or company, or where a package is | [Property, sanctions, and package lookups](#property-sanctions-and-package-lookups) | Ask | Every plan |
-| Events near a place, a food by barcode or its nutrition, a medicine's label, a car's VIN, or a podcast | [Everyday lookups](#everyday-lookups) | Ask | Every plan |
+| Events near a place, a food by barcode or its nutrition, a medicine's label, a car's VIN, a podcast, US airport delays, federal rules and executive orders, or federal spending | [Everyday lookups](#everyday-lookups) | Ask | Every plan |
 | What people are posting on X, or one post, thread, or profile | [X](#x) | Paste a post link, or `/search-x`, `/read-x`, `/x-profile` | Every plan |
 
 "Every plan" tools use your plan allowance like any other reply. Plans are compared in [Plans and credits](https://bearly.ai/docs/manual/plans-and-credits.md). On a plan below a tool's minimum, the chat shows an upgrade card instead of running it.
@@ -3067,7 +3075,7 @@ Three kinds of paid lookups: US property records, value and rent estimates, and 
 
 ## Everyday lookups
 
-Free lookups in public reference data: events and tickets, food and nutrition, medicines, vehicles, and podcasts. Each item comes with its source link. The lookups themselves are free; the reply uses your plan allowance like any other.
+Free lookups in public reference data: events and tickets, food and nutrition, medicines, vehicles, podcasts, US airport delays, the Federal Register, and federal spending. Each item comes with its source link. The lookups themselves are free; the reply uses your plan allowance like any other.
 
 | Lookup | Ask with | You get |
 | --- | --- | --- |
@@ -3076,8 +3084,11 @@ Free lookups in public reference data: events and tickets, food and nutrition, m
 | Medicines | A brand or generic name, even misspelled | The active ingredient, brands, strengths, and drug class; the FDA-approved label, such as uses, dosing, warnings, side effects, and interactions; how many side-effect reports the FDA has received and the most-reported reactions; and FDA recalls since 2004 |
 | Vehicles | A VIN, or a make, model, and year | Make, model, year, trim, body, engine, fuel, drive, transmission, where it was built, and safety equipment; a make's models for a year; and US safety recalls with the risk and the free fix |
 | Podcasts | A topic, show title, or host | Matching shows with description, language, categories, and links; a show's latest episodes; and what's trending, optionally by language and category |
+| Airport delays | Nothing, for every affected US airport, or airport codes such as PHX or KPHX | The FAA's live ground stops, ground delay programs, arrival and departure delays, and closure notices, with reasons and, for ground stops, expected end times, plus delay programs for en-route airspace |
+| Federal Register | An agency name or abbreviation, a document type, keywords, and dates | Final rules, proposed rules, notices, and presidential documents such as executive orders since 1994, with publication, signing, and effective dates, comment deadlines, dockets, and the total number of matches so a list can be complete |
+| Federal spending | A company or organization, or an agency or sub-agency, and a fiscal year | How much the federal government obligated to each matching recipient and in total, an agency's top recipients, or the largest contracts, grants, or loans, either all those active in the year or only those first made that year, with award IDs and links to USAspending.gov |
 
-**Use it when:** you're planning a night out, checking what's in a snack or whether it has an allergen, counting the calories or fiber in a food, reading a medicine's label, checking a used car's VIN and recalls before you buy, or looking for a podcast on a topic.
+**Use it when:** you're planning a night out, checking what's in a snack or whether it has an allergen, counting the calories or fiber in a food, reading a medicine's label, checking a used car's VIN and recalls before you buy, looking for a podcast on a topic, checking whether your airport has a ground stop, listing every executive order or rule an agency published, or totaling the federal contracts a company won.
 
 **You need:** any plan. Admin control: **Web**.
 
@@ -3097,6 +3108,14 @@ Free lookups in public reference data: events and tickets, food and nutrition, m
    What does the label for Lexapro say about interactions and side effects?
    ```
 
+   ```text
+   List every executive order signed since September 1, with its number and signing date.
+   ```
+
+   ```text
+   How much did the federal government obligate to Palantir in contracts in fiscal year 2026?
+   ```
+
 
 
 **What you get:** results in the reply, with a source link for each item.
@@ -3108,6 +3127,9 @@ Free lookups in public reference data: events and tickets, food and nutrition, m
 - **Medicines:** US reference data, not medical advice. Bearly quotes the label rather than adding its own dosing and points you to a doctor or pharmacist for decisions about your care. Side-effect reports show what people reported, not how likely a side effect is. For interactions, Bearly reads each drug's label; that's the label's list, not a complete interaction check.
 - **Vehicles:** vehicles sold in the US. A VIN is 17 characters without I, O, or Q; a partial VIN of at least 11 characters decodes the model. No ownership, accident, or title history.
 - **Podcasts:** up to 40 shows per search and 50 episodes per show.
+- **Airport delays:** whole US airports only. It doesn't track single flights; for a flight's own status, Bearly searches the web. Closure notices often close an airport only to some traffic, and Bearly says which.
+- **Federal Register:** up to 100 documents per page and 50 pages per search; for longer lists, narrow the dates.
+- **Federal spending:** a fiscal year runs October 1 to September 30. The current year is still filling in, and Defense spending is reported about 90 days late. A company name matches each of its legal entities separately, and Bearly says which ones it counted. Up to 50 recipients or 100 awards per page.
 
 **Runs in:** every app platform. Routines: no. Council experts: no.
 
@@ -6795,7 +6817,7 @@ Details: [Research](https://bearly.ai/docs/manual/capabilities/research.md).
 | **Hotel search** (ask in words) | A place or a landmark to stay near, dates of 1 to 30 nights, and up to 6 guests per room (children by age), with optional price, star, rating, and free-cancellation filters | Up to 20 hotels or vacation rentals with star class, guest rating, nightly price per room, and a link, in the reply | Any | All | Yes | No |
 | **Company filings and economic data** (ask in words) | A US-listed company, a phrase to find in filings, an economic series such as CPI, or currencies to convert | Reported financials, filing lists and links, full-text filing hits, series values, or exchange rates, each with its source, in the reply | Any | All | No | No |
 | **Property, sanctions, and package lookups** (ask in words) | A US address or area, a person's or company's name with its country, or a tracking number | Property records, a value or rent estimate with comparables, listings, possible sanctions-list matches, or a package's status and scans, in the reply | Any | All | Yes | No |
-| **Everyday lookups** (ask in words) | A place and dates, a barcode or product name, a medicine name, a VIN, or a podcast topic | Events with ticket links, packaged-food nutrition and allergens, medicine label sections, side-effect reports and recalls, vehicle details and recalls, or podcasts and episodes, in the reply | Any | All | No | No |
+| **Everyday lookups** (ask in words) | A place and dates, a barcode or product name, a medicine name, a VIN, a podcast topic, airport codes, an agency and dates, or a company or agency and fiscal year | Events with ticket links, packaged-food nutrition and allergens, medicine label sections, side-effect reports and recalls, vehicle details and recalls, podcasts and episodes, US airport delays and closures, Federal Register documents with comment deadlines, or federal spending totals and awards, in the reply | Any | All | No | No |
 
 ### Video and social
 
@@ -10128,7 +10150,7 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 - If settings can't sync, Bearly keeps the rule on and the switch is unavailable: "Settings sync is unavailable. Zero Data Retention routes remain required until Bearly reconnects." The banner reads **ZDR on until settings sync**.
 - If your organization also limits models, you see only models allowed by both, and the banner notes **managed account**.
 
-**Combines with:** [Models](https://bearly.ai/docs/manual/chat/models.md) to pick among zero-retention models, and the [organization model allow-list](https://bearly.ai/docs/manual/organizations.md) for a team-wide rule.
+**Combines with:** [Models](https://bearly.ai/docs/manual/chat/models.md) to pick among zero-retention models, and the [organization model allow-list](https://bearly.ai/docs/manual/organizations.md) for a team-wide rule. An organization admin can also turn on **Zero Data Retention only** for everyone on the company's managed domain in [Platform settings](https://bearly.ai/docs/platform/settings.md#zero-data-retention-only).
 
 ## End-to-end encryption
 
@@ -11020,6 +11042,10 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 |---|---|---|
 | "You've used this month's free allowance. It resets on _date_. Go Pro to keep going now." | The Free plan's monthly allowance is used up | Wait for the date shown, or select **Go Pro** |
 | "You've used today's free allowance. It resets tomorrow. Go Pro to keep going now." | The Free plan's daily allowance is used up. Daily allowances reset at 04:00 UTC | Wait for the reset, or select **Go Pro** |
+| "You've used today's free allowance. It's back in about _N_ hours. Go Pro to keep going now." | The Free plan's daily allowance is used up. It resets at 04:00 UTC | Wait for the reset, or select **Go Pro** |
+| "Free AI is back at _time_." or "Free AI is back tomorrow at _time_." | The Free plan's daily allowance is used up. It resets at 04:00 UTC, shown in your time zone | Wait for the time shown, or select **Go Pro** |
+| "Free AI is back on _date_ at _time_." | The Free plan's monthly allowance is used up. It resets at 00:00 UTC on the 1st, shown in your time zone | Wait for the date shown, or select **Go Pro** |
+| "You've used most of today's free AI. It's back at _time_." | You've used three quarters or more of today's Free allowance | Keep going until the limit, or select **Go Pro** |
 | "Free AI works with personal email addresses like Gmail, iCloud, Outlook and Proton. Go Pro for $20 a month to use Bearly with this address." | Free covers personal email providers and school addresses, and this account's address is neither | Select **Go Pro**, or use Free from an account with a personal or school address |
 | "Free AI doesn't work over a VPN or cloud network. Turn off your VPN to keep going free, or go Pro to use Bearly from any network." | Free requests can't come from a VPN or a cloud provider's network | Turn off the VPN and send the request again, or select **Go Pro** |
 | "This request tripped our free-plan checks. Go Pro to continue, or email support@bearly.ai if we've misread it." | Another Free-plan safety check flagged the request | Email support@bearly.ai if it's a mistake, or select **Go Pro** |
@@ -11268,7 +11294,7 @@ See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browse
 |---|---|---|
 | **Start voice call** unavailable: "Voice isn't available in this app.", "Voice needs a secure connection.", or "No microphone is available." | Calls need a microphone, a secure connection, and an app version that supports them | Connect a microphone, and open Bearly at bearly.ai or in an up-to-date desktop app |
 | "Voice is temporarily unavailable in Firefox. Use Chrome or the desktop app." | Voice calls don't work in that browser | Use another browser or the desktop app |
-| "Choosing a voice model needs a paid plan." | Free calls always use GPT-Live 1 | Upgrade to Pro or higher to choose the model |
+| "Choosing a voice model needs a paid plan." | Free calls always use GPT-Live 1.1 | Upgrade to Pro or higher to choose the model |
 | A call ended by itself | Calls end after 30 seconds of silence, including while muted, or with "Voice connection stalled." | Start a new call |
 | "This voice session reached its limit. Start a fresh one anytime." | Each call has a usage limit | Start a new call |
 | "Voice can start once this reply finishes." on **Start voice call** | In most chats, a call can't start while an answer runs or messages wait to send | Wait for the answer, or select **Stop**, then start the call |

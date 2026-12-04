@@ -68,6 +68,10 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 |---|---|---|
 | "You've used this month's free allowance. It resets on _date_. Go Pro to keep going now." | The Free plan's monthly allowance is used up | Wait for the date shown, or select **Go Pro** |
 | "You've used today's free allowance. It resets tomorrow. Go Pro to keep going now." | The Free plan's daily allowance is used up. Daily allowances reset at 04:00 UTC | Wait for the reset, or select **Go Pro** |
+| "You've used today's free allowance. It's back in about _N_ hours. Go Pro to keep going now." | The Free plan's daily allowance is used up. It resets at 04:00 UTC | Wait for the reset, or select **Go Pro** |
+| "Free AI is back at _time_." or "Free AI is back tomorrow at _time_." | The Free plan's daily allowance is used up. It resets at 04:00 UTC, shown in your time zone | Wait for the time shown, or select **Go Pro** |
+| "Free AI is back on _date_ at _time_." | The Free plan's monthly allowance is used up. It resets at 00:00 UTC on the 1st, shown in your time zone | Wait for the date shown, or select **Go Pro** |
+| "You've used most of today's free AI. It's back at _time_." | You've used three quarters or more of today's Free allowance | Keep going until the limit, or select **Go Pro** |
 | "Free AI works with personal email addresses like Gmail, iCloud, Outlook and Proton. Go Pro for $20 a month to use Bearly with this address." | Free covers personal email providers and school addresses, and this account's address is neither | Select **Go Pro**, or use Free from an account with a personal or school address |
 | "Free AI doesn't work over a VPN or cloud network. Turn off your VPN to keep going free, or go Pro to use Bearly from any network." | Free requests can't come from a VPN or a cloud provider's network | Turn off the VPN and send the request again, or select **Go Pro** |
 | "This request tripped our free-plan checks. Go Pro to continue, or email support@bearly.ai if we've misread it." | Another Free-plan safety check flagged the request | Email support@bearly.ai if it's a mistake, or select **Go Pro** |
@@ -316,7 +320,7 @@ See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browse
 |---|---|---|
 | **Start voice call** unavailable: "Voice isn't available in this app.", "Voice needs a secure connection.", or "No microphone is available." | Calls need a microphone, a secure connection, and an app version that supports them | Connect a microphone, and open Bearly at bearly.ai or in an up-to-date desktop app |
 | "Voice is temporarily unavailable in Firefox. Use Chrome or the desktop app." | Voice calls don't work in that browser | Use another browser or the desktop app |
-| "Choosing a voice model needs a paid plan." | Free calls always use GPT-Live 1 | Upgrade to Pro or higher to choose the model |
+| "Choosing a voice model needs a paid plan." | Free calls always use GPT-Live 1.1 | Upgrade to Pro or higher to choose the model |
 | A call ended by itself | Calls end after 30 seconds of silence, including while muted, or with "Voice connection stalled." | Start a new call |
 | "This voice session reached its limit. Start a fresh one anytime." | Each call has a usage limit | Start a new call |
 | "Voice can start once this reply finishes." on **Start voice call** | In most chats, a call can't start while an answer runs or messages wait to send | Wait for the answer, or select **Stop**, then start the call |

@@ -47,7 +47,7 @@ A seat bought at an earlier price keeps renewing at that price. Seats you add ar
 | [Routines](https://bearly.ai/docs/manual/capabilities/routines.md) (scheduled chats) | Pro | Free accounts see the Routines page with an upgrade prompt |
 | [Best Pick](https://bearly.ai/docs/manual/capabilities/research.md) (product research) | Pro | An upgrade card appears in the chat |
 | [Council](https://bearly.ai/docs/manual/capabilities/research.md) (ask several models at once) | Pro | The chat shows "Council of Experts requires Pro or higher." with **Upgrade to Pro** |
-| Choosing a voice model for [voice calls](https://bearly.ai/docs/manual/chat/voice.md) | Pro | Free calls use GPT-Live 1, and the **Model** menu reads "Choosing a voice model needs a paid plan." |
+| Choosing a voice model for [voice calls](https://bearly.ai/docs/manual/chat/voice.md) | Pro | Free calls use GPT-Live 1.1, and the **Model** menu reads "Choosing a voice model needs a paid plan." |
 | [Deep Research](https://bearly.ai/docs/manual/capabilities/research.md), standard tier | Analyst | **Create Plan** opens the upgrade prompt: "Deep Research (Standard) needs the Analyst plan or higher. Upgrade to unlock it." |
 | Deep Research, **Ultra** tier | Research | **Run Research** opens the upgrade flow |
 | [People Search](https://bearly.ai/docs/manual/capabilities/research.md) | Analyst | An upgrade card appears in the chat |
@@ -64,7 +64,7 @@ If you belong to an organization, its policy can still turn a feature off even w
 Each request uses credits according to the work it takes. A long answer from a large model, a big file, or a research tool uses more than a short reply from a fast model. The percentage meter is a better guide than counting messages.
 
 - **Paid plans** have a monthly allowance equal to the plan's price in AI credits. There is no separate daily limit.
-- **Free** has a daily allowance that resets every day and a monthly allowance. Whichever you're closer to using up sets the percentage in the account menu.
+- **Free** has a daily allowance and a monthly allowance. The daily allowance resets at 04:00 UTC every day, and the monthly one at 00:00 UTC on the 1st. Bearly shows both times in your own time zone. Whichever you're closer to using up sets the percentage in the account menu.
 - Free accounts on the same email inbox share one Free allowance, including addresses that differ only by a `+tag` or, in Gmail, by dots.
 - **Personal plans** (bought on the web or in the iOS app) reset on the first day of each calendar month (UTC), not on your billing date. The **Usage** pane shows the exact reset date.
 - **Organization seats** follow the seat's billing period instead.
@@ -82,11 +82,19 @@ Free accounts start new chats on **Bearly Fast**. Paid accounts start on **Bearl
 
 When a request can't run, the chat shows a message and a button.
 
+On Free, when you've used up an allowance, the chat says when free AI comes back, in your time zone: "Free AI is back at 11:00 PM." If that's on the next day, it says "tomorrow at 1:00 PM". For the monthly allowance it says "Free AI is back on December 31 at 7:00 PM." A daily limit also shows how long is left, such as "3h 12m to go". Under that, the card says what Pro adds: "Pro keeps going now: Claude Opus, GPT, Gemini and Grok, image making, transcription and Council, with no daily cap."
+
+The card has two buttons. **Go Pro** opens **Billing**. **Wait until 11:00 PM** shrinks the card to one line with a **Go Pro** link: "Free AI is back at 11:00 PM. Your question stays here." Once the time has passed, the card says "Free AI is back. Ask again to keep going." Send your question again from the composer. Nothing reruns on its own.
+
+Once you've used three quarters of the day's free allowance, a line under the composer warns you, once a day: "You've used most of today's free AI. It's back at 11:00 PM." It doesn't show when the monthly allowance will run out first. The **Go Pro** link opens **Billing**.
+
 | Situation | Message | Button |
 | --- | --- | --- |
 | A feature needs a higher plan | "_Feature_ requires _Plan_ or higher." | **Upgrade to _Plan_** (or **View plans**) |
-| Free monthly allowance used up | "You've used this month's free allowance. It resets on _date_. Go Pro to keep going now." | **Go Pro** |
-| Free daily allowance used up | "You've used today's free allowance. It resets tomorrow. Go Pro to keep going now." | **Go Pro** |
+| Free monthly allowance used up (organizations and older versions) | "You've used this month's free allowance. It resets on _date_. Go Pro to keep going now." | **Go Pro** |
+| Free daily allowance used up (organizations and older versions) | "You've used today's free allowance. It resets tomorrow. Go Pro to keep going now." | **Go Pro** |
+| Free daily allowance used up (current version) | "Free AI is back at _time_." or "Free AI is back tomorrow at _time_.", with the time left and the Pro line | **Go Pro** or **Wait until _time_** (or **Wait until tomorrow at _time_**) |
+| Free monthly allowance used up (current version) | "Free AI is back on _date_ at _time_.", with the Pro line | **Go Pro** or **Wait until _date_, _time_** |
 | A Free account signed up with an email address Free doesn't cover, such as a work address | "Free AI works with personal email addresses like Gmail, iCloud, Outlook and Proton. Go Pro for $20 a month to use Bearly with this address." | **Go Pro** |
 | A Free request comes from a VPN or cloud network | "Free AI doesn't work over a VPN or cloud network. Turn off your VPN to keep going free, or go Pro to use Bearly from any network." | **Go Pro** |
 | A Free account's email address uses a "+" | "Free AI doesn't work with email addresses that use a "+". Sign in with your main address to keep going free, or go Pro to use this one." | **Go Pro** |
