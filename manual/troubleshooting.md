@@ -28,6 +28,7 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | The send button does nothing while a file shows "Uploading" or "Analyzing." | Messages can't go out until every file is ready | Wait until the file finishes, then send |
 | No **Attach files** in the **+** menu, no **Take photo**, and dragging files does nothing | Your organization turned off **File uploads** | Ask your organization's admin |
 | "Your team's policy turns off file uploads." or "Project files are disabled by your organization." | An organization setting blocks uploads or project files | Ask your organization's admin |
+| "A file wasn't added" (or "_N_ files weren't added") when a chat opens from one of Bearly's tool pages | Your organization turned off **File uploads**, so photos and other non-text files were left out. The text and any text files arrived | Describe what the file showed in your message, or ask your organization's admin |
 | "You need writer access to add files to this Project." | Your role in the project can't add files | Ask the project's owner for writer access |
 | A recording is too large to transcribe | The recording exceeds an attachment or transcription processing limit | Split or compress the recording, then transcribe each part |
 | "Some assets could not be transcribed" | One or more files in the request failed | Ask Bearly to transcribe the files that failed again |
@@ -50,6 +51,7 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | Several messages sent while Bearly was answering got one answer | **Send** adds each message to the answer that's running | To get a separate answer for each, select **Queue** instead |
 | **Running on another device** above the composer | An answer running on another device hasn't updated for 2 minutes; that device may be closed or offline | Open the chat on that device, or select **Stop** here and send again |
 | **Stopped responding** above the composer | An answer running in this window, or in another tab or window on this computer, hasn't updated for 2 minutes, often after the computer slept | Select **Stop**, then send again |
+| "**Not sent.** Another tab started a chat first. Send again." above the composer | You sent the first message of a New Chat in two tabs at once, and the other tab's arrived first | Your message is still in the box, in a fresh New Chat. Select **Send** to start your own chat |
 | "Couldn't open this chat." with **Retry** | The chat couldn't load | Check your connection and select **Retry** |
 | "Waiting for this chat to sync." with **Retry** | The chat hasn't caught up with the server yet | Wait; it opens on its own once it catches up. Or select **Retry** |
 | "This chat has changes from a newer version of Bearly. Update Bearly to keep using it." | This copy of Bearly is older than one that already changed the chat | Reload the page, or update the desktop app |

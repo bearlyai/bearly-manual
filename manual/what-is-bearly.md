@@ -72,6 +72,8 @@ Compared with ChatGPT, Claude, Gemini, Microsoft Copilot, Microsoft 365 Copilot,
 
 Every model under one contract. Admins get feature-by-feature controls, model allowlists, spend limits for teams, groups, and members, lockable chat defaults, an access banner, and usage reports. Sign-in can run through Microsoft Entra single sign-on with SCIM provisioning. An audit log records admin, policy, membership, and billing changes, and admins can filter it and export it as a CSV. Admins can limit teams to zero-retention chat models with a model allowlist. Bearly is SOC 2 compliant. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 
+Admins set all of this up in Bearly Platform: see [Get started with Bearly Platform](https://bearly.ai/docs/platform.md). For what Bearly offers a company or a school, see [Bearly for companies](/enterprise) and [Bearly for higher education](/higher-education).
+
 ## For developers and agents
 
 Bearly includes API access: create a key, call Bearly's models from your own code in the Chat Completions, Responses, or Messages request format, and spend the same credits, with no provider keys of your own. Every API request goes to a zero-retention route. This manual is also built for software: replace the trailing slash of any page address with `.md` for Markdown, read [/manual.md](https://bearly.ai/docs/manual.md) for the index, or [/manual-full.txt](https://bearly.ai/docs/manual-full.txt) for the whole manual in one file. See [API and agents](https://bearly.ai/docs/manual/api-and-agents.md).

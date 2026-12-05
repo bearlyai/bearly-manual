@@ -165,7 +165,7 @@ A prompt template is a prompt you reuse, with fill-in fields. Each `{{ name }}` 
 
 
 **What you get:** A template in your list on **Prompt templates**, ready in every chat. To delete one, use **…** → **Delete…** on its row or its page.
-**Limits:** Templates are saved to your account and sync across your devices, but aren't shared with teammates.
+**Limits:** Templates are saved to your account and sync across your devices, but aren't shared with teammates. If your organization turns off **File uploads**, file fields have no paperclip; files already attached still show.
 **Combines with:** [Reference tools, files, and skills](#reference-tools-files-and-skills) to run it; `/share` to turn its result into a Page.
 
 ## Send while Bearly is working

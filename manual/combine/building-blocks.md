@@ -256,7 +256,7 @@ In an organization, an admin's policy can turn off any block. The `/` label then
 
 - **Web** off removes Web Search, Image Search, Read Site, Deep Research, Scholar, YouTube, Best Pick, hotel search, company filings and economic data, the property, sanctions, and package lookups, and the everyday lookups.
 - **Chat web search** off removes Image Search, Deep Research, Best Pick, Scholar's search of journal sites, and YouTube's **Find** and **Check claims**.
-- **File uploads** off removes attaching files, screen sharing, Get Video, viewing X videos, the files YouTube saves, and adding images in the image editor (images already in the chat still work); it also blocks uploads to a project's **Files** tab and **Sync a folder**.
+- **File uploads** off removes attaching files, screen sharing, Get Video, viewing X videos, and the files YouTube saves; it also blocks uploads to a project's **Files** tab and **Sync a folder**. The image editor loses its **Add** tile, so it works only on images already in the chat, and prompt template file fields lose their paperclip. A photo or other non-text file sent from one of Bearly's tool pages is left out of the new chat; its text and any text files still arrive.
 - **Run Python** off removes both `/python` and `/document`. Charts then work only on a CSV that's already prepared, or one made with **Work locally** in the desktop app.
 - **Sharing** off removes Share. **Public links** and **Share with people and teams** decide who can open a published Page.
 - **Memory Recall** off turns off Recall and **Memories**.

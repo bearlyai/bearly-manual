@@ -210,6 +210,8 @@ Compared with ChatGPT, Claude, Gemini, Microsoft Copilot, Microsoft 365 Copilot,
 
 Every model under one contract. Admins get feature-by-feature controls, model allowlists, spend limits for teams, groups, and members, lockable chat defaults, an access banner, and usage reports. Sign-in can run through Microsoft Entra single sign-on with SCIM provisioning. An audit log records admin, policy, membership, and billing changes, and admins can filter it and export it as a CSV. Admins can limit teams to zero-retention chat models with a model allowlist. Bearly is SOC 2 compliant. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 
+Admins set all of this up in Bearly Platform: see [Get started with Bearly Platform](https://bearly.ai/docs/platform.md). For what Bearly offers a company or a school, see [Bearly for companies](/enterprise) and [Bearly for higher education](/higher-education).
+
 ## For developers and agents
 
 Bearly includes API access: create a key, call Bearly's models from your own code in the Chat Completions, Responses, or Messages request format, and spend the same credits, with no provider keys of your own. Every API request goes to a zero-retention route. This manual is also built for software: replace the trailing slash of any page address with `.md` for Markdown, read [/manual.md](https://bearly.ai/docs/manual.md) for the index, or [/manual-full.txt](https://bearly.ai/docs/manual-full.txt) for the whole manual in one file. See [API and agents](https://bearly.ai/docs/manual/api-and-agents.md).
@@ -1084,7 +1086,7 @@ A prompt template is a prompt you reuse, with fill-in fields. Each `{{ name }}` 
 
 
 **What you get:** A template in your list on **Prompt templates**, ready in every chat. To delete one, use **…** → **Delete…** on its row or its page.
-**Limits:** Templates are saved to your account and sync across your devices, but aren't shared with teammates.
+**Limits:** Templates are saved to your account and sync across your devices, but aren't shared with teammates. If your organization turns off **File uploads**, file fields have no paperclip; files already attached still show.
 **Combines with:** [Reference tools, files, and skills](#reference-tools-files-and-skills) to run it; `/share` to turn its result into a Page.
 
 ## Send while Bearly is working
@@ -1980,7 +1982,7 @@ On a phone-sized screen, 480 pixels wide or less, Bearly also asks the AI to kee
 
 | Option | What it does |
 |---|---|
-| **Default** | Low on Bearly Pro and GPT 6 Luna; otherwise the model's own default |
+| **Default** | Low on Bearly Pro, GPT 6 Luna and Gemini 4 Carbon; otherwise the model's own default |
 | **None**, **Low**, **Medium**, **High**, **Extra High** | Asks the model for that level of reasoning |
 
 While the model reasons, the line under the answer reads "Thinking", and the reasoning itself is in the answer's **Steps**; see [Work with answers](https://bearly.ai/docs/manual/chat/answers.md#thinking-steps).
@@ -4725,7 +4727,7 @@ Choose an action at the top of the editor:
 
 1. Pick an action and type in the prompt box — it reads "Describe the image you want to create…" or "What would you like to change?". For edits, say what changes and what stays.
 2. Optional: select **Refine** for a better-worded prompt, then **Use this** or **Dismiss** — Refine reads only your text, not the images.
-3. Add sources with **Add** ("Add images") in the thumbnail strip, or select a result in the strip to work on it.
+3. Add sources with **Add** ("Add images") in the thumbnail strip, or select a result in the strip to work on it. If your organization turned off **File uploads**, there's no **Add** tile and the editor reads "Choose an image below.": pick an image already in the chat from the strip.
 4. Run it — select a featured model (**Good**, **Fast**, or the third suggestion; **Fast** isn't offered for **Change area** or **Extend edges**), pick any model from **All models** ("Run with a model", "One image per click"), or reuse one under **Recent**.
 
 
@@ -7005,7 +7007,7 @@ In an organization, an admin's policy can turn off any block. The `/` label then
 
 - **Web** off removes Web Search, Image Search, Read Site, Deep Research, Scholar, YouTube, Best Pick, hotel search, company filings and economic data, the property, sanctions, and package lookups, and the everyday lookups.
 - **Chat web search** off removes Image Search, Deep Research, Best Pick, Scholar's search of journal sites, and YouTube's **Find** and **Check claims**.
-- **File uploads** off removes attaching files, screen sharing, Get Video, viewing X videos, the files YouTube saves, and adding images in the image editor (images already in the chat still work); it also blocks uploads to a project's **Files** tab and **Sync a folder**.
+- **File uploads** off removes attaching files, screen sharing, Get Video, viewing X videos, and the files YouTube saves; it also blocks uploads to a project's **Files** tab and **Sync a folder**. The image editor loses its **Add** tile, so it works only on images already in the chat, and prompt template file fields lose their paperclip. A photo or other non-text file sent from one of Bearly's tool pages is left out of the new chat; its text and any text files still arrive.
 - **Run Python** off removes both `/python` and `/document`. Charts then work only on a CSV that's already prepared, or one made with **Work locally** in the desktop app.
 - **Sharing** off removes Share. **Public links** and **Share with people and teams** decide who can open a published Page.
 - **Memory Recall** off turns off Recall and **Memories**.
@@ -9222,7 +9224,7 @@ To keep a file from a chat in the project, ask in a chat that's in the project, 
 
 Deleting a project file is permanent; Bearly asks "Delete this file?" first.
 
-**Limits:** each file can be up to 1000 MB, and a project holds up to 2 GB of files on every plan. Writers and Owners add files; Readers can open and download them, and files sent to the project from elsewhere are refused with "You need writer access to add files to this Project." When your organization turns off file uploads or project files, **Upload** and **Sync a folder** don't appear, and files sent from elsewhere are refused with "Your team's policy turns off file uploads." or "Project files are disabled by your organization." See [Documents](https://bearly.ai/docs/manual/capabilities/documents.md) for what chats can do with files.
+**Limits:** each file can be up to 1000 MB, and a project holds up to 10,000 files and 2 GB on every plan. Copies Bearly makes of your documents to read them, such as PDF versions, count toward the file limit. Writers and Owners add files; Readers can open and download them, and files sent to the project from elsewhere are refused with "You need writer access to add files to this Project." When your organization turns off file uploads or project files, **Upload** and **Sync a folder** don't appear, and files sent from elsewhere are refused with "Your team's policy turns off file uploads." or "Project files are disabled by your organization." See [Documents](https://bearly.ai/docs/manual/capabilities/documents.md) for what chats can do with files.
 
 ### Sync a folder
 
@@ -9764,7 +9766,7 @@ Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced b
 | **End-to-end encryption** | Members can create chats that only their approved devices can read. Team admins and Bearly can't read or recover these chats, even after a member leaves. | Lets members set up [end-to-end encryption](https://bearly.ai/docs/manual/privacy-and-security.md). Hidden while **Require local encryption** is on. Enforced by Bearly's servers. | — | Off, in either mode |
 | **Require local encryption** | Require new chats to use device-only encryption. | New chats can be opened only on the device that created them. Blocks end-to-end encryption. | — | Off |
 | **Lock existing chats** | Lock existing chats to local access. The keys are unrecoverable. | Converts members' existing chats to device-only. Asks you to confirm **Lock All Existing Users Chats** and can't be undone. | Require local encryption | Off |
-| **File uploads** | Allow members to upload and attach files. | Attachments, project file uploads (the **Files** tab), desktop folder sync, and a meeting's **Ask about this meeting**, **Add to chat…**, and **Add to project** | — | Follows default |
+| **File uploads** | Allow members to upload and attach files. | Attachments, project file uploads (the **Files** tab), desktop folder sync, a meeting's **Ask about this meeting**, **Add to chat…**, and **Add to project**, the image editor's **Add** tile, the paperclip on prompt template file fields, and photos and other non-text files brought into a chat from Bearly's tool pages | — | Follows default |
 
 
 Turning on **Lock existing chats** asks "This will lock all existing chats to local access only. Keys are unrecoverable. This action cannot be undone." Members' chats then open only on the device that holds the key. Turning off **Require local encryption** also turns this switch off, but chats already locked stay locked.
@@ -11002,6 +11004,7 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | The send button does nothing while a file shows "Uploading" or "Analyzing." | Messages can't go out until every file is ready | Wait until the file finishes, then send |
 | No **Attach files** in the **+** menu, no **Take photo**, and dragging files does nothing | Your organization turned off **File uploads** | Ask your organization's admin |
 | "Your team's policy turns off file uploads." or "Project files are disabled by your organization." | An organization setting blocks uploads or project files | Ask your organization's admin |
+| "A file wasn't added" (or "_N_ files weren't added") when a chat opens from one of Bearly's tool pages | Your organization turned off **File uploads**, so photos and other non-text files were left out. The text and any text files arrived | Describe what the file showed in your message, or ask your organization's admin |
 | "You need writer access to add files to this Project." | Your role in the project can't add files | Ask the project's owner for writer access |
 | A recording is too large to transcribe | The recording exceeds an attachment or transcription processing limit | Split or compress the recording, then transcribe each part |
 | "Some assets could not be transcribed" | One or more files in the request failed | Ask Bearly to transcribe the files that failed again |
@@ -11024,6 +11027,7 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | Several messages sent while Bearly was answering got one answer | **Send** adds each message to the answer that's running | To get a separate answer for each, select **Queue** instead |
 | **Running on another device** above the composer | An answer running on another device hasn't updated for 2 minutes; that device may be closed or offline | Open the chat on that device, or select **Stop** here and send again |
 | **Stopped responding** above the composer | An answer running in this window, or in another tab or window on this computer, hasn't updated for 2 minutes, often after the computer slept | Select **Stop**, then send again |
+| "**Not sent.** Another tab started a chat first. Send again." above the composer | You sent the first message of a New Chat in two tabs at once, and the other tab's arrived first | Your message is still in the box, in a fresh New Chat. Select **Send** to start your own chat |
 | "Couldn't open this chat." with **Retry** | The chat couldn't load | Check your connection and select **Retry** |
 | "Waiting for this chat to sync." with **Retry** | The chat hasn't caught up with the server yet | Wait; it opens on its own once it catches up. Or select **Retry** |
 | "This chat has changes from a newer version of Bearly. Update Bearly to keep using it." | This copy of Bearly is older than one that already changed the chat | Reload the page, or update the desktop app |
