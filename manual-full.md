@@ -54,7 +54,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 - [Projects: shared context, files, and settings](https://bearly.ai/docs/manual/projects.md): How Bearly projects work, including creating one, the project page and its Chats, Files, Sharing, and Settings tabs, roles and sharing, every project setting, project files and desktop folder sync, how project chats inherit settings and memory, password protection, archiving, and tested setups.
 - [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md): How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see.
 - [Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md): How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export.
-- [Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md): Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
+- [Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md): Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
 - [Settings reference](https://bearly.ai/docs/manual/settings-reference.md): Every pane and control in Bearly's Settings window, in the order the app shows them, with options, defaults, and what each control does, plus how to open Settings, read its save status, and find the panes that only appear on some platforms or plans.
 
 ### For AI & Agents
@@ -1491,7 +1491,7 @@ Select the line ("See steps"), while it runs or after, to open the answer's **St
 
 - **Thinking**: the model's reasoning. Select it and open **Summary** to read it. If a model writes its reasoning into the answer between thinking tags, Bearly moves that here too.
 - Each tool call, with its **Input**, its **Result** (or "Runs once you approve it." while it waits), and how long it took. A call that didn't work shows what it returned under **Result**, and a call you denied reads "You declined this." The time leaves out any wait for your approval. A running call has a square **Stop** button, so you can stop one tool without stopping the answer; see [Stop an answer or a single step](https://bearly.ai/docs/manual/chat/compose.md#stop-an-answer-or-a-single-step).
-- With [**Execution Mode**](https://bearly.ai/docs/manual/chat/settings.md#execution-mode) set to **Code Mode**, a step that made many calls at once: one row with the step's description and how many calls it made, such as "12 tool calls" ("3 tool calls so far" while it runs). Open it to see each call, each with its **Input** and **Result**; **Show details** shows the code Bearly wrote. A row such as "Checked the maps tools" means Bearly looked up tools it doesn't use often.
+- With [**Execution Mode**](https://bearly.ai/docs/manual/chat/settings.md#execution-mode) set to **Code Mode**, a step that made many calls at once: one row with the step's description and how many calls it made, such as "12 tool calls" ("3 tool calls so far" while it runs). Open it to see each call, each with its **Input** and **Result**; a call that read a chat is listed by that chat's name. **Show details** shows the code Bearly wrote. A row such as "Checked the maps tools" means Bearly looked up tools it doesn't use often.
 - Your messages, where Bearly read them: the one that started the answer and any you sent into it while it ran. Select one to jump to it in the chat.
 
 How much a model thinks depends on the model and on **Reasoning Effort**; see [Tune a chat](https://bearly.ai/docs/manual/chat/settings.md#reasoning-effort).
@@ -2013,7 +2013,7 @@ New chats start in **Classic**. On some personal accounts they start in **Code M
 **Use it when:** a request has Bearly reading or checking many things before it answers, such as every chat in a project, a list of web pages, or a folder of files, and then working with all of the results together.
 **You need:** Any plan. The web app (including phone browsers), the desktop app, or the iOS app. In an organization, the policy must allow **Code Mode**.
 
-**What you get:** Your answer and any files it makes, usually sooner. In the answer's [**Steps**](https://bearly.ai/docs/manual/chat/answers.md#thinking-steps), a step that made many calls shows as one row with its description and a count, such as "12 tool calls". Open it to see each call in order, each with what it was asked and what came back; **Show details** at the end shows the code Bearly wrote. When Bearly looks up a set of tools it doesn't use often, the row reads like "Checked the maps tools".
+**What you get:** Your answer and any files it makes, usually sooner. In the answer's [**Steps**](https://bearly.ai/docs/manual/chat/answers.md#thinking-steps), a step that made many calls shows as one row with its description and a count, such as "12 tool calls". Open it to see each call in order, each with what it was asked and what came back. A call that read a chat is listed by that chat's name. **Show details** at the end shows the code Bearly wrote. When Bearly looks up a set of tools it doesn't use often, the row reads like "Checked the maps tools".
 
 Approvals work the same way in both modes. When a step needs actions that ask first, one card lists every kind of action the step will take, under "Bearly will:", and you answer for the whole step: **Deny**, **Once** (this step), **This chat**, or **Always**. **Show details** on the card shows the code. With **Deny**, the step goes on without those actions. Actions that always ask, such as deleting or reading your other chats, still get their own card. See [Approvals, permissions, and Full access](https://bearly.ai/docs/manual/capabilities/permissions.md).
 
@@ -7046,6 +7046,10 @@ See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md
 
 Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It governs chat models, text to speech, and image and video models. Council of Experts uses only models you're allowed, so its lineup can get shorter. It doesn't govern transcription or voice-call models, or research services such as Web Search, Deep Research, People Search, and Read Site. Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
 
+### EU-hosted models only
+
+With **EU-hosted models only** on, chats, OCR, and transcription use EU-hosted models. A chain that calls a model without EU hosting can't use that model. If the organization also turns on **Also turn off outside tools**, steps that call services outside the EU, such as Web Search, can't run. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
+
 ### Approvals and Full access
 
 - In **Ask first**, Bearly asks before a tool reaches outside the chat: local files, desktop control, browsers, connectors, skill scripts, People Search, and listing, reading, or deleting your chats. The chain waits at that step until you answer. **Needs attention**, at the top of the chat sidebar, lists the chats waiting on you.
@@ -9512,6 +9516,7 @@ On a managed organization, admins see a **Settings** section. In Bearly Platform
 
 - **Managed-domain access** (managed): how people with your domain join. **Automatically add anyone with @_domain_** (the default) or **Require an organization administrator to add each person**. Turning off automatic access doesn't remove current members, and the new rule reaches all of Bearly within ten minutes. With the second option, someone on your domain who isn't a member is told to contact an administrator.
 - **Member directory** (managed): whether ordinary members can find managed-domain teammates by name or email. **All managed members** or **Disabled for members**. It never shows roles, policies, spending limits, or invite status. It affects teammate search in project sharing and the **Members** tab.
+- **EU hosting** (managed): turn on **EU-hosted models only** for people on your managed domains, including admins. **Also turn off outside tools** blocks tools that use services outside the EU. See [EU hosting in organization settings](https://bearly.ai/docs/platform/settings.md#eu-hosting).
 - **Delete organization**: only for a free, unmanaged organization. Select **Delete organization**, type the name in **Organization name** and **Organization name again**, then confirm. Managed organizations and organizations with a paid plan show a note to contact support instead.
 
 ## Access banner
@@ -10080,7 +10085,7 @@ A scheduled job that calls Bearly with its own key, a $50 monthly cap, and a 30-
 
 ---
 title: "Privacy and security controls"
-description: "Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls."
+description: "Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls."
 canonical: "https://bearly.ai/docs/manual/privacy-and-security/"
 markdown: "https://bearly.ai/docs/manual/privacy-and-security.md"
 ---
@@ -10089,7 +10094,7 @@ markdown: "https://bearly.ai/docs/manual/privacy-and-security.md"
 
 HTML: [https://bearly.ai/docs/manual/privacy-and-security/](https://bearly.ai/docs/manual/privacy-and-security/)
 
-> Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
+> Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
 
 This page lists every control that changes what Bearly stores, what reaches an AI model, and who can open your work, with the exact path to each one.
 
@@ -10110,6 +10115,7 @@ What you type, attach, or let a tool read still goes to the model handling your 
 | Control | Where | What it does | How to undo |
 | --- | --- | --- | --- |
 | **Zero Data Retention only** | **Settings** → **Privacy and security** | Chats use only zero-retention models, and fallbacks stay on them | Turn it off |
+| **EU-hosted models only** | **Settings** → **Privacy and security** | Chat models, OCR, and transcription use EU-hosted models | Turn it off unless your organization requires it |
 | End-to-end encryption | **Settings** → **Privacy and security**, and the lock at the foot of the composer | New chats are encrypted on your devices | Choose standard encryption for a new chat. Existing encrypted chats stay encrypted. |
 | **Encrypt all new chats with this key** | Same pane, after setup | Makes end-to-end encryption the default for new chats | Turn it off |
 | **Use in chats** | **Settings** → **Personalization** (open Settings from a chat) | Controls whether your name, occupation, and About you go to the model | Turn it on or off |
@@ -10153,6 +10159,40 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 - If your organization also limits models, you see only models allowed by both, and the banner notes **managed account**.
 
 **Combines with:** [Models](https://bearly.ai/docs/manual/chat/models.md) to pick among zero-retention models, and the [organization model allow-list](https://bearly.ai/docs/manual/organizations.md) for a team-wide rule. An organization admin can also turn on **Zero Data Retention only** for everyone on the company's managed domain in [Platform settings](https://bearly.ai/docs/platform/settings.md#zero-data-retention-only).
+
+## EU-hosted models only
+
+Turn on **EU-hosted models only** to run chat models, OCR (reading text from PDFs and images), and transcription on EU-hosted models.
+
+**You need:** a signed-in account. Your plan and organization still determine which models you can use.
+
+
+
+1. Open **Settings** → **Privacy and security**.
+2. Turn on **EU-hosted models only**, below **Zero Data Retention only**. The switch reads "Only use models served from data centers in the EU. Models without an EU host are hidden, and automatic fallbacks stay in the EU. Memory and outside tools like web search still run outside the EU."
+
+
+
+**What you get:** The setting is saved to your account and syncs across devices. The model picker keeps the usual names and hides models without EU hosting. These models have EU hosting:
+
+| Model | EU hosting |
+| --- | --- |
+| Bearly Pro, Bearly Ultra, Bearly Fast | EU-hosted versions of the same picker choices |
+| GPT 6 Luna, GPT 6 Sol, GPT 6.2 Sol, GPT 6.1 Terra, GPT 6.2 Astra | Azure EU Data Zone, set up in Sweden. Processing can take place in other EU member states. |
+| Opus 5.5, Sonnet 5.5, Haiku 5.5 | Claude models on AWS Bedrock, via Frankfurt |
+| Gemini 4 Carbon, Gemini 4 Neon, Gemini 4 Hydrogen, Gemini 3.8 Flash | Google Cloud's EU region covers EU member states and excludes the UK and Switzerland. |
+| Mistral OCR | EU-hosted text extraction |
+| AssemblyAI transcription | EU-hosted transcription, including live transcription |
+
+**Limits:**
+
+- Bearly's servers, database, files, and backups are in the US. Requests pass through the US, so this switch changes where models process requests and provides no EU data residency.
+- Fable, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
+- Only the organization switch moves Memory processing to the EU. Outside tools such as web search can still run in the US unless an organization admin turns on **Also turn off outside tools**.
+- While settings load, the switch stays on and you can't change it. If sync fails, you see "Settings sync is unavailable. EU-hosted models remain required until Bearly reconnects." If your organization turns it on for you, the switch is locked on and reads "Your organization requires this."
+- When the setting applies to you, models draw from your credits at their EU rates. Azure's EU rates are about 20% higher than its global rates, and Google Cloud, AWS Bedrock, and Mistral are 10% higher. AssemblyAI costs the same. Bearly Fast uses Gemini 3.8 Flash in the EU and uses more credits per message than standard Bearly Fast. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
+
+**Combines with:** [Zero Data Retention only](#zero-data-retention-only). You can turn on both. The Gemini EU models and Bearly Fast are hidden because their EU versions aren't marked zero-retention. Mistral OCR's EU version isn't marked zero-retention either. Organization admins can set the EU rule for their managed domains in [Platform settings](https://bearly.ai/docs/platform/settings.md#eu-hosting).
 
 ## End-to-end encryption
 
@@ -10566,6 +10606,7 @@ Saved on this device only. **Theme** shows each theme as a card; **Font** and **
 | Control | Options and default | What it does |
 | --- | --- | --- |
 | **Zero Data Retention only** | Switch, off by default. Saved to your account. | Bearly shows only zero-retention models, and automatic fallbacks stay on them too. Applies to chat models, text to speech, and image and video models. See [Zero Data Retention only](https://bearly.ai/docs/manual/chat/models.md#zero-data-retention-only). |
+| **EU-hosted models only** | Switch, off by default. Saved to your account. | Uses EU-hosted models for chat, OCR, and transcription. While settings load or reconnect, the switch stays on. Your organization can require it. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only). |
 | **Unitemized billing** | Not available yet; the switch doesn't appear. When it launches: off by default, paid plans, and on a managed organization only when its policy allows it. | "A more private way to be billed. Bearly keeps one rounded total per day instead of a record of each request's model, cost, and time." **How it works** opens the guide. Asks you to confirm first. See [Unitemized billing](https://bearly.ai/docs/unitemized-billing.md). |
 | **End-to-end encryption** (**Beta**) | **Set up end-to-end encryption**, or **Approve this device** on a new device | Encrypts new chats on your devices. After setup: **Encrypt all new chats with this key**, **Approved devices**, **Approve a device**, and **Recovery** (passkeys and **Replace recovery phrase**). |
 
@@ -10677,7 +10718,7 @@ Appears only when your organization's policy turns on **Personal remote modules*
 | Organization API keys, service accounts, API credit, spending limits, and usage | Bearly Platform, for organization admins. See [Bearly Platform](https://bearly.ai/docs/manual/platform.md). |
 
 > **Note — Where settings are saved**
-> **Appearance**, **Start new chats in Full access**, and the desktop panes are saved on each device. **New chats**, **Personalization**, **Voice**, **Dictation**, and **Zero Data Retention only** are saved to your account and follow you to every device.
+> **Appearance**, **Start new chats in Full access**, and the desktop panes are saved on each device. **New chats**, **Personalization**, **Voice**, **Dictation**, **Zero Data Retention only**, and **EU-hosted models only** are saved to your account and follow you to every device.
 
 ---
 
@@ -10755,6 +10796,7 @@ Prefer the shortest chain that reaches the result. When you show a combination, 
 
 - Use only what this manual and the app say. If the app shows something different from the manual, the app is right; suggest **Give feedback** in the account menu so the page gets fixed.
 - Don't promise features, models, platforms, prices, or limits that aren't described here.
+- For **EU-hosted models only**, point to **Settings** → **Privacy and security**. Chat models, OCR, and transcription run in the EU. Only the organization switch moves Memory processing to the EU, and Bearly still handles requests and stores data in the US. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
 - Keep privacy statements exactly as the manual states them, with their scope. For example, **Zero Data Retention only** covers chat, text-to-speech, image and video models but not transcription, and end-to-end encryption protects stored chats, not the message sent to the model to get an answer.
 - Bearly's plans and models change. For current prices, models, and labels, prefer the live app, [/manual.md](https://bearly.ai/docs/manual.md), and the [model catalog](https://bearly.ai/dashboard/model-catalog.json) over anything you remember.
 
@@ -11503,6 +11545,8 @@ Every term below is written the way the app shows it. Each definition links to t
 **Edit in Canvas**: The button under an answer that opens it as a **Canvas**.
 
 **End-to-end encryption**: An opt-in setting, labeled Beta, for new chats. Turn on end-to-end encryption and your new chats are encrypted on your devices. Bearly stores and syncs only the locked copies, and each message still goes to the model to be answered. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#end-to-end-encryption).
+
+**EU-hosted models only**: An account switch in **Settings** → **Privacy and security** that restricts chat, OCR, and transcription to EU-hosted models. Organization admins can require it for their managed domains. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
 
 **Execution Mode**: A per-chat setting in the sliders menu: **Classic** (default in most accounts) or **Code Mode**. It applies from the next message. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 

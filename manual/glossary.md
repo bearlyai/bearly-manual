@@ -115,6 +115,8 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **End-to-end encryption**: An opt-in setting, labeled Beta, for new chats. Turn on end-to-end encryption and your new chats are encrypted on your devices. Bearly stores and syncs only the locked copies, and each message still goes to the model to be answered. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#end-to-end-encryption).
 
+**EU-hosted models only**: An account switch in **Settings** → **Privacy and security** that restricts chat, OCR, and transcription to EU-hosted models. Organization admins can require it for their managed domains. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
+
 **Execution Mode**: A per-chat setting in the sliders menu: **Classic** (default in most accounts) or **Code Mode**. It applies from the next message. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
 ## F

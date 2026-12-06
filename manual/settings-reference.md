@@ -186,6 +186,7 @@ Saved on this device only. **Theme** shows each theme as a card; **Font** and **
 | Control | Options and default | What it does |
 | --- | --- | --- |
 | **Zero Data Retention only** | Switch, off by default. Saved to your account. | Bearly shows only zero-retention models, and automatic fallbacks stay on them too. Applies to chat models, text to speech, and image and video models. See [Zero Data Retention only](https://bearly.ai/docs/manual/chat/models.md#zero-data-retention-only). |
+| **EU-hosted models only** | Switch, off by default. Saved to your account. | Uses EU-hosted models for chat, OCR, and transcription. While settings load or reconnect, the switch stays on. Your organization can require it. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only). |
 | **Unitemized billing** | Not available yet; the switch doesn't appear. When it launches: off by default, paid plans, and on a managed organization only when its policy allows it. | "A more private way to be billed. Bearly keeps one rounded total per day instead of a record of each request's model, cost, and time." **How it works** opens the guide. Asks you to confirm first. See [Unitemized billing](https://bearly.ai/docs/unitemized-billing.md). |
 | **End-to-end encryption** (**Beta**) | **Set up end-to-end encryption**, or **Approve this device** on a new device | Encrypts new chats on your devices. After setup: **Encrypt all new chats with this key**, **Approved devices**, **Approve a device**, and **Recovery** (passkeys and **Replace recovery phrase**). |
 
@@ -297,7 +298,7 @@ Appears only when your organization's policy turns on **Personal remote modules*
 | Organization API keys, service accounts, API credit, spending limits, and usage | Bearly Platform, for organization admins. See [Bearly Platform](https://bearly.ai/docs/manual/platform.md). |
 
 > **Note — Where settings are saved**
-> **Appearance**, **Start new chats in Full access**, and the desktop panes are saved on each device. **New chats**, **Personalization**, **Voice**, **Dictation**, and **Zero Data Retention only** are saved to your account and follow you to every device.
+> **Appearance**, **Start new chats in Full access**, and the desktop panes are saved on each device. **New chats**, **Personalization**, **Voice**, **Dictation**, **Zero Data Retention only**, and **EU-hosted models only** are saved to your account and follow you to every device.
 
 ## Continue through the documentation
 

@@ -84,6 +84,7 @@ On a managed organization, admins see a **Settings** section. In Bearly Platform
 
 - **Managed-domain access** (managed): how people with your domain join. **Automatically add anyone with @_domain_** (the default) or **Require an organization administrator to add each person**. Turning off automatic access doesn't remove current members, and the new rule reaches all of Bearly within ten minutes. With the second option, someone on your domain who isn't a member is told to contact an administrator.
 - **Member directory** (managed): whether ordinary members can find managed-domain teammates by name or email. **All managed members** or **Disabled for members**. It never shows roles, policies, spending limits, or invite status. It affects teammate search in project sharing and the **Members** tab.
+- **EU hosting** (managed): turn on **EU-hosted models only** for people on your managed domains, including admins. **Also turn off outside tools** blocks tools that use services outside the EU. See [EU hosting in organization settings](https://bearly.ai/docs/platform/settings.md#eu-hosting).
 - **Delete organization**: only for a free, unmanaged organization. Select **Delete organization**, type the name in **Organization name** and **Organization name again**, then confirm. Managed organizations and organizations with a paid plan show a note to contact support instead.
 
 ## Access banner
@@ -447,6 +448,6 @@ Select **Export CSV** to download the entries that match the current filters, ne
 - [Previous: Projects: shared context, files, and settings](https://bearly.ai/docs/manual/projects.md)
 - [Next: Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md)
 - [Related: Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md)
+- [Related: Change organization settings](https://bearly.ai/docs/platform/settings.md)
 - [Related: Approvals, permissions, and Full access](https://bearly.ai/docs/manual/capabilities/permissions.md)
 - [Related: Connect Microsoft Entra to your organization](https://bearly.ai/docs/platform/microsoft-entra.md)
-- [Related: Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md)

@@ -1,6 +1,6 @@
 ---
 title: "Privacy and security controls"
-description: "Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls."
+description: "Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls."
 canonical: "https://bearly.ai/docs/manual/privacy-and-security/"
 markdown: "https://bearly.ai/docs/manual/privacy-and-security.md"
 ---
@@ -9,7 +9,7 @@ markdown: "https://bearly.ai/docs/manual/privacy-and-security.md"
 
 HTML: [https://bearly.ai/docs/manual/privacy-and-security/](https://bearly.ai/docs/manual/privacy-and-security/)
 
-> Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
+> Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
 
 This page lists every control that changes what Bearly stores, what reaches an AI model, and who can open your work, with the exact path to each one.
 
@@ -30,6 +30,7 @@ What you type, attach, or let a tool read still goes to the model handling your 
 | Control | Where | What it does | How to undo |
 | --- | --- | --- | --- |
 | **Zero Data Retention only** | **Settings** → **Privacy and security** | Chats use only zero-retention models, and fallbacks stay on them | Turn it off |
+| **EU-hosted models only** | **Settings** → **Privacy and security** | Chat models, OCR, and transcription use EU-hosted models | Turn it off unless your organization requires it |
 | End-to-end encryption | **Settings** → **Privacy and security**, and the lock at the foot of the composer | New chats are encrypted on your devices | Choose standard encryption for a new chat. Existing encrypted chats stay encrypted. |
 | **Encrypt all new chats with this key** | Same pane, after setup | Makes end-to-end encryption the default for new chats | Turn it off |
 | **Use in chats** | **Settings** → **Personalization** (open Settings from a chat) | Controls whether your name, occupation, and About you go to the model | Turn it on or off |
@@ -73,6 +74,40 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 - If your organization also limits models, you see only models allowed by both, and the banner notes **managed account**.
 
 **Combines with:** [Models](https://bearly.ai/docs/manual/chat/models.md) to pick among zero-retention models, and the [organization model allow-list](https://bearly.ai/docs/manual/organizations.md) for a team-wide rule. An organization admin can also turn on **Zero Data Retention only** for everyone on the company's managed domain in [Platform settings](https://bearly.ai/docs/platform/settings.md#zero-data-retention-only).
+
+## EU-hosted models only
+
+Turn on **EU-hosted models only** to run chat models, OCR (reading text from PDFs and images), and transcription on EU-hosted models.
+
+**You need:** a signed-in account. Your plan and organization still determine which models you can use.
+
+
+
+1. Open **Settings** → **Privacy and security**.
+2. Turn on **EU-hosted models only**, below **Zero Data Retention only**. The switch reads "Only use models served from data centers in the EU. Models without an EU host are hidden, and automatic fallbacks stay in the EU. Memory and outside tools like web search still run outside the EU."
+
+
+
+**What you get:** The setting is saved to your account and syncs across devices. The model picker keeps the usual names and hides models without EU hosting. These models have EU hosting:
+
+| Model | EU hosting |
+| --- | --- |
+| Bearly Pro, Bearly Ultra, Bearly Fast | EU-hosted versions of the same picker choices |
+| GPT 6 Luna, GPT 6 Sol, GPT 6.2 Sol, GPT 6.1 Terra, GPT 6.2 Astra | Azure EU Data Zone, set up in Sweden. Processing can take place in other EU member states. |
+| Opus 5.5, Sonnet 5.5, Haiku 5.5 | Claude models on AWS Bedrock, via Frankfurt |
+| Gemini 4 Carbon, Gemini 4 Neon, Gemini 4 Hydrogen, Gemini 3.8 Flash | Google Cloud's EU region covers EU member states and excludes the UK and Switzerland. |
+| Mistral OCR | EU-hosted text extraction |
+| AssemblyAI transcription | EU-hosted transcription, including live transcription |
+
+**Limits:**
+
+- Bearly's servers, database, files, and backups are in the US. Requests pass through the US, so this switch changes where models process requests and provides no EU data residency.
+- Fable, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
+- Only the organization switch moves Memory processing to the EU. Outside tools such as web search can still run in the US unless an organization admin turns on **Also turn off outside tools**.
+- While settings load, the switch stays on and you can't change it. If sync fails, you see "Settings sync is unavailable. EU-hosted models remain required until Bearly reconnects." If your organization turns it on for you, the switch is locked on and reads "Your organization requires this."
+- When the setting applies to you, models draw from your credits at their EU rates. Azure's EU rates are about 20% higher than its global rates, and Google Cloud, AWS Bedrock, and Mistral are 10% higher. AssemblyAI costs the same. Bearly Fast uses Gemini 3.8 Flash in the EU and uses more credits per message than standard Bearly Fast. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
+
+**Combines with:** [Zero Data Retention only](#zero-data-retention-only). You can turn on both. The Gemini EU models and Bearly Fast are hidden because their EU versions aren't marked zero-retention. Mistral OCR's EU version isn't marked zero-retention either. Organization admins can set the EU rule for their managed domains in [Platform settings](https://bearly.ai/docs/platform/settings.md#eu-hosting).
 
 ## End-to-end encryption
 

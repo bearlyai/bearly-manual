@@ -295,6 +295,10 @@ See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md
 
 Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It governs chat models, text to speech, and image and video models. Council of Experts uses only models you're allowed, so its lineup can get shorter. It doesn't govern transcription or voice-call models, or research services such as Web Search, Deep Research, People Search, and Read Site. Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
 
+### EU-hosted models only
+
+With **EU-hosted models only** on, chats, OCR, and transcription use EU-hosted models. A chain that calls a model without EU hosting can't use that model. If the organization also turns on **Also turn off outside tools**, steps that call services outside the EU, such as Web Search, can't run. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
+
 ### Approvals and Full access
 
 - In **Ask first**, Bearly asks before a tool reaches outside the chat: local files, desktop control, browsers, connectors, skill scripts, People Search, and listing, reading, or deleting your chats. The chain waits at that step until you answer. **Needs attention**, at the top of the chat sidebar, lists the chats waiting on you.
