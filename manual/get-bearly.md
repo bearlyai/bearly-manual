@@ -1,6 +1,6 @@
 ---
 title: "Get Bearly on every device"
-description: "Where Bearly runs (web app, phone browsers, desktop app, iOS app, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform."
+description: "Where Bearly runs (web app, phone browsers, desktop app, iOS and Android apps, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform."
 canonical: "https://bearly.ai/docs/manual/get-bearly/"
 markdown: "https://bearly.ai/docs/manual/get-bearly.md"
 ---
@@ -9,11 +9,9 @@ markdown: "https://bearly.ai/docs/manual/get-bearly.md"
 
 HTML: [https://bearly.ai/docs/manual/get-bearly/](https://bearly.ai/docs/manual/get-bearly/)
 
-> Where Bearly runs (web app, phone browsers, desktop app, iOS app, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform.
+> Where Bearly runs (web app, phone browsers, desktop app, iOS and Android apps, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform.
 
-Bearly runs on Mac, Windows, Linux, iOS, web, and Chrome. Sign in with the same account everywhere and your chats and projects follow you. Most of Bearly works the same on every platform; the work that touches your own computer, such as local files, a built-in browser, desktop control, and scheduled runs, needs the desktop app.
-
-There is no Android app. On Android, use the web app in your phone's browser.
+Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. Sign in with the same account everywhere and your chats and projects follow you. Most of Bearly works the same on every platform; the work that touches your own computer, such as local files, a built-in browser, desktop control, and scheduled runs, needs the desktop app.
 
 | Platform | What it is | How to get it |
 |---|---|---|
@@ -21,6 +19,7 @@ There is no Android app. On Android, use the web app in your phone's browser.
 | Phone browser | The same web app on a phone or tablet, including Android | Open `https://bearly.ai/dashboard` in your phone's browser |
 | Desktop app | Bearly for Mac, Windows, and Linux, plus local and browser tools | **Settings** → **Get desktop app**, or `bearly.ai/download/mac`, `/windows`, or `/linux` |
 | iOS app | Bearly for iPhone and iPad (iOS 17 or later) | Search for Bearly in the App Store |
+| Android app | Bearly for Android phones (Android 12 or later), with the same account and chats | Search for Bearly in Google Play. On an Android phone, the web app also offers **Get the app** |
 | Browser extension | **Bearly Companion** for Chrome: page summaries in a side panel, and the link that lets the desktop app control Chrome | Chrome Web Store, or **Install Chrome extension** in the desktop app |
 
 ## Web app
@@ -36,7 +35,7 @@ Features that need your computer show a prompt instead of failing. For example, 
 
 On a phone or a narrow window, the sidebar becomes a drawer: select **Show sidebar** to open it, and it closes when you pick a chat or press <kbd>Esc</kbd>. Everything in the web app works except the desktop-only features, which show **Use Bearly on desktop**.
 
-**Use it when:** you're on Android, or on an iPhone without the app.
+**Use it when:** you're on a phone or tablet without the Bearly app.
 **You need:** a current mobile browser.
 
 - Connectors that need a service sign-in work in a normal mobile browser. On Android, they don't work in the in-app browser another app opens when you tap a link; those show **Web browser required**. Open the link in your browser app instead.

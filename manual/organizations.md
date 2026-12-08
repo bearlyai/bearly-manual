@@ -241,7 +241,7 @@ Both actions appear in the **Audit log**. Admins see project titles, owners, and
 
 | Section | Controls |
 | --- | --- |
-| **Policy** | **Policy name** (4 to 18 characters). **Monthly spend limit** in USD per month: "Applies per managed-domain member. Leave blank to use the plan allowance." |
+| **Policy** | **Policy name** (4 to 18 characters). **Monthly spend limit** in USD per month: "Applies per managed-domain member. Leave blank to use the plan allowance." A limit below $0.01 is refused with "A spend limit must be at least $0.01. Leave it blank to use the plan allowance." |
 | **Chat defaults** | **Enable chat defaults** sets **Model**, **Instructions**, **Language**, and **Temperature** for members' chats outside projects. Select the lock beside a field to lock it ("Members can't change this") or unlock it ("Members can change this"). When off: "Chat defaults are off. Members use their own model, instructions, language, and temperature." |
 | **Models** | **Model access**: **Off**, **Allow-list**, or **Deny-list**. Search **Filter available models** by model, provider, family, or ZDR, and move entries between **Available models** and **Allowed models** or **Denied models**. "A provider or model family also covers versions released later." An allow-list can't be empty. |
 | **Feature access** | **New feature default**: **Enabled by default** ("Features added later are available automatically.") or **Disabled by default** ("Features added later must be enabled here."), then the feature switches in the catalog below |
@@ -339,6 +339,7 @@ Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced b
 | **End-to-end encryption** | Members can create chats that only their approved devices can read. Team admins and Bearly can't read or recover these chats, even after a member leaves. | Lets members set up [end-to-end encryption](https://bearly.ai/docs/manual/privacy-and-security.md). Hidden while **Require local encryption** is on. Enforced by Bearly's servers. | — | Off, in either mode |
 | **Require local encryption** | Require new chats to use device-only encryption. | New chats can be opened only on the device that created them. Blocks end-to-end encryption. | — | Off |
 | **Lock existing chats** | Lock existing chats to local access. The keys are unrecoverable. | Converts members' existing chats to device-only. Asks you to confirm **Lock All Existing Users Chats** and can't be undone. | Require local encryption | Off |
+| **Send chats to support** | Let members send their chats and debug details to Bearly support. | Whether members can send a chat to Bearly support from the app | — | Follows default |
 | **File uploads** | Allow members to upload and attach files. | Attachments, project file uploads (the **Files** tab), desktop folder sync, a meeting's **Ask about this meeting**, **Add to chat…**, and **Add to project**, the image editor's **Add** tile, the paperclip on prompt template file fields, and photos and other non-text files brought into a chat from Bearly's tool pages | — | Follows default |
 
 
@@ -390,7 +391,7 @@ Before the first purchase, **Give your organization Bearly** explains: "Every se
 
 Once active, the tab shows the **Subscription** (billed monthly or yearly, with card status) and a summary of **Ready to assign**, **Ending at renewal**, **Seats**, **Renews**, and **Next invoice**. The **Seats** list groups open seats by plan; **Add seats** is at the top, and **Search seats…** appears once you have more than 20 seats. Each seat's **Seat actions** menu has:
 
-- **Move seat** — gives the seat to someone else. The previous holder loses access immediately.
+- **Move seat** — gives the seat to someone else. The previous holder loses access immediately. The new holder gets the credits left on the seat for its current billing period, even if the previous holder deleted their account.
 - **Unassign** — frees the seat for someone else.
 - **Change plan** — the prompt shows the new plan's price per seat. An upgrade applies now with a prorated charge, and a downgrade is scheduled for renewal.
 - **End at renewal** or **Reinstate**.

@@ -168,7 +168,7 @@ As an organization admin, you give one group a policy that allows only chat mode
 
 **Swap in:**
 - **Deny-list for Allow-list:** block specific models or providers and allow the rest.
-- **A spend limit:** set **Monthly spend limit** on the policy; at the limit, members can keep chatting only on Bearly Fast, and only if the policy allows it.
+- **A spend limit:** set **Monthly spend limit** on the policy to $0.01 or more. At the limit, members can keep chatting only on Bearly Fast, and only if the policy allows it.
 - **Team connectors:** under **Team MCP servers**, add a server that appears for everyone on the policy; each member provides their own authentication values.
 - **Everyone for one group:** select **Make default** so every new member gets this policy.
 

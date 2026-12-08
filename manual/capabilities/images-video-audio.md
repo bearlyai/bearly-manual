@@ -80,7 +80,7 @@ Choose an action at the top of the editor:
 1. Pick an action and type in the prompt box — it reads "Describe the image you want to create…" or "What would you like to change?". For edits, say what changes and what stays.
 2. Optional: select **Refine** for a better-worded prompt, then **Use this** or **Dismiss** — Refine reads only your text, not the images.
 3. Add sources with **Add** ("Add images") in the thumbnail strip, or select a result in the strip to work on it. If your organization turned off **File uploads**, there's no **Add** tile and the editor reads "Choose an image below.": pick an image already in the chat from the strip.
-4. Run it — select a featured model (**Good**, **Fast**, or the third suggestion; **Fast** isn't offered for **Change area** or **Extend edges**), pick any model from **All models** ("Run with a model", "One image per click"), or reuse one under **Recent**.
+4. Run it — select a model under **Featured**, pick any model from **All models** ("Run with a model", "One image per click"), or reuse one under **Recent**. **Featured** offers **Fast**, **Good**, and **Nano Banana 2.1** for creating, editing, and combining; **Good**, **GPT Image 2.5 Sunburst**, and **GPT Image 2** for **Change area**; and only **GPT Image 2** for **Extend edges**, which has no **Recent** row. Other models that can extend edges stay under **All models**.
 
 
 

@@ -66,8 +66,8 @@ Open a chat's **…** menu and select **Move to project...**. Search with **Sear
 | Role | What the role picker says | What they can do |
 | --- | --- | --- |
 | **No Access** | — | Nothing through this grant |
-| **Reader** | "Can view chats and files within the project." | View the project and its files, and take part in its existing chats |
-| **Writer** | "Can view, participate, and create new chats within the project." | Everything a Reader can, plus start chats, add, rename, and delete project files, edit shared project settings, and add or remove project Skills when their policy allows adding Skills |
+| **Reader** | "Can view chats and files within the project." | View the project and its files, and start their own chats in it, including from **Ask in this project**. Chats other people share with them open read-only |
+| **Writer** | "Can view, participate, and create new chats within the project." | Everything a Reader can, plus add, rename, and delete project files, edit shared project settings, and add or remove project Skills when their policy allows adding Skills |
 | **Owner** | "Full access including managing project settings, permissions, and deletion." | Everything a Writer can, plus rename, delete, password protection, sharing, and the project icon |
 
 In most shared chats, only the person who sent a message can approve that answer's actions or add to it while it runs. Everyone else sees "Waiting for the person who sent this message" on its approval cards, and a message they send waits until the answer finishes.
@@ -88,7 +88,7 @@ To keep a file from a chat in the project, ask in a chat that's in the project, 
 
 Deleting a project file is permanent; Bearly asks "Delete this file?" first.
 
-**Limits:** each file can be up to 1000 MB, and a project holds up to 10,000 files and 2 GB on every plan. Copies Bearly makes of your documents to read them, such as PDF versions, count toward the file limit. Writers and Owners add files; Readers can open and download them, and files sent to the project from elsewhere are refused with "You need writer access to add files to this Project." When your organization turns off file uploads or project files, **Upload** and **Sync a folder** don't appear, and files sent from elsewhere are refused with "Your team's policy turns off file uploads." or "Project files are disabled by your organization." See [Documents](https://bearly.ai/docs/manual/capabilities/documents.md) for what chats can do with files.
+**Limits:** each file can be up to 1000 MB, and a project holds up to 10,000 files and 10 GB on every plan. Copies Bearly makes of your documents to read them, such as PDF versions, count toward the file limit. Writers and Owners add files; Readers can open and download them, and files sent to the project from elsewhere are refused with "You need writer access to add files to this Project." When your organization turns off file uploads or project files, **Upload** and **Sync a folder** don't appear, and files sent from elsewhere are refused with "Your team's policy turns off file uploads." or "Project files are disabled by your organization." See [Documents](https://bearly.ai/docs/manual/capabilities/documents.md) for what chats can do with files.
 
 ### Sync a folder
 

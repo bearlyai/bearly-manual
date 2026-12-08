@@ -222,7 +222,7 @@ Press <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd>) or select the c
 | **Download as Markdown** | Export the chat as a Markdown file |
 | **New Routine** | Open Routines to schedule a prompt. Pro and higher, when your organization allows Routines. |
 | **Turn on meeting mode** | Hide chat and project names. See [Meeting mode](https://bearly.ai/docs/manual/capabilities/meetings.md#hide-chat-names-on-a-call-meeting-mode) |
-| **Show all...** → **Show Release Notes** | Open What's New |
+| **Show all...** → **What's New** | Open What's New |
 
 The chat also refreshes itself when you come back to the window.
 
@@ -294,7 +294,7 @@ Find my chats about the Q3 budget, rename each one to start with "Q3 budget:", a
 
 When a new Bearly release is out, **What's New** opens on its own the next time you use a chat on that device. It lists **Highlights**, **Also new**, and **Fixes & improvements**, with links to related posts and docs. New accounts don't see it on their first visit.
 
-To open it any time, press <kbd>⌘</kbd> <kbd>K</kbd> and choose **Show all...** → **Show Release Notes**. The same notes are on the public [changelog](https://bearly.ai/docs/changelog.md).
+To open it any time, open the command menu with <kbd>⌘</kbd> <kbd>K</kbd> or <kbd>Ctrl</kbd> <kbd>K</kbd> and search for **What's New**. The same notes are on the public [changelog](https://bearly.ai/docs/changelog.md).
 
 ## Combinations to try
 

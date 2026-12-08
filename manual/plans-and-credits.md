@@ -135,7 +135,7 @@ A Credit Boost buys one-time credits on top of your plan. Use it when one month 
 
 **What you get:** extra credits on top of your plan allowance. The meter in **Usage** shows them as a separate segment, and the account menu shows **+boost**.
 
-**Limits:** boosts expire at the end of the calendar month, or at the end of the seat's billing period for an organization seat. Boosts only work while you're on a paid plan, so you can't buy one after canceling a plan that ends before the boost would expire. The card says when your plan ends; on a plan you pay for on the web, **Reactivate** keeps it and brings the boost options back. If boosts become routine, the card may suggest a plan that includes more credits each month.
+**Limits:** boosts expire at the end of the calendar month, or at the end of the seat's billing period for an organization seat. Boosts only work while you're on a paid plan, so you can't buy one after canceling a plan that ends before the boost would expire. The card says when your plan ends; on a plan you pay for on the web, **Reactivate** keeps it and brings the boost options back. If boosts become routine, the card may suggest a plan that includes more credits each month. A full refund of a boost, or a payment dispute, removes it; a partial refund lowers the boost's credits by the refunded share.
 
 ## The Billing pane
 
@@ -150,7 +150,7 @@ The card shows your plan badge and, when a cancellation is scheduled, **Cancels 
 - **Cancel** — stops renewal. Shown on a paid plan with no cancellation scheduled, and during a pause.
 - **Reactivate** — undoes a scheduled cancellation. An organization seat shows **Reinstate** instead.
 - **Don't pause** — takes off a pause that hasn't started yet, with no charge.
-- **Resume now** — ends a pause early and charges for the plan today.
+- **Resume now** — ends a pause early and charges for the plan today. Not offered while your account has a discount or credit, or on a plan paid by invoice.
 
 ### The plan picker
 
@@ -201,7 +201,7 @@ Selecting **Cancel** can open **Before you go** first. It asks **What's the main
 
 ### Pause for a month
 
-**Pause for a month instead** appears in **Before you go** on a monthly Pro, Analyst, or Research plan bought on the web. It isn't offered on yearly plans, trials, App Store subscriptions, or organization seats, or when the plan is already set to cancel, a renewal payment is overdue, a plan change is scheduled, or you paused in the last 183 days, even if you then selected **Don't pause**.
+**Pause for a month instead** appears in **Before you go** on a monthly Pro, Analyst, or Research plan bought on the web. It isn't offered on yearly plans, trials, App Store subscriptions, or organization seats, or when the plan is already set to cancel, a renewal payment is overdue, a plan change is scheduled, or you paused in the last 183 days, even if you then selected **Don't pause**. It also isn't offered while your account has a discount or credit, on a plan paid by invoice, or while your latest renewal is still being charged. When a pause isn't offered, **Before you go** says why, for example "Pausing isn't available for plans paid by invoice." or "You paused in the last six months, so you can't pause again yet."
 
 1. You keep your plan until the end of the month you've paid for.
 2. Then your account is on Free for one month, with no charge. Your chats and files stay as they are.
@@ -210,7 +210,7 @@ Selecting **Cancel** can open **Before you go** first. It asks **What's the main
 After you pause, Bearly confirms "Paused. Your plan stays on until _date_, then you're on Free until _date_. We won't charge you again until _date_." On the **Current Plan** card:
 
 - **Before the pause starts**, **Pauses on** shows both dates. **Don't pause** takes the pause off with no charge, and your billing date stays the same.
-- **During the pause**, the badge reads **Free** and **Paused until** shows the date your plan comes back. **Resume now** asks "Resume _Plan_ now?" with the price: your plan comes back today, and today becomes your new billing date. **Resume and pay _price_** charges your card at once; **Stay paused** keeps the pause. If the card is declined, the plan stays paused.
+- **During the pause**, the badge reads **Free** and **Paused until** shows the date your plan comes back. **Resume now** asks "Resume _Plan_ now?" with the price: your plan comes back today, and today becomes your new billing date. **Resume and pay _price_** charges your card at once; **Stay paused** keeps the pause. If the card is declined, the plan stays paused. When your account has a discount or credit, or the plan is paid by invoice, there's no **Resume now**: **Paused until** reads "Your plan comes back on its own." with the reason, and the plan returns on the date shown.
 - **Plan changes wait** until the pause ends or you resume. **Manage billing** still updates your card and lists invoices.
 - **Cancel before the pause starts** and the pause comes off: the plan ends at the end of the month you paid for. **Cancel during the pause** and you stay on Free with no further charge: "Cancelled. You're on Free now, and we won't charge you again."
 

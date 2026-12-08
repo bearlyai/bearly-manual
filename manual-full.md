@@ -10,7 +10,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 
 - [Bearly Manual](https://bearly.ai/docs/manual.md): The complete guide to using Bearly, covering every setting and capability, how features connect, and step-by-step recipes that combine them, for people, AI assistants, and agents.
 - [What Bearly is](https://bearly.ai/docs/manual/what-is-bearly.md): The facts about Bearly in one place, including what it does, who it's for, which models and platforms it covers, how plans and privacy work, and where to go next.
-- [Get Bearly on every device](https://bearly.ai/docs/manual/get-bearly.md): Where Bearly runs (web app, phone browsers, desktop app, iOS app, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform.
+- [Get Bearly on every device](https://bearly.ai/docs/manual/get-bearly.md): Where Bearly runs (web app, phone browsers, desktop app, iOS and Android apps, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform.
 - [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md): Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, and how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat.
 - [Tour the workspace](https://bearly.ai/docs/manual/workspace-tour.md): A map of Bearly's screens and where each control lives — the sidebar and account menu, the New Chat launcher, the chat's title menu and Share button, thread, side panel, composer, and context strip, the command menu, the Settings window, the other pages, and what changes in the desktop app, on phones, and in the iOS app.
 
@@ -181,7 +181,7 @@ Each of these is a building block whose output the next step can use. [Building 
 
 ## Where it runs
 
-Mac, Windows, Linux, iOS, web, and Chrome. There is no Android app; on Android, use Bearly in your phone's browser. Your chats sync across the web app, the desktop app, and the iOS app. The desktop app adds the features that need your computer: Bearly Browser, Work locally, Computer Use, installed skills, and running Routines. [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md) has the full platform table.
+Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, install the app from Google Play or use Bearly in your phone's browser. Your chats sync across the web app, the desktop app, and the iOS app. The desktop app adds the features that need your computer: Bearly Browser, Work locally, Computer Use, installed skills, and running Routines. [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md) has the full platform table.
 
 ## Plans
 
@@ -224,7 +224,7 @@ Bearly first launched in November 2022. It is not open source. For help, use **G
 
 ---
 title: "Get Bearly on every device"
-description: "Where Bearly runs (web app, phone browsers, desktop app, iOS app, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform."
+description: "Where Bearly runs (web app, phone browsers, desktop app, iOS and Android apps, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform."
 canonical: "https://bearly.ai/docs/manual/get-bearly/"
 markdown: "https://bearly.ai/docs/manual/get-bearly.md"
 ---
@@ -233,11 +233,9 @@ markdown: "https://bearly.ai/docs/manual/get-bearly.md"
 
 HTML: [https://bearly.ai/docs/manual/get-bearly/](https://bearly.ai/docs/manual/get-bearly/)
 
-> Where Bearly runs (web app, phone browsers, desktop app, iOS app, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform.
+> Where Bearly runs (web app, phone browsers, desktop app, iOS and Android apps, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform.
 
-Bearly runs on Mac, Windows, Linux, iOS, web, and Chrome. Sign in with the same account everywhere and your chats and projects follow you. Most of Bearly works the same on every platform; the work that touches your own computer, such as local files, a built-in browser, desktop control, and scheduled runs, needs the desktop app.
-
-There is no Android app. On Android, use the web app in your phone's browser.
+Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. Sign in with the same account everywhere and your chats and projects follow you. Most of Bearly works the same on every platform; the work that touches your own computer, such as local files, a built-in browser, desktop control, and scheduled runs, needs the desktop app.
 
 | Platform | What it is | How to get it |
 |---|---|---|
@@ -245,6 +243,7 @@ There is no Android app. On Android, use the web app in your phone's browser.
 | Phone browser | The same web app on a phone or tablet, including Android | Open `https://bearly.ai/dashboard` in your phone's browser |
 | Desktop app | Bearly for Mac, Windows, and Linux, plus local and browser tools | **Settings** → **Get desktop app**, or `bearly.ai/download/mac`, `/windows`, or `/linux` |
 | iOS app | Bearly for iPhone and iPad (iOS 17 or later) | Search for Bearly in the App Store |
+| Android app | Bearly for Android phones (Android 12 or later), with the same account and chats | Search for Bearly in Google Play. On an Android phone, the web app also offers **Get the app** |
 | Browser extension | **Bearly Companion** for Chrome: page summaries in a side panel, and the link that lets the desktop app control Chrome | Chrome Web Store, or **Install Chrome extension** in the desktop app |
 
 ## Web app
@@ -260,7 +259,7 @@ Features that need your computer show a prompt instead of failing. For example, 
 
 On a phone or a narrow window, the sidebar becomes a drawer: select **Show sidebar** to open it, and it closes when you pick a chat or press <kbd>Esc</kbd>. Everything in the web app works except the desktop-only features, which show **Use Bearly on desktop**.
 
-**Use it when:** you're on Android, or on an iPhone without the app.
+**Use it when:** you're on a phone or tablet without the Bearly app.
 **You need:** a current mobile browser.
 
 - Connectors that need a service sign-in work in a normal mobile browser. On Android, they don't work in the in-app browser another app opens when you tap a link; those show **Web browser required**. Open the link in your browser app instead.
@@ -574,7 +573,7 @@ A Credit Boost buys one-time credits on top of your plan. Use it when one month 
 
 **What you get:** extra credits on top of your plan allowance. The meter in **Usage** shows them as a separate segment, and the account menu shows **+boost**.
 
-**Limits:** boosts expire at the end of the calendar month, or at the end of the seat's billing period for an organization seat. Boosts only work while you're on a paid plan, so you can't buy one after canceling a plan that ends before the boost would expire. The card says when your plan ends; on a plan you pay for on the web, **Reactivate** keeps it and brings the boost options back. If boosts become routine, the card may suggest a plan that includes more credits each month.
+**Limits:** boosts expire at the end of the calendar month, or at the end of the seat's billing period for an organization seat. Boosts only work while you're on a paid plan, so you can't buy one after canceling a plan that ends before the boost would expire. The card says when your plan ends; on a plan you pay for on the web, **Reactivate** keeps it and brings the boost options back. If boosts become routine, the card may suggest a plan that includes more credits each month. A full refund of a boost, or a payment dispute, removes it; a partial refund lowers the boost's credits by the refunded share.
 
 ## The Billing pane
 
@@ -589,7 +588,7 @@ The card shows your plan badge and, when a cancellation is scheduled, **Cancels 
 - **Cancel** — stops renewal. Shown on a paid plan with no cancellation scheduled, and during a pause.
 - **Reactivate** — undoes a scheduled cancellation. An organization seat shows **Reinstate** instead.
 - **Don't pause** — takes off a pause that hasn't started yet, with no charge.
-- **Resume now** — ends a pause early and charges for the plan today.
+- **Resume now** — ends a pause early and charges for the plan today. Not offered while your account has a discount or credit, or on a plan paid by invoice.
 
 ### The plan picker
 
@@ -640,7 +639,7 @@ Selecting **Cancel** can open **Before you go** first. It asks **What's the main
 
 ### Pause for a month
 
-**Pause for a month instead** appears in **Before you go** on a monthly Pro, Analyst, or Research plan bought on the web. It isn't offered on yearly plans, trials, App Store subscriptions, or organization seats, or when the plan is already set to cancel, a renewal payment is overdue, a plan change is scheduled, or you paused in the last 183 days, even if you then selected **Don't pause**.
+**Pause for a month instead** appears in **Before you go** on a monthly Pro, Analyst, or Research plan bought on the web. It isn't offered on yearly plans, trials, App Store subscriptions, or organization seats, or when the plan is already set to cancel, a renewal payment is overdue, a plan change is scheduled, or you paused in the last 183 days, even if you then selected **Don't pause**. It also isn't offered while your account has a discount or credit, on a plan paid by invoice, or while your latest renewal is still being charged. When a pause isn't offered, **Before you go** says why, for example "Pausing isn't available for plans paid by invoice." or "You paused in the last six months, so you can't pause again yet."
 
 1. You keep your plan until the end of the month you've paid for.
 2. Then your account is on Free for one month, with no charge. Your chats and files stay as they are.
@@ -649,7 +648,7 @@ Selecting **Cancel** can open **Before you go** first. It asks **What's the main
 After you pause, Bearly confirms "Paused. Your plan stays on until _date_, then you're on Free until _date_. We won't charge you again until _date_." On the **Current Plan** card:
 
 - **Before the pause starts**, **Pauses on** shows both dates. **Don't pause** takes the pause off with no charge, and your billing date stays the same.
-- **During the pause**, the badge reads **Free** and **Paused until** shows the date your plan comes back. **Resume now** asks "Resume _Plan_ now?" with the price: your plan comes back today, and today becomes your new billing date. **Resume and pay _price_** charges your card at once; **Stay paused** keeps the pause. If the card is declined, the plan stays paused.
+- **During the pause**, the badge reads **Free** and **Paused until** shows the date your plan comes back. **Resume now** asks "Resume _Plan_ now?" with the price: your plan comes back today, and today becomes your new billing date. **Resume and pay _price_** charges your card at once; **Stay paused** keeps the pause. If the card is declined, the plan stays paused. When your account has a discount or credit, or the plan is paid by invoice, there's no **Resume now**: **Paused until** reads "Your plan comes back on its own." with the reason, and the plan returns on the date shown.
 - **Plan changes wait** until the pause ends or you resume. **Manage billing** still updates your card and lists invoices.
 - **Cancel before the pause starts** and the pause comes off: the plan ends at the end of the month you paid for. **Cancel during the pause** and you stay on Free with no further charge: "Cancelled. You're on Free now, and we won't charge you again."
 
@@ -751,7 +750,7 @@ The launcher is the screen a new chat opens on. Get there with **New chat** or *
 - **Strip controls.** While the chat prepares, the context strip shows **Work locally**, **Permissions**, and **Connectors**; they work once the chat has loaded.
 - **Tips.** Short notes appear under the composer, labeled **Tip**, **Note**, **What's new**, or **Required**, and you get at most one tip a day. Dismissing one hides tips for the rest of the day on all your devices. A **Required** notice blocks sending until you select **Acknowledge**.
 
-When a release newer than the last one you saw on this device is out, **What's New** opens on its own in the bottom-right corner of the window, with **Highlights**, **Also new**, and **Fixes & improvements**. To open it yourself, use the command menu → **Show all...** → **Show Release Notes**.
+When a release newer than the last one you saw on this device is out, **What's New** opens on its own in the bottom-right corner of the window, with **Highlights**, **Also new**, and **Fixes & improvements**. To open it yourself, search for **What's New** in the command menu.
 
 ## The chat screen
 
@@ -781,7 +780,7 @@ The chat's title sits at the top center, and the thread scrolls up behind it. In
 
 ### The side panel
 
-Files, file previews, Canvas, and an answer's steps open as tabs in one panel to the right of the chat. Drag its edge to resize it (double-click the edge to reset), and close it with <kbd>Esc</kbd> or **Close panel** at its top right; each tab also has its own close button. In windows narrower than 900 pixels the panel covers the chat. On a phone it's a full-screen sheet: **‹ Chat** goes back, and the count at the top lists the open items.
+Files, file previews, Canvas, and an answer's steps open as tabs in one panel to the right of the chat. Drag its edge to resize it (double-click the edge to reset), and close it with <kbd>Esc</kbd> or **Close panel** at its top right; each tab also has its own close button. In windows narrower than 900 pixels the panel covers the chat. Hover over a tab to read its full title. On a phone it's a full-screen sheet: **‹ Chat** goes back, and the count at the top lists the open items.
 
 - **Files.** Every file in the chat, newest first and grouped by day, with **Search files** and **All**, **Uploaded**, **Generated**, and **Project** filters, each with a count. Photos and PDFs show thumbnails, Canvas documents are listed too, and each file has **Jump to message**. Opening a photo opens the image viewer on every image in the chat.
 - **A file or Canvas.** Opens as its own tab. See [Documents](https://bearly.ai/docs/manual/capabilities/documents.md) and [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md).
@@ -814,7 +813,7 @@ While you edit an earlier message, the strip shows **Editing message** with **Ca
 
 Press <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd> on Windows and Linux) or select the chat's title → **All commands**. It shows the chat's title, a **Search...** box, and two groups:
 
-- **Actions:** **New**, **Delete & New**, **Delete**, **Rename** (opens the chat's title for editing), **Refresh Chat**, **Generate New Name**, **Download as Markdown**, **New Routine** (Pro and higher), **Turn on meeting mode** (or **Turn off meeting mode**), and **Show all...**, which adds **Show Release Notes**.
+- **Actions:** **New**, **Delete & New**, **Delete**, **Rename** (opens the chat's title for editing), **Refresh Chat**, **Generate New Name**, **Download as Markdown**, **New Routine** (Pro and higher), **Turn on meeting mode** (or **Turn off meeting mode**), and **Show all...**, which adds **What's New**.
 - **Switch Chats:** every chat, including project chats. In meeting mode, chats appear only once you type a search.
 
 See [Keyboard shortcuts](https://bearly.ai/docs/manual/chat/shortcuts.md).
@@ -882,7 +881,7 @@ See [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md).
 
 ## On phones and in the iOS app
 
-There's no Android app; on Android, use Bearly in your phone's browser. Bearly runs on Mac, Windows, Linux, iOS, web, and Chrome. On a phone-sized screen, Bearly tells the AI you're on a phone and asks it to keep answers brief and prefer lists over tables.
+Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, install the app from Google Play or use Bearly in your phone's browser. On a phone-sized screen, Bearly tells the AI you're on a phone and asks it to keep answers brief and prefer lists over tables.
 
 | Area | Phone browser | iOS app |
 |---|---|---|
@@ -1110,6 +1109,8 @@ Some chats can't take a new message while an answer runs: end-to-end encrypted c
 5. To pull back the newest waiting message, press <kbd>↑</kbd> in an empty composer.
 
 
+
+The group heading stays visible as you scroll through its messages.
 
 **Send now** doesn't stop the answer. Bearly finishes the step it's running, reads your message, and keeps going with it in the same answer: your message shows in the chat, and the answer continues below it. If the answer finishes before it gets to your message, the message goes back to the top of **Up next** and goes out as soon as the answer ends. When nothing is running, **Send now** sends the message right away.
 
@@ -1794,7 +1795,7 @@ Press <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd>) or select the c
 | **Download as Markdown** | Export the chat as a Markdown file |
 | **New Routine** | Open Routines to schedule a prompt. Pro and higher, when your organization allows Routines. |
 | **Turn on meeting mode** | Hide chat and project names. See [Meeting mode](https://bearly.ai/docs/manual/capabilities/meetings.md#hide-chat-names-on-a-call-meeting-mode) |
-| **Show all...** → **Show Release Notes** | Open What's New |
+| **Show all...** → **What's New** | Open What's New |
 
 The chat also refreshes itself when you come back to the window.
 
@@ -1866,7 +1867,7 @@ Find my chats about the Q3 budget, rename each one to start with "Q3 budget:", a
 
 When a new Bearly release is out, **What's New** opens on its own the next time you use a chat on that device. It lists **Highlights**, **Also new**, and **Fixes & improvements**, with links to related posts and docs. New accounts don't see it on their first visit.
 
-To open it any time, press <kbd>⌘</kbd> <kbd>K</kbd> and choose **Show all...** → **Show Release Notes**. The same notes are on the public [changelog](https://bearly.ai/docs/changelog.md).
+To open it any time, open the command menu with <kbd>⌘</kbd> <kbd>K</kbd> or <kbd>Ctrl</kbd> <kbd>K</kbd> and search for **What's New**. The same notes are on the public [changelog](https://bearly.ai/docs/changelog.md).
 
 ## Combinations to try
 
@@ -4728,7 +4729,7 @@ Choose an action at the top of the editor:
 1. Pick an action and type in the prompt box — it reads "Describe the image you want to create…" or "What would you like to change?". For edits, say what changes and what stays.
 2. Optional: select **Refine** for a better-worded prompt, then **Use this** or **Dismiss** — Refine reads only your text, not the images.
 3. Add sources with **Add** ("Add images") in the thumbnail strip, or select a result in the strip to work on it. If your organization turned off **File uploads**, there's no **Add** tile and the editor reads "Choose an image below.": pick an image already in the chat from the strip.
-4. Run it — select a featured model (**Good**, **Fast**, or the third suggestion; **Fast** isn't offered for **Change area** or **Extend edges**), pick any model from **All models** ("Run with a model", "One image per click"), or reuse one under **Recent**.
+4. Run it — select a model under **Featured**, pick any model from **All models** ("Run with a model", "One image per click"), or reuse one under **Recent**. **Featured** offers **Fast**, **Good**, and **Nano Banana 2.1** for creating, editing, and combining; **Good**, **GPT Image 2.5 Sunburst**, and **GPT Image 2** for **Change area**; and only **GPT Image 2** for **Extend edges**, which has no **Recent** row. Other models that can extend edges stay under **All models**.
 
 
 
@@ -9013,7 +9014,7 @@ As an organization admin, you give one group a policy that allows only chat mode
 
 **Swap in:**
 - **Deny-list for Allow-list:** block specific models or providers and allow the rest.
-- **A spend limit:** set **Monthly spend limit** on the policy; at the limit, members can keep chatting only on Bearly Fast, and only if the policy allows it.
+- **A spend limit:** set **Monthly spend limit** on the policy to $0.01 or more. At the limit, members can keep chatting only on Bearly Fast, and only if the policy allows it.
 - **Team connectors:** under **Team MCP servers**, add a server that appears for everyone on the policy; each member provides their own authentication values.
 - **Everyone for one group:** select **Make default** so every new member gets this policy.
 
@@ -9206,8 +9207,8 @@ Open a chat's **…** menu and select **Move to project...**. Search with **Sear
 | Role | What the role picker says | What they can do |
 | --- | --- | --- |
 | **No Access** | — | Nothing through this grant |
-| **Reader** | "Can view chats and files within the project." | View the project and its files, and take part in its existing chats |
-| **Writer** | "Can view, participate, and create new chats within the project." | Everything a Reader can, plus start chats, add, rename, and delete project files, edit shared project settings, and add or remove project Skills when their policy allows adding Skills |
+| **Reader** | "Can view chats and files within the project." | View the project and its files, and start their own chats in it, including from **Ask in this project**. Chats other people share with them open read-only |
+| **Writer** | "Can view, participate, and create new chats within the project." | Everything a Reader can, plus add, rename, and delete project files, edit shared project settings, and add or remove project Skills when their policy allows adding Skills |
 | **Owner** | "Full access including managing project settings, permissions, and deletion." | Everything a Writer can, plus rename, delete, password protection, sharing, and the project icon |
 
 In most shared chats, only the person who sent a message can approve that answer's actions or add to it while it runs. Everyone else sees "Waiting for the person who sent this message" on its approval cards, and a message they send waits until the answer finishes.
@@ -9228,7 +9229,7 @@ To keep a file from a chat in the project, ask in a chat that's in the project, 
 
 Deleting a project file is permanent; Bearly asks "Delete this file?" first.
 
-**Limits:** each file can be up to 1000 MB, and a project holds up to 10,000 files and 2 GB on every plan. Copies Bearly makes of your documents to read them, such as PDF versions, count toward the file limit. Writers and Owners add files; Readers can open and download them, and files sent to the project from elsewhere are refused with "You need writer access to add files to this Project." When your organization turns off file uploads or project files, **Upload** and **Sync a folder** don't appear, and files sent from elsewhere are refused with "Your team's policy turns off file uploads." or "Project files are disabled by your organization." See [Documents](https://bearly.ai/docs/manual/capabilities/documents.md) for what chats can do with files.
+**Limits:** each file can be up to 1000 MB, and a project holds up to 10,000 files and 10 GB on every plan. Copies Bearly makes of your documents to read them, such as PDF versions, count toward the file limit. Writers and Owners add files; Readers can open and download them, and files sent to the project from elsewhere are refused with "You need writer access to add files to this Project." When your organization turns off file uploads or project files, **Upload** and **Sync a folder** don't appear, and files sent from elsewhere are refused with "Your team's policy turns off file uploads." or "Project files are disabled by your organization." See [Documents](https://bearly.ai/docs/manual/capabilities/documents.md) for what chats can do with files.
 
 ### Sync a folder
 
@@ -9673,7 +9674,7 @@ Both actions appear in the **Audit log**. Admins see project titles, owners, and
 
 | Section | Controls |
 | --- | --- |
-| **Policy** | **Policy name** (4 to 18 characters). **Monthly spend limit** in USD per month: "Applies per managed-domain member. Leave blank to use the plan allowance." |
+| **Policy** | **Policy name** (4 to 18 characters). **Monthly spend limit** in USD per month: "Applies per managed-domain member. Leave blank to use the plan allowance." A limit below $0.01 is refused with "A spend limit must be at least $0.01. Leave it blank to use the plan allowance." |
 | **Chat defaults** | **Enable chat defaults** sets **Model**, **Instructions**, **Language**, and **Temperature** for members' chats outside projects. Select the lock beside a field to lock it ("Members can't change this") or unlock it ("Members can change this"). When off: "Chat defaults are off. Members use their own model, instructions, language, and temperature." |
 | **Models** | **Model access**: **Off**, **Allow-list**, or **Deny-list**. Search **Filter available models** by model, provider, family, or ZDR, and move entries between **Available models** and **Allowed models** or **Denied models**. "A provider or model family also covers versions released later." An allow-list can't be empty. |
 | **Feature access** | **New feature default**: **Enabled by default** ("Features added later are available automatically.") or **Disabled by default** ("Features added later must be enabled here."), then the feature switches in the catalog below |
@@ -9771,6 +9772,7 @@ Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced b
 | **End-to-end encryption** | Members can create chats that only their approved devices can read. Team admins and Bearly can't read or recover these chats, even after a member leaves. | Lets members set up [end-to-end encryption](https://bearly.ai/docs/manual/privacy-and-security.md). Hidden while **Require local encryption** is on. Enforced by Bearly's servers. | — | Off, in either mode |
 | **Require local encryption** | Require new chats to use device-only encryption. | New chats can be opened only on the device that created them. Blocks end-to-end encryption. | — | Off |
 | **Lock existing chats** | Lock existing chats to local access. The keys are unrecoverable. | Converts members' existing chats to device-only. Asks you to confirm **Lock All Existing Users Chats** and can't be undone. | Require local encryption | Off |
+| **Send chats to support** | Let members send their chats and debug details to Bearly support. | Whether members can send a chat to Bearly support from the app | — | Follows default |
 | **File uploads** | Allow members to upload and attach files. | Attachments, project file uploads (the **Files** tab), desktop folder sync, a meeting's **Ask about this meeting**, **Add to chat…**, and **Add to project**, the image editor's **Add** tile, the paperclip on prompt template file fields, and photos and other non-text files brought into a chat from Bearly's tool pages | — | Follows default |
 
 
@@ -9822,7 +9824,7 @@ Before the first purchase, **Give your organization Bearly** explains: "Every se
 
 Once active, the tab shows the **Subscription** (billed monthly or yearly, with card status) and a summary of **Ready to assign**, **Ending at renewal**, **Seats**, **Renews**, and **Next invoice**. The **Seats** list groups open seats by plan; **Add seats** is at the top, and **Search seats…** appears once you have more than 20 seats. Each seat's **Seat actions** menu has:
 
-- **Move seat** — gives the seat to someone else. The previous holder loses access immediately.
+- **Move seat** — gives the seat to someone else. The previous holder loses access immediately. The new holder gets the credits left on the seat for its current billing period, even if the previous holder deleted their account.
 - **Unassign** — frees the seat for someone else.
 - **Change plan** — the prompt shows the new plan's price per seat. An upgrade applies now with a prorated charge, and a downgrade is scheduled for renewal.
 - **End at renewal** or **Reinstate**.
@@ -9904,7 +9906,7 @@ Bearly Platform, at [platform.bearly.ai](https://platform.bearly.ai), is where a
 
 
 
-From Bearly Chat, open the account menu at the bottom of the sidebar and select **Bearly Platform**; it opens in your browser. Links to an organization's old Chat tabs open the matching Platform page.
+From Bearly Chat, open the account menu at the bottom of the sidebar and select **Bearly Platform**; it opens in your browser. From the desktop app or the iOS app, your browser opens Platform already signed in to the same account; if that hand-off doesn't finish, Platform asks you to sign in. Links to an organization's old Chat tabs open the matching Platform page.
 
 **What other people see:** a member who isn't an admin sees "Bearly Platform is for organization and group admins" with **Open in Bearly Chat**, and keeps their organization's page in Chat. Someone with no organization sees "You're not in an organization yet" with **Create an organization**.
 
@@ -10359,7 +10361,7 @@ To stop a request, open **Change email** again and select **Cancel request**. On
 1. Open **Settings** → **Profile** and, beside **Delete account**, select **Delete** — the dialog lists what's deleted and what's kept.
 2. Review the subscription note. A web subscription is canceled when the deletion runs, so cancel first if it could renew in the next 24 hours. An App Store subscription isn't canceled, and unused time and credits aren't refunded. **Manage subscription** helps you cancel.
 3. Select **Email verification code** — while the code is on its way, **Before you go** asks why you're deleting your account. Answering is optional: pick a reason or write a note and select **Continue**, or select **Skip**. Bearly stores only your answer, without your email or account, and it has no effect on the deletion. Anything you write in the note is kept as written.
-4. Enter the six-digit **Verification code** and your full **Account email**, then select **Schedule account deletion**.
+4. Enter the six-digit **Verification code** and your full **Account email**, then select **Schedule account deletion**. If the email doesn't match, the field says "Type the complete account email to confirm deletion." Editing either field clears an earlier error.
 5. Save the **Deletion receipt** and scheduled time — Bearly also emails the schedule to your account address.
 
 
@@ -11423,7 +11425,8 @@ See [Projects](https://bearly.ai/docs/manual/projects.md).
 | "Desktop sign-in didn't finish. Make sure Bearly is open. If your browser blocks local network access, allow it for this site, then try again." | The browser couldn't hand the sign-in to the desktop app | Keep the desktop app open, allow local network access if asked, and select **Retry desktop sign-in** |
 | "Bearly will soon need macOS 13 or later. Update macOS in System Preferences to keep getting Bearly updates and security fixes." | The desktop app is on a Mac with macOS 12 or older, and upcoming versions need macOS 13 | Update macOS; **How to update** opens Apple's steps. Bearly still works on macOS 12 for now, and you can close the note |
 | A device you don't recognize in **Settings** → **Devices** | Your account is signed in there | Select **Sign out** on it, or **Sign out all other devices** |
-| The browser extension asks you to connect again | It was disconnected, or its key was removed under **Settings** → **Devices** → **Browser extension and API keys** | Open the extension and select **Sign in with Bearly** |
+| The browser extension shows **Connect Bearly** again, or says "You were signed out. Connect Bearly to continue." | It was disconnected, or its key was removed under **Settings** → **Devices** → **Browser extension and API keys**. Your extension conversations and settings stay | Open the extension and select **Sign in with Bearly** |
+| "Bearly needs to update to continue." in the browser extension | The extension is older than Bearly allows | Update the extension in Chrome, then try again |
 
 See [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md) and [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
 

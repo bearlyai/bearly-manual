@@ -43,7 +43,7 @@ Each of these is a building block whose output the next step can use. [Building 
 
 ## Where it runs
 
-Mac, Windows, Linux, iOS, web, and Chrome. There is no Android app; on Android, use Bearly in your phone's browser. Your chats sync across the web app, the desktop app, and the iOS app. The desktop app adds the features that need your computer: Bearly Browser, Work locally, Computer Use, installed skills, and running Routines. [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md) has the full platform table.
+Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, install the app from Google Play or use Bearly in your phone's browser. Your chats sync across the web app, the desktop app, and the iOS app. The desktop app adds the features that need your computer: Bearly Browser, Work locally, Computer Use, installed skills, and running Routines. [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md) has the full platform table.
 
 ## Plans
 

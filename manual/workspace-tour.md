@@ -71,7 +71,7 @@ The launcher is the screen a new chat opens on. Get there with **New chat** or *
 - **Strip controls.** While the chat prepares, the context strip shows **Work locally**, **Permissions**, and **Connectors**; they work once the chat has loaded.
 - **Tips.** Short notes appear under the composer, labeled **Tip**, **Note**, **What's new**, or **Required**, and you get at most one tip a day. Dismissing one hides tips for the rest of the day on all your devices. A **Required** notice blocks sending until you select **Acknowledge**.
 
-When a release newer than the last one you saw on this device is out, **What's New** opens on its own in the bottom-right corner of the window, with **Highlights**, **Also new**, and **Fixes & improvements**. To open it yourself, use the command menu → **Show all...** → **Show Release Notes**.
+When a release newer than the last one you saw on this device is out, **What's New** opens on its own in the bottom-right corner of the window, with **Highlights**, **Also new**, and **Fixes & improvements**. To open it yourself, search for **What's New** in the command menu.
 
 ## The chat screen
 
@@ -101,7 +101,7 @@ The chat's title sits at the top center, and the thread scrolls up behind it. In
 
 ### The side panel
 
-Files, file previews, Canvas, and an answer's steps open as tabs in one panel to the right of the chat. Drag its edge to resize it (double-click the edge to reset), and close it with <kbd>Esc</kbd> or **Close panel** at its top right; each tab also has its own close button. In windows narrower than 900 pixels the panel covers the chat. On a phone it's a full-screen sheet: **‹ Chat** goes back, and the count at the top lists the open items.
+Files, file previews, Canvas, and an answer's steps open as tabs in one panel to the right of the chat. Drag its edge to resize it (double-click the edge to reset), and close it with <kbd>Esc</kbd> or **Close panel** at its top right; each tab also has its own close button. In windows narrower than 900 pixels the panel covers the chat. Hover over a tab to read its full title. On a phone it's a full-screen sheet: **‹ Chat** goes back, and the count at the top lists the open items.
 
 - **Files.** Every file in the chat, newest first and grouped by day, with **Search files** and **All**, **Uploaded**, **Generated**, and **Project** filters, each with a count. Photos and PDFs show thumbnails, Canvas documents are listed too, and each file has **Jump to message**. Opening a photo opens the image viewer on every image in the chat.
 - **A file or Canvas.** Opens as its own tab. See [Documents](https://bearly.ai/docs/manual/capabilities/documents.md) and [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md).
@@ -134,7 +134,7 @@ While you edit an earlier message, the strip shows **Editing message** with **Ca
 
 Press <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd> on Windows and Linux) or select the chat's title → **All commands**. It shows the chat's title, a **Search...** box, and two groups:
 
-- **Actions:** **New**, **Delete & New**, **Delete**, **Rename** (opens the chat's title for editing), **Refresh Chat**, **Generate New Name**, **Download as Markdown**, **New Routine** (Pro and higher), **Turn on meeting mode** (or **Turn off meeting mode**), and **Show all...**, which adds **Show Release Notes**.
+- **Actions:** **New**, **Delete & New**, **Delete**, **Rename** (opens the chat's title for editing), **Refresh Chat**, **Generate New Name**, **Download as Markdown**, **New Routine** (Pro and higher), **Turn on meeting mode** (or **Turn off meeting mode**), and **Show all...**, which adds **What's New**.
 - **Switch Chats:** every chat, including project chats. In meeting mode, chats appear only once you type a search.
 
 See [Keyboard shortcuts](https://bearly.ai/docs/manual/chat/shortcuts.md).
@@ -202,7 +202,7 @@ See [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md).
 
 ## On phones and in the iOS app
 
-There's no Android app; on Android, use Bearly in your phone's browser. Bearly runs on Mac, Windows, Linux, iOS, web, and Chrome. On a phone-sized screen, Bearly tells the AI you're on a phone and asks it to keep answers brief and prefer lists over tables.
+Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, install the app from Google Play or use Bearly in your phone's browser. On a phone-sized screen, Bearly tells the AI you're on a phone and asks it to keep answers brief and prefer lists over tables.
 
 | Area | Phone browser | iOS app |
 |---|---|---|

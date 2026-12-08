@@ -405,7 +405,8 @@ See [Projects](https://bearly.ai/docs/manual/projects.md).
 | "Desktop sign-in didn't finish. Make sure Bearly is open. If your browser blocks local network access, allow it for this site, then try again." | The browser couldn't hand the sign-in to the desktop app | Keep the desktop app open, allow local network access if asked, and select **Retry desktop sign-in** |
 | "Bearly will soon need macOS 13 or later. Update macOS in System Preferences to keep getting Bearly updates and security fixes." | The desktop app is on a Mac with macOS 12 or older, and upcoming versions need macOS 13 | Update macOS; **How to update** opens Apple's steps. Bearly still works on macOS 12 for now, and you can close the note |
 | A device you don't recognize in **Settings** → **Devices** | Your account is signed in there | Select **Sign out** on it, or **Sign out all other devices** |
-| The browser extension asks you to connect again | It was disconnected, or its key was removed under **Settings** → **Devices** → **Browser extension and API keys** | Open the extension and select **Sign in with Bearly** |
+| The browser extension shows **Connect Bearly** again, or says "You were signed out. Connect Bearly to continue." | It was disconnected, or its key was removed under **Settings** → **Devices** → **Browser extension and API keys**. Your extension conversations and settings stay | Open the extension and select **Sign in with Bearly** |
+| "Bearly needs to update to continue." in the browser extension | The extension is older than Bearly allows | Update the extension in Chrome, then try again |
 
 See [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md) and [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
 

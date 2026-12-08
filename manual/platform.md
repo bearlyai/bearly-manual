@@ -27,7 +27,7 @@ Bearly Platform, at [platform.bearly.ai](https://platform.bearly.ai), is where a
 
 
 
-From Bearly Chat, open the account menu at the bottom of the sidebar and select **Bearly Platform**; it opens in your browser. Links to an organization's old Chat tabs open the matching Platform page.
+From Bearly Chat, open the account menu at the bottom of the sidebar and select **Bearly Platform**; it opens in your browser. From the desktop app or the iOS app, your browser opens Platform already signed in to the same account; if that hand-off doesn't finish, Platform asks you to sign in. Links to an organization's old Chat tabs open the matching Platform page.
 
 **What other people see:** a member who isn't an admin sees "Bearly Platform is for organization and group admins" with **Open in Bearly Chat**, and keeps their organization's page in Chat. Someone with no organization sees "You're not in an organization yet" with **Create an organization**.
 

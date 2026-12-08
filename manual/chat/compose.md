@@ -190,6 +190,8 @@ Some chats can't take a new message while an answer runs: end-to-end encrypted c
 
 
 
+The group heading stays visible as you scroll through its messages.
+
 **Send now** doesn't stop the answer. Bearly finishes the step it's running, reads your message, and keeps going with it in the same answer: your message shows in the chat, and the answer continues below it. If the answer finishes before it gets to your message, the message goes back to the top of **Up next** and goes out as soon as the answer ends. When nothing is running, **Send now** sends the message right away.
 
 In a shared chat, only the person who started an answer can add to it. While someone else's answer runs, your message waits under **Up next**, and the send button's tooltip reads "Send after this reply".
