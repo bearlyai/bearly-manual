@@ -92,7 +92,7 @@ Details: [Documents](https://bearly.ai/docs/manual/capabilities/documents.md).
 | **Read Doc** `/read-document` and **Scan Doc** `/find-in-document` | A document and the pages to read, or exact text to find in up to 20 documents | Page text, or each match with its page, line, and surrounding text, grouped by file | Any | All | Yes | Yes |
 | **Summarize Doc** `/summarize` | A long document | A **Deep Summary** in the reply | Any | All | Yes | No |
 | **Document editor** `/document` | A document task, plus any PDF, Word, PowerPoint, or Excel files in the chat to work on | New or edited files: filled PDF forms, .docx files with tracked changes, decks, spreadsheets with formulas | Any | All | No | No |
-| **Translate Document** (ask in words) | A Word .docx file in the chat, up to 50 MB and 200,000 characters, and a target language | A new translated .docx with the same layout; the original stays as it was | Any | All | Yes | No |
+| **Translate Document** (ask in words) | A Word .docx file in the chat, up to 50 MB and about 100,000 characters, and a target language | A new translated .docx with the same layout; the original stays as it was | Any | All | Yes | No |
 | **Fix Grammar** `/grammar` | A passage of text | An editor card with suggested fixes you accept one at a time or all at once | Any | All | No | No |
 | **Chat files** `/create-file`, `/edit-file`, `/read-file`, `/rename-file`, `/files` | Content the AI writes, or a file already in the chat | Pages (HTML), Markdown, plain text, CSV, and JSON files, with a new version on every edit; editing an uploaded text file saves an edited copy; or an existing file's card shown again, with no new version | Any | All | Yes | No |
 

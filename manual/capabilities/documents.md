@@ -265,7 +265,7 @@ Translate Document translates a Word (.docx) file into another language and retu
 
 **What you get:** a new Word file named after the original with the language added, shown as a file card in the chat.
 
-**Limits:** Word .docx files only; PDFs and other formats aren't translated. Up to 50 MB and 200,000 characters of text. Translated text can wrap differently, so line breaks and page breaks may move. A read-only chat can't save the translation. A translation that fails or that the model declines saves no file, isn't charged, and isn't retried automatically. Each translation counts toward the 5 paid lookups one answer makes before it asks; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
+**Limits:** Word .docx files only; PDFs and other formats aren't translated. Up to 50 MB and about 100,000 characters of text (roughly 40 pages); documents with many formatting changes reach the limit sooner. A longer document is refused before anything is charged: split it into smaller Word files and translate each one. Translated text can wrap differently, so line breaks and page breaks may move. A read-only chat can't save the translation. A translation that fails, that the model declines, or that runs too long to finish saves no file, isn't charged, and isn't retried automatically. Each translation counts toward the 5 paid lookups one answer makes before it asks; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
 
 **Runs in:** every app platform. Routines: yes, on a Word file in the routine's chat. Council experts: no.
 

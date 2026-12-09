@@ -3972,7 +3972,7 @@ Translate Document translates a Word (.docx) file into another language and retu
 
 **What you get:** a new Word file named after the original with the language added, shown as a file card in the chat.
 
-**Limits:** Word .docx files only; PDFs and other formats aren't translated. Up to 50 MB and 200,000 characters of text. Translated text can wrap differently, so line breaks and page breaks may move. A read-only chat can't save the translation. A translation that fails or that the model declines saves no file, isn't charged, and isn't retried automatically. Each translation counts toward the 5 paid lookups one answer makes before it asks; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
+**Limits:** Word .docx files only; PDFs and other formats aren't translated. Up to 50 MB and about 100,000 characters of text (roughly 40 pages); documents with many formatting changes reach the limit sooner. A longer document is refused before anything is charged: split it into smaller Word files and translate each one. Translated text can wrap differently, so line breaks and page breaks may move. A read-only chat can't save the translation. A translation that fails, that the model declines, or that runs too long to finish saves no file, isn't charged, and isn't retried automatically. Each translation counts toward the 5 paid lookups one answer makes before it asks; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
 
 **Runs in:** every app platform. Routines: yes, on a Word file in the routine's chat. Council experts: no.
 
@@ -6844,7 +6844,7 @@ Details: [Documents](https://bearly.ai/docs/manual/capabilities/documents.md).
 | **Read Doc** `/read-document` and **Scan Doc** `/find-in-document` | A document and the pages to read, or exact text to find in up to 20 documents | Page text, or each match with its page, line, and surrounding text, grouped by file | Any | All | Yes | Yes |
 | **Summarize Doc** `/summarize` | A long document | A **Deep Summary** in the reply | Any | All | Yes | No |
 | **Document editor** `/document` | A document task, plus any PDF, Word, PowerPoint, or Excel files in the chat to work on | New or edited files: filled PDF forms, .docx files with tracked changes, decks, spreadsheets with formulas | Any | All | No | No |
-| **Translate Document** (ask in words) | A Word .docx file in the chat, up to 50 MB and 200,000 characters, and a target language | A new translated .docx with the same layout; the original stays as it was | Any | All | Yes | No |
+| **Translate Document** (ask in words) | A Word .docx file in the chat, up to 50 MB and about 100,000 characters, and a target language | A new translated .docx with the same layout; the original stays as it was | Any | All | Yes | No |
 | **Fix Grammar** `/grammar` | A passage of text | An editor card with suggested fixes you accept one at a time or all at once | Any | All | No | No |
 | **Chat files** `/create-file`, `/edit-file`, `/read-file`, `/rename-file`, `/files` | Content the AI writes, or a file already in the chat | Pages (HTML), Markdown, plain text, CSV, and JSON files, with a new version on every edit; editing an uploaded text file saves an edited copy; or an existing file's card shown again, with no new version | Any | All | Yes | No |
 
