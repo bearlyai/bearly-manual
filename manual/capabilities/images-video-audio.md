@@ -259,7 +259,7 @@ Voice Studio is where you write a script, pick a voice, direct the delivery, and
 
 2. Pick what you're making under "What are you making?": **Video voiceover**, **Podcast intro**, **Audiobook**, **Proofread by ear**, **Announcement**, or **Wind-down** — each preset picks an engine, three suggested voices, and a delivery.
 3. Edit the script — the box reads "Write a script, or start from the conversation above…". **Use reply** and **Use my message** fill it from the chat. A counter shows the characters and an estimated length.
-4. Choose a voice under **Cast** — select ▶ on a card to hear it read your opening line. Suggested voices are marked with a dot.
+4. Choose a voice under **Cast** — select ▶ on a card to hear it read your opening line. Suggested voices are marked with a dot. With the **AssemblyAI** engine, each card shows its language; pick one in the language of your script. AssemblyAI speaks 25 languages and takes no delivery direction, so the delivery box is hidden.
 5. Direct the delivery — type it ("Direct the delivery, e.g. warm and unhurried") or pick "Warm and calm", "Bright and upbeat", "Clear and measured", "Dramatic", or "Whispered".
 6. Select **Generate** (or press <kbd>⌘</kbd> <kbd>Enter</kbd> in the script box, <kbd>Ctrl</kbd> <kbd>Enter</kbd> on Windows and Linux) for one take, or **Compare 3** to record the script in your chosen voice and two others at once; after you pick a preset, those are its three suggested voices. When the studio is collapsed, **Hear this reply** records the latest answer.
 
