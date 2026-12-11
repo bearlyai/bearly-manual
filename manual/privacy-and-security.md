@@ -107,7 +107,7 @@ Turn on **EU-hosted models only** to run chat models, OCR (reading text from PDF
 - While settings load, the switch stays on and you can't change it. If sync fails, you see "Settings sync is unavailable. EU-hosted models remain required until Bearly reconnects." If your organization turns it on for you, the switch is locked on and reads "Your organization requires this."
 - When the setting applies to you, models draw from your credits at their EU rates. Azure's EU rates are about 20% higher than its global rates, and Google Cloud, AWS Bedrock, and Mistral are 10% higher. AssemblyAI costs the same. Bearly Fast uses Gemini 3.8 Flash in the EU and uses more credits per message than standard Bearly Fast. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
-**Combines with:** [Zero Data Retention only](#zero-data-retention-only). You can turn on both. The Gemini EU models and Bearly Fast are hidden because their EU versions aren't marked zero-retention. Mistral OCR's EU version isn't marked zero-retention either. Organization admins can set the EU rule for their managed domains in [Platform settings](https://bearly.ai/docs/platform/settings.md#eu-hosting).
+**Combines with:** [Zero Data Retention only](#zero-data-retention-only). You can turn on both. The Gemini EU models and Bearly Fast are hidden because their EU versions aren't marked zero-retention. Mistral OCR's EU version is zero-retention, so PDFs and images are still read. Organization admins can set the EU rule for their managed domains in [Platform settings](https://bearly.ai/docs/platform/settings.md#eu-hosting).
 
 ## End-to-end encryption
 
