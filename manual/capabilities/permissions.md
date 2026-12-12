@@ -183,7 +183,7 @@ On a managed organization, Full access eligibility is a separate setting from fe
 
 A member without Full access also can't answer **This chat** or **Always**: cards offer only **Deny** and **Once**, with "Your team requires asking each time.", and the Permissions panel and Settings show every kind as **Ask**. Answers they saved earlier stop applying but aren't deleted.
 
-Group administrators can't grant Full access. Allowing it doesn't turn on tools your policies turn off. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
+Group administrators can't grant Full access. Allowing it doesn't turn on tools your policies turn off: when a policy turns off **Work locally**, **Computer Use**, **Browser**, **Chrome extension browser**, **Skill scripts**, or **MCP Connectors**, Bearly's servers refuse Full access for that tool whichever app asks for it, with "Your organization does not allow this tool." See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 
 ## Try this
 

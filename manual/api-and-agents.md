@@ -81,7 +81,7 @@ curl https://api.bearly.ai/v1/chat/completions \
 
 ### Models
 
-Call `GET https://api.bearly.ai/v1/models` for the current list; each model lists the formats it supports. Use a model only with a format it supports. `bearly-fast`, `bearly-pro`, and `bearly-ultra` are the app's **Bearly Fast**, **Bearly Pro**, and **Bearly Ultra**. Those names stay stable while the model behind them may improve, so they're the safest choice for code you don't want to update. A model that's removed returns `model_not_found`; Bearly never switches your request to a different model.
+Call `GET https://api.bearly.ai/v1/models` for the current list; each model lists the formats it supports. Use a model only with a format it supports. `bearly-fast`, `bearly-pro`, and `bearly-ultra` are the app's **Bearly Fast**, **Bearly Pro**, and **Bearly Ultra**. Those names stay stable while the model behind them may improve, so they're the safest choice for code you don't want to update. A model that's removed returns `model_not_found`. Before a model retires, Bearly emails the accounts that call it; see [When a model retires](https://bearly.ai/docs/manual/chat/models.md#when-a-model-retires).
 
 ### Billing and limits
 
@@ -109,7 +109,7 @@ Other errors come from the model provider, passed through unchanged. Full exampl
 
 ## Scripts inside Bearly
 
-When Bearly writes and runs a script for you, in [Work locally](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#work-locally) or a skill script, the built-in **Bearly AI Models** skill lets that script call Bearly's models: chat models, image generation, document text recognition, web search, HTML-to-PDF, and audio transcription. The script gets a short-lived token, supplied to each run automatically and good for about five minutes; it works only for model calls. You don't create or paste an API key, and usage counts on your account.
+When Bearly writes and runs a script for you, in [Work locally](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#work-locally) or a skill script, the built-in **Bearly AI Models** skill lets that script call Bearly's models: chat models, image generation, document text recognition, web search, HTML-to-PDF, and audio transcription. The script gets a short-lived token, supplied to each run automatically and good for about five minutes; it works only for model calls. You don't create or paste an API key, and usage counts on your account. Your organization's policy applies to these calls just as it does in chat: if it turns off a feature such as **Images**, or turns off **Transcription**, **Meetings**, and **Cloud dictation** together, the script's request is refused before it runs or is charged, with a sentence such as "Your team's policy turns off image generation."
 
 ```text
 Use the Bearly AI Models skill. Write a script that reads every .txt file in this folder, asks a fast model for a one-line summary of each, and writes summaries.csv. Try 5 files first.
@@ -219,4 +219,4 @@ An outside agent that answers "how do I…" questions about Bearly from the manu
 - [Related: Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md)
 - [Related: Use the Bearly API](https://bearly.ai/docs/api-access.md)
 - [Related: Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md)
-- [Related: Let Bearly use a browser, your files, and your computer](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md)
+- [Related: Choose and compare models](https://bearly.ai/docs/manual/chat/models.md)

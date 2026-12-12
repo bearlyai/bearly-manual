@@ -132,6 +132,7 @@ Messages that mean an admin turned something off:
 |---|---|
 | "Routines are turned off by your team's policy." | Ask your admin to allow **Routines** |
 | "Disabled by policy." on a project setting | Ask your admin |
+| "Your team's policy turns off _feature_.", such as image generation or web search, from a script or an API call | Ask your admin to turn that feature on. Your organization's feature switches apply to scripts and API keys as well as the app; see [Organizations](https://bearly.ai/docs/manual/organizations.md#which-policy-applies) |
 | "Dictation is disabled by your team" or "Your team has disabled audio transcription." | Ask your admin to allow **Cloud dictation** |
 | "Disabled by your workspace" in **Chrome extension** settings | Ask your admin to allow **Chrome extension browser** |
 | "Your team policy does not allow a publishing audience." | Ask your admin to allow **Public links** or **Share with people and teams** |
@@ -280,6 +281,7 @@ See [Research](https://bearly.ai/docs/manual/capabilities/research.md).
 | **Full access** with a **Paused** badge | The server or this device can't grant Full access right now. The chat keeps your choice and asks before using tools meanwhile | Open **Permissions** and read the notice; the next rows cover each one |
 | "Update Bearly to keep using Full access on this device. Until then, Bearly asks before using tools." | The desktop app is too old | Update the desktop app |
 | "Your team turned off Full access. Bearly asks before using tools until your team turns it back on." | Your admin turned it off | Ask your admin |
+| "Your organization does not allow this tool." when Full access is requested for a tool | Your organization's policy turns that tool off, so Full access can't cover it | Ask your admin to turn the tool on in your policy |
 | "Full access isn't available right now. Bearly asks before using tools until it is, then turns Full access back on." | A temporary block | Nothing to do; it turns back on by itself. You can also select **Resume full access** |
 | **Start new chats in Full access** shows "Full Access is not available yet.", "Full Access is unavailable for this account.", or "Your team administrator turned off Full Access." | Full access isn't available to your account here | Use **Ask first**, or ask your admin |
 | "Could not check Full Access availability. Try again when connected." | Bearly couldn't reach its server | Check your connection and try again |

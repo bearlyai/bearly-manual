@@ -99,7 +99,7 @@ Publishing gives a Page its own link on bearly.sh. It happens in two stages: **p
 
 To share the whole conversation instead of one file, select **Share** in the top-right corner of the chat; preparation starts right away. Your full conversation isn't shared: Bearly writes a Page with the substance itself, such as the answer, plan, findings, or the finished version of a creative piece, and you review it before publishing. If you close the prepared Page, select the **Share** icon again: **Review and publish** reopens it, and **Make a new one** prepares a fresh version.
 
-**While it prepares:** **Stop building** cancels ("Building stopped. Nothing was published."). Closing the screen with its **×** returns you to the chat without cancelling. If the artwork can't be made, the popover says "The image model could not make artwork. Review the simple preview before publishing."
+**While it prepares:** **Stop building** cancels ("Building stopped. Nothing was published."). Closing the screen with its **×** returns you to the chat without cancelling. If the artwork can't be made, the popover says "The image model could not make artwork. Review the simple preview before publishing." If your organization turned off **Images**, Share uses the simple artwork from the start and shows no notice.
 
 **After publishing:**
 

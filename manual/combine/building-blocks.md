@@ -252,10 +252,10 @@ Some chat models also need Pro or Analyst; the model picker opens **Billing** if
 
 ### Organization controls
 
-In an organization, an admin's policy can turn off any block. The `/` label then disappears, and a reference can't bring it back. Some controls switch off several blocks at once:
+In an organization, an admin's policy can turn off any block. The `/` label then disappears, and a reference can't bring it back. A script that calls Bearly's models directly can't either: with **Images** off, for example, a Bearly AI Models script that asks for an image gets "Your team's policy turns off image generation." Some controls switch off several blocks at once:
 
 - **Web** off removes Web Search, Image Search, Read Site, Deep Research, Scholar, YouTube, Best Pick, hotel search, company filings and economic data, the property, sanctions, and package lookups, and the everyday lookups.
-- **Chat web search** off removes Image Search, Deep Research, Best Pick, Scholar's search of journal sites, and YouTube's **Find** and **Check claims**.
+- **Chat web search** off removes Web Search, Image Search, Deep Research, Best Pick, Scholar's search of journal sites, and YouTube's **Find** and **Check claims**. Read Site still works.
 - **File uploads** off removes attaching files, screen sharing, Get Video, viewing X videos, and the files YouTube saves; it also blocks uploads to a project's **Files** tab and **Sync a folder**. The image editor loses its **Add** tile, so it works only on images already in the chat, and prompt template file fields lose their paperclip. A photo or other non-text file sent from one of Bearly's tool pages is left out of the new chat; its text and any text files still arrive.
 - **Run Python** off removes both `/python` and `/document`. Charts then work only on a CSV that's already prepared, or one made with **Work locally** in the desktop app.
 - **Sharing** off removes Share. **Public links** and **Share with people and teams** decide who can open a published Page.
@@ -293,11 +293,11 @@ See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md
 
 ### Zero Data Retention only
 
-Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It governs chat models, text to speech, and image and video models. Council of Experts uses only models you're allowed, so its lineup can get shorter. It doesn't govern transcription or voice-call models, or research services such as Web Search, Deep Research, People Search, and Read Site. Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
+Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It governs chat, text-to-speech, image, video, and transcription models. Council of Experts uses only models you're allowed, so its lineup can get shorter. It doesn't govern voice-call models, text extraction from files, or research services such as Web Search, Deep Research, People Search, and Read Site. Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
 
 ### EU-hosted models only
 
-With **EU-hosted models only** on, chats, OCR, and transcription use EU-hosted models. A chain that calls a model without EU hosting can't use that model. If the organization also turns on **Also turn off outside tools**, steps that call services outside the EU, such as Web Search, can't run. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
+With **EU-hosted models only** on, chats, OCR, and transcription use EU-hosted models. A chain that calls a model without EU hosting can't use that model. If the organization also turns on **Also turn off outside tools**, steps that call services outside the EU, such as Web Search, can't run. Maps and Weather still run from EU and EEA sources, without reviews, transit, fuel and charger data, search along a route, weather alerts, air quality, pollen, or past weather. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
 
 ### Approvals and Full access
 
@@ -307,6 +307,7 @@ With **EU-hosted models only** on, chats, OCR, and transcription use EU-hosted m
 - In **Code Mode**, one card covers every kind of action a step will take, answered **Deny**, **Once**, **This chat**, or **Always** for the whole step. Deleting, reading your other chats, and the per-reply limits still ask on their own. See [One card for a whole step](https://bearly.ai/docs/manual/capabilities/permissions.md#one-card-for-a-whole-step).
 - **Full access** lets one chat on one device use your enabled tools without asking. It still asks before deleting, connecting a new service, reading your other chats, giving a routine browser access or unattended local access, sending or spending past a reply's limits, People Search lookups, and for Computer Use safety checks and certificate warnings.
 - On the web and phones, Full access covers connectors only.
+- Full access never covers a tool your organization's policy turned off; Bearly's servers refuse it with "Your organization does not allow this tool."
 - Routines have their own **Permission mode**, turned on from the desktop device that runs them.
 
 See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md).

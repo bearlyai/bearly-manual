@@ -198,7 +198,7 @@ Compared with ChatGPT, Claude, Gemini, Microsoft Copilot, Microsoft 365 Copilot,
 
 - Bearly doesn't train AI models on your chats. No ads. We don't sell your data.
 - AI labs never learn who is asking: no name, account, or IP address reaches them. Anything you type about yourself is still part of your message.
-- Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It covers chat models.
+- Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It covers chat, text-to-speech, image, video, and transcription models.
 - Turn on end-to-end encryption and your new chats are encrypted on your devices. Bearly stores and syncs only the locked copies, and can't read those chats: not the messages, the titles, or the files. It's opt-in and in beta. Each message still goes to the model you chose to get an answer.
 - Chats and files are encrypted at rest, each with its own key.
 - Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers.
@@ -1307,7 +1307,7 @@ When an organization's allow-list names fewer than five models, every allowed mo
 
 ## Zero Data Retention only
 
-Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. This applies to chat models, text to speech, and image and video models (see [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#zero-data-retention-only)).
+Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. This applies to chat models, text to speech, image and video models, and transcription (see [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#zero-data-retention-only)).
 
 **Use it when:** you want your chats to run only on zero-retention models.
 **You need:** Nothing extra. Any plan.
@@ -1328,6 +1328,32 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 On a paid plan, using up your plan's credits doesn't end the conversation. A notice above the composer reads "You're out of credits. Chat continues with Bearly Fast or Bearly Pro. Features like transcription need credits." with **View billing**. If your organization's allowance for you is used up, it reads "You've used your team allowance. Chat continues with Bearly Fast until it resets." with **View usage**. While either notice shows, the picker offers only the models you can still use.
 
 **Limits:** Paid tools still need credits. The Free plan has no fallback: when its allowance runs out, Bearly asks you to upgrade or wait for the reset. See [Plans and credits](https://bearly.ai/docs/manual/plans-and-credits.md).
+
+## When a model retires
+
+AI companies shut down older models on a set date. If your account used a model that's retiring, Bearly emails you 30 days, 7 days and 1 day before that date. Each email names the model, the date and the model to switch to. You get a later reminder only if your account used the model again after the previous one.
+
+**Use it when:** you get one of these emails, or you call Bearly's models from your own code.
+**You need:** Nothing. The emails go to the address on your Bearly account.
+
+
+
+1. In Bearly, open the model picker and choose the replacement the email names. Your chats keep their history.
+2. In your own code, change the `model` value to the replacement's name, for example `"gpt-4o-mini"` to `"gpt-6-luna"`. Then check the settings below.
+
+
+
+**Settings that change** when you move from GPT-4o, GPT-4o Mini, GPT 4.1 or GPT 4.1 Mini to GPT 6 Luna:
+
+| What your code sends | What to do |
+|---|---|
+| `max_tokens` | Send `max_completion_tokens` instead |
+| `temperature` | Also send `"reasoning_effort": "none"`, or leave `temperature` out |
+| `presence_penalty` or `frequency_penalty` | Remove them |
+
+**What you get:** If you're an organization admin, you also get one summary per reminder. It lists each member who still uses the model, once, with their teams, however many teams you run.
+**Limits:** After the date, the old model stops working. If your organization allows only certain models, add the replacement before the date, or those members will be blocked.
+**Combines with:** [The Bearly API](https://bearly.ai/docs/manual/api-and-agents.md#the-bearly-api), where `GET /v1/models` lists the models you can call today.
 
 ## Compare models on the same prompt
 
@@ -2922,7 +2948,7 @@ Maps searches places, reads place details and reviews, plans routes with travel 
 
 **What you get:** a map or route card for the final answer; intermediate lookups stay in the background. When the embedded map isn't available, a route card draws the route line instead. Gas prices and charger availability are in the answer, not on the card: each pump price with its fuel type and when it was last updated, and for chargers the connector types, top charging speed, number of plugs, and how many are free or out of service.
 
-**Limits:** place searches return up to 20 results and reach up to 50 km from the point you give. Routes cover driving (traffic-aware, the default), walking, bicycling, and transit, with up to three stops in between; transit routes use either an arrival or a departure time. A travel-time matrix covers up to 10 origins by 10 destinations, and a search along a route returns up to 10 places. Review reading covers up to 450 reviews across relevant, newest, and lowest-rated. A place you name wins over your location; otherwise Bearly uses your device's location, then an approximate location from your network, and says when it does. Gas prices and charger counts are the latest reports for each place, not live readings, and Bearly says when each was updated. Free-plug counts appear only for charging networks that report them; a missing count means unknown, not zero. Charging prices aren't available.
+**Limits:** place searches return up to 20 results and reach up to 50 km from the point you give. Routes cover driving (traffic-aware, the default), walking, bicycling, and transit, with up to three stops in between; transit routes use either an arrival or a departure time. A travel-time matrix covers up to 10 origins by 10 destinations, and a search along a route returns up to 10 places. Review reading covers up to 450 reviews across relevant, newest, and lowest-rated. A place you name wins over your location; otherwise Bearly uses your device's location, then an approximate location from your network, and says when it does. Gas prices and charger counts are the latest reports for each place, not live readings, and Bearly says when each was updated. Free-plug counts appear only for charging networks that report them; a missing count means unknown, not zero. Charging prices aren't available. If your organization allows only EU-hosted services and turns off outside tools, Maps uses TomTom's EU service for places, addresses, place details, driving, walking, and cycling routes, and travel times; reviews, transit, gas prices, charger availability, and search along a route are unavailable, and the iOS app refuses Maps. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
 
 **Runs in:** every app platform. Routines: no. Council experts: no.
 
@@ -2950,7 +2976,7 @@ Weather reads current conditions, forecasts, official alerts, past weather, air 
 
 **What you get:** a card for current conditions, forecasts, alerts, air quality, or pollen; a forecast card shows up to 24 hours and an alerts card up to five alerts. Past weather comes back as text.
 
-**Limits:** forecasts default to the next 24 hours or 7 days; ask for a longer window when you need it. Alerts, air quality, and pollen aren't fetched with every forecast, so ask for them when you need them. Past weather covers one range (up to 366 days daily or 31 days hourly) or up to 20 separate dates. Air-quality forecasts reach 96 hours ahead and history 30 days back; pollen forecasts reach five days.
+**Limits:** forecasts default to the next 24 hours or 7 days; ask for a longer window when you need it. Alerts, air quality, and pollen aren't fetched with every forecast, so ask for them when you need them. Past weather covers one range (up to 366 days daily or 31 days hourly) or up to 20 separate dates. Air-quality forecasts reach 96 hours ahead and history 30 days back; pollen forecasts reach five days. If your organization allows only EU-hosted services and turns off outside tools, Weather gives current conditions and forecasts from MET Norway; alerts, air quality, pollen, and past weather are unavailable, and the iOS app refuses Weather.
 
 **Runs in:** every app platform. Routines: no. Council experts: no.
 
@@ -4488,7 +4514,7 @@ Publishing gives a Page its own link on bearly.sh. It happens in two stages: **p
 
 To share the whole conversation instead of one file, select **Share** in the top-right corner of the chat; preparation starts right away. Your full conversation isn't shared: Bearly writes a Page with the substance itself, such as the answer, plan, findings, or the finished version of a creative piece, and you review it before publishing. If you close the prepared Page, select the **Share** icon again: **Review and publish** reopens it, and **Make a new one** prepares a fresh version.
 
-**While it prepares:** **Stop building** cancels ("Building stopped. Nothing was published."). Closing the screen with its **×** returns you to the chat without cancelling. If the artwork can't be made, the popover says "The image model could not make artwork. Review the simple preview before publishing."
+**While it prepares:** **Stop building** cancels ("Building stopped. Nothing was published."). Closing the screen with its **×** returns you to the chat without cancelling. If the artwork can't be made, the popover says "The image model could not make artwork. Review the simple preview before publishing." If your organization turned off **Images**, Share uses the simple artwork from the start and shows no notice.
 
 **After publishing:**
 
@@ -4729,7 +4755,7 @@ Choose an action at the top of the editor:
 1. Pick an action and type in the prompt box — it reads "Describe the image you want to create…" or "What would you like to change?". For edits, say what changes and what stays.
 2. Optional: select **Refine** for a better-worded prompt, then **Use this** or **Dismiss** — Refine reads only your text, not the images.
 3. Add sources with **Add** ("Add images") in the thumbnail strip, or select a result in the strip to work on it. If your organization turned off **File uploads**, there's no **Add** tile and the editor reads "Choose an image below.": pick an image already in the chat from the strip.
-4. Run it — select a model under **Featured**, pick any model from **All models** ("Run with a model", "One image per click"), or reuse one under **Recent**. **Featured** offers **Fast**, **Good**, and **Nano Banana 2.1** for creating, editing, and combining; **Good**, **GPT Image 2.5 Sunburst**, and **GPT Image 2** for **Change area**; and only **GPT Image 2** for **Extend edges**, which has no **Recent** row. Other models that can extend edges stay under **All models**.
+4. Run it — select a model under **Featured**, pick any model from **All models** ("Run with a model", "One image per click"), or reuse one under **Recent**. **Featured** offers **Fast**, **Good**, and **Nano Banana 3** for creating, editing, and combining; **Good**, **Nano Banana 3**, and **GPT Image 2.5 Sunburst** for **Change area**; and only **GPT Image 2.5 Sunburst** for **Extend edges**, which has no **Recent** row. Other models that can extend edges stay under **All models**.
 
 
 
@@ -5003,7 +5029,7 @@ View Media lets Bearly look at images, watch video files, and see the pages of a
 
 - Organization admins turn these tools on or off with **Images**, **Video**, **Text to speech**, and **Transcription** under **Media & Creativity**. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 - An organization's **Model access** policy covers the image, video, text-to-speech, and transcription models too. A deny-list applies to them, and a provider group in it covers the image, video, speech, and transcription models that provider serves. An allow-list limits one of these tools only when it names one of that tool's models; allow-lists that name only chat models leave all four available. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
-- **Zero Data Retention only** applies to text to speech as well as chat models: Read aloud and Voice Studio use only the **OpenAI** engine, which has zero data retention. It also covers image and video models: image tools and the image editor use only zero-retention models. It doesn't cover transcription. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
+- **Zero Data Retention only** applies to text to speech as well as chat models: Read aloud and Voice Studio use only the **OpenAI** engine, which has zero data retention. It also covers image, video, and transcription models; every transcription model has zero data retention, so transcription keeps working with it on. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
 - [Routines](https://bearly.ai/docs/manual/capabilities/routines.md) can't generate images or video, run text to speech, or transcribe.
 
 ## Try this
@@ -6671,7 +6697,7 @@ On a managed organization, Full access eligibility is a separate setting from fe
 
 A member without Full access also can't answer **This chat** or **Always**: cards offer only **Deny** and **Once**, with "Your team requires asking each time.", and the Permissions panel and Settings show every kind as **Ask**. Answers they saved earlier stop applying but aren't deleted.
 
-Group administrators can't grant Full access. Allowing it doesn't turn on tools your policies turn off. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
+Group administrators can't grant Full access. Allowing it doesn't turn on tools your policies turn off: when a policy turns off **Work locally**, **Computer Use**, **Browser**, **Chrome extension browser**, **Skill scripts**, or **MCP Connectors**, Bearly's servers refuse Full access for that tool whichever app asks for it, with "Your organization does not allow this tool." See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 
 ## Try this
 
@@ -7004,10 +7030,10 @@ Some chat models also need Pro or Analyst; the model picker opens **Billing** if
 
 ### Organization controls
 
-In an organization, an admin's policy can turn off any block. The `/` label then disappears, and a reference can't bring it back. Some controls switch off several blocks at once:
+In an organization, an admin's policy can turn off any block. The `/` label then disappears, and a reference can't bring it back. A script that calls Bearly's models directly can't either: with **Images** off, for example, a Bearly AI Models script that asks for an image gets "Your team's policy turns off image generation." Some controls switch off several blocks at once:
 
 - **Web** off removes Web Search, Image Search, Read Site, Deep Research, Scholar, YouTube, Best Pick, hotel search, company filings and economic data, the property, sanctions, and package lookups, and the everyday lookups.
-- **Chat web search** off removes Image Search, Deep Research, Best Pick, Scholar's search of journal sites, and YouTube's **Find** and **Check claims**.
+- **Chat web search** off removes Web Search, Image Search, Deep Research, Best Pick, Scholar's search of journal sites, and YouTube's **Find** and **Check claims**. Read Site still works.
 - **File uploads** off removes attaching files, screen sharing, Get Video, viewing X videos, and the files YouTube saves; it also blocks uploads to a project's **Files** tab and **Sync a folder**. The image editor loses its **Add** tile, so it works only on images already in the chat, and prompt template file fields lose their paperclip. A photo or other non-text file sent from one of Bearly's tool pages is left out of the new chat; its text and any text files still arrive.
 - **Run Python** off removes both `/python` and `/document`. Charts then work only on a CSV that's already prepared, or one made with **Work locally** in the desktop app.
 - **Sharing** off removes Share. **Public links** and **Share with people and teams** decide who can open a published Page.
@@ -7045,11 +7071,11 @@ See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md
 
 ### Zero Data Retention only
 
-Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It governs chat models, text to speech, and image and video models. Council of Experts uses only models you're allowed, so its lineup can get shorter. It doesn't govern transcription or voice-call models, or research services such as Web Search, Deep Research, People Search, and Read Site. Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
+Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It governs chat, text-to-speech, image, video, and transcription models. Council of Experts uses only models you're allowed, so its lineup can get shorter. It doesn't govern voice-call models, text extraction from files, or research services such as Web Search, Deep Research, People Search, and Read Site. Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
 
 ### EU-hosted models only
 
-With **EU-hosted models only** on, chats, OCR, and transcription use EU-hosted models. A chain that calls a model without EU hosting can't use that model. If the organization also turns on **Also turn off outside tools**, steps that call services outside the EU, such as Web Search, can't run. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
+With **EU-hosted models only** on, chats, OCR, and transcription use EU-hosted models. A chain that calls a model without EU hosting can't use that model. If the organization also turns on **Also turn off outside tools**, steps that call services outside the EU, such as Web Search, can't run. Maps and Weather still run from EU and EEA sources, without reviews, transit, fuel and charger data, search along a route, weather alerts, air quality, pollen, or past weather. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
 
 ### Approvals and Full access
 
@@ -7059,6 +7085,7 @@ With **EU-hosted models only** on, chats, OCR, and transcription use EU-hosted m
 - In **Code Mode**, one card covers every kind of action a step will take, answered **Deny**, **Once**, **This chat**, or **Always** for the whole step. Deleting, reading your other chats, and the per-reply limits still ask on their own. See [One card for a whole step](https://bearly.ai/docs/manual/capabilities/permissions.md#one-card-for-a-whole-step).
 - **Full access** lets one chat on one device use your enabled tools without asking. It still asks before deleting, connecting a new service, reading your other chats, giving a routine browser access or unattended local access, sending or spending past a reply's limits, People Search lookups, and for Computer Use safety checks and certificate warnings.
 - On the web and phones, Full access covers connectors only.
+- Full access never covers a tool your organization's policy turned off; Bearly's servers refuse it with "Your organization does not allow this tool."
 - Routines have their own **Permission mode**, turned on from the desktop device that runs them.
 
 See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md).
@@ -9517,7 +9544,7 @@ On a managed organization, admins see a **Settings** section. In Bearly Platform
 
 - **Managed-domain access** (managed): how people with your domain join. **Automatically add anyone with @_domain_** (the default) or **Require an organization administrator to add each person**. Turning off automatic access doesn't remove current members, and the new rule reaches all of Bearly within ten minutes. With the second option, someone on your domain who isn't a member is told to contact an administrator.
 - **Member directory** (managed): whether ordinary members can find managed-domain teammates by name or email. **All managed members** or **Disabled for members**. It never shows roles, policies, spending limits, or invite status. It affects teammate search in project sharing and the **Members** tab.
-- **EU hosting** (managed): turn on **EU-hosted models only** for people on your managed domains, including admins. **Also turn off outside tools** blocks tools that use services outside the EU. See [EU hosting in organization settings](https://bearly.ai/docs/platform/settings.md#eu-hosting).
+- **EU hosting** (managed): turn on **EU-hosted models only** for people on your managed domains, including admins. **Also turn off outside tools** blocks tools that use services outside the EU; Maps and Weather keep working from EU and EEA sources. See [EU hosting in organization settings](https://bearly.ai/docs/platform/settings.md#eu-hosting).
 - **Delete organization**: only for a free, unmanaged organization. Select **Delete organization**, type the name in **Organization name** and **Organization name again**, then confirm. Managed organizations and organizations with a paid plan show a note to contact support instead.
 
 ## Access banner
@@ -9565,7 +9592,7 @@ Agent access decides who on your managed domain may use Full access, which lets 
 
 A member who can't use Full access also can't answer approval cards with **This chat** or **Always**: their cards offer only **Once**, with "Your team requires asking each time." Answers they saved earlier stop applying.
 
-Only organization admins can change these. Group admins and policies can't grant Full access, and allowing it doesn't turn on tools a policy has turned off. Changes appear in the **Audit log**.
+Only organization admins can change these. Group admins and policies can't grant Full access, and allowing it doesn't turn on tools a policy has turned off. When a policy turns off **Work locally**, **Computer Use**, **Browser**, **Chrome extension browser**, **Skill scripts**, or **MCP Connectors**, Bearly's servers refuse Full access for that tool whichever app asks for it, with "Your organization does not allow this tool." Changes appear in the **Audit log**.
 
 ## Microsoft Entra and provisioning
 
@@ -9694,7 +9721,9 @@ A member's **Individual monthly spend limit** beats the policy's limit. When a m
 
 **Model access** also covers image, video, text-to-speech, and transcription models. A deny-list applies to them, and a provider group in it covers the media models that provider serves. An allow-list limits one of those tools only when it names one of its models, so an allow-list of chat models leaves images, video, speech, and transcription available. When the default voice engine isn't allowed, Read aloud and Voice Studio use the first allowed one; when none is, they say "Your organization's model policy doesn't allow any speech model, so audio can't be created."
 
-Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced by Bearly's servers. Most feature switches are enforced in the Bearly app.
+Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced by Bearly's servers. So are the switches for **Web**, **Chat web search**, **Image search**, **Deep Research**, **Scholar**, **Best Pick**, **X (Twitter)**, **SEO Data**, **Domain research**, **Maps**, **Weather**, **People Search** and its contact routes and public records, **Images**, **Video**, **Voice**, **Dictation**, **Cloud dictation**, **Transcription**, **Text to speech**, and **Meetings**. Those hold for every request from a managed-domain member: in the app, in scripts that use the Bearly AI Models skill, and in calls made with an API key. A request for a feature that's off is refused before it runs or is charged, with one sentence such as "Your team's policy turns off image generation." Bearly's servers also enforce **Live interpreter**, **Sharing**, **Public links**, **Share with people and teams**, **End-to-end encryption**, **Require local encryption**, and **Routines** and **Browser in Routines** for Full access. The remaining switches are enforced in the Bearly app.
+
+Where two switches use the same service, the servers allow it while either one is on. Transcribing audio stays available to scripts while **Transcription**, **Meetings**, or **Dictation** with **Cloud dictation** is on, so to stop it everywhere, turn all of them off. Live voice and transcription sessions stay available while **Voice** or any of those is on. **People Search** keeps web search, page reads, and X reads working for its briefs, **Weather** keeps finding a location working for its forecasts, **Best Pick** keeps image search open when **Web** and **Chat web search** are on, and **Chat web search** keeps Scholar search open when **Web** is on.
 
 ## Policy control catalog
 
@@ -9705,7 +9734,7 @@ Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced b
 | Control | Description in the editor | What it changes | Needs | Starts |
 | --- | --- | --- | --- | --- |
 | **Web** | Allow members to use web tools in chat. | Web search, image search, reading web pages, Deep Research, Scholar, YouTube, Best Pick, hotel search, company filings and economic data, property, sanctions, and package lookups, and everyday lookups | — | Follows default |
-| **Chat web search** | Allow web search inside chats. | Image search, Deep Research, Best Pick, Scholar's academic web search, and YouTube's Find and Check claims depend on it | — | Follows default |
+| **Chat web search** | Allow web search inside chats. | Web search in chat. Reading a web page still works with it off. Image search, Deep Research, Best Pick, Scholar's academic web search, and YouTube's Find and Check claims depend on it | — | Follows default |
 | **Image search** | Allow chats to find and display images from the public web. | Image results in chat | Web, Chat web search | Follows default |
 | **Deep Research** | Allow members to run Deep Research. | Long-form research reports (also needs the Analyst plan) | Web, Chat web search | Follows default |
 | **Scholar** | Allow chats to search academic papers and cite passages from them. | Academic paper search | Web | Follows default |
@@ -10155,7 +10184,8 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 - It covers the language models that write and work in your chats, including the models Bearly uses inside chat tools such as Council's experts. Council can offer fewer experts when it's on.
 - It also covers text to speech: Read aloud and Voice Studio use only the **OpenAI** voice engine, which has zero data retention, and the other engines are refused. If your organization's policy doesn't allow that engine either, speech isn't made: "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created."
 - It also covers image and video models. Image tools and the image editor use only zero-retention models: if you or Bearly name one that isn't, such as GPT Image, the image is made with a zero-retention model and the reply says why, and the image editor names the model: "GPT Image 2.6 Flare doesn't meet your Zero Data Retention only setting. Choose another model for this action." Only GPT Image makes a transparent background, so with the setting on Bearly says "No image model that meets your Zero Data Retention only setting can make a transparent background." and offers a plain background. Changing just part of an image (Change area, Extend edges, or a masked edit in the chat) also needs GPT Image, so with the setting on Bearly says no model that meets it can do that. Remove background still works.
-- It doesn't cover transcription, text extraction from files, voice calls, or other tool services. Deep Research, People Search, Scholar's academic web search, YouTube search, and reading web pages also reach their usual services.
+- It also covers transcription: dictation, meeting transcripts, and transcribing audio and video files use only zero-retention transcription models. Every transcription model Bearly offers has zero data retention, so all of them keep working with the setting on.
+- It doesn't cover text extraction from files, voice calls, or other tool services. Deep Research, People Search, Scholar's academic web search, YouTube search, and reading web pages also reach their usual services.
 - The [live interpreter](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter) doesn't need it: every session runs on a zero-retention model, with the setting on or off.
 - If settings can't sync, Bearly keeps the rule on and the switch is unavailable: "Settings sync is unavailable. Zero Data Retention routes remain required until Bearly reconnects." The banner reads **ZDR on until settings sync**.
 - If your organization also limits models, you see only models allowed by both, and the banner notes **managed account**.
@@ -10189,12 +10219,13 @@ Turn on **EU-hosted models only** to run chat models, OCR (reading text from PDF
 **Limits:**
 
 - Bearly's servers, database, files, and backups are in the US. Requests pass through the US, so this switch changes where models process requests and provides no EU data residency.
-- Fable, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
+- Fable, GPT 6.3 Astra, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
 - Only the organization switch moves Memory processing to the EU. Outside tools such as web search can still run in the US unless an organization admin turns on **Also turn off outside tools**.
+- With **Also turn off outside tools** on, outside tools without an EU or EEA source are refused. Maps and Weather keep working: Maps comes from TomTom's EU service and covers finding places and addresses, place details, and driving, walking, and cycling routes and travel times. Weather comes from MET Norway, the Norwegian Meteorological Institute in Oslo, and covers current conditions and forecasts. Place reviews and ratings, transit directions, fuel prices and EV charger availability, search along a route, weather alerts, air quality, pollen, and past weather are unavailable. The iOS app refuses Maps and Weather under this option.
 - While settings load, the switch stays on and you can't change it. If sync fails, you see "Settings sync is unavailable. EU-hosted models remain required until Bearly reconnects." If your organization turns it on for you, the switch is locked on and reads "Your organization requires this."
 - When the setting applies to you, models draw from your credits at their EU rates. Azure's EU rates are about 20% higher than its global rates, and Google Cloud, AWS Bedrock, and Mistral are 10% higher. AssemblyAI costs the same. Bearly Fast uses Gemini 3.8 Flash in the EU and uses more credits per message than standard Bearly Fast. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
-**Combines with:** [Zero Data Retention only](#zero-data-retention-only). You can turn on both. The Gemini EU models and Bearly Fast are hidden because their EU versions aren't marked zero-retention. Mistral OCR's EU version is zero-retention, so PDFs and images are still read. Organization admins can set the EU rule for their managed domains in [Platform settings](https://bearly.ai/docs/platform/settings.md#eu-hosting).
+**Combines with:** [Zero Data Retention only](#zero-data-retention-only). You can turn on both. The Gemini EU models and Bearly Fast are hidden because their EU versions aren't marked zero-retention. Mistral OCR's EU version is zero-retention, so PDFs and images are still read. [Maps](https://bearly.ai/docs/manual/capabilities/research.md#maps) and [Weather](https://bearly.ai/docs/manual/capabilities/research.md#weather) keep working when an organization also turns off outside tools, with the limits above. Organization admins can set the EU rule for their managed domains in [Platform settings](https://bearly.ai/docs/platform/settings.md#eu-hosting).
 
 ## End-to-end encryption
 
@@ -10607,7 +10638,7 @@ Saved on this device only. **Theme** shows each theme as a card; **Font** and **
 
 | Control | Options and default | What it does |
 | --- | --- | --- |
-| **Zero Data Retention only** | Switch, off by default. Saved to your account. | Bearly shows only zero-retention models, and automatic fallbacks stay on them too. Applies to chat models, text to speech, and image and video models. See [Zero Data Retention only](https://bearly.ai/docs/manual/chat/models.md#zero-data-retention-only). |
+| **Zero Data Retention only** | Switch, off by default. Saved to your account. | Bearly shows only zero-retention models, and automatic fallbacks stay on them too. Applies to chat models, text to speech, image and video models, and transcription. See [Zero Data Retention only](https://bearly.ai/docs/manual/chat/models.md#zero-data-retention-only). |
 | **EU-hosted models only** | Switch, off by default. Saved to your account. | Uses EU-hosted models for chat, OCR, and transcription. While settings load or reconnect, the switch stays on. Your organization can require it. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only). |
 | **Unitemized billing** | Not available yet; the switch doesn't appear. When it launches: off by default, paid plans, and on a managed organization only when its policy allows it. | "A more private way to be billed. Bearly keeps one rounded total per day instead of a record of each request's model, cost, and time." **How it works** opens the guide. Asks you to confirm first. See [Unitemized billing](https://bearly.ai/docs/unitemized-billing.md). |
 | **End-to-end encryption** (**Beta**) | **Set up end-to-end encryption**, or **Approve this device** on a new device | Encrypts new chats on your devices. After setup: **Encrypt all new chats with this key**, **Approved devices**, **Approve a device**, and **Recovery** (passkeys and **Replace recovery phrase**). |
@@ -10799,7 +10830,7 @@ Prefer the shortest chain that reaches the result. When you show a combination, 
 - Use only what this manual and the app say. If the app shows something different from the manual, the app is right; suggest **Give feedback** in the account menu so the page gets fixed.
 - Don't promise features, models, platforms, prices, or limits that aren't described here.
 - For **EU-hosted models only**, point to **Settings** → **Privacy and security**. Chat models, OCR, and transcription run in the EU. Only the organization switch moves Memory processing to the EU, and Bearly still handles requests and stores data in the US. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
-- Keep privacy statements exactly as the manual states them, with their scope. For example, **Zero Data Retention only** covers chat, text-to-speech, image and video models but not transcription, and end-to-end encryption protects stored chats, not the message sent to the model to get an answer.
+- Keep privacy statements exactly as the manual states them, with their scope. For example, **Zero Data Retention only** covers chat, text-to-speech, image, video, and transcription models but not text extraction from files or voice calls, and end-to-end encryption protects stored chats, not the message sent to the model to get an answer.
 - Bearly's plans and models change. For current prices, models, and labels, prefer the live app, [/manual.md](https://bearly.ai/docs/manual.md), and the [model catalog](https://bearly.ai/dashboard/model-catalog.json) over anything you remember.
 
 ---
@@ -10887,7 +10918,7 @@ curl https://api.bearly.ai/v1/chat/completions \
 
 ### Models
 
-Call `GET https://api.bearly.ai/v1/models` for the current list; each model lists the formats it supports. Use a model only with a format it supports. `bearly-fast`, `bearly-pro`, and `bearly-ultra` are the app's **Bearly Fast**, **Bearly Pro**, and **Bearly Ultra**. Those names stay stable while the model behind them may improve, so they're the safest choice for code you don't want to update. A model that's removed returns `model_not_found`; Bearly never switches your request to a different model.
+Call `GET https://api.bearly.ai/v1/models` for the current list; each model lists the formats it supports. Use a model only with a format it supports. `bearly-fast`, `bearly-pro`, and `bearly-ultra` are the app's **Bearly Fast**, **Bearly Pro**, and **Bearly Ultra**. Those names stay stable while the model behind them may improve, so they're the safest choice for code you don't want to update. A model that's removed returns `model_not_found`. Before a model retires, Bearly emails the accounts that call it; see [When a model retires](https://bearly.ai/docs/manual/chat/models.md#when-a-model-retires).
 
 ### Billing and limits
 
@@ -10915,7 +10946,7 @@ Other errors come from the model provider, passed through unchanged. Full exampl
 
 ## Scripts inside Bearly
 
-When Bearly writes and runs a script for you, in [Work locally](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#work-locally) or a skill script, the built-in **Bearly AI Models** skill lets that script call Bearly's models: chat models, image generation, document text recognition, web search, HTML-to-PDF, and audio transcription. The script gets a short-lived token, supplied to each run automatically and good for about five minutes; it works only for model calls. You don't create or paste an API key, and usage counts on your account.
+When Bearly writes and runs a script for you, in [Work locally](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#work-locally) or a skill script, the built-in **Bearly AI Models** skill lets that script call Bearly's models: chat models, image generation, document text recognition, web search, HTML-to-PDF, and audio transcription. The script gets a short-lived token, supplied to each run automatically and good for about five minutes; it works only for model calls. You don't create or paste an API key, and usage counts on your account. Your organization's policy applies to these calls just as it does in chat: if it turns off a feature such as **Images**, or turns off **Transcription**, **Meetings**, and **Cloud dictation** together, the script's request is refused before it runs or is charged, with a sentence such as "Your team's policy turns off image generation."
 
 ```text
 Use the Bearly AI Models skill. Write a script that reads every .txt file in this folder, asks a fast model for a one-line summary of each, and writes summaries.csv. Try 5 files first.
@@ -11152,6 +11183,7 @@ Messages that mean an admin turned something off:
 |---|---|
 | "Routines are turned off by your team's policy." | Ask your admin to allow **Routines** |
 | "Disabled by policy." on a project setting | Ask your admin |
+| "Your team's policy turns off _feature_.", such as image generation or web search, from a script or an API call | Ask your admin to turn that feature on. Your organization's feature switches apply to scripts and API keys as well as the app; see [Organizations](https://bearly.ai/docs/manual/organizations.md#which-policy-applies) |
 | "Dictation is disabled by your team" or "Your team has disabled audio transcription." | Ask your admin to allow **Cloud dictation** |
 | "Disabled by your workspace" in **Chrome extension** settings | Ask your admin to allow **Chrome extension browser** |
 | "Your team policy does not allow a publishing audience." | Ask your admin to allow **Public links** or **Share with people and teams** |
@@ -11300,6 +11332,7 @@ See [Research](https://bearly.ai/docs/manual/capabilities/research.md).
 | **Full access** with a **Paused** badge | The server or this device can't grant Full access right now. The chat keeps your choice and asks before using tools meanwhile | Open **Permissions** and read the notice; the next rows cover each one |
 | "Update Bearly to keep using Full access on this device. Until then, Bearly asks before using tools." | The desktop app is too old | Update the desktop app |
 | "Your team turned off Full access. Bearly asks before using tools until your team turns it back on." | Your admin turned it off | Ask your admin |
+| "Your organization does not allow this tool." when Full access is requested for a tool | Your organization's policy turns that tool off, so Full access can't cover it | Ask your admin to turn the tool on in your policy |
 | "Full access isn't available right now. Bearly asks before using tools until it is, then turns Full access back on." | A temporary block | Nothing to do; it turns back on by itself. You can also select **Resume full access** |
 | **Start new chats in Full access** shows "Full Access is not available yet.", "Full Access is unavailable for this account.", or "Your team administrator turned off Full Access." | Full access isn't available to your account here | Use **Ask first**, or ask your admin |
 | "Could not check Full Access availability. Try again when connected." | Bearly couldn't reach its server | Check your connection and try again |
@@ -11749,6 +11782,6 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **ZDR**: Short for zero data retention. In the model picker, the **ZDR** badge marks zero-retention models. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
 
-**Zero Data Retention only**: An account setting in **Settings** → **Privacy and security**. Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It applies to chat models, text to speech, and image and video models. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#zero-data-retention-only).
+**Zero Data Retention only**: An account setting in **Settings** → **Privacy and security**. Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It applies to chat, text-to-speech, image, video, and transcription models. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#zero-data-retention-only).
 
 ---

@@ -84,7 +84,7 @@ On a managed organization, admins see a **Settings** section. In Bearly Platform
 
 - **Managed-domain access** (managed): how people with your domain join. **Automatically add anyone with @_domain_** (the default) or **Require an organization administrator to add each person**. Turning off automatic access doesn't remove current members, and the new rule reaches all of Bearly within ten minutes. With the second option, someone on your domain who isn't a member is told to contact an administrator.
 - **Member directory** (managed): whether ordinary members can find managed-domain teammates by name or email. **All managed members** or **Disabled for members**. It never shows roles, policies, spending limits, or invite status. It affects teammate search in project sharing and the **Members** tab.
-- **EU hosting** (managed): turn on **EU-hosted models only** for people on your managed domains, including admins. **Also turn off outside tools** blocks tools that use services outside the EU. See [EU hosting in organization settings](https://bearly.ai/docs/platform/settings.md#eu-hosting).
+- **EU hosting** (managed): turn on **EU-hosted models only** for people on your managed domains, including admins. **Also turn off outside tools** blocks tools that use services outside the EU; Maps and Weather keep working from EU and EEA sources. See [EU hosting in organization settings](https://bearly.ai/docs/platform/settings.md#eu-hosting).
 - **Delete organization**: only for a free, unmanaged organization. Select **Delete organization**, type the name in **Organization name** and **Organization name again**, then confirm. Managed organizations and organizations with a paid plan show a note to contact support instead.
 
 ## Access banner
@@ -132,7 +132,7 @@ Agent access decides who on your managed domain may use Full access, which lets 
 
 A member who can't use Full access also can't answer approval cards with **This chat** or **Always**: their cards offer only **Once**, with "Your team requires asking each time." Answers they saved earlier stop applying.
 
-Only organization admins can change these. Group admins and policies can't grant Full access, and allowing it doesn't turn on tools a policy has turned off. Changes appear in the **Audit log**.
+Only organization admins can change these. Group admins and policies can't grant Full access, and allowing it doesn't turn on tools a policy has turned off. When a policy turns off **Work locally**, **Computer Use**, **Browser**, **Chrome extension browser**, **Skill scripts**, or **MCP Connectors**, Bearly's servers refuse Full access for that tool whichever app asks for it, with "Your organization does not allow this tool." Changes appear in the **Audit log**.
 
 ## Microsoft Entra and provisioning
 
@@ -261,7 +261,9 @@ A member's **Individual monthly spend limit** beats the policy's limit. When a m
 
 **Model access** also covers image, video, text-to-speech, and transcription models. A deny-list applies to them, and a provider group in it covers the media models that provider serves. An allow-list limits one of those tools only when it names one of its models, so an allow-list of chat models leaves images, video, speech, and transcription available. When the default voice engine isn't allowed, Read aloud and Voice Studio use the first allowed one; when none is, they say "Your organization's model policy doesn't allow any speech model, so audio can't be created."
 
-Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced by Bearly's servers. Most feature switches are enforced in the Bearly app.
+Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced by Bearly's servers. So are the switches for **Web**, **Chat web search**, **Image search**, **Deep Research**, **Scholar**, **Best Pick**, **X (Twitter)**, **SEO Data**, **Domain research**, **Maps**, **Weather**, **People Search** and its contact routes and public records, **Images**, **Video**, **Voice**, **Dictation**, **Cloud dictation**, **Transcription**, **Text to speech**, and **Meetings**. Those hold for every request from a managed-domain member: in the app, in scripts that use the Bearly AI Models skill, and in calls made with an API key. A request for a feature that's off is refused before it runs or is charged, with one sentence such as "Your team's policy turns off image generation." Bearly's servers also enforce **Live interpreter**, **Sharing**, **Public links**, **Share with people and teams**, **End-to-end encryption**, **Require local encryption**, and **Routines** and **Browser in Routines** for Full access. The remaining switches are enforced in the Bearly app.
+
+Where two switches use the same service, the servers allow it while either one is on. Transcribing audio stays available to scripts while **Transcription**, **Meetings**, or **Dictation** with **Cloud dictation** is on, so to stop it everywhere, turn all of them off. Live voice and transcription sessions stay available while **Voice** or any of those is on. **People Search** keeps web search, page reads, and X reads working for its briefs, **Weather** keeps finding a location working for its forecasts, **Best Pick** keeps image search open when **Web** and **Chat web search** are on, and **Chat web search** keeps Scholar search open when **Web** is on.
 
 ## Policy control catalog
 
@@ -272,7 +274,7 @@ Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced b
 | Control | Description in the editor | What it changes | Needs | Starts |
 | --- | --- | --- | --- | --- |
 | **Web** | Allow members to use web tools in chat. | Web search, image search, reading web pages, Deep Research, Scholar, YouTube, Best Pick, hotel search, company filings and economic data, property, sanctions, and package lookups, and everyday lookups | — | Follows default |
-| **Chat web search** | Allow web search inside chats. | Image search, Deep Research, Best Pick, Scholar's academic web search, and YouTube's Find and Check claims depend on it | — | Follows default |
+| **Chat web search** | Allow web search inside chats. | Web search in chat. Reading a web page still works with it off. Image search, Deep Research, Best Pick, Scholar's academic web search, and YouTube's Find and Check claims depend on it | — | Follows default |
 | **Image search** | Allow chats to find and display images from the public web. | Image results in chat | Web, Chat web search | Follows default |
 | **Deep Research** | Allow members to run Deep Research. | Long-form research reports (also needs the Analyst plan) | Web, Chat web search | Follows default |
 | **Scholar** | Allow chats to search academic papers and cite passages from them. | Academic paper search | Web | Follows default |

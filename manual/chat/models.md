@@ -104,7 +104,7 @@ When an organization's allow-list names fewer than five models, every allowed mo
 
 ## Zero Data Retention only
 
-Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. This applies to chat models, text to speech, and image and video models (see [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#zero-data-retention-only)).
+Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. This applies to chat models, text to speech, image and video models, and transcription (see [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#zero-data-retention-only)).
 
 **Use it when:** you want your chats to run only on zero-retention models.
 **You need:** Nothing extra. Any plan.
@@ -125,6 +125,32 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 On a paid plan, using up your plan's credits doesn't end the conversation. A notice above the composer reads "You're out of credits. Chat continues with Bearly Fast or Bearly Pro. Features like transcription need credits." with **View billing**. If your organization's allowance for you is used up, it reads "You've used your team allowance. Chat continues with Bearly Fast until it resets." with **View usage**. While either notice shows, the picker offers only the models you can still use.
 
 **Limits:** Paid tools still need credits. The Free plan has no fallback: when its allowance runs out, Bearly asks you to upgrade or wait for the reset. See [Plans and credits](https://bearly.ai/docs/manual/plans-and-credits.md).
+
+## When a model retires
+
+AI companies shut down older models on a set date. If your account used a model that's retiring, Bearly emails you 30 days, 7 days and 1 day before that date. Each email names the model, the date and the model to switch to. You get a later reminder only if your account used the model again after the previous one.
+
+**Use it when:** you get one of these emails, or you call Bearly's models from your own code.
+**You need:** Nothing. The emails go to the address on your Bearly account.
+
+
+
+1. In Bearly, open the model picker and choose the replacement the email names. Your chats keep their history.
+2. In your own code, change the `model` value to the replacement's name, for example `"gpt-4o-mini"` to `"gpt-6-luna"`. Then check the settings below.
+
+
+
+**Settings that change** when you move from GPT-4o, GPT-4o Mini, GPT 4.1 or GPT 4.1 Mini to GPT 6 Luna:
+
+| What your code sends | What to do |
+|---|---|
+| `max_tokens` | Send `max_completion_tokens` instead |
+| `temperature` | Also send `"reasoning_effort": "none"`, or leave `temperature` out |
+| `presence_penalty` or `frequency_penalty` | Remove them |
+
+**What you get:** If you're an organization admin, you also get one summary per reminder. It lists each member who still uses the model, once, with their teams, however many teams you run.
+**Limits:** After the date, the old model stops working. If your organization allows only certain models, add the replacement before the date, or those members will be blocked.
+**Combines with:** [The Bearly API](https://bearly.ai/docs/manual/api-and-agents.md#the-bearly-api), where `GET /v1/models` lists the models you can call today.
 
 ## Compare models on the same prompt
 
