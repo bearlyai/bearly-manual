@@ -1,6 +1,6 @@
 ---
 title: "Run Bearly for an organization"
-description: "How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see."
+description: "How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Zero Data Retention only, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see."
 canonical: "https://bearly.ai/docs/manual/organizations/"
 markdown: "https://bearly.ai/docs/manual/organizations.md"
 ---
@@ -9,7 +9,7 @@ markdown: "https://bearly.ai/docs/manual/organizations.md"
 
 HTML: [https://bearly.ai/docs/manual/organizations/](https://bearly.ai/docs/manual/organizations/)
 
-> How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see.
+> How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Zero Data Retention only, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see.
 
 An organization holds your members, groups, and policies in one place. Admins add people, share projects with the whole organization or a group, buy seats, and, on a managed organization, decide which models and features members can use. Admins can't open members' chats; see [What organization admins can see](https://bearly.ai/docs/manual/privacy-and-security.md#what-organization-admins-can-see).
 
@@ -27,7 +27,7 @@ An organization holds your members, groups, and policies in one place. Admins ad
 | Seat billing | Yes, when offered | Yes, unless Bearly provides your plan directly |
 | Policies, spending limits, usage reports | No (**Policies** shows **Managed only**) | Yes |
 | Member directory, managed-domain access, member suspension | No | Yes |
-| Agent access, Microsoft Entra sign-in and provisioning | No | Yes |
+| Agent access, organization-wide Zero Data Retention only, Microsoft Entra sign-in and provisioning | No | Yes |
 
 Consumer email domains can't be managed. On a managed organization, most policy, agent access, and spending rules apply to members whose email is on the managed domain.
 
@@ -133,6 +133,44 @@ Agent access decides who on your managed domain may use Full access, which lets 
 A member who can't use Full access also can't answer approval cards with **This chat** or **Always**: their cards offer only **Once**, with "Your team requires asking each time." Answers they saved earlier stop applying.
 
 Only organization admins can change these. Group admins and policies can't grant Full access, and allowing it doesn't turn on tools a policy has turned off. When a policy turns off **Work locally**, **Computer Use**, **Browser**, **Chrome extension browser**, **Skill scripts**, or **MCP Connectors**, Bearly's servers refuse Full access for that tool whichever app asks for it, with "Your organization does not allow this tool." Changes appear in the **Audit log**.
+
+## Zero Data Retention
+
+**You need:** the admin role, on an organization with a managed domain. Without one, Bearly Platform's **Settings** has no **Zero Data Retention** section.
+
+Turn on **Zero Data Retention only** to hold everyone on your managed domain to AI models whose providers keep no prompts or responses. It's the organization-wide version of the [setting each person has](https://bearly.ai/docs/manual/privacy-and-security.md#zero-data-retention-only), and members can't turn it off for themselves.
+
+
+
+1. In [Bearly Platform](https://bearly.ai/docs/manual/platform.md), open **Settings** and find **Zero Data Retention**, after **Agent access**.
+2. Turn on **Zero Data Retention only** — "Members on your managed domains, admins included, can use only AI models whose providers keep no prompts or responses. Models with a Zero Data Retention version switch to it. Search, maps and other data tools keep working." "Saving…" shows until the change is saved.
+
+
+
+Under the switch, "Not available while this is on:" lists what members lose:
+
+- Chat models without a Zero Data Retention version. For example, on November 23, 2026, this read "Chat models: Fable 5.2, Muse Spark 1.3, Muse Ember, Gemini 4 Carbon and Gemini 4 Neon".
+- "Images from GPT Image and Muse Image"
+- "Gemini text-to-speech voices"
+- "Voice calls on GPT-Live, GPT Realtime and Gemini Live. On paid plans, calls use Grok Voice instead."
+
+**What members get:**
+
+- **Settings** → **Privacy and security** shows **Zero Data Retention only** on and locked, with "Your organization requires this." Their own choice is kept, and applies again if you turn the switch off.
+- The model picker says "Your organization allows only ZDR models · Some models hidden", with no **Change**. A chat set to a hidden model answers with an allowed one. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md#when-models-are-hidden-or-locked).
+- Images are made with zero-retention models, and the reply says why when you named another one. Transparent backgrounds and changing just part of an image aren't available, and Bearly says so, for example "Your organization allows only Zero Data Retention models, and none of them can make a transparent background." See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md).
+- Read aloud and Voice Studio use only the **OpenAI** voice engine.
+- Voice calls use Grok Voice, whatever voice model the member picked. Grok Voice needs a paid plan, so members on the Free plan can't start a call. See [Voice calls](https://bearly.ai/docs/manual/chat/voice.md#voice-calls).
+- Deep Research runs as Bearly's own research on zero-retention models: it starts right away, with no plan to review, no tiers, and no PDF or email. A Deep Research card made before you turned the switch on, and a routine's **Deep Research**, can't run: "Your organization allows only zero-data-retention models, and this model isn't one." A run already going finishes. See [Deep Research under Zero Data Retention only](https://bearly.ai/docs/manual/capabilities/research.md#deep-research-under-zero-data-retention-only).
+- Web search, maps, and the other data tools keep working. So do dictation, meeting transcripts, and transcribing files, because every transcription model Bearly offers has zero data retention.
+
+**Limits:**
+
+- It applies to members whose email is on your managed domain, admins included.
+- Your policies still apply on top of it: a member sees only models that both the switch and their policy allow.
+- If a member has Bearly open when you turn it on, a request to a model the switch turns off may be refused while the app refreshes the organization's settings.
+- If the change can't be saved, the reason shows under the switch. If Bearly can't tell whether the switch is on, it's unavailable and reads "Zero Data Retention only is unavailable. Reload to check for an update."
+- Each change appears in the **Audit log** as "Updated Zero Data Retention only", with the value before and after.
 
 ## Microsoft Entra and provisioning
 
@@ -453,4 +491,4 @@ Select **Export CSV** to download the entries that match the current filters, ne
 - [Related: Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md)
 - [Related: Change organization settings](https://bearly.ai/docs/platform/settings.md)
 - [Related: Approvals, permissions, and Full access](https://bearly.ai/docs/manual/capabilities/permissions.md)
-- [Related: Connect Microsoft Entra to your organization](https://bearly.ai/docs/platform/microsoft-entra.md)
+- [Related: Choose and compare models](https://bearly.ai/docs/manual/chat/models.md)

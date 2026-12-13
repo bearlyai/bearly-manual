@@ -95,6 +95,7 @@ Your settings or your organization can narrow the picker. A line at the top of t
 | "ZDR on until settings sync · Some models hidden" | Bearly keeps Zero Data Retention only in force while your settings load or reconnect. |
 | "Managed account · Some models hidden" | Your organization allows only some models. |
 | "ZDR on, managed account · Some models hidden" | Both at once. |
+| "Your organization allows only ZDR models · Some models hidden" | Your organization turned on **Zero Data Retention only** for its managed domain. It has no **Change**, because only an admin can turn it off. It replaces the other lines while it's on. |
 
 If a chat's saved model isn't allowed anymore, Bearly answers with the first available model in the picker instead. Your saved choice stays as it was, so the chat goes back to it if it becomes allowed again.
 
@@ -117,7 +118,10 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 
 
 **What you get:** The setting is saved to your account and applies on every device. While your settings load, or if they can't sync, Bearly treats Zero Data Retention only as on and the switch can't be changed until it reconnects.
-**Limits:** Fewer models to choose from. A chat set to a model without zero retention answers with the first allowed model instead.
+
+On the web, GPT 6.3 Astra shows a **ZDR** badge when **Zero Data Retention only** is on and a **Standard** badge when the setting is off. In ZDR mode, Astra uses transcription to read audio attachments.
+
+**Limits:** Fewer models to choose from. A chat set to a model without zero retention answers with the first allowed model instead. If your organization requires Zero Data Retention only, the switch is on and locked, with "Your organization requires this." See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 **Combines with:** [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md) for the other privacy controls.
 
 ## When you run out of credits

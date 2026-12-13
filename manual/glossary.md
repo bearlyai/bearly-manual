@@ -315,7 +315,7 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **ZDR**: Short for zero data retention. In the model picker, the **ZDR** badge marks zero-retention models. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
 
-**Zero Data Retention only**: An account setting in **Settings** → **Privacy and security**. Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It applies to chat, text-to-speech, image, video, and transcription models. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#zero-data-retention-only).
+**Zero Data Retention only**: An account setting in **Settings** → **Privacy and security**. Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It applies to chat, text-to-speech, image, video, and transcription models. An organization admin can also require it for everyone on the managed domain, which locks the setting on and also covers voice calls and Deep Research. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#zero-data-retention-only) and [Organizations](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 ## Continue through the documentation
 

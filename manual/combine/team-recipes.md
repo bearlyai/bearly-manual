@@ -167,6 +167,7 @@ As an organization admin, you give one group a policy that allows only chat mode
 
 
 **Swap in:**
+- **The organization switch for the allow-list:** to hold everyone on your managed domain to zero-retention models in one step, turn on **Zero Data Retention only** in Bearly Platform's **Settings** and skip the allow-list in step 2. It covers chat, image, video, speech, and transcription models, applies to voice calls and Deep Research, and locks each member's own switch on. Members' pickers then say "Your organization allows only ZDR models · Some models hidden". The policy still sets the locked defaults and the public-link rule. See [Zero Data Retention](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 - **Deny-list for Allow-list:** block specific models or providers and allow the rest.
 - **A spend limit:** set **Monthly spend limit** on the policy to $0.01 or more. At the limit, members can keep chatting only on Bearly Fast, and only if the policy allows it.
 - **Team connectors:** under **Team MCP servers**, add a server that appears for everyone on the policy; each member provides their own authentication values.
@@ -298,6 +299,6 @@ A service account for a scheduled job, with its own key, cap, and rate limit, pa
 - [Previous: Recipes for everyday life](https://bearly.ai/docs/manual/combine/everyday-recipes.md)
 - [Next: Projects: shared context, files, and settings](https://bearly.ai/docs/manual/projects.md)
 - [Related: Building blocks: how Bearly's features connect](https://bearly.ai/docs/manual/combine/building-blocks.md)
+- [Related: Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md)
 - [Related: Analyze data and run code](https://bearly.ai/docs/manual/capabilities/data-and-code.md)
 - [Related: Make Pages and edit in Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md)
-- [Related: Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md)

@@ -100,6 +100,20 @@ If the connection fails before the call starts, Bearly sends what you said as a 
 - **Use the chat so far.** A call starts with the chat's recent turns as background, so you can pick up a typed conversation by voice.
 - **Name its sources.** When Bearly looks something up during a call, it says where the information came from, such as "according to the planning memo", instead of reading out source markers or links.
 
+### Ask Bearly to show you pictures
+
+During a voice call in the web app, say “Show me the Eiffel Tower at night.” Bearly can show up to four pictures at a time, each with a short label. It can use pictures it finds during the call or images it generated earlier in the same chat.
+
+The pictures appear in a card below the call and stay there after you hang up. Select a picture to see it larger. For a web result, select the arrow in the corner to open the source page. Other image search results stay in the chat too.
+
+Bearly can't show pictures during a call in an end-to-end encrypted or incognito chat.
+
+<ThemeScreenshot
+  lightSrc="/images/docs/manual/chat/voice/call-pictures-light.png"
+  darkSrc="/images/docs/manual/chat/voice/call-pictures-dark.png"
+  alt="Below the call transcript, a card shows the two themes the caller asked to compare, labeled Light and Dark."
+/>
+
 ### Choose the voice model
 
 Open **Settings** → **Voice** (in the **Chats** section). It reads "Voice calls use this model to listen, answer, and run actions. Calls use your plan allowance."
@@ -109,7 +123,7 @@ Open **Settings** → **Voice** (in the **Chats** section). It reads "Voice call
 - Each model speaks in its own voice; there's no separate voice picker.
 - If a call switches to a backup model, the call bar adds "· fallback" after the model name.
 
-**Zero Data Retention only** applies to chat models; it doesn't filter the voice models.
+Your own **Zero Data Retention only** setting doesn't filter the voice models. When your organization requires **Zero Data Retention only**, calls use **Grok Voice Think Fast 2.0**, the voice model with zero data retention, whatever model you picked. It needs a paid plan, so on the Free plan calls can't start while your organization requires it. Dictation keeps working either way. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 **Limits:**
 
@@ -267,6 +281,6 @@ You hear your own draft read back, which makes clumsy sentences easier to catch.
 - [Previous: Tune a chat: settings, style, reasoning, and memory](https://bearly.ai/docs/manual/chat/settings.md)
 - [Next: Keyboard shortcuts](https://bearly.ai/docs/manual/chat/shortcuts.md)
 - [Related: Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md)
+- [Related: Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md)
 - [Related: Automate with Routines](https://bearly.ai/docs/manual/capabilities/routines.md)
 - [Related: Recipes for everyday life](https://bearly.ai/docs/manual/combine/everyday-recipes.md)
-- [Related: Make images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md)

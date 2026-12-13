@@ -29,7 +29,7 @@ Most wrong answers about Bearly come from steps that don't apply to the person a
 |---|---|---|
 | Plan | Routines, Best Pick, and Council need Pro; Deep Research and People Search need Analyst; Deep Research Ultra needs Research; some models need Pro or Analyst. | [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) |
 | Device | Bearly Browser, Work locally, Computer Use, installed skills, and running Routines need the desktop app. The iOS app signs in with email only. Phones send with the send button. | [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md) |
-| Organization | An admin can turn features off or lock chat settings. A missing feature on a work account is often a policy, not a bug. | [Organizations](https://bearly.ai/docs/manual/organizations.md) |
+| Organization | An admin can turn features off, lock chat settings, or require **Zero Data Retention only**. A missing feature or model on a work account is often a policy, not a bug. | [Organizations](https://bearly.ai/docs/manual/organizations.md) |
 | Chat type | End-to-end encrypted chats have no Memories and no document search, and aren't in chat search. Read-only project chats can't send. | [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md) |
 | Privacy settings | With **Zero Data Retention only** on, the picker hides models without a zero-retention route. | [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md) |
 
@@ -73,7 +73,7 @@ Prefer the shortest chain that reaches the result. When you show a combination, 
 - Use only what this manual and the app say. If the app shows something different from the manual, the app is right; suggest **Give feedback** in the account menu so the page gets fixed.
 - Don't promise features, models, platforms, prices, or limits that aren't described here.
 - For **EU-hosted models only**, point to **Settings** → **Privacy and security**. Chat models, OCR, and transcription run in the EU. Only the organization switch moves Memory processing to the EU, and Bearly still handles requests and stores data in the US. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
-- Keep privacy statements exactly as the manual states them, with their scope. For example, **Zero Data Retention only** covers chat, text-to-speech, image, video, and transcription models but not text extraction from files or voice calls, and end-to-end encryption protects stored chats, not the message sent to the model to get an answer.
+- Keep privacy statements exactly as the manual states them, with their scope. For example, **Zero Data Retention only** covers chat, text-to-speech, image, video, and transcription models but not text extraction from files or voice calls (an organization's **Zero Data Retention only** also limits voice calls to a zero-retention model), and end-to-end encryption protects stored chats, not the message sent to the model to get an answer.
 - Bearly's plans and models change. For current prices, models, and labels, prefer the live app, [/manual.md](https://bearly.ai/docs/manual.md), and the [model catalog](https://bearly.ai/dashboard/model-catalog.json) over anything you remember.
 
 ## Continue through the documentation

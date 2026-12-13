@@ -29,7 +29,7 @@ What you type, attach, or let a tool read still goes to the model handling your 
 
 | Control | Where | What it does | How to undo |
 | --- | --- | --- | --- |
-| **Zero Data Retention only** | **Settings** → **Privacy and security** | Chats use only zero-retention models, and fallbacks stay on them | Turn it off |
+| **Zero Data Retention only** | **Settings** → **Privacy and security** | Chats use only zero-retention models, and fallbacks stay on them | Turn it off, unless your organization requires it |
 | **EU-hosted models only** | **Settings** → **Privacy and security** | Chat models, OCR, and transcription use EU-hosted models | Turn it off unless your organization requires it |
 | End-to-end encryption | **Settings** → **Privacy and security**, and the lock at the foot of the composer | New chats are encrypted on your devices | Choose standard encryption for a new chat. Existing encrypted chats stay encrypted. |
 | **Encrypt all new chats with this key** | Same pane, after setup | Makes end-to-end encryption the default for new chats | Turn it off |
@@ -73,6 +73,7 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 - The [live interpreter](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter) doesn't need it: every session runs on a zero-retention model, with the setting on or off.
 - If settings can't sync, Bearly keeps the rule on and the switch is unavailable: "Settings sync is unavailable. Zero Data Retention routes remain required until Bearly reconnects." The banner reads **ZDR on until settings sync**.
 - If your organization also limits models, you see only models allowed by both, and the banner notes **managed account**.
+- If your organization turns on **Zero Data Retention only** for its managed domain, the switch here is on and locked, with "Your organization requires this." Your own choice is kept and applies again if the organization turns its switch off. The organization's switch goes further than this setting: voice calls use Grok Voice, and Deep Research runs as Bearly's own research on zero-retention models. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 **Combines with:** [Models](https://bearly.ai/docs/manual/chat/models.md) to pick among zero-retention models, and the [organization model allow-list](https://bearly.ai/docs/manual/organizations.md) for a team-wide rule. An organization admin can also turn on **Zero Data Retention only** for everyone on the company's managed domain in [Platform settings](https://bearly.ai/docs/platform/settings.md#zero-data-retention-only).
 
@@ -324,6 +325,7 @@ On a managed organization, admins can set these for members in a policy. The ful
 - **Lock existing chats** converts existing chats to device-only. It can't be undone.
 - **File uploads** and **Memory Recall** turn off attachments and Memories.
 - **Model access** limits which models members can pick, and **Agent access** decides who may use Full access.
+- **Zero Data Retention only**, in the organization's settings rather than a policy, holds everyone on the managed domain to zero-retention models and locks their own switch on. See [Zero Data Retention](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 ## Related
 
@@ -341,5 +343,5 @@ On a managed organization, admins can set these for members in a policy. The ful
 - [Next: Settings reference](https://bearly.ai/docs/manual/settings-reference.md)
 - [Related: How Bearly handles your chats](https://bearly.ai/docs/privacy-security.md)
 - [Related: Talk to Bearly: dictation, voice calls, and the live interpreter](https://bearly.ai/docs/manual/chat/voice.md)
-- [Related: Choose and compare models](https://bearly.ai/docs/manual/chat/models.md)
 - [Related: Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md)
+- [Related: Choose and compare models](https://bearly.ai/docs/manual/chat/models.md)

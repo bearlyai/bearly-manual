@@ -52,7 +52,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 ### Workspace & Control
 
 - [Projects: shared context, files, and settings](https://bearly.ai/docs/manual/projects.md): How Bearly projects work, including creating one, the project page and its Chats, Files, Sharing, and Settings tabs, roles and sharing, every project setting, project files and desktop folder sync, how project chats inherit settings and memory, password protection, archiving, and tested setups.
-- [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md): How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see.
+- [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md): How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Zero Data Retention only, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see.
 - [Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md): How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export.
 - [Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md): Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
 - [Settings reference](https://bearly.ai/docs/manual/settings-reference.md): Every pane and control in Bearly's Settings window, in the order the app shows them, with options, defaults, and what each control does, plus how to open Settings, read its save status, and find the panes that only appear on some platforms or plans.
@@ -1298,6 +1298,7 @@ Your settings or your organization can narrow the picker. A line at the top of t
 | "ZDR on until settings sync · Some models hidden" | Bearly keeps Zero Data Retention only in force while your settings load or reconnect. |
 | "Managed account · Some models hidden" | Your organization allows only some models. |
 | "ZDR on, managed account · Some models hidden" | Both at once. |
+| "Your organization allows only ZDR models · Some models hidden" | Your organization turned on **Zero Data Retention only** for its managed domain. It has no **Change**, because only an admin can turn it off. It replaces the other lines while it's on. |
 
 If a chat's saved model isn't allowed anymore, Bearly answers with the first available model in the picker instead. Your saved choice stays as it was, so the chat goes back to it if it becomes allowed again.
 
@@ -1320,7 +1321,10 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 
 
 **What you get:** The setting is saved to your account and applies on every device. While your settings load, or if they can't sync, Bearly treats Zero Data Retention only as on and the switch can't be changed until it reconnects.
-**Limits:** Fewer models to choose from. A chat set to a model without zero retention answers with the first allowed model instead.
+
+On the web, GPT 6.3 Astra shows a **ZDR** badge when **Zero Data Retention only** is on and a **Standard** badge when the setting is off. In ZDR mode, Astra uses transcription to read audio attachments.
+
+**Limits:** Fewer models to choose from. A chat set to a model without zero retention answers with the first allowed model instead. If your organization requires Zero Data Retention only, the switch is on and locked, with "Your organization requires this." See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 **Combines with:** [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md) for the other privacy controls.
 
 ## When you run out of credits
@@ -2259,6 +2263,20 @@ If the connection fails before the call starts, Bearly sends what you said as a 
 - **Use the chat so far.** A call starts with the chat's recent turns as background, so you can pick up a typed conversation by voice.
 - **Name its sources.** When Bearly looks something up during a call, it says where the information came from, such as "according to the planning memo", instead of reading out source markers or links.
 
+### Ask Bearly to show you pictures
+
+During a voice call in the web app, say “Show me the Eiffel Tower at night.” Bearly can show up to four pictures at a time, each with a short label. It can use pictures it finds during the call or images it generated earlier in the same chat.
+
+The pictures appear in a card below the call and stay there after you hang up. Select a picture to see it larger. For a web result, select the arrow in the corner to open the source page. Other image search results stay in the chat too.
+
+Bearly can't show pictures during a call in an end-to-end encrypted or incognito chat.
+
+<ThemeScreenshot
+  lightSrc="/images/docs/manual/chat/voice/call-pictures-light.png"
+  darkSrc="/images/docs/manual/chat/voice/call-pictures-dark.png"
+  alt="Below the call transcript, a card shows the two themes the caller asked to compare, labeled Light and Dark."
+/>
+
 ### Choose the voice model
 
 Open **Settings** → **Voice** (in the **Chats** section). It reads "Voice calls use this model to listen, answer, and run actions. Calls use your plan allowance."
@@ -2268,7 +2286,7 @@ Open **Settings** → **Voice** (in the **Chats** section). It reads "Voice call
 - Each model speaks in its own voice; there's no separate voice picker.
 - If a call switches to a backup model, the call bar adds "· fallback" after the model name.
 
-**Zero Data Retention only** applies to chat models; it doesn't filter the voice models.
+Your own **Zero Data Retention only** setting doesn't filter the voice models. When your organization requires **Zero Data Retention only**, calls use **Grok Voice Think Fast 2.0**, the voice model with zero data retention, whatever model you picked. It needs a paid plan, so on the Free plan calls can't start while your organization requires it. Dictation keeps working either way. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 **Limits:**
 
@@ -2579,7 +2597,9 @@ These tools run in Bearly chats in the web app, phone browsers, the desktop app,
 
 
 > **Note — Zero Data Retention only and research tools**
-> Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers. **Zero Data Retention only** (**Settings** → **Privacy and security**) is about AI models. It doesn't cover the services that Web Search, Deep Research, People Search, Scholar's journal-site search, and Read Site use; those still reach their usual services. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
+> Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers. Your personal **Zero Data Retention only** setting (**Settings** → **Privacy and security**) is about AI models. It doesn't cover the services that Web Search, Deep Research, People Search, Scholar's journal-site search, and Read Site use; those still reach their usual services. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
+>
+> When your organization requires **Zero Data Retention only**, Deep Research runs as Bearly's own research on zero-retention models; see [Deep Research under Zero Data Retention only](#deep-research-under-zero-data-retention-only). Web Search and the other research tools keep working. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 
 ## Web Search
@@ -2686,7 +2706,7 @@ Deep Research is a long research run that ends in a cited report. You review and
 
 **Use it when:** you need a market scan, a policy or vendor comparison, background for a decision, or any question that deserves a scoped plan and a long, sourced answer rather than a quick one.
 
-**You need:** the **Analyst** plan or higher for Standard runs, and the **Research** plan or higher for **Ultra**. Admin controls: **Deep Research**, **Web**, and **Chat web search**. It doesn't depend on the chat's **Web** setting.
+**You need:** the **Analyst** plan or higher for Standard runs, and the **Research** plan or higher for **Ultra**. Admin controls: **Deep Research**, **Web**, and **Chat web search**. It doesn't depend on the chat's **Web** setting. When your organization requires **Zero Data Retention only**, it works differently; see [Deep Research under Zero Data Retention only](#deep-research-under-zero-data-retention-only).
 
 
 
@@ -2715,6 +2735,18 @@ Deep Research is a long research run that ends in a cited report. You review and
 **Runs in:** every app platform; outside the desktop app, a long run may suggest getting it. Routines: only when you add **Deep Research** to the routine and choose its tier; it runs at most once per routine run and emails the report. Council experts: no.
 
 **Combines with:** [charts and Python](https://bearly.ai/docs/manual/capabilities/data-and-code.md) to plot the report's numbers, [Pages](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md) to publish a brief, and [email](https://bearly.ai/docs/manual/capabilities/email-and-text.md) to send its findings on.
+
+### Deep Research under Zero Data Retention only
+
+When your organization requires **Zero Data Retention only**, Deep Research runs as Bearly's own research on zero-retention models instead of the run above.
+
+- Ask for in-depth research, or type `/deep-research` and your question. It starts right away and puts the report in the chat. The app skips the setup card and plan review. **Ultra** is unavailable.
+- It needs the **Analyst** plan or higher, as Standard runs do.
+- When the progress panel appears, it shows "Optimizing research strategy", "Gathering information", and "Creating research report" while Bearly searches web and academic sources and writes the cited report.
+- There's no PDF and no email. Later messages can still question the report, chart it, or turn it into a Page.
+- A Deep Research card made before your organization turned the switch on can't run: **Run Research** shows "Your organization allows only zero-data-retention models, and this model isn't one." Start a new run with `/deep-research` instead.
+- A run already going when the switch turned on still finishes.
+- A routine's **Deep Research** can't run under the switch and fails with the same message.
 
 ## Scholar
 
@@ -4728,7 +4760,7 @@ Imagine generates an image from your description. The result opens in an image e
 
 **What you get:** an image in the chat with **Copy image**, **Download**, and **View full size**. Full view shows the chat's images with arrows and thumbnails, plus **Copy image** and **Download**. Zoom by double-clicking, scrolling, or pinching, or with <kbd>+</kbd> and <kbd>-</kbd>; <kbd>0</kbd> resets the zoom, the arrow keys move between images, and <kbd>Esc</kbd> closes it.
 
-**Transparent backgrounds:** ask for one in the chat, for a logo, icon, sticker, or cutout, and Bearly makes a PNG with a transparent background. Only some models can do this, so Bearly switches to one that can, and the reply names the model it used. If you named a model that can't, the reply says so. If no model that can is available, Bearly tells you and offers the image on a plain background instead. With **Zero Data Retention only** on, that's always the case: only GPT Image makes transparent backgrounds, and it has no zero-retention route. The image editor's model buttons run exactly the model you pick and don't add transparency.
+**Transparent backgrounds:** ask for one in the chat, for a logo, icon, sticker, or cutout, and Bearly makes a PNG with a transparent background. Only some models can do this, so Bearly switches to one that can, and the reply names the model it used. If you named a model that can't, the reply says so. If no model that can is available, Bearly tells you and offers the image on a plain background instead. With **Zero Data Retention only** on, yours or your organization's, that's always the case: only GPT Image makes transparent backgrounds, and it has no zero-retention route. The image editor's model buttons run exactly the model you pick and don't add transparency.
 
 **Limits:** there's no size or aspect-ratio setting; the output shape depends on the model. One answer makes up to 4 images or speech clips before it asks **Make more images or speech?**; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits). When Bearly runs an image request from the chat and the model's service fails, it switches to a backup model.
 
@@ -4762,6 +4794,8 @@ Choose an action at the top of the editor:
 Each click starts its own run, so you can start several models at once and compare. Unfinished thumbnails show **Running** or **Pending**, and a failed run shows **Try again**; select one to see the reason, with **Cancel run**, **Try again**, or **Remove**. When your plan's allowance doesn't cover the run, the reason reads "Your plan can’t make images." **Re-run** repeats a result's original instructions and inputs. A click runs exactly the model you chose, with no automatic retry.
 
 **Limits:** only some models support **Change area** and **Extend edges**, and the editor marks the others with "No area edits". Models are also marked "Edits only", "Create only", "One input image", or "Up to N input images" when they can't do the current action. For area edits, the model uses your selection as a guide; it isn't guaranteed to leave every other pixel untouched.
+
+When your organization requires **Zero Data Retention only**, the editor refuses a model without zero data retention with "Your organization allows only Zero Data Retention models, and _model_ isn't one. Choose another model for this action." **Change area** and **Extend edges** aren't available then, and the editor says so: "Your organization allows only Zero Data Retention models, and none of them can change just part of an image." or "… none of them can extend an image's edges."
 
 To edit from the chat instead, type `/edit-image` (**Touch Up**) and describe the change. If the chat has several images, type `@` and pick the one you mean under **Assets**.
 
@@ -4946,7 +4980,7 @@ Rarely, a reading comes out too large for one file. It's then saved as numbered 
 
 **Limits:** a recording can be up to about 22,500 characters of English (about 7,500 in Chinese, Japanese or Korean), roughly 30 minutes of audio. Longer text is refused before anything is recorded or charged, with "Text this long would make more than about 30 minutes of audio. Split it into shorter parts." If the voice service fails partway through a long reading, the part already read is kept and the studio says "Only the first N of M characters were read aloud. Shorten the text or split it into parts."; when you asked in the chat, Bearly tells you the audio stops early and can read the rest. Voice Studio appears on the latest text-to-speech result in the chat; earlier results show a plain player. The word highlighting uses estimated timing. A failed recording isn't retried automatically; when a recording you asked for in the chat fails, you'll see "The audio could not be created." In read-only chats you get plain players only. The studio's model switch picks the voice engine: **Fast**, **Studio**, or **OpenAI**.
 
-When your organization's model policy doesn't allow the engine you picked, **Generate** shows "Your organization's model policy doesn't allow _engine_. Choose another speech model." With **Zero Data Retention only** on, **Fast** and **Studio** show "_Engine_ doesn't meet your Zero Data Retention only setting. Choose another speech model." When no engine is allowed at all, the studio shows "Your organization's model policy doesn't allow any speech model, so audio can't be created." or, with Zero Data Retention only on, "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created." Speech you ask for in the chat, and an unedited studio, use the first allowed engine instead of the default when the default isn't allowed.
+When your organization's model policy doesn't allow the engine you picked, **Generate** shows "Your organization's model policy doesn't allow _engine_. Choose another speech model." With **Zero Data Retention only** on, **Fast** and **Studio** show "_Engine_ doesn't meet your Zero Data Retention only setting. Choose another speech model." When no engine is allowed at all, the studio shows "Your organization's model policy doesn't allow any speech model, so audio can't be created." or, with Zero Data Retention only on, "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created." When your organization requires Zero Data Retention only, the messages name it instead: "Your organization allows only Zero Data Retention models, and _engine_ isn't one. Choose another speech model." and "Your organization allows only Zero Data Retention models, and none of them is available for speech, so audio can't be created." Speech you ask for in the chat, and an unedited studio, use the first allowed engine instead of the default when the default isn't allowed.
 
 ## Sound effects
 
@@ -5030,6 +5064,7 @@ View Media lets Bearly look at images, watch video files, and see the pages of a
 - Organization admins turn these tools on or off with **Images**, **Video**, **Text to speech**, and **Transcription** under **Media & Creativity**. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 - An organization's **Model access** policy covers the image, video, text-to-speech, and transcription models too. A deny-list applies to them, and a provider group in it covers the image, video, speech, and transcription models that provider serves. An allow-list limits one of these tools only when it names one of that tool's models; allow-lists that name only chat models leave all four available. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 - **Zero Data Retention only** applies to text to speech as well as chat models: Read aloud and Voice Studio use only the **OpenAI** engine, which has zero data retention. It also covers image, video, and transcription models; every transcription model has zero data retention, so transcription keeps working with it on. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
+- An organization can require **Zero Data Retention only** for everyone on its managed domain. It covers the same image, video, speech, and transcription models, and its refusals start "Your organization allows only Zero Data Retention models". See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 - [Routines](https://bearly.ai/docs/manual/capabilities/routines.md) can't generate images or video, run text to speech, or transcribe.
 
 ## Try this
@@ -6833,7 +6868,7 @@ Details: [Research](https://bearly.ai/docs/manual/capabilities/research.md).
 | **Web Search** `/web-search` | A question; runs when the chat's **Web** setting is **Auto** | An answer with numbered source links, and sometimes an image gallery | Any | All | Yes | Yes |
 | **Image Search** `/image-search` | A description of the images you want | A gallery of up to 20 images with their source pages | Any | All | Yes | No |
 | **Read Site** `/read-site` | One web address | The page's text for the AI; long pages, documents, images, and media are saved as chat files | Any | All | Yes | Yes |
-| **Deep Research** `/deep-research` | A text question, then a plan you review and can edit | A cited report with sources and figures, a PDF in the chat, the PDF by email, and in most chats (for a very long report) the full text as a chat file | Analyst (Standard), Research (Ultra) | All | Only through a routine's Deep Research plugin | No |
+| **Deep Research** `/deep-research` | A text question, then a plan you review and can edit | A cited report with sources and figures, a PDF in the chat, the PDF by email, and in most chats (for a very long report) the full text as a chat file | Analyst (Standard), Research (Ultra). When your organization requires Zero Data Retention only, Bearly's own research runs instead, still on Analyst, with no plan to review, tiers, PDF, or email | All | Only through a routine's Deep Research plugin, and not when your organization requires Zero Data Retention only | No |
 | **Scholar** `/scholar` | A question about research literature | An answer with superscript citations, a paper-results card, and open-access PDF links when they exist | Any | All | Yes | Yes |
 | **Council of Experts** `/council` (listed as Ask Experts) | One self-contained question that names any files it should use | Answers from 2 to 5 models side by side, then one combined reply | Pro | All | No | — |
 | **Best Pick** `/bestpick` | A shopping question, such as the best stick vacuum for pet hair under a price | A card with one product to buy, a store link, the evidence, and follow-up chips | Pro | All | No | No |
@@ -6916,7 +6951,7 @@ Details: [Voice](https://bearly.ai/docs/manual/chat/voice.md) and [Meetings](htt
 
 | Block | Takes | Produces | Plan | Where | In Routines | Council experts |
 |---|---|---|---|---|---|---|
-| **Voice call** (**Start voice call**) | Your voice; the call can use the chat's tools | Spoken answers, and a call card in the chat with the transcript (audio isn't saved) | Any; choosing the voice model needs Pro | All, except Firefox | No | — |
+| **Voice call** (**Start voice call**) | Your voice; the call can use the chat's tools | Spoken answers and a call transcript (audio isn't saved). In standard chats on the web, [pictures shown during the call](https://bearly.ai/docs/manual/chat/voice.md#ask-bearly-to-show-you-pictures) stay in the chat. | Any; choosing the voice model needs Pro, and so does any call when your organization requires Zero Data Retention only | All, except Firefox | No | — |
 | **Live interpreter** (ask, for example "Interpret for me, English and Spanish") | Two people's voices in two languages | Each line spoken aloud in the other language, and a card in the chat with every line in both languages (audio isn't saved) | Any | Web app, phone browsers (Firefox included), and the desktop app | No | No |
 | **Dictation** (microphone in the composer) | Your voice | Text in the composer, or a message sent right away | Any | All | — | — |
 | **Meetings** (sidebar **Meetings**) | Your microphone; in the desktop app, also the call's computer audio (**Call + microphone**); notes you type in **Your notes** | Live and final transcripts with speaker names, an automatic summary that follows your notes, a Markdown download, and the audio file | Any | All; computer audio needs the desktop app on Windows or macOS 13 or later | — | — |
@@ -7072,6 +7107,8 @@ See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md
 ### Zero Data Retention only
 
 Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It governs chat, text-to-speech, image, video, and transcription models. Council of Experts uses only models you're allowed, so its lineup can get shorter. It doesn't govern voice-call models, text extraction from files, or research services such as Web Search, Deep Research, People Search, and Read Site. Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
+
+An organization admin can also require **Zero Data Retention only** for everyone on the organization's managed domain. Members' own switch is then locked on. The organization's switch covers the same models and voice calls too, which then use Grok Voice and need a paid plan, and Deep Research runs as Bearly's own research on zero-retention models. Web Search and the other data tools keep working. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 ### EU-hosted models only
 
@@ -9040,6 +9077,7 @@ As an organization admin, you give one group a policy that allows only chat mode
 
 
 **Swap in:**
+- **The organization switch for the allow-list:** to hold everyone on your managed domain to zero-retention models in one step, turn on **Zero Data Retention only** in Bearly Platform's **Settings** and skip the allow-list in step 2. It covers chat, image, video, speech, and transcription models, applies to voice calls and Deep Research, and locks each member's own switch on. Members' pickers then say "Your organization allows only ZDR models · Some models hidden". The policy still sets the locked defaults and the public-link rule. See [Zero Data Retention](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 - **Deny-list for Allow-list:** block specific models or providers and allow the rest.
 - **A spend limit:** set **Monthly spend limit** on the policy to $0.01 or more. At the limit, members can keep chatting only on Bearly Fast, and only if the policy allows it.
 - **Team connectors:** under **Team MCP servers**, add a server that appears for everyone on the policy; each member provides their own authentication values.
@@ -9460,7 +9498,7 @@ Recall stays within one client's chats, and nothing about you rides along.
 
 ---
 title: "Run Bearly for an organization"
-description: "How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see."
+description: "How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Zero Data Retention only, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see."
 canonical: "https://bearly.ai/docs/manual/organizations/"
 markdown: "https://bearly.ai/docs/manual/organizations.md"
 ---
@@ -9469,7 +9507,7 @@ markdown: "https://bearly.ai/docs/manual/organizations.md"
 
 HTML: [https://bearly.ai/docs/manual/organizations/](https://bearly.ai/docs/manual/organizations/)
 
-> How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see.
+> How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Zero Data Retention only, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see.
 
 An organization holds your members, groups, and policies in one place. Admins add people, share projects with the whole organization or a group, buy seats, and, on a managed organization, decide which models and features members can use. Admins can't open members' chats; see [What organization admins can see](https://bearly.ai/docs/manual/privacy-and-security.md#what-organization-admins-can-see).
 
@@ -9487,7 +9525,7 @@ An organization holds your members, groups, and policies in one place. Admins ad
 | Seat billing | Yes, when offered | Yes, unless Bearly provides your plan directly |
 | Policies, spending limits, usage reports | No (**Policies** shows **Managed only**) | Yes |
 | Member directory, managed-domain access, member suspension | No | Yes |
-| Agent access, Microsoft Entra sign-in and provisioning | No | Yes |
+| Agent access, organization-wide Zero Data Retention only, Microsoft Entra sign-in and provisioning | No | Yes |
 
 Consumer email domains can't be managed. On a managed organization, most policy, agent access, and spending rules apply to members whose email is on the managed domain.
 
@@ -9593,6 +9631,44 @@ Agent access decides who on your managed domain may use Full access, which lets 
 A member who can't use Full access also can't answer approval cards with **This chat** or **Always**: their cards offer only **Once**, with "Your team requires asking each time." Answers they saved earlier stop applying.
 
 Only organization admins can change these. Group admins and policies can't grant Full access, and allowing it doesn't turn on tools a policy has turned off. When a policy turns off **Work locally**, **Computer Use**, **Browser**, **Chrome extension browser**, **Skill scripts**, or **MCP Connectors**, Bearly's servers refuse Full access for that tool whichever app asks for it, with "Your organization does not allow this tool." Changes appear in the **Audit log**.
+
+## Zero Data Retention
+
+**You need:** the admin role, on an organization with a managed domain. Without one, Bearly Platform's **Settings** has no **Zero Data Retention** section.
+
+Turn on **Zero Data Retention only** to hold everyone on your managed domain to AI models whose providers keep no prompts or responses. It's the organization-wide version of the [setting each person has](https://bearly.ai/docs/manual/privacy-and-security.md#zero-data-retention-only), and members can't turn it off for themselves.
+
+
+
+1. In [Bearly Platform](https://bearly.ai/docs/manual/platform.md), open **Settings** and find **Zero Data Retention**, after **Agent access**.
+2. Turn on **Zero Data Retention only** — "Members on your managed domains, admins included, can use only AI models whose providers keep no prompts or responses. Models with a Zero Data Retention version switch to it. Search, maps and other data tools keep working." "Saving…" shows until the change is saved.
+
+
+
+Under the switch, "Not available while this is on:" lists what members lose:
+
+- Chat models without a Zero Data Retention version. For example, on November 23, 2026, this read "Chat models: Fable 5.2, Muse Spark 1.3, Muse Ember, Gemini 4 Carbon and Gemini 4 Neon".
+- "Images from GPT Image and Muse Image"
+- "Gemini text-to-speech voices"
+- "Voice calls on GPT-Live, GPT Realtime and Gemini Live. On paid plans, calls use Grok Voice instead."
+
+**What members get:**
+
+- **Settings** → **Privacy and security** shows **Zero Data Retention only** on and locked, with "Your organization requires this." Their own choice is kept, and applies again if you turn the switch off.
+- The model picker says "Your organization allows only ZDR models · Some models hidden", with no **Change**. A chat set to a hidden model answers with an allowed one. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md#when-models-are-hidden-or-locked).
+- Images are made with zero-retention models, and the reply says why when you named another one. Transparent backgrounds and changing just part of an image aren't available, and Bearly says so, for example "Your organization allows only Zero Data Retention models, and none of them can make a transparent background." See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md).
+- Read aloud and Voice Studio use only the **OpenAI** voice engine.
+- Voice calls use Grok Voice, whatever voice model the member picked. Grok Voice needs a paid plan, so members on the Free plan can't start a call. See [Voice calls](https://bearly.ai/docs/manual/chat/voice.md#voice-calls).
+- Deep Research runs as Bearly's own research on zero-retention models: it starts right away, with no plan to review, no tiers, and no PDF or email. A Deep Research card made before you turned the switch on, and a routine's **Deep Research**, can't run: "Your organization allows only zero-data-retention models, and this model isn't one." A run already going finishes. See [Deep Research under Zero Data Retention only](https://bearly.ai/docs/manual/capabilities/research.md#deep-research-under-zero-data-retention-only).
+- Web search, maps, and the other data tools keep working. So do dictation, meeting transcripts, and transcribing files, because every transcription model Bearly offers has zero data retention.
+
+**Limits:**
+
+- It applies to members whose email is on your managed domain, admins included.
+- Your policies still apply on top of it: a member sees only models that both the switch and their policy allow.
+- If a member has Bearly open when you turn it on, a request to a model the switch turns off may be refused while the app refreshes the organization's settings.
+- If the change can't be saved, the reason shows under the switch. If Bearly can't tell whether the switch is on, it's unavailable and reads "Zero Data Retention only is unavailable. Reload to check for an update."
+- Each change appears in the **Audit log** as "Updated Zero Data Retention only", with the value before and after.
 
 ## Microsoft Entra and provisioning
 
@@ -10145,7 +10221,7 @@ What you type, attach, or let a tool read still goes to the model handling your 
 
 | Control | Where | What it does | How to undo |
 | --- | --- | --- | --- |
-| **Zero Data Retention only** | **Settings** → **Privacy and security** | Chats use only zero-retention models, and fallbacks stay on them | Turn it off |
+| **Zero Data Retention only** | **Settings** → **Privacy and security** | Chats use only zero-retention models, and fallbacks stay on them | Turn it off, unless your organization requires it |
 | **EU-hosted models only** | **Settings** → **Privacy and security** | Chat models, OCR, and transcription use EU-hosted models | Turn it off unless your organization requires it |
 | End-to-end encryption | **Settings** → **Privacy and security**, and the lock at the foot of the composer | New chats are encrypted on your devices | Choose standard encryption for a new chat. Existing encrypted chats stay encrypted. |
 | **Encrypt all new chats with this key** | Same pane, after setup | Makes end-to-end encryption the default for new chats | Turn it off |
@@ -10189,6 +10265,7 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 - The [live interpreter](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter) doesn't need it: every session runs on a zero-retention model, with the setting on or off.
 - If settings can't sync, Bearly keeps the rule on and the switch is unavailable: "Settings sync is unavailable. Zero Data Retention routes remain required until Bearly reconnects." The banner reads **ZDR on until settings sync**.
 - If your organization also limits models, you see only models allowed by both, and the banner notes **managed account**.
+- If your organization turns on **Zero Data Retention only** for its managed domain, the switch here is on and locked, with "Your organization requires this." Your own choice is kept and applies again if the organization turns its switch off. The organization's switch goes further than this setting: voice calls use Grok Voice, and Deep Research runs as Bearly's own research on zero-retention models. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 **Combines with:** [Models](https://bearly.ai/docs/manual/chat/models.md) to pick among zero-retention models, and the [organization model allow-list](https://bearly.ai/docs/manual/organizations.md) for a team-wide rule. An organization admin can also turn on **Zero Data Retention only** for everyone on the company's managed domain in [Platform settings](https://bearly.ai/docs/platform/settings.md#zero-data-retention-only).
 
@@ -10440,6 +10517,7 @@ On a managed organization, admins can set these for members in a policy. The ful
 - **Lock existing chats** converts existing chats to device-only. It can't be undone.
 - **File uploads** and **Memory Recall** turn off attachments and Memories.
 - **Model access** limits which models members can pick, and **Agent access** decides who may use Full access.
+- **Zero Data Retention only**, in the organization's settings rather than a policy, holds everyone on the managed domain to zero-retention models and locks their own switch on. See [Zero Data Retention](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 ## Related
 
@@ -10638,7 +10716,7 @@ Saved on this device only. **Theme** shows each theme as a card; **Font** and **
 
 | Control | Options and default | What it does |
 | --- | --- | --- |
-| **Zero Data Retention only** | Switch, off by default. Saved to your account. | Bearly shows only zero-retention models, and automatic fallbacks stay on them too. Applies to chat models, text to speech, image and video models, and transcription. See [Zero Data Retention only](https://bearly.ai/docs/manual/chat/models.md#zero-data-retention-only). |
+| **Zero Data Retention only** | Switch, off by default. Saved to your account. | Bearly shows only zero-retention models, and automatic fallbacks stay on them too. Applies to chat models, text to speech, image and video models, and transcription. When your organization requires it, the switch is on and locked, with "Your organization requires this." See [Zero Data Retention only](https://bearly.ai/docs/manual/chat/models.md#zero-data-retention-only). |
 | **EU-hosted models only** | Switch, off by default. Saved to your account. | Uses EU-hosted models for chat, OCR, and transcription. While settings load or reconnect, the switch stays on. Your organization can require it. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only). |
 | **Unitemized billing** | Not available yet; the switch doesn't appear. When it launches: off by default, paid plans, and on a managed organization only when its policy allows it. | "A more private way to be billed. Bearly keeps one rounded total per day instead of a record of each request's model, cost, and time." **How it works** opens the guide. Asks you to confirm first. See [Unitemized billing](https://bearly.ai/docs/unitemized-billing.md). |
 | **End-to-end encryption** (**Beta**) | **Set up end-to-end encryption**, or **Approve this device** on a new device | Encrypts new chats on your devices. After setup: **Encrypt all new chats with this key**, **Approved devices**, **Approve a device**, and **Recovery** (passkeys and **Replace recovery phrase**). |
@@ -10786,7 +10864,7 @@ Most wrong answers about Bearly come from steps that don't apply to the person a
 |---|---|---|
 | Plan | Routines, Best Pick, and Council need Pro; Deep Research and People Search need Analyst; Deep Research Ultra needs Research; some models need Pro or Analyst. | [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) |
 | Device | Bearly Browser, Work locally, Computer Use, installed skills, and running Routines need the desktop app. The iOS app signs in with email only. Phones send with the send button. | [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md) |
-| Organization | An admin can turn features off or lock chat settings. A missing feature on a work account is often a policy, not a bug. | [Organizations](https://bearly.ai/docs/manual/organizations.md) |
+| Organization | An admin can turn features off, lock chat settings, or require **Zero Data Retention only**. A missing feature or model on a work account is often a policy, not a bug. | [Organizations](https://bearly.ai/docs/manual/organizations.md) |
 | Chat type | End-to-end encrypted chats have no Memories and no document search, and aren't in chat search. Read-only project chats can't send. | [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md) |
 | Privacy settings | With **Zero Data Retention only** on, the picker hides models without a zero-retention route. | [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md) |
 
@@ -10830,7 +10908,7 @@ Prefer the shortest chain that reaches the result. When you show a combination, 
 - Use only what this manual and the app say. If the app shows something different from the manual, the app is right; suggest **Give feedback** in the account menu so the page gets fixed.
 - Don't promise features, models, platforms, prices, or limits that aren't described here.
 - For **EU-hosted models only**, point to **Settings** → **Privacy and security**. Chat models, OCR, and transcription run in the EU. Only the organization switch moves Memory processing to the EU, and Bearly still handles requests and stores data in the US. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
-- Keep privacy statements exactly as the manual states them, with their scope. For example, **Zero Data Retention only** covers chat, text-to-speech, image, video, and transcription models but not text extraction from files or voice calls, and end-to-end encryption protects stored chats, not the message sent to the model to get an answer.
+- Keep privacy statements exactly as the manual states them, with their scope. For example, **Zero Data Retention only** covers chat, text-to-speech, image, video, and transcription models but not text extraction from files or voice calls (an organization's **Zero Data Retention only** also limits voice calls to a zero-retention model), and end-to-end encryption protects stored chats, not the message sent to the model to get an answer.
 - Bearly's plans and models change. For current prices, models, and labels, prefer the live app, [/manual.md](https://bearly.ai/docs/manual.md), and the [model catalog](https://bearly.ai/dashboard/model-catalog.json) over anything you remember.
 
 ---
@@ -11132,6 +11210,7 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | "You've used your plan credits. Open billing to see your options." | Your credits are used up and a boost isn't offered here | Select **View Billing** |
 | "You're out of credits. Chat continues with Bearly Fast or Bearly Pro. Features like transcription need credits." | Your paid credits ran out. Chat keeps working on those two models; paid tools need credits | Keep chatting, or add a Credit Boost or upgrade for tools like transcription |
 | "You've used your team allowance. Chat continues with Bearly Fast until it resets." | You reached your organization's spending limit | Keep chatting on Bearly Fast, or ask an admin to raise your limit |
+| "Your plan can’t make images." in the image editor | Your plan's allowance or credits don't cover the image run | Wait for your allowance to reset, or add a Credit Boost or upgrade |
 | New chats start on Bearly Fast instead of Bearly Pro | On a paid plan at 95% of your usage or more, the default model moves to Bearly Fast | Pick Bearly Pro in the model picker. A model you chose yourself doesn't change |
 | No **Credit Boost** card | Boosts aren't offered on Free, with billing managed by a team admin, or inside the iOS app | Buy the boost in the web app or the desktop app. App Store subscribers can buy boosts there too |
 | "Your plan ends on _date_. Extra credit only works while you're on a paid plan, so you can't buy it now." under **Credit Boost** | You canceled your plan and it ends before a boost would expire, so the boost would disappear with it | Select **Reactivate**, when shown, to keep your plan, then buy the boost. Otherwise, buy credits after you subscribe again |
@@ -11156,13 +11235,15 @@ See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits
 | "ZDR on · Some models hidden" at the top of the model picker | **Zero Data Retention only** is on, so only zero-retention models show | Pick a listed model, or select **Change** to open **Privacy and security** and turn the setting off |
 | "ZDR on until settings sync · Some models hidden", or "Settings sync is unavailable. Zero Data Retention routes remain required until Bearly reconnects." | Bearly can't load your settings, so it keeps zero-retention models only to be safe | Check your connection and wait for Bearly to reconnect |
 | "Managed account · Some models hidden" | Your organization's policy limits which models you can use | Pick a listed model, or ask your admin |
+| "Your organization allows only ZDR models · Some models hidden" | Your organization turned on **Zero Data Retention only**, so only zero-retention models show. Your own setting is locked on with "Your organization requires this." | Pick a listed model. Only an organization admin can turn it off |
 | "_Model_ needs the _Plan_ plan or higher. Upgrade to use this model and unlock the rest of its tier." | The model is above your plan | Upgrade from the **Billing** pane that opens, or choose another model |
 | A model marked **Unavailable** | The model is suspended | Select **Read the announcement** for details, and choose another model |
-| The chat answers with a different model than the one you picked | Your choice isn't allowed right now (organization policy, **Zero Data Retention only**, or plan), so Bearly uses the first available model in the list without changing your saved choice | Pick a model that's allowed |
+| The chat answers with a different model than the one you picked | Your choice isn't allowed right now (organization policy, **Zero Data Retention only** in your settings or your organization's, or plan), so Bearly uses the first available model in the list without changing your saved choice | Pick a model that's allowed |
 | No model button in the composer, and no **Model** in **This chat** | Your organization or project fixed the model | Ask the project owner or your admin |
 | **Read Aloud isn't available**, or "Your organization's model policy doesn't allow any speech model, so audio can't be created." | Your organization's policy denies every voice engine | Ask your admin |
 | "Your organization's model policy doesn't allow _engine_. Choose another speech model." in Voice Studio | The engine you picked isn't allowed, but another is | Pick another engine in the studio's model switch |
 | "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created.", or "_Engine_ doesn't meet your Zero Data Retention only setting. Choose another speech model." | **Zero Data Retention only** allows only the **OpenAI** voice engine, and your organization's policy may deny it | Pick **OpenAI** in Voice Studio; if that's refused too, ask your admin or turn the setting off |
+| "Your organization allows only Zero Data Retention models, and _engine_ isn't one. Choose another speech model.", or "… and none of them is available for speech, so audio can't be created." | Your organization requires **Zero Data Retention only**, which leaves only the **OpenAI** voice engine, and its policy may deny that one too | Pick **OpenAI** in Voice Studio; if that's refused too, ask your admin |
 
 See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
 
@@ -11782,6 +11863,6 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **ZDR**: Short for zero data retention. In the model picker, the **ZDR** badge marks zero-retention models. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
 
-**Zero Data Retention only**: An account setting in **Settings** → **Privacy and security**. Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It applies to chat, text-to-speech, image, video, and transcription models. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#zero-data-retention-only).
+**Zero Data Retention only**: An account setting in **Settings** → **Privacy and security**. Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It applies to chat, text-to-speech, image, video, and transcription models. An organization admin can also require it for everyone on the managed domain, which locks the setting on and also covers voice calls and Deep Research. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#zero-data-retention-only) and [Organizations](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 ---

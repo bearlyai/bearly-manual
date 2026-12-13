@@ -54,7 +54,9 @@ These tools run in Bearly chats in the web app, phone browsers, the desktop app,
 
 
 > **Note — Zero Data Retention only and research tools**
-> Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers. **Zero Data Retention only** (**Settings** → **Privacy and security**) is about AI models. It doesn't cover the services that Web Search, Deep Research, People Search, Scholar's journal-site search, and Read Site use; those still reach their usual services. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
+> Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers. Your personal **Zero Data Retention only** setting (**Settings** → **Privacy and security**) is about AI models. It doesn't cover the services that Web Search, Deep Research, People Search, Scholar's journal-site search, and Read Site use; those still reach their usual services. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
+>
+> When your organization requires **Zero Data Retention only**, Deep Research runs as Bearly's own research on zero-retention models; see [Deep Research under Zero Data Retention only](#deep-research-under-zero-data-retention-only). Web Search and the other research tools keep working. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 
 ## Web Search
@@ -161,7 +163,7 @@ Deep Research is a long research run that ends in a cited report. You review and
 
 **Use it when:** you need a market scan, a policy or vendor comparison, background for a decision, or any question that deserves a scoped plan and a long, sourced answer rather than a quick one.
 
-**You need:** the **Analyst** plan or higher for Standard runs, and the **Research** plan or higher for **Ultra**. Admin controls: **Deep Research**, **Web**, and **Chat web search**. It doesn't depend on the chat's **Web** setting.
+**You need:** the **Analyst** plan or higher for Standard runs, and the **Research** plan or higher for **Ultra**. Admin controls: **Deep Research**, **Web**, and **Chat web search**. It doesn't depend on the chat's **Web** setting. When your organization requires **Zero Data Retention only**, it works differently; see [Deep Research under Zero Data Retention only](#deep-research-under-zero-data-retention-only).
 
 
 
@@ -190,6 +192,18 @@ Deep Research is a long research run that ends in a cited report. You review and
 **Runs in:** every app platform; outside the desktop app, a long run may suggest getting it. Routines: only when you add **Deep Research** to the routine and choose its tier; it runs at most once per routine run and emails the report. Council experts: no.
 
 **Combines with:** [charts and Python](https://bearly.ai/docs/manual/capabilities/data-and-code.md) to plot the report's numbers, [Pages](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md) to publish a brief, and [email](https://bearly.ai/docs/manual/capabilities/email-and-text.md) to send its findings on.
+
+### Deep Research under Zero Data Retention only
+
+When your organization requires **Zero Data Retention only**, Deep Research runs as Bearly's own research on zero-retention models instead of the run above.
+
+- Ask for in-depth research, or type `/deep-research` and your question. It starts right away and puts the report in the chat. The app skips the setup card and plan review. **Ultra** is unavailable.
+- It needs the **Analyst** plan or higher, as Standard runs do.
+- When the progress panel appears, it shows "Optimizing research strategy", "Gathering information", and "Creating research report" while Bearly searches web and academic sources and writes the cited report.
+- There's no PDF and no email. Later messages can still question the report, chart it, or turn it into a Page.
+- A Deep Research card made before your organization turned the switch on can't run: **Run Research** shows "Your organization allows only zero-data-retention models, and this model isn't one." Start a new run with `/deep-research` instead.
+- A run already going when the switch turned on still finishes.
+- A routine's **Deep Research** can't run under the switch and fails with the same message.
 
 ## Scholar
 
