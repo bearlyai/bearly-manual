@@ -243,21 +243,21 @@ What it can do, by format:
 
 ## Translate Document
 
-Translate Document translates a Word (.docx) file into another language and returns a new Word file with the same layout: paragraphs, formatting, tables, headers and footers, footnotes, endnotes, and comments. Your original stays unchanged.
+Translate Document translates an attached document into another language and returns a new Word (`.docx`) file. A Word (`.docx`) file keeps its layout: paragraphs, formatting, tables, headers and footers, footnotes, endnotes, and comments. A PDF (including scanned PDFs), PowerPoint, Markdown, plain text, or older Word file is translated from its extracted text—one paragraph per line, with page breaks between pages—without keeping its layout or images. Your original stays unchanged.
 
-**Use it when:** you need a contract, report, or handout in another language and want it to look like the original, not like pasted text.
+**Use it when:** you need a contract, report, PDF, deck, or handout in another language as a Word file—especially when you want a `.docx` to look like the original rather than pasted text.
 
 **You need:** any plan; each translation uses your plan allowance. It has no admin control of its own; attaching files needs **File uploads**. A chat you can edit.
 
 
 
-1. Attach the .docx, or type `@` and pick it under **Assets**, then name the language — Bearly detects the source language unless you name it.
+1. Attach the file, or type `@` and pick it under **Assets**, then name the language — Bearly detects the source language unless you name it.
 
    ```text
    Translate the attached employee handbook into Spanish and keep the formatting.
    ```
 
-2. Wait for the file card — a long document can take several minutes.
+2. Wait for the file card — a long document can take up to two minutes.
 
 3. Open the new file and select **Download**.
 
@@ -265,9 +265,9 @@ Translate Document translates a Word (.docx) file into another language and retu
 
 **What you get:** a new Word file named after the original with the language added, shown as a file card in the chat.
 
-**Limits:** Word .docx files only; PDFs and other formats aren't translated. Up to 50 MB and about 100,000 characters of text (roughly 40 pages); documents with many formatting changes reach the limit sooner. A longer document is refused before anything is charged: split it into smaller Word files and translate each one. Translated text can wrap differently, so line breaks and page breaks may move. A read-only chat can't save the translation. A translation that fails, that the model declines, or that runs too long to finish saves no file, isn't charged, and isn't retried automatically. Each translation counts toward the 5 paid lookups one answer makes before it asks; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
+**Limits:** Word, PDF (scanned ones included), PowerPoint, Markdown, and plain text files; images, audio, video, and spreadsheets aren't translated. Only `.docx` keeps its formatting and layout—macro-enabled Word files (`.docm`) and Word templates (`.dotx`, `.dotm`) are translated from their extracted text. Up to 50 MB and about 100,000 characters of text (roughly 40 pages); documents with many formatting changes reach the limit sooner. A longer document is refused before anything is charged: split a Word file into smaller `.docx` files or a long PDF by page range, and translate each part. Translated text can wrap differently, so line breaks and page breaks may move. A read-only chat can't save the translation. A translation that fails, that the model declines, or that runs too long to finish saves no file, isn't charged, and isn't retried automatically. Each translation counts toward the 5 paid lookups one answer makes before it asks; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
 
-**Runs in:** every app platform. Routines: yes, on a Word file in the routine's chat. Council experts: no.
+**Runs in:** every app platform. Routines: yes, on a supported file in the routine's chat. Council experts: no.
 
 **Combines with:** the [Document editor](#document-editor) to edit the translation with tracked changes, and [email](https://bearly.ai/docs/manual/capabilities/email-and-text.md) to send the translated file as an attachment.
 

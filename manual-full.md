@@ -54,7 +54,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 - [Projects: shared context, files, and settings](https://bearly.ai/docs/manual/projects.md): How Bearly projects work, including creating one, the project page and its Chats, Files, Sharing, and Settings tabs, roles and sharing, every project setting, project files and desktop folder sync, how project chats inherit settings and memory, password protection, archiving, and tested setups.
 - [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md): How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Zero Data Retention only, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see.
 - [Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md): How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export.
-- [Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md): Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
+- [Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md): Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
 - [Settings reference](https://bearly.ai/docs/manual/settings-reference.md): Every pane and control in Bearly's Settings window, in the order the app shows them, with options, defaults, and what each control does, plus how to open Settings, read its save status, and find the panes that only appear on some platforms or plans.
 
 ### For AI & Agents
@@ -160,7 +160,7 @@ People use Bearly for real work: editors, founders, engineers, researchers, anal
 | Chat with any model | Pick a model per chat, rerun an answer with another model, or ask several at once with `/council` (Pro and up). | [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md) |
 | Research | Web search with sources, reading web pages, image search, Deep Research reports, academic papers with Scholar, product picks with Best Pick, people briefs, SEO and domain data, maps with gas prices and EV chargers, weather, hotel prices, company filings and economic data, property, sanctions, and package lookups, and everyday lookups for events, food, medicines, cars, and podcasts. | [Research](https://bearly.ai/docs/manual/capabilities/research.md) |
 | Videos and posts | Summaries, chapters, quotes, cuts, and claim checks for YouTube videos; downloading video from supported sites; reading public posts on X. | [Videos and posts](https://bearly.ai/docs/manual/capabilities/videos-and-posts.md) |
-| Files | Read, search, summarize, and quote PDFs, office documents, spreadsheets, and more; create and edit office documents; translate Word documents with their layout; fix grammar. | [Files and documents](https://bearly.ai/docs/manual/capabilities/documents.md) |
+| Files | Read, search, summarize, and quote PDFs, office documents, spreadsheets, and more; create and edit office documents; translate documents (keeping layout for Word `.docx`); fix grammar. | [Files and documents](https://bearly.ai/docs/manual/capabilities/documents.md) |
 | Data and code | Run Python on your files, and turn prepared data into charts. | [Data and code](https://bearly.ai/docs/manual/capabilities/data-and-code.md) |
 | Publishing | Build Pages (documents, dashboards, small interactive tools) and publish them at a stable link. | [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md) |
 | Media | Generate and edit images, upscale photos, cut out a photo's subject on a transparent background, make short videos with sound, turn text into speech, and transcribe audio and video. | [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md) |
@@ -242,8 +242,8 @@ Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. Sign in with 
 | Web app | Bearly in a desktop browser | Go to `https://bearly.ai/dashboard` and sign in |
 | Phone browser | The same web app on a phone or tablet, including Android | Open `https://bearly.ai/dashboard` in your phone's browser |
 | Desktop app | Bearly for Mac, Windows, and Linux, plus local and browser tools | **Settings** → **Get desktop app**, or `bearly.ai/download/mac`, `/windows`, or `/linux` |
-| iOS app | Bearly for iPhone and iPad (iOS 17 or later) | Search for Bearly in the App Store |
-| Android app | Bearly for Android phones (Android 12 or later), with the same account and chats | Search for Bearly in Google Play. On an Android phone, the web app also offers **Get the app** |
+| iOS app | Bearly for iPhone and iPad (iOS/iPadOS 26 or later; older devices keep the earlier app) | Search for Bearly in the App Store, scan the QR code from **Get the phone app** in the account menu, or visit `bearly.ai/get`. On an iPhone on iOS 26 or later, the web app also offers **Get the app**, and the earlier iPhone app offers **Update** |
+| Android app | Bearly for Android phones (Android 12 or later), with the same account and chats | Search for Bearly in Google Play, scan the QR code from **Get the phone app** in the account menu, or visit `bearly.ai/get`. On an Android phone, the web app also offers **Get the app** |
 | Browser extension | **Bearly Companion** for Chrome: page summaries in a side panel, and the link that lets the desktop app control Chrome | Chrome Web Store, or **Install Chrome extension** in the desktop app |
 
 ## Web app
@@ -334,7 +334,7 @@ Open **Settings** and look under the **Desktop app** group: **Desktop**, **Runti
 | **Launch on boot** | **Enabled** starts Bearly when you sign in to your computer. Off by default. |
 | **Latest version** | Shows your installed version and whether a newer one exists. |
 
-The app also puts an icon in the menu bar (Mac) or system tray (Windows and Linux); select it to show the window. Closing the window quits Bearly after **Quit Bearly?**. If Bearly is recording a meeting or saving a download, **Bearly is still working** offers **Keep Bearly open** or **Quit when finished**.
+The app also puts an icon in the menu bar (Mac) or system tray (Windows and Linux); select it to show the window. Closing the window quits Bearly right away. If Bearly is recording a meeting or saving a download, **Bearly is still working** offers **Keep Bearly open** or **Quit when finished**.
 
 ### Updates
 
@@ -344,7 +344,9 @@ Bearly will soon need macOS 13 or later. On a Mac with macOS 12 or older, a note
 
 ## iOS app
 
-The iOS app is the same Bearly workspace for iPhone and iPad, with a few differences:
+On iPhone and iPad running iOS/iPadOS 26 or later, Bearly has a native App Store app with the same account and chats. If you still have the earlier iPhone app installed on iOS 26 or later, a banner at the top ("The new Bearly app is in the App Store. Same account, same chats.") offers **Update**. On a computer, individual accounts can also open **Get the phone app** in the account menu to show **Bearly is on iPhone and Android** with a QR code to `bearly.ai/get` (**Dismiss** hides it; **Show me later** brings it back in 7 days).
+
+Devices on iOS 17 through 25 keep the earlier web-based iOS app, which is the same Bearly workspace with a few differences:
 
 - **Sign-in is by email only.** Enter your email, select **Continue**, and type the code Bearly emails you. The account buttons shown on other platforms are hidden in the app.
 - **Plans are bought through the App Store.** Plan cards read **Purchase** followed by the plan name. **Restore** checks the App Store for a subscription you already have. **Manage billing** and **Cancel** open the App Store's subscription settings. If **Cancel** shows **Before you go** first, answer or skip the question and select **Continue**. One-time Credit Boosts aren't sold in the app; buy them from the web or desktop app. If you subscribed through the App Store, other platforms show **Manage in iOS App**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
@@ -353,7 +355,7 @@ The iOS app is the same Bearly workspace for iPhone and iPad, with a few differe
 - **Downloads** open the iOS share sheet. Links Bearly opens go to Safari or the app that owns the link.
 - During a voice call, the screen stays on. Keep the app in front.
 
-The app loads the current Bearly from the web, so most improvements arrive without an App Store update.
+The earlier iOS app loads the current Bearly from the web, so most improvements arrive without an App Store update.
 
 ## Browser extension
 
@@ -383,7 +385,7 @@ Settings live behind the gear in the panel: **Response language**, **Quick actio
 
 ## Sign in
 
-Bearly has no passwords. On the sign-in screen, enter your **Email** and select **Continue**; Bearly emails you a code made of three words. Type or paste it and select **Sign in**. Below the email field, the web and desktop apps also offer **Continue with Google** and **Continue with Microsoft (work or school)**, for signing in with an existing account, including your organization's single sign-on where an administrator has set it up. Microsoft sign-in takes work and school accounts, not personal Microsoft accounts. Google doesn't allow sign-in inside the browser that Instagram, Facebook, TikTok, or LinkedIn opens when you tap a link, so there the sign-in screen shows "To sign in with Google, open this page in Safari or Chrome." instead of the Google button; email sign-in works there. The iOS app offers email sign-in only.
+Bearly has no passwords. On the sign-in screen, enter your **Email** and select **Continue**; Bearly emails you a code made of three words. Type or paste it and select **Sign in**. Below the email field, the web and desktop apps also offer **Continue with Google** and **Continue with Microsoft (work or school)**, for signing in with an existing account, including your organization's single sign-on where an administrator has set it up. Microsoft sign-in takes work and school accounts, not personal Microsoft accounts. Google doesn't allow sign-in inside the browser that Instagram, Facebook, TikTok, or LinkedIn opens when you tap a link, so there the sign-in screen shows "To sign in with Google, open this page in Safari or Chrome." instead of the Google button; email sign-in works there. The earlier iOS app offers email sign-in only.
 
 - **Desktop app:** account-button sign-in opens your default browser. Finish there, and the browser hands you back to the app. If it doesn't, the browser page offers **Retry desktop sign-in**.
 - **Staying signed in:** you stay signed in until you sign out. **Settings** → **Devices** lists every device signed in to your account, with **Sign out** on each and **Sign out all other devices**.
@@ -391,7 +393,7 @@ Bearly has no passwords. On the sign-in screen, enter your **Email** and select 
 
 ## What works where
 
-"Desktop" means the desktop app on Mac, Windows, and Linux.
+"Desktop" means the desktop app on Mac, Windows, and Linux. The **iOS app** column covers the earlier web-based iOS app (iOS 17 through 25).
 
 | Capability | Web app | Phone browser | Desktop app | iOS app | Extension |
 |---|---|---|---|---|---|
@@ -607,7 +609,7 @@ Outside the iOS app, an App Store subscription's plan buttons read **Manage in i
 
 ### When a renewal payment doesn't go through
 
-If your card is declined when a plan bought on the web renews, the plan pauses and your account works like Free. Bearly keeps retrying the payment for a few weeks before the plan ends. Above the message box, "Your _Plan_ payment didn't go through, so _Plan_ is paused." appears with **Update card**. It opens a secure payment page for the amount due. Pay there with a new card and the plan comes back as soon as the payment clears. That card is used for future renewals. The notice isn't shown in the iOS app or for billing a team admin manages.
+If your card is declined when a plan bought on the web renews, the plan pauses and your account works like Free. Bearly keeps retrying the payment for a few weeks before the plan ends. Above the message box, "Your _Plan_ payment didn't go through, so _Plan_ is paused." appears with **Update card**. It opens a secure payment page for the amount due. Pay there with a new card and the plan comes back as soon as the payment clears. That card is used for future renewals. The notice isn't shown in the iOS app or for billing a team admin manages. If you subscribe through the App Store and a renewal payment fails, your plan stays active while Apple keeps your subscription in its billing grace period.
 
 ### When you have a seat and a personal plan
 
@@ -729,6 +731,8 @@ Select the bottom row of the sidebar. The row shows your email, your plan, and h
 - **Billing** opens **Settings** → **Billing**.
 - **Developers** opens **Settings** → **API keys**. It appears when API keys or personal remote modules are allowed for your account.
 - **Organizations** opens your organizations' pages. Your organizations are also listed in Settings, under **Organizations**.
+- **Bearly Platform** appears for organization admins and opens Bearly Platform in your browser.
+- **Get the phone app** appears for individual accounts on a computer and opens a QR code for the iPhone and Android apps.
 - **Follow us on X**, **Give feedback**, and **Log out**.
 
 On the Free plan, an **Unlock more AI — Go Pro** link above the account row opens **Billing**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
@@ -873,7 +877,7 @@ The desktop app for Mac, Windows, and Linux has the same screens plus a few of i
 
 - **Summon Bearly from anywhere** with <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>P</kbd> (<kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>P</kbd> on Windows and Linux). Change it in **Settings** → **Desktop** → **Keyboard shortcut**.
 - **The menu bar or tray icon** shows the window when you click it.
-- **Closing the window quits Bearly** after asking **Quit Bearly?**. While it's recording a meeting or saving a Browser download to a chat, it asks **Bearly is still working** instead, with **Keep Bearly open** and **Quit when finished**.
+- **Closing the window quits Bearly** right away. While it's recording a meeting or saving a Browser download to a chat, it asks **Bearly is still working** instead, with **Keep Bearly open** and **Quit when finished**.
 - **Updates** download in the background; an **Update** button at the top of the window installs them.
 - **Desktop-only areas**: the **Work locally** chip, **Open Browser**, the **Desktop**, **Runtime**, and **Browser** settings panes, syncing a folder into a project, and running routines.
 
@@ -881,7 +885,7 @@ See [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md).
 
 ## On phones and in the iOS app
 
-Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, install the app from Google Play or use Bearly in your phone's browser. On a phone-sized screen, Bearly tells the AI you're on a phone and asks it to keep answers brief and prefer lists over tables.
+Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. On iPhone and iPad with iOS/iPadOS 26 or later, install the native app from the App Store; on Android, install the app from Google Play or use Bearly in your phone's browser. On a phone-sized screen, Bearly tells the AI you're on a phone and asks it to keep answers brief and prefer lists over tables. The table below compares phone browsers with the earlier web-based iOS app (iOS 17 through 25).
 
 | Area | Phone browser | iOS app |
 |---|---|---|
@@ -906,7 +910,7 @@ Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, i
 | Billing | Web billing | App Store purchase and **Restore**; Credit Boost isn't offered in the iOS app |
 | **Get desktop app** | **Choose a computer** | Same |
 
-The iOS app has no share extension, widgets, or push notifications. Most Bearly updates reach the iOS app without an App Store update, because the app loads the live Bearly app; changes to the app's own features, such as purchases, need a new App Store version.
+The earlier iOS app has no share extension, widgets, or push notifications. Most Bearly updates reach it without an App Store update, because it loads the live Bearly app; changes to the app's own features, such as purchases, need a new App Store version.
 
 ## Related
 
@@ -1322,7 +1326,7 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 
 **What you get:** The setting is saved to your account and applies on every device. While your settings load, or if they can't sync, Bearly treats Zero Data Retention only as on and the switch can't be changed until it reconnects.
 
-On the web, GPT 6.3 Astra shows a **ZDR** badge when **Zero Data Retention only** is on and a **Standard** badge when the setting is off. In ZDR mode, Astra uses transcription to read audio attachments.
+On the web, GPT 6.3 Astra shows a **ZDR** badge when **Zero Data Retention only** is on and a **Standard** badge when the setting is off. In Standard mode, Astra can listen to attached audio files directly (up to 25 MB and 20 minutes); in ZDR mode, it uses transcription to read audio attachments instead.
 
 **Limits:** Fewer models to choose from. A chat set to a model without zero retention answers with the first allowed model instead. If your organization requires Zero Data Retention only, the switch is on and locked, with "Your organization requires this." See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 **Combines with:** [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md) for the other privacy controls.
@@ -1479,7 +1483,7 @@ Change what you asked and get a new answer, without losing the old one.
 
 ## Delete a message
 
-**Delete Query** removes one turn. Bearly asks "Delete this query?" with "This action cannot be undone." Select **Delete Message** to confirm. Later messages stay in the chat and attach to the message before the deleted one.
+**Delete Query** removes one turn. Bearly asks "Delete this query?" with "This action cannot be undone." Select **Delete Message** to confirm. Later messages stay in the chat and attach to the message before the deleted one. The deleted turn no longer turns up in **Search chats** or in memories other chats recall.
 
 In most chats, **Delete Query** isn't offered while that answer, or one after it, is still running, or on an answer that took a message you added while it ran.
 
@@ -2267,7 +2271,7 @@ If the connection fails before the call starts, Bearly sends what you said as a 
 
 During a voice call in the web app, say “Show me the Eiffel Tower at night.” Bearly can show up to four pictures at a time, each with a short label. It can use pictures it finds during the call or images it generated earlier in the same chat.
 
-The pictures appear in a card below the call and stay there after you hang up. Select a picture to see it larger. For a web result, select the arrow in the corner to open the source page. Other image search results stay in the chat too.
+While you're on the call, the pictures appear inside the call card in place of Bearly's icon, and they stay in a card below the call after you hang up. Select a picture during or after the call to see it larger. For a web result, select the arrow in the corner to open the source page. Other image search results stay in the chat too.
 
 Bearly can't show pictures during a call in an end-to-end encrypted or incognito chat.
 
@@ -2978,9 +2982,9 @@ Maps searches places, reads place details and reviews, plans routes with travel 
 
 
 
-**What you get:** a map or route card for the final answer; intermediate lookups stay in the background. When the embedded map isn't available, a route card draws the route line instead. Gas prices and charger availability are in the answer, not on the card: each pump price with its fuel type and when it was last updated, and for chargers the connector types, top charging speed, number of plugs, and how many are free or out of service.
+**What you get:** a map or route card for the final answer; intermediate lookups stay in the background. When the embedded map isn't available—including under an organization's EU-only outside-tools rule—places appear as a list and routes as a plain line drawing instead of an interactive map. Gas prices and charger availability are in the answer, not on the card: each pump price with its fuel type and when it was last updated, and for chargers the connector types, top charging speed, number of plugs, and how many are free or out of service.
 
-**Limits:** place searches return up to 20 results and reach up to 50 km from the point you give. Routes cover driving (traffic-aware, the default), walking, bicycling, and transit, with up to three stops in between; transit routes use either an arrival or a departure time. A travel-time matrix covers up to 10 origins by 10 destinations, and a search along a route returns up to 10 places. Review reading covers up to 450 reviews across relevant, newest, and lowest-rated. A place you name wins over your location; otherwise Bearly uses your device's location, then an approximate location from your network, and says when it does. Gas prices and charger counts are the latest reports for each place, not live readings, and Bearly says when each was updated. Free-plug counts appear only for charging networks that report them; a missing count means unknown, not zero. Charging prices aren't available. If your organization allows only EU-hosted services and turns off outside tools, Maps uses TomTom's EU service for places, addresses, place details, driving, walking, and cycling routes, and travel times; reviews, transit, gas prices, charger availability, and search along a route are unavailable, and the iOS app refuses Maps. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
+**Limits:** place searches return up to 20 results and reach up to 50 km from the point you give. Routes cover driving (traffic-aware, the default), walking, bicycling, and transit, with up to three stops in between; transit routes use either an arrival or a departure time. A travel-time matrix covers up to 10 origins by 10 destinations, and a search along a route returns up to 10 places. Review reading covers up to 450 reviews across relevant, newest, and lowest-rated. A place you name wins over your location; otherwise Bearly uses your device's location, then an approximate location from your network, and says when it does. Gas prices and charger counts are the latest reports for each place, not live readings, and Bearly says when each was updated. Free-plug counts appear only for charging networks that report them; a missing count means unknown, not zero. Charging prices aren't available. If your organization allows only EU-hosted services and turns off outside tools, Maps uses TomTom's EU service for places, addresses, place details, driving, walking, and cycling routes, and travel times; reviews, transit, gas prices, charger availability, and search along a route are unavailable (refused with "Your organization allows only services hosted in the EU, and this outside tool isn't."), and the iOS app refuses Maps. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
 
 **Runs in:** every app platform. Routines: no. Council experts: no.
 
@@ -3008,7 +3012,7 @@ Weather reads current conditions, forecasts, official alerts, past weather, air 
 
 **What you get:** a card for current conditions, forecasts, alerts, air quality, or pollen; a forecast card shows up to 24 hours and an alerts card up to five alerts. Past weather comes back as text.
 
-**Limits:** forecasts default to the next 24 hours or 7 days; ask for a longer window when you need it. Alerts, air quality, and pollen aren't fetched with every forecast, so ask for them when you need them. Past weather covers one range (up to 366 days daily or 31 days hourly) or up to 20 separate dates. Air-quality forecasts reach 96 hours ahead and history 30 days back; pollen forecasts reach five days. If your organization allows only EU-hosted services and turns off outside tools, Weather gives current conditions and forecasts from MET Norway; alerts, air quality, pollen, and past weather are unavailable, and the iOS app refuses Weather.
+**Limits:** forecasts default to the next 24 hours or 7 days; ask for a longer window when you need it. Alerts, air quality, and pollen aren't fetched with every forecast, so ask for them when you need them. Past weather covers one range (up to 366 days daily or 31 days hourly) or up to 20 separate dates. Air-quality forecasts reach 96 hours ahead and history 30 days back; pollen forecasts reach five days. If your organization allows only EU-hosted services and turns off outside tools, Weather gives current conditions and forecasts from MET Norway; alerts, air quality, pollen, and past weather are unavailable (refused with "Your organization allows only services hosted in the EU, and this outside tool isn't."), and the iOS app refuses Weather.
 
 **Runs in:** every app platform. Routines: no. Council experts: no.
 
@@ -4008,21 +4012,21 @@ What it can do, by format:
 
 ## Translate Document
 
-Translate Document translates a Word (.docx) file into another language and returns a new Word file with the same layout: paragraphs, formatting, tables, headers and footers, footnotes, endnotes, and comments. Your original stays unchanged.
+Translate Document translates an attached document into another language and returns a new Word (`.docx`) file. A Word (`.docx`) file keeps its layout: paragraphs, formatting, tables, headers and footers, footnotes, endnotes, and comments. A PDF (including scanned PDFs), PowerPoint, Markdown, plain text, or older Word file is translated from its extracted text—one paragraph per line, with page breaks between pages—without keeping its layout or images. Your original stays unchanged.
 
-**Use it when:** you need a contract, report, or handout in another language and want it to look like the original, not like pasted text.
+**Use it when:** you need a contract, report, PDF, deck, or handout in another language as a Word file—especially when you want a `.docx` to look like the original rather than pasted text.
 
 **You need:** any plan; each translation uses your plan allowance. It has no admin control of its own; attaching files needs **File uploads**. A chat you can edit.
 
 
 
-1. Attach the .docx, or type `@` and pick it under **Assets**, then name the language — Bearly detects the source language unless you name it.
+1. Attach the file, or type `@` and pick it under **Assets**, then name the language — Bearly detects the source language unless you name it.
 
    ```text
    Translate the attached employee handbook into Spanish and keep the formatting.
    ```
 
-2. Wait for the file card — a long document can take several minutes.
+2. Wait for the file card — a long document can take up to two minutes.
 
 3. Open the new file and select **Download**.
 
@@ -4030,9 +4034,9 @@ Translate Document translates a Word (.docx) file into another language and retu
 
 **What you get:** a new Word file named after the original with the language added, shown as a file card in the chat.
 
-**Limits:** Word .docx files only; PDFs and other formats aren't translated. Up to 50 MB and about 100,000 characters of text (roughly 40 pages); documents with many formatting changes reach the limit sooner. A longer document is refused before anything is charged: split it into smaller Word files and translate each one. Translated text can wrap differently, so line breaks and page breaks may move. A read-only chat can't save the translation. A translation that fails, that the model declines, or that runs too long to finish saves no file, isn't charged, and isn't retried automatically. Each translation counts toward the 5 paid lookups one answer makes before it asks; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
+**Limits:** Word, PDF (scanned ones included), PowerPoint, Markdown, and plain text files; images, audio, video, and spreadsheets aren't translated. Only `.docx` keeps its formatting and layout—macro-enabled Word files (`.docm`) and Word templates (`.dotx`, `.dotm`) are translated from their extracted text. Up to 50 MB and about 100,000 characters of text (roughly 40 pages); documents with many formatting changes reach the limit sooner. A longer document is refused before anything is charged: split a Word file into smaller `.docx` files or a long PDF by page range, and translate each part. Translated text can wrap differently, so line breaks and page breaks may move. A read-only chat can't save the translation. A translation that fails, that the model declines, or that runs too long to finish saves no file, isn't charged, and isn't retried automatically. Each translation counts toward the 5 paid lookups one answer makes before it asks; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
 
-**Runs in:** every app platform. Routines: yes, on a Word file in the routine's chat. Council experts: no.
+**Runs in:** every app platform. Routines: yes, on a supported file in the routine's chat. Council experts: no.
 
 **Combines with:** the [Document editor](#document-editor) to edit the translation with tracked changes, and [email](https://bearly.ai/docs/manual/capabilities/email-and-text.md) to send the translated file as an attachment.
 
@@ -4795,7 +4799,7 @@ Each click starts its own run, so you can start several models at once and compa
 
 **Limits:** only some models support **Change area** and **Extend edges**, and the editor marks the others with "No area edits". Models are also marked "Edits only", "Create only", "One input image", or "Up to N input images" when they can't do the current action. For area edits, the model uses your selection as a guide; it isn't guaranteed to leave every other pixel untouched.
 
-When your organization requires **Zero Data Retention only**, the editor refuses a model without zero data retention with "Your organization allows only Zero Data Retention models, and _model_ isn't one. Choose another model for this action." **Change area** and **Extend edges** aren't available then, and the editor says so: "Your organization allows only Zero Data Retention models, and none of them can change just part of an image." or "… none of them can extend an image's edges."
+When **Zero Data Retention only** is on (your own setting or your organization's), the editor refuses models without zero data retention—for example, "GPT Image 2.6 Flare doesn't meet your Zero Data Retention only setting. Choose another model for this action." or "Your organization allows only Zero Data Retention models, and _model_ isn't one. Choose another model for this action." **Change area** and **Extend edges** still work with **Nano Banana 3** (under **Featured** for **Change area**, and under **All models** for **Extend edges**). If your organization's model policy also blocks every zero-retention model that supports area edits, the editor refuses them: "Your organization allows only Zero Data Retention models, and none of them can change just part of an image." or "… none of them can extend an image's edges."
 
 To edit from the chat instead, type `/edit-image` (**Touch Up**) and describe the change. If the chat has several images, type `@` and pick the one you mean under **Assets**.
 
@@ -4803,7 +4807,7 @@ To edit from the chat instead, type `/edit-image` (**Touch Up**) and describe th
 /edit-image Make the background of the bottle photo a warm sunset and keep the bottle exactly as it is.
 ```
 
-To cut the subject out of a photo you have, ask to remove its background without `/edit-image`; Bearly uses [Remove background](#remove-background). To get a transparent background as part of an edit, ask for it in the edit: you get a PNG made by a model that can do it, as with [Imagine](#imagine). Editing an image that already has a transparent background keeps it, unless you ask for a solid one. If you named a model that can't keep it, or none that can is available, you get an opaque image and the reply says so.
+To cut the subject out of a photo you have, ask to remove its background without `/edit-image`; Bearly uses [Remove background](#remove-background). To get a transparent background as part of an edit, ask for it in the edit: you get a PNG made by a model that can do it, as with [Imagine](#imagine). Editing an image that already has a transparent background keeps it, unless you ask for a solid one or run a masked edit. If you run a masked edit, name a model that can't keep transparency, or none that can is available, you get an opaque image and the reply says so.
 
 ```text
 /edit-image Turn the logo into a flat white version and keep the background transparent.
@@ -4978,7 +4982,7 @@ Voice Studio is where you write a script, pick a voice, direct the delivery, and
 
 Rarely, a reading comes out too large for one file. It's then saved as numbered parts. A reading you asked for in the chat shows a player for each part, and the studio shows it as one take with "This reading was saved as 2 files because it was too long for one. Play them in order." Select **Part 1 of 2** or **Part 2 of 2** to choose which part plays; **Download audio** saves the selected part. If a part is later deleted from the chat, the others keep their numbers and the studio says, for example, "Part 2 of this reading was deleted."
 
-**Limits:** a recording can be up to about 22,500 characters of English (about 7,500 in Chinese, Japanese or Korean), roughly 30 minutes of audio. Longer text is refused before anything is recorded or charged, with "Text this long would make more than about 30 minutes of audio. Split it into shorter parts." If the voice service fails partway through a long reading, the part already read is kept and the studio says "Only the first N of M characters were read aloud. Shorten the text or split it into parts."; when you asked in the chat, Bearly tells you the audio stops early and can read the rest. Voice Studio appears on the latest text-to-speech result in the chat; earlier results show a plain player. The word highlighting uses estimated timing. A failed recording isn't retried automatically; when a recording you asked for in the chat fails, you'll see "The audio could not be created." In read-only chats you get plain players only. The studio's model switch picks the voice engine: **Fast**, **Studio**, or **OpenAI**.
+**Limits:** a recording can be up to about 22,500 characters of English (about 7,500 in Chinese, Japanese or Korean), roughly 30 minutes of audio. Longer text is refused before anything is recorded or charged, with "Text this long would make more than about 30 minutes of audio. Split it into shorter parts." If the voice service fails partway through a long reading, the part already read is kept and the studio says "Only the first N of M characters were read aloud. Shorten the text or split it into parts."; when you asked in the chat, Bearly tells you the audio stops early and can read the rest. Voice Studio appears on the latest text-to-speech result in the chat; earlier results show a plain player. The word highlighting uses estimated timing. A failed recording isn't retried automatically; when a recording you asked for in the chat fails, you'll see "The audio could not be created." In read-only chats you get plain players only. The studio's model switch picks the voice engine: **Fast**, **Studio**, **OpenAI**, or **AssemblyAI**.
 
 When your organization's model policy doesn't allow the engine you picked, **Generate** shows "Your organization's model policy doesn't allow _engine_. Choose another speech model." With **Zero Data Retention only** on, **Fast** and **Studio** show "_Engine_ doesn't meet your Zero Data Retention only setting. Choose another speech model." When no engine is allowed at all, the studio shows "Your organization's model policy doesn't allow any speech model, so audio can't be created." or, with Zero Data Retention only on, "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created." When your organization requires Zero Data Retention only, the messages name it instead: "Your organization allows only Zero Data Retention models, and _engine_ isn't one. Choose another speech model." and "Your organization allows only Zero Data Retention models, and none of them is available for speech, so audio can't be created." Speech you ask for in the chat, and an unedited studio, use the first allowed engine instead of the default when the default isn't allowed.
 
@@ -5063,7 +5067,7 @@ View Media lets Bearly look at images, watch video files, and see the pages of a
 
 - Organization admins turn these tools on or off with **Images**, **Video**, **Text to speech**, and **Transcription** under **Media & Creativity**. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 - An organization's **Model access** policy covers the image, video, text-to-speech, and transcription models too. A deny-list applies to them, and a provider group in it covers the image, video, speech, and transcription models that provider serves. An allow-list limits one of these tools only when it names one of that tool's models; allow-lists that name only chat models leave all four available. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
-- **Zero Data Retention only** applies to text to speech as well as chat models: Read aloud and Voice Studio use only the **OpenAI** engine, which has zero data retention. It also covers image, video, and transcription models; every transcription model has zero data retention, so transcription keeps working with it on. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
+- **Zero Data Retention only** applies to text to speech as well as chat models: Read aloud and Voice Studio use only the **OpenAI** and **AssemblyAI** engines, which have zero data retention. It also covers image, video, and transcription models; every transcription model has zero data retention, so transcription keeps working with it on. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
 - An organization can require **Zero Data Retention only** for everyone on its managed domain. It covers the same image, video, speech, and transcription models, and its refusals start "Your organization allows only Zero Data Retention models". See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 - [Routines](https://bearly.ai/docs/manual/capabilities/routines.md) can't generate images or video, run text to speech, or transcribe.
 
@@ -5301,6 +5305,8 @@ The **Transcript** header shows how many speakers were identified, or "Voice mem
 **Rename a speaker** by clicking or tapping their name in the transcript, during the recording or after it. Type the name in **Name this speaker** and select **Save** or press <kbd>Enter</kbd>; every turn by that speaker updates. Names you give during the recording carry over to the final transcript. Save an empty name to go back to the original label. Names carry through to copies, downloads, and what you hand to a chat, and **Rewrite summary** uses them.
 
 If the final transcript fails, the recording shows **Needs attention** and "The final transcript could not be completed. Your recording is still saved." with **Retry**. The audio stays saved.
+
+On the Free plan, if your free AI runs out before the final transcript is done, the recording says "You’ve used today’s free AI." or "You’ve used this month’s free AI.", usually with the time free AI is back. Your recording is saved. Select **Go Pro** to finish the transcript now, or wait: once free AI is back or you've upgraded, select **Finish transcript**.
 
 ## Copy, download, and the … menu
 
@@ -6905,7 +6911,7 @@ Details: [Documents](https://bearly.ai/docs/manual/capabilities/documents.md).
 | **Read Doc** `/read-document` and **Scan Doc** `/find-in-document` | A document and the pages to read, or exact text to find in up to 20 documents | Page text, or each match with its page, line, and surrounding text, grouped by file | Any | All | Yes | Yes |
 | **Summarize Doc** `/summarize` | A long document | A **Deep Summary** in the reply | Any | All | Yes | No |
 | **Document editor** `/document` | A document task, plus any PDF, Word, PowerPoint, or Excel files in the chat to work on | New or edited files: filled PDF forms, .docx files with tracked changes, decks, spreadsheets with formulas | Any | All | No | No |
-| **Translate Document** (ask in words) | A Word .docx file in the chat, up to 50 MB and about 100,000 characters, and a target language | A new translated .docx with the same layout; the original stays as it was | Any | All | Yes | No |
+| **Translate Document** (ask in words) | A Word, PDF, PowerPoint, Markdown, or plain text file in the chat, up to 50 MB and about 100,000 characters, and a target language | A new translated .docx (keeps layout for .docx; extracted text for other formats); the original stays as it was | Any | All | Yes | No |
 | **Fix Grammar** `/grammar` | A passage of text | An editor card with suggested fixes you accept one at a time or all at once | Any | All | No | No |
 | **Chat files** `/create-file`, `/edit-file`, `/read-file`, `/rename-file`, `/files` | Content the AI writes, or a file already in the chat | Pages (HTML), Markdown, plain text, CSV, and JSON files, with a new version on every edit; editing an uploaded text file saves an edited copy; or an existing file's card shown again, with no new version | Any | All | Yes | No |
 
@@ -7009,7 +7015,7 @@ Each rule names an output type and the blocks that can take it next. These conne
 - **Run Python output** (up to 5 files per run) → files in the chat → **Create chart**, a **Page** with the results baked in, or **Send Email** attachments. Each run starts fresh, so name the files a later run should use.
 - **Any image in the chat**, whether uploaded, generated, or saved by Read Site → **Touch Up** as a source, **Upscale**, **Remove background**, or **Make Video** as the start or end frame.
 - **An upscaled image** → **Remove background** for a sharp cutout. Either order works: upscaling a cutout keeps its transparent background.
-- **A Word .docx file**, uploaded or made by the **Document editor** → **Translate Document** → a new .docx in the chat → **Send Email** as an attachment.
+- **A Word, PDF, PowerPoint, Markdown, or text file**, uploaded or made by the **Document editor** → **Translate Document** → a new .docx in the chat → **Send Email** as an attachment.
 - **A generated video** → **View Media** watches it → **Edit Video** changes it, if the clip is 3 to 10 seconds, 720 to 2160 pixels on each side, and under 50 MB. A 16:9 clip at 2K is too large, so make clips to edit at standard resolution.
 - **Audio or video files**, whether uploaded, saved by **Get Video**, or a post's video from **X** → **Transcribe**. Video files also → **View Media**, which looks at images and video but not audio-only files.
 - **A transcript** → **Transcribe** also saves it in the chat as an `.srt` file named after the original → later turns read it, summarize it, or hand the summary to **Read Aloud**.
@@ -8996,7 +9002,7 @@ Your team works in one project where every chat uses the same model, style, inst
 
 
 **Swap in:**
-- **Reader for Writer:** readers can view chats and files and take part in existing chats, but can't start new chats or change files.
+- **Reader for Writer:** readers can view the project and its files and start their own chats in it, while other people's shared chats open read-only and readers can't change files or shared settings.
 - **The whole organization for a group:** under **Organization access** on the **Sharing** tab, share with everyone in your organization.
 - **Skills for instructions:** add a skill under **Skills** on the project's **Settings** tab so every chat in the project can use it.
 - **Personal settings for locks:** leave a field unlocked, and each member can set their own value under **Your chat settings**.
@@ -9062,7 +9068,7 @@ As an organization admin, you give one group a policy that allows only chat mode
 
 1. Open the account menu → **Bearly Platform** → **Policies**, and select **Add policy**. Enter a **Policy name**.
 
-2. Under **Models** → **Model access**, choose **Allow-list**. Type "ZDR" in **Filter available models**, and add the models you want to **Allowed models**. — Members on this policy can pick only these chat models.
+2. Under **Models** → **Model access**, choose **Allow-list**. Type "ZDR" in **Filter models**, and add the models you want to **Allowed models**. — Members on this policy can pick only these chat models.
 
 3. Under **Chat defaults**, turn on **Enable chat defaults**. Choose the **Model**, enter **Instructions**, and select the lock beside each so it reads "Members can't change this". — Members can't change them in chats outside projects.
 
@@ -9285,7 +9291,7 @@ Projects have no public link. Only people you share with can open them.
 **Files** holds the project's files. Every chat in the project can search and read them without attaching them again.
 
 - **Upload** with the button, or drop files anywhere on the page ("Drop files here"). An empty project shows **Add files to this project** with **Upload**.
-- Each upload shows **Waiting…**, "Uploading" with a percentage, then **Added**. You can cancel one in progress or dismiss a failed one. After upload, Bearly reads the file so chats can search it: the file shows **Reading…**, or **Couldn't read** with **Retry**. A file Bearly couldn't read stays saved, but chats may not be able to search it. A file over 200 MB shows **Too large to read (over 200 MB)**, and a type Bearly doesn't read shows **This file type can't be read**; neither offers **Retry**, since trying again can't change it. Images, audio, and video aren't read as text and show no status.
+- Each upload shows **Waiting…**, "Uploading" with a percentage, then **Added**. You can cancel one in progress or dismiss a failed one. After upload, Bearly reads the file so chats can search it: the file shows **Reading…**, or **Couldn't read** with **Retry**. A file Bearly couldn't read stays saved, but chats may not be able to search it. If your account reaches its credit limit while Bearly is reading uploaded or synced files, the files stay saved, Bearly pauses reading the rest, and the tab shows the same credit-limit notice as chat. A file over 200 MB shows **Too large to read (over 200 MB)**, and a type Bearly doesn't read shows **This file type can't be read**; neither offers **Retry**, since trying again can't change it. Images, audio, and video aren't read as text and show no status.
 - **Search files** filters by name.
 - To work on several files, hover a file and tick its checkbox, or use <kbd>⌘</kbd>-click or <kbd>Shift</kbd>-click (<kbd>Ctrl</kbd>-click on Windows and Linux). A bar shows how many are selected, with **Select all**, **Clear**, and **Delete**.
 - Each file's **…** offers **Details**, **Download**, **Rename**, **Select**, and **Delete…**. **Details** opens a panel beside the list (a sheet on phones) with the file's size, type, and when it was added; **About this file** (topics, people, dates, and its text); its reading status, with **Get help** if a step failed; where it was synced from; **Download**; and delete.
@@ -9656,8 +9662,8 @@ Under the switch, "Not available while this is on:" lists what members lose:
 
 - **Settings** → **Privacy and security** shows **Zero Data Retention only** on and locked, with "Your organization requires this." Their own choice is kept, and applies again if you turn the switch off.
 - The model picker says "Your organization allows only ZDR models · Some models hidden", with no **Change**. A chat set to a hidden model answers with an allowed one. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md#when-models-are-hidden-or-locked).
-- Images are made with zero-retention models, and the reply says why when you named another one. Transparent backgrounds and changing just part of an image aren't available, and Bearly says so, for example "Your organization allows only Zero Data Retention models, and none of them can make a transparent background." See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md).
-- Read aloud and Voice Studio use only the **OpenAI** voice engine.
+- Images are made with zero-retention models, and the reply says why when you named another one. Transparent backgrounds aren't available, and Bearly says so: "Your organization allows only Zero Data Retention models, and none of them can make a transparent background." **Change area**, **Extend edges**, and masked edits still work with **Nano Banana 3** unless your policy blocks it too. See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md).
+- Read aloud and Voice Studio use only the **OpenAI** and **AssemblyAI** voice engines.
 - Voice calls use Grok Voice, whatever voice model the member picked. Grok Voice needs a paid plan, so members on the Free plan can't start a call. See [Voice calls](https://bearly.ai/docs/manual/chat/voice.md#voice-calls).
 - Deep Research runs as Bearly's own research on zero-retention models: it starts right away, with no plan to review, no tiers, and no PDF or email. A Deep Research card made before you turned the switch on, and a routine's **Deep Research**, can't run: "Your organization allows only zero-data-retention models, and this model isn't one." A run already going finishes. See [Deep Research under Zero Data Retention only](https://bearly.ai/docs/manual/capabilities/research.md#deep-research-under-zero-data-retention-only).
 - Web search, maps, and the other data tools keep working. So do dictation, meeting transcripts, and transcribing files, because every transcription model Bearly offers has zero data retention.
@@ -9779,7 +9785,7 @@ Both actions appear in the **Audit log**. Admins see project titles, owners, and
 | --- | --- |
 | **Policy** | **Policy name** (4 to 18 characters). **Monthly spend limit** in USD per month: "Applies per managed-domain member. Leave blank to use the plan allowance." A limit below $0.01 is refused with "A spend limit must be at least $0.01. Leave it blank to use the plan allowance." |
 | **Chat defaults** | **Enable chat defaults** sets **Model**, **Instructions**, **Language**, and **Temperature** for members' chats outside projects. Select the lock beside a field to lock it ("Members can't change this") or unlock it ("Members can change this"). When off: "Chat defaults are off. Members use their own model, instructions, language, and temperature." |
-| **Models** | **Model access**: **Off**, **Allow-list**, or **Deny-list**. Search **Filter available models** by model, provider, family, or ZDR, and move entries between **Available models** and **Allowed models** or **Denied models**. "A provider or model family also covers versions released later." An allow-list can't be empty. |
+| **Models** | **Model access**: **Off**, **Allow-list**, or **Deny-list**. Search **Filter models** by model, provider, family, or ZDR to narrow both **Available models** and **Allowed models** or **Denied models**, and move entries between the lists. "A provider or model family also covers versions released later." An allow-list can't be empty. **Export CSV** below the lists downloads every model with its ID, maker, ZDR status, and whether it's allowed or denied, including unsaved edits. |
 | **Feature access** | **New feature default**: **Enabled by default** ("Features added later are available automatically.") or **Disabled by default** ("Features added later must be enabled here."), then the feature switches in the catalog below |
 | **Skills** extras | **Policy Skills**: "Skills available in free chats for users on this policy. Project skills add to these." |
 | **Code & Automation** extras | **Team MCP servers**: "Servers added here appear automatically for members on this policy. Members provide their own authentication values." **Add server** takes an HTTPS address or an npm package. |
@@ -9797,7 +9803,7 @@ A member's **Individual monthly spend limit** beats the policy's limit. When a m
 
 **Model access** also covers image, video, text-to-speech, and transcription models. A deny-list applies to them, and a provider group in it covers the media models that provider serves. An allow-list limits one of those tools only when it names one of its models, so an allow-list of chat models leaves images, video, speech, and transcription available. When the default voice engine isn't allowed, Read aloud and Voice Studio use the first allowed one; when none is, they say "Your organization's model policy doesn't allow any speech model, so audio can't be created."
 
-Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced by Bearly's servers. So are the switches for **Web**, **Chat web search**, **Image search**, **Deep Research**, **Scholar**, **Best Pick**, **X (Twitter)**, **SEO Data**, **Domain research**, **Maps**, **Weather**, **People Search** and its contact routes and public records, **Images**, **Video**, **Voice**, **Dictation**, **Cloud dictation**, **Transcription**, **Text to speech**, and **Meetings**. Those hold for every request from a managed-domain member: in the app, in scripts that use the Bearly AI Models skill, and in calls made with an API key. A request for a feature that's off is refused before it runs or is charged, with one sentence such as "Your team's policy turns off image generation." Bearly's servers also enforce **Live interpreter**, **Sharing**, **Public links**, **Share with people and teams**, **End-to-end encryption**, **Require local encryption**, and **Routines** and **Browser in Routines** for Full access. The remaining switches are enforced in the Bearly app.
+Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced by Bearly's servers. So are the switches for **Web**, **Chat web search**, **Image search**, **Deep Research**, **Scholar**, **Best Pick**, **X (Twitter)**, **SEO Data**, **Domain research**, **Maps**, **Weather**, **People Search** and its contact routes and public records, **Images**, **Video**, **Voice**, **Dictation**, **Cloud dictation**, **Transcription**, **Text to speech**, and **Meetings**. Those hold for every request from a managed-domain member: in the app, in scripts that use the Bearly AI Models skill, and in calls made with an API key. A request for a feature that's off is refused before it runs or is charged, with one sentence such as "Your team's policy turns off image generation." Bearly's servers also enforce **Live interpreter**, **Sharing**, **Public links**, **Share with people and teams**, **End-to-end encryption**, **Incognito chats**, **Require local encryption**, and **Routines** and **Browser in Routines** for Full access. The remaining switches are enforced in the Bearly app.
 
 Where two switches use the same service, the servers allow it while either one is on. Transcribing audio stays available to scripts while **Transcription**, **Meetings**, or **Dictation** with **Cloud dictation** is on, so to stop it everywhere, turn all of them off. Live voice and transcription sessions stay available while **Voice** or any of those is on. **People Search** keeps web search, page reads, and X reads working for its briefs, **Weather** keeps finding a location working for its forecasts, **Best Pick** keeps image search open when **Web** and **Chat web search** are on, and **Chat web search** keeps Scholar search open when **Web** is on.
 
@@ -9875,6 +9881,7 @@ Where two switches use the same service, the servers allow it while either one i
 | **Memory Recall** | Allow Bearly to search and use past conversation context. | Memories in chats | — | Follows default |
 | **PII Blocker** | Block personally identifiable information from being entered in chats. | Before a message is sent, email addresses, phone numbers, credit card numbers, and US Social Security numbers are replaced with "[REDACTED: _type_]", and a **Personal Information Redacted** notice appears. The message still sends. | — | Off |
 | **End-to-end encryption** | Members can create chats that only their approved devices can read. Team admins and Bearly can't read or recover these chats, even after a member leaves. | Lets members set up [end-to-end encryption](https://bearly.ai/docs/manual/privacy-and-security.md). Hidden while **Require local encryption** is on. Enforced by Bearly's servers. | — | Off, in either mode |
+| **Incognito chats** | Members can start chats locked to one device that delete themselves after a set time. Team admins and Bearly can't read or recover them. | Lets members on Pro and higher start [incognito chats](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats). Turning it off stops new ones; existing ones stay until they're deleted. Enforced by Bearly's servers. | — | Off, in either mode |
 | **Require local encryption** | Require new chats to use device-only encryption. | New chats can be opened only on the device that created them. Blocks end-to-end encryption. | — | Off |
 | **Lock existing chats** | Lock existing chats to local access. The keys are unrecoverable. | Converts members' existing chats to device-only. Asks you to confirm **Lock All Existing Users Chats** and can't be undone. | Require local encryption | Off |
 | **Send chats to support** | Let members send their chats and debug details to Bearly support. | Whether members can send a chat to Bearly support from the app | — | Follows default |
@@ -10192,7 +10199,7 @@ A scheduled job that calls Bearly with its own key, a $50 monthly cap, and a 30-
 
 ---
 title: "Privacy and security controls"
-description: "Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls."
+description: "Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls."
 canonical: "https://bearly.ai/docs/manual/privacy-and-security/"
 markdown: "https://bearly.ai/docs/manual/privacy-and-security.md"
 ---
@@ -10201,7 +10208,7 @@ markdown: "https://bearly.ai/docs/manual/privacy-and-security.md"
 
 HTML: [https://bearly.ai/docs/manual/privacy-and-security/](https://bearly.ai/docs/manual/privacy-and-security/)
 
-> Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
+> Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
 
 This page lists every control that changes what Bearly stores, what reaches an AI model, and who can open your work, with the exact path to each one.
 
@@ -10225,6 +10232,7 @@ What you type, attach, or let a tool read still goes to the model handling your 
 | **EU-hosted models only** | **Settings** → **Privacy and security** | Chat models, OCR, and transcription use EU-hosted models | Turn it off unless your organization requires it |
 | End-to-end encryption | **Settings** → **Privacy and security**, and the lock at the foot of the composer | New chats are encrypted on your devices | Choose standard encryption for a new chat. Existing encrypted chats stay encrypted. |
 | **Encrypt all new chats with this key** | Same pane, after setup | Makes end-to-end encryption the default for new chats | Turn it off |
+| **Incognito chat** | The incognito icon next to **New chat**, or the chat's title menu | Starts a chat that opens only on this device and deletes itself 1 hour after your last message | Change the timer, or select **Delete now** |
 | **Use in chats** | **Settings** → **Personalization** (open Settings from a chat) | Controls whether your name, occupation, and About you go to the model | Turn it on or off |
 | **Memories** | **This chat**, **New chats**, or the composer | Off stops recall of earlier chats | Set it back to **Auto** |
 | **Web Search** | **This chat**, **New chats**, or the composer | Off stops the chat from searching the web on its own | Set it back to **Auto** |
@@ -10258,8 +10266,8 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 **Limits:**
 
 - It covers the language models that write and work in your chats, including the models Bearly uses inside chat tools such as Council's experts. Council can offer fewer experts when it's on.
-- It also covers text to speech: Read aloud and Voice Studio use only the **OpenAI** voice engine, which has zero data retention, and the other engines are refused. If your organization's policy doesn't allow that engine either, speech isn't made: "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created."
-- It also covers image and video models. Image tools and the image editor use only zero-retention models: if you or Bearly name one that isn't, such as GPT Image, the image is made with a zero-retention model and the reply says why, and the image editor names the model: "GPT Image 2.6 Flare doesn't meet your Zero Data Retention only setting. Choose another model for this action." Only GPT Image makes a transparent background, so with the setting on Bearly says "No image model that meets your Zero Data Retention only setting can make a transparent background." and offers a plain background. Changing just part of an image (Change area, Extend edges, or a masked edit in the chat) also needs GPT Image, so with the setting on Bearly says no model that meets it can do that. Remove background still works.
+- It also covers text to speech: Read aloud and Voice Studio use only the **OpenAI** and **AssemblyAI** voice engines, which have zero data retention, and the other engines are refused. If your organization's policy doesn't allow either of those engines, speech isn't made: "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created."
+- It also covers image and video models. Image tools and the image editor use only zero-retention models: if you or Bearly name one that isn't, such as GPT Image, the image is made with a zero-retention model and the reply says why, and the image editor names the model: "GPT Image 2.6 Flare doesn't meet your Zero Data Retention only setting. Choose another model for this action." Only GPT Image makes a transparent background, so with the setting on Bearly says "No image model that meets your Zero Data Retention only setting can make a transparent background." and offers a plain background. Changing just part of an image (**Change area**, **Extend edges**, or a masked edit in the chat) works with **Nano Banana 3**, which has zero data retention; if your organization's model policy also blocks it, Bearly says no model that meets the setting can do that. Remove background still works.
 - It also covers transcription: dictation, meeting transcripts, and transcribing audio and video files use only zero-retention transcription models. Every transcription model Bearly offers has zero data retention, so all of them keep working with the setting on.
 - It doesn't cover text extraction from files, voice calls, or other tool services. Deep Research, People Search, Scholar's academic web search, YouTube search, and reading web pages also reach their usual services.
 - The [live interpreter](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter) doesn't need it: every session runs on a zero-retention model, with the setting on or off.
@@ -10322,7 +10330,7 @@ Signing in isn't enough to open your encrypted chats. A new device needs approva
 2. Under **Name this device**, keep or edit the suggested name, such as "Bearly on iPhone" — you'll see this name when approving devices later. Select **Continue**.
 3. **Save your recovery phrase**: Bearly shows 24 words. Use **Copy** or **Download** (some phones show **Save**), or take a screenshot on a phone or a photo of the screen on a computer, and keep one copy somewhere other than this device.
 4. Check "I saved my recovery phrase. If I lose it and every approved device, Bearly can't recover my encrypted chats." and select **Continue**.
-5. Leave **Encrypt all new chats with this key** on — "Existing chats stay as they are." Optional: select **Store a passkey in my keychain**. Then select **Done**.
+5. Leave **Encrypt all new chats with this key** on — "Existing chats stay as they are." Optional: select **Store a passkey in my keychain** where offered. Then select **Done**.
 
 
 
@@ -10388,10 +10396,68 @@ Once this device is unlocked, the pane shows:
 - Bearly can still see when each encrypted chat was last saved and when you last read it.
 - Clearing a browser's site data removes that browser's key, so it needs approval again.
 - Desktop app versions 5.2.8 and earlier can't hold a key. They stay locked and can start standard chats.
-- Passkeys depend on your device's keychain. The option appears only where it works.
+- Passkeys depend on your device's keychain, and **Store a passkey in my keychain** appears only where it works. The Mac desktop app can't save a new passkey yet—save one in Bearly on the web or on an approved phone instead, and **Unlock with my keychain** still works in the Mac desktop app on macOS 15 or later.
 - If your organization later stops allowing it, setup and new encrypted chats stop, but existing ones stay available: "Your organization doesn't allow new end-to-end encrypted chats. Your existing ones stay available."
 
 **Combines with:** [Projects](https://bearly.ai/docs/manual/projects.md), since an encrypted chat's title and project link are encrypted too, and [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), with the storage note above.
+
+## Incognito chats
+
+An incognito chat opens only in the browser or desktop app you start it in, is answered only by models that keep nothing once they answer, and deletes itself 1 hour after your last message unless you change its timer. Memories, connectors, and sharing are off in it.
+
+**Use it when:** you want to ask something without it staying in your chat history, your memories, or on your other devices.
+
+**You need:** Pro or a higher plan, on the web (including in a browser on your phone) or in the Mac or Windows app. On Free, the incognito icon opens a preview of an incognito chat with **Upgrade to Pro**. On a team that uses policies, your admin turns on **Incognito chats** in **Policies**.
+
+
+
+1. Select the incognito icon (**Incognito chat**) next to **New chat** at the top of the sidebar. You can also select the chat's title → **Incognito chat**, or, in the Mac desktop app, **File** → **New Incognito Chat**. There's no keyboard shortcut.
+2. The chat opens as **Incognito**, with the timer at the top right showing **1 hour**. Above the composer, it lists how the chat is locked, which models answer, when it deletes itself, and which tools start off.
+3. Write your message. Turn on any tools you need under the composer.
+
+
+
+**What's stored:** like Bearly's other [end-to-end encrypted](#end-to-end-encryption) chats, an incognito chat is encrypted on your device. The difference is its key, which never leaves the device you started the chat on. In the latest Mac and Windows apps, the key is kept in the system's secure storage; on the web, in that browser's storage. Your other devices, other browsers, and other accounts don't list the chat and can't open it.
+
+**What's only processed:** to answer you, each message goes through Bearly to the model unencrypted while the reply is written. End-to-end encryption covers the stored chat, not this step. Only models that keep nothing answer, for images and video too: the model's provider sees each message while it answers, then keeps nothing and doesn't train on it. An incognito chat never falls back to a model that keeps data.
+
+### The timer
+
+Select the timer at the top right to change it. Under **Delete after last message**, choose **15 minutes**, **1 hour** (the default), **1 day**, **1 week**, or **Never**. The timer shows the time left, such as **42m** or **5h**, and the sidebar shows it beside the chat.
+
+- The timer starts again each time you send a message and each time a reply arrives. Leaving the chat open on screen doesn't extend it.
+- When the time runs out, the chat is deleted from this device and from Bearly's servers.
+- **Never** keeps the chat until you delete it, with one exception: if this device goes unused for 90 days, the chat is deleted, because its key has most likely gone with the device. The menu says "Deleted if this device goes unused for 90 days".
+- **Delete now**, in the same menu, deletes the chat at once.
+
+### Tools start off
+
+Memories, connectors, and sharing are off in incognito because they save or share what you write. Research, maps, weather, and transcribing audio or video files are off too, because they use services that keep data. Live dictation still works.
+
+**Web**, **Images**, **Code**, **Video**, and **Read aloud** sit under the composer, and each one starts off in every incognito chat. Turning one on sends the part of your chat it needs to that service:
+
+| Tool | What it uses |
+| --- | --- |
+| **Web** | A search service that keeps no record of your searches. Opening whole pages stays off. |
+| **Images** | Only models that keep nothing. If you or Bearly name one that keeps requests, the image is made with one that doesn't and the reply says why. |
+| **Video** | Google's Gemini Omni only, which keeps nothing. Editing an existing video isn't available in incognito. |
+| **Code** | Bearly's own service, not an outside company. Code it runs can reach the internet. |
+| **Read aloud** | Reads replies aloud and makes sound effects, only with models that keep nothing |
+
+### What changes in an incognito chat
+
+- It's listed in the sidebar with the incognito icon and its time left, and is called **Incognito** until it has a title.
+- It can't be pinned, archived, or moved into a project, and a meeting recording can't be sent to it.
+- Audio and video files can't be transcribed in it. The chat says: "Audio and video can't be transcribed in incognito, because the transcription service keeps the audio for a while. Transcribe it in a regular chat." Nothing is sent.
+- Signing out of Bearly on a device deletes that device's incognito chats, here and on Bearly's servers. So does clearing your browser's data, and so does changing your account email.
+- If your plan drops below Pro, or your organization turns off **Incognito chats**, you can't start new ones. The ones you have stay, with their timers, until they're deleted.
+
+**Limits:**
+
+- Anyone using this device while it's unlocked and signed in to your account can open its incognito chats until they're deleted.
+- Neither your organization's admins nor Bearly can read or recover an incognito chat. Once it's deleted, it's gone.
+
+**Combines with:** [Zero Data Retention only](#zero-data-retention-only), which keeps your standard chats on zero-retention models, and [End-to-end encryption](#end-to-end-encryption) for chats you want to keep on all your approved devices.
 
 ## Personalization
 
@@ -10434,7 +10500,7 @@ Routines have their own Full access setting in the routine editor. On a managed 
 
 ## Log out
 
-**Settings** → **Profile** → **Log out**, or **Log out** in the account menu: "Bearly syncs your recent changes, then clears its data from this device. You'll need to sign in again." If some changes haven't synced, Bearly asks before discarding them. In most chats, a message you just sent counts too, until the chat has saved it. Logging out also ends the session on Bearly's side. Other Bearly tabs and windows open in the same browser go to the sign-in page too.
+**Settings** → **Profile** → **Log out**, or **Log out** in the account menu: "Bearly syncs your recent changes, then clears its data from this device. You'll need to sign in again." If some changes haven't synced, Bearly asks before discarding them. In most chats, a message you just sent counts too, until the chat has saved it. Logging out also ends the session on Bearly's side. Other Bearly tabs and windows open in the same browser go to the sign-in page too. Logging out also deletes this device's [incognito chats](#incognito-chats).
 
 ## Change your account email
 
@@ -10453,7 +10519,7 @@ Use this only when you're losing access to your current email, for example when 
 
 When the change is done:
 
-- Every device signs out.
+- Every device signs out, and your [incognito chats](#incognito-chats) are deleted.
 - A paid plan is canceled right away, with no refund for the rest of the billing period. Subscribe again from the new email to keep paid features.
 - Usage history, credits, and receipts stay with the old email.
 - You leave every team you're in and lose access to projects other people share with you. Projects you shared with other people stay with the old email; the dialog lists them. To keep one, ask a collaborator to share it with your new email afterward.
@@ -10507,12 +10573,15 @@ Organization admins manage members, groups, policies, and billing. Being an admi
 
 **End-to-end encrypted chats.** End-to-end encryption is optional: you choose it for each new chat, and on a managed organization an admin must allow it in your policy first. Neither your organization's admins nor Bearly can read your end-to-end encrypted chats: not the messages, the titles, or the files. If your organization later stops allowing it, your existing encrypted chats stay available to you. Each message you send still reaches the model that answers it. Standard chats are encrypted at rest with keys Bearly holds. See [End-to-end encryption](#end-to-end-encryption).
 
+**Incognito chats.** Your organization's admins and Bearly can't read or recover your [incognito chats](#incognito-chats). An admin decides with the **Incognito chats** switch in your policy whether you can start them.
+
 ## Controls only an organization admin can set
 
 On a managed organization, admins can set these for members in a policy. The full list is in the [policy control catalog](https://bearly.ai/docs/manual/organizations.md).
 
 - **PII Blocker** replaces email addresses, phone numbers, credit card numbers, and US Social Security numbers with "[REDACTED: _type_]" before a message is sent, and shows **Personal Information Redacted**.
 - **End-to-end encryption** must be turned on before members can set up encrypted chats.
+- **Incognito chats** must be turned on before members can start incognito chats. Turning it off stops new ones; members keep the ones they have until they're deleted.
 - **Require local encryption** makes new chats open only on the device that created them, and blocks end-to-end encryption.
 - **Lock existing chats** converts existing chats to device-only. It can't be undone.
 - **File uploads** and **Memory Recall** turn off attachments and Memories.
@@ -11242,8 +11311,8 @@ See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits
 | No model button in the composer, and no **Model** in **This chat** | Your organization or project fixed the model | Ask the project owner or your admin |
 | **Read Aloud isn't available**, or "Your organization's model policy doesn't allow any speech model, so audio can't be created." | Your organization's policy denies every voice engine | Ask your admin |
 | "Your organization's model policy doesn't allow _engine_. Choose another speech model." in Voice Studio | The engine you picked isn't allowed, but another is | Pick another engine in the studio's model switch |
-| "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created.", or "_Engine_ doesn't meet your Zero Data Retention only setting. Choose another speech model." | **Zero Data Retention only** allows only the **OpenAI** voice engine, and your organization's policy may deny it | Pick **OpenAI** in Voice Studio; if that's refused too, ask your admin or turn the setting off |
-| "Your organization allows only Zero Data Retention models, and _engine_ isn't one. Choose another speech model.", or "… and none of them is available for speech, so audio can't be created." | Your organization requires **Zero Data Retention only**, which leaves only the **OpenAI** voice engine, and its policy may deny that one too | Pick **OpenAI** in Voice Studio; if that's refused too, ask your admin |
+| "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created.", or "_Engine_ doesn't meet your Zero Data Retention only setting. Choose another speech model." | **Zero Data Retention only** allows only the **OpenAI** and **AssemblyAI** voice engines, and your organization's policy may deny them | Pick **OpenAI** or **AssemblyAI** in Voice Studio; if both are refused, ask your admin or turn the setting off |
+| "Your organization allows only Zero Data Retention models, and _engine_ isn't one. Choose another speech model.", or "… and none of them is available for speech, so audio can't be created." | Your organization requires **Zero Data Retention only**, which leaves only the **OpenAI** and **AssemblyAI** voice engines, and its policy may deny them too | Pick **OpenAI** or **AssemblyAI** in Voice Studio; if both are refused, ask your admin |
 
 See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
 
@@ -11495,6 +11564,7 @@ See [Voice](https://bearly.ai/docs/manual/chat/voice.md).
 | "Live transcript paused at the account limit. Audio recording continues." | Your allowance ran out | Keep recording; the audio is saved. Add credits or wait for the reset before the next recording |
 | **Retry upload** on a recording | The upload didn't finish; the audio is still on this device | Select **Retry upload** |
 | A browser refresh stopped the recording | Refreshing stops capture in a browser; what was saved stays | Avoid refreshing while recording, or use the desktop app, which keeps recording across reloads |
+| "You’ve used today’s free AI." or "You’ve used this month’s free AI." on a recording | The Free plan's allowance ran out before the final transcript was done; the recording is saved | Select **Go Pro** to finish it now, or wait until free AI is back and select **Finish transcript** |
 | "The summary couldn’t be written. Your transcript is unchanged." | Writing the summary failed | Select **Try again** |
 | A recording has **Create summary** instead of a summary | Automatic summaries come from the device that made the recording, once its final transcript is ready; older recordings don't have one | Select **Create summary** |
 | **Ask about this meeting** and **Add to chat…** say "Available once the transcript is ready." | They wait for the final transcript | Wait for **Transcribing** to finish |
@@ -11569,7 +11639,7 @@ Every term below is written the way the app shows it. Each definition links to t
 
 ## A
 
-**Account menu**: The row at the bottom of the sidebar showing your email, your plan, and the percentage of your allowance you've used. It opens **Settings**, **Turn on meeting mode**, **Billing**, **Developers** (when allowed), **Organizations**, **Follow us on X**, **Give feedback**, and **Log out**. See [Tour the workspace](https://bearly.ai/docs/manual/workspace-tour.md#the-account-menu).
+**Account menu**: The row at the bottom of the sidebar showing your email, your plan, and the percentage of your allowance you've used. It opens **Settings**, **Turn on meeting mode**, **Billing**, **Developers** (when allowed), **Organizations**, **Bearly Platform** (for organization admins), **Get the phone app** (for individual accounts on a computer), **Follow us on X**, **Give feedback**, and **Log out**. See [Tour the workspace](https://bearly.ai/docs/manual/workspace-tour.md#the-account-menu).
 
 **Agent access**: A managed organization's admin setting that decides which members may turn on **Full access**. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 
@@ -11686,6 +11756,8 @@ Every term below is written the way the app shows it. Each definition links to t
 **History**: A per-chat setting in the sliders button, shown only on some older chats Bearly hasn't upgraded yet, that decides how older messages are kept: **Chat (Dynamic)** or **Agentic (Compaction)**. Other chats always work the **Chat (Dynamic)** way. See [Tune a chat](https://bearly.ai/docs/manual/chat/settings.md#long-conversations-and-history).
 
 ## I
+
+**Incognito chat**: A chat, on Pro and higher plans, that opens only in the browser or desktop app you start it in, is answered only by models that keep nothing, and deletes itself on a timer, 1 hour after your last message by default. Start one with the incognito icon next to **New chat**. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats).
 
 **Imagine**: `/image` creates images from a description. Results open in an inline image editor. See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#imagine).
 

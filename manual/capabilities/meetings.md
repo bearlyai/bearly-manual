@@ -95,6 +95,8 @@ The **Transcript** header shows how many speakers were identified, or "Voice mem
 
 If the final transcript fails, the recording shows **Needs attention** and "The final transcript could not be completed. Your recording is still saved." with **Retry**. The audio stays saved.
 
+On the Free plan, if your free AI runs out before the final transcript is done, the recording says "You’ve used today’s free AI." or "You’ve used this month’s free AI.", usually with the time free AI is back. Your recording is saved. Select **Go Pro** to finish the transcript now, or wait: once free AI is back or you've upgraded, select **Finish transcript**.
+
 ## Copy, download, and the … menu
 
 Select a recording under **Recordings** to open it. Its header has an editable title, **Copy**, and **More actions** (**…**).

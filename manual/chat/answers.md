@@ -65,7 +65,7 @@ Change what you asked and get a new answer, without losing the old one.
 
 ## Delete a message
 
-**Delete Query** removes one turn. Bearly asks "Delete this query?" with "This action cannot be undone." Select **Delete Message** to confirm. Later messages stay in the chat and attach to the message before the deleted one.
+**Delete Query** removes one turn. Bearly asks "Delete this query?" with "This action cannot be undone." Select **Delete Message** to confirm. Later messages stay in the chat and attach to the message before the deleted one. The deleted turn no longer turns up in **Search chats** or in memories other chats recall.
 
 In most chats, **Delete Query** isn't offered while that answer, or one after it, is still running, or on an answer that took a message you added while it ran.
 

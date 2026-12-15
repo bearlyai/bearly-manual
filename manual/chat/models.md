@@ -119,7 +119,7 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 
 **What you get:** The setting is saved to your account and applies on every device. While your settings load, or if they can't sync, Bearly treats Zero Data Retention only as on and the switch can't be changed until it reconnects.
 
-On the web, GPT 6.3 Astra shows a **ZDR** badge when **Zero Data Retention only** is on and a **Standard** badge when the setting is off. In ZDR mode, Astra uses transcription to read audio attachments.
+On the web, GPT 6.3 Astra shows a **ZDR** badge when **Zero Data Retention only** is on and a **Standard** badge when the setting is off. In Standard mode, Astra can listen to attached audio files directly (up to 25 MB and 20 minutes); in ZDR mode, it uses transcription to read audio attachments instead.
 
 **Limits:** Fewer models to choose from. A chat set to a model without zero retention answers with the first allowed model instead. If your organization requires Zero Data Retention only, the switch is on and locked, with "Your organization requires this." See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 **Combines with:** [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md) for the other privacy controls.

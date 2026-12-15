@@ -18,8 +18,8 @@ Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. Sign in with 
 | Web app | Bearly in a desktop browser | Go to `https://bearly.ai/dashboard` and sign in |
 | Phone browser | The same web app on a phone or tablet, including Android | Open `https://bearly.ai/dashboard` in your phone's browser |
 | Desktop app | Bearly for Mac, Windows, and Linux, plus local and browser tools | **Settings** → **Get desktop app**, or `bearly.ai/download/mac`, `/windows`, or `/linux` |
-| iOS app | Bearly for iPhone and iPad (iOS 17 or later) | Search for Bearly in the App Store |
-| Android app | Bearly for Android phones (Android 12 or later), with the same account and chats | Search for Bearly in Google Play. On an Android phone, the web app also offers **Get the app** |
+| iOS app | Bearly for iPhone and iPad (iOS/iPadOS 26 or later; older devices keep the earlier app) | Search for Bearly in the App Store, scan the QR code from **Get the phone app** in the account menu, or visit `bearly.ai/get`. On an iPhone on iOS 26 or later, the web app also offers **Get the app**, and the earlier iPhone app offers **Update** |
+| Android app | Bearly for Android phones (Android 12 or later), with the same account and chats | Search for Bearly in Google Play, scan the QR code from **Get the phone app** in the account menu, or visit `bearly.ai/get`. On an Android phone, the web app also offers **Get the app** |
 | Browser extension | **Bearly Companion** for Chrome: page summaries in a side panel, and the link that lets the desktop app control Chrome | Chrome Web Store, or **Install Chrome extension** in the desktop app |
 
 ## Web app
@@ -110,7 +110,7 @@ Open **Settings** and look under the **Desktop app** group: **Desktop**, **Runti
 | **Launch on boot** | **Enabled** starts Bearly when you sign in to your computer. Off by default. |
 | **Latest version** | Shows your installed version and whether a newer one exists. |
 
-The app also puts an icon in the menu bar (Mac) or system tray (Windows and Linux); select it to show the window. Closing the window quits Bearly after **Quit Bearly?**. If Bearly is recording a meeting or saving a download, **Bearly is still working** offers **Keep Bearly open** or **Quit when finished**.
+The app also puts an icon in the menu bar (Mac) or system tray (Windows and Linux); select it to show the window. Closing the window quits Bearly right away. If Bearly is recording a meeting or saving a download, **Bearly is still working** offers **Keep Bearly open** or **Quit when finished**.
 
 ### Updates
 
@@ -120,7 +120,9 @@ Bearly will soon need macOS 13 or later. On a Mac with macOS 12 or older, a note
 
 ## iOS app
 
-The iOS app is the same Bearly workspace for iPhone and iPad, with a few differences:
+On iPhone and iPad running iOS/iPadOS 26 or later, Bearly has a native App Store app with the same account and chats. If you still have the earlier iPhone app installed on iOS 26 or later, a banner at the top ("The new Bearly app is in the App Store. Same account, same chats.") offers **Update**. On a computer, individual accounts can also open **Get the phone app** in the account menu to show **Bearly is on iPhone and Android** with a QR code to `bearly.ai/get` (**Dismiss** hides it; **Show me later** brings it back in 7 days).
+
+Devices on iOS 17 through 25 keep the earlier web-based iOS app, which is the same Bearly workspace with a few differences:
 
 - **Sign-in is by email only.** Enter your email, select **Continue**, and type the code Bearly emails you. The account buttons shown on other platforms are hidden in the app.
 - **Plans are bought through the App Store.** Plan cards read **Purchase** followed by the plan name. **Restore** checks the App Store for a subscription you already have. **Manage billing** and **Cancel** open the App Store's subscription settings. If **Cancel** shows **Before you go** first, answer or skip the question and select **Continue**. One-time Credit Boosts aren't sold in the app; buy them from the web or desktop app. If you subscribed through the App Store, other platforms show **Manage in iOS App**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
@@ -129,7 +131,7 @@ The iOS app is the same Bearly workspace for iPhone and iPad, with a few differe
 - **Downloads** open the iOS share sheet. Links Bearly opens go to Safari or the app that owns the link.
 - During a voice call, the screen stays on. Keep the app in front.
 
-The app loads the current Bearly from the web, so most improvements arrive without an App Store update.
+The earlier iOS app loads the current Bearly from the web, so most improvements arrive without an App Store update.
 
 ## Browser extension
 
@@ -159,7 +161,7 @@ Settings live behind the gear in the panel: **Response language**, **Quick actio
 
 ## Sign in
 
-Bearly has no passwords. On the sign-in screen, enter your **Email** and select **Continue**; Bearly emails you a code made of three words. Type or paste it and select **Sign in**. Below the email field, the web and desktop apps also offer **Continue with Google** and **Continue with Microsoft (work or school)**, for signing in with an existing account, including your organization's single sign-on where an administrator has set it up. Microsoft sign-in takes work and school accounts, not personal Microsoft accounts. Google doesn't allow sign-in inside the browser that Instagram, Facebook, TikTok, or LinkedIn opens when you tap a link, so there the sign-in screen shows "To sign in with Google, open this page in Safari or Chrome." instead of the Google button; email sign-in works there. The iOS app offers email sign-in only.
+Bearly has no passwords. On the sign-in screen, enter your **Email** and select **Continue**; Bearly emails you a code made of three words. Type or paste it and select **Sign in**. Below the email field, the web and desktop apps also offer **Continue with Google** and **Continue with Microsoft (work or school)**, for signing in with an existing account, including your organization's single sign-on where an administrator has set it up. Microsoft sign-in takes work and school accounts, not personal Microsoft accounts. Google doesn't allow sign-in inside the browser that Instagram, Facebook, TikTok, or LinkedIn opens when you tap a link, so there the sign-in screen shows "To sign in with Google, open this page in Safari or Chrome." instead of the Google button; email sign-in works there. The earlier iOS app offers email sign-in only.
 
 - **Desktop app:** account-button sign-in opens your default browser. Finish there, and the browser hands you back to the app. If it doesn't, the browser page offers **Retry desktop sign-in**.
 - **Staying signed in:** you stay signed in until you sign out. **Settings** → **Devices** lists every device signed in to your account, with **Sign out** on each and **Sign out all other devices**.
@@ -167,7 +169,7 @@ Bearly has no passwords. On the sign-in screen, enter your **Email** and select 
 
 ## What works where
 
-"Desktop" means the desktop app on Mac, Windows, and Linux.
+"Desktop" means the desktop app on Mac, Windows, and Linux. The **iOS app** column covers the earlier web-based iOS app (iOS 17 through 25).
 
 | Capability | Web app | Phone browser | Desktop app | iOS app | Extension |
 |---|---|---|---|---|---|

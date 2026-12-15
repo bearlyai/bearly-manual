@@ -21,7 +21,7 @@ Every term below is written the way the app shows it. Each definition links to t
 
 ## A
 
-**Account menu**: The row at the bottom of the sidebar showing your email, your plan, and the percentage of your allowance you've used. It opens **Settings**, **Turn on meeting mode**, **Billing**, **Developers** (when allowed), **Organizations**, **Follow us on X**, **Give feedback**, and **Log out**. See [Tour the workspace](https://bearly.ai/docs/manual/workspace-tour.md#the-account-menu).
+**Account menu**: The row at the bottom of the sidebar showing your email, your plan, and the percentage of your allowance you've used. It opens **Settings**, **Turn on meeting mode**, **Billing**, **Developers** (when allowed), **Organizations**, **Bearly Platform** (for organization admins), **Get the phone app** (for individual accounts on a computer), **Follow us on X**, **Give feedback**, and **Log out**. See [Tour the workspace](https://bearly.ai/docs/manual/workspace-tour.md#the-account-menu).
 
 **Agent access**: A managed organization's admin setting that decides which members may turn on **Full access**. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 
@@ -138,6 +138,8 @@ Every term below is written the way the app shows it. Each definition links to t
 **History**: A per-chat setting in the sliders button, shown only on some older chats Bearly hasn't upgraded yet, that decides how older messages are kept: **Chat (Dynamic)** or **Agentic (Compaction)**. Other chats always work the **Chat (Dynamic)** way. See [Tune a chat](https://bearly.ai/docs/manual/chat/settings.md#long-conversations-and-history).
 
 ## I
+
+**Incognito chat**: A chat, on Pro and higher plans, that opens only in the browser or desktop app you start it in, is answered only by models that keep nothing, and deletes itself on a timer, 1 hour after your last message by default. Start one with the incognito icon next to **New chat**. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats).
 
 **Imagine**: `/image` creates images from a description. Results open in an inline image editor. See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#imagine).
 

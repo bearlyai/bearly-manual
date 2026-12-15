@@ -104,7 +104,7 @@ If the connection fails before the call starts, Bearly sends what you said as a 
 
 During a voice call in the web app, say “Show me the Eiffel Tower at night.” Bearly can show up to four pictures at a time, each with a short label. It can use pictures it finds during the call or images it generated earlier in the same chat.
 
-The pictures appear in a card below the call and stay there after you hang up. Select a picture to see it larger. For a web result, select the arrow in the corner to open the source page. Other image search results stay in the chat too.
+While you're on the call, the pictures appear inside the call card in place of Bearly's icon, and they stay in a card below the call after you hang up. Select a picture during or after the call to see it larger. For a web result, select the arrow in the corner to open the source page. Other image search results stay in the chat too.
 
 Bearly can't show pictures during a call in an end-to-end encrypted or incognito chat.
 

@@ -86,7 +86,7 @@ Your team works in one project where every chat uses the same model, style, inst
 
 
 **Swap in:**
-- **Reader for Writer:** readers can view chats and files and take part in existing chats, but can't start new chats or change files.
+- **Reader for Writer:** readers can view the project and its files and start their own chats in it, while other people's shared chats open read-only and readers can't change files or shared settings.
 - **The whole organization for a group:** under **Organization access** on the **Sharing** tab, share with everyone in your organization.
 - **Skills for instructions:** add a skill under **Skills** on the project's **Settings** tab so every chat in the project can use it.
 - **Personal settings for locks:** leave a field unlocked, and each member can set their own value under **Your chat settings**.
@@ -152,7 +152,7 @@ As an organization admin, you give one group a policy that allows only chat mode
 
 1. Open the account menu → **Bearly Platform** → **Policies**, and select **Add policy**. Enter a **Policy name**.
 
-2. Under **Models** → **Model access**, choose **Allow-list**. Type "ZDR" in **Filter available models**, and add the models you want to **Allowed models**. — Members on this policy can pick only these chat models.
+2. Under **Models** → **Model access**, choose **Allow-list**. Type "ZDR" in **Filter models**, and add the models you want to **Allowed models**. — Members on this policy can pick only these chat models.
 
 3. Under **Chat defaults**, turn on **Enable chat defaults**. Choose the **Model**, enter **Instructions**, and select the lock beside each so it reads "Members can't change this". — Members can't change them in chats outside projects.
 

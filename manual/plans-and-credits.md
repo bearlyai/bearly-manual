@@ -169,7 +169,7 @@ Outside the iOS app, an App Store subscription's plan buttons read **Manage in i
 
 ### When a renewal payment doesn't go through
 
-If your card is declined when a plan bought on the web renews, the plan pauses and your account works like Free. Bearly keeps retrying the payment for a few weeks before the plan ends. Above the message box, "Your _Plan_ payment didn't go through, so _Plan_ is paused." appears with **Update card**. It opens a secure payment page for the amount due. Pay there with a new card and the plan comes back as soon as the payment clears. That card is used for future renewals. The notice isn't shown in the iOS app or for billing a team admin manages.
+If your card is declined when a plan bought on the web renews, the plan pauses and your account works like Free. Bearly keeps retrying the payment for a few weeks before the plan ends. Above the message box, "Your _Plan_ payment didn't go through, so _Plan_ is paused." appears with **Update card**. It opens a secure payment page for the amount due. Pay there with a new card and the plan comes back as soon as the payment clears. That card is used for future renewals. The notice isn't shown in the iOS app or for billing a team admin manages. If you subscribe through the App Store and a renewal payment fails, your plan stays active while Apple keeps your subscription in its billing grace period.
 
 ### When you have a seat and a personal plan
 

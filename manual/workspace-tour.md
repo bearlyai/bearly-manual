@@ -50,6 +50,8 @@ Select the bottom row of the sidebar. The row shows your email, your plan, and h
 - **Billing** opens **Settings** → **Billing**.
 - **Developers** opens **Settings** → **API keys**. It appears when API keys or personal remote modules are allowed for your account.
 - **Organizations** opens your organizations' pages. Your organizations are also listed in Settings, under **Organizations**.
+- **Bearly Platform** appears for organization admins and opens Bearly Platform in your browser.
+- **Get the phone app** appears for individual accounts on a computer and opens a QR code for the iPhone and Android apps.
 - **Follow us on X**, **Give feedback**, and **Log out**.
 
 On the Free plan, an **Unlock more AI — Go Pro** link above the account row opens **Billing**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
@@ -194,7 +196,7 @@ The desktop app for Mac, Windows, and Linux has the same screens plus a few of i
 
 - **Summon Bearly from anywhere** with <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>P</kbd> (<kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>P</kbd> on Windows and Linux). Change it in **Settings** → **Desktop** → **Keyboard shortcut**.
 - **The menu bar or tray icon** shows the window when you click it.
-- **Closing the window quits Bearly** after asking **Quit Bearly?**. While it's recording a meeting or saving a Browser download to a chat, it asks **Bearly is still working** instead, with **Keep Bearly open** and **Quit when finished**.
+- **Closing the window quits Bearly** right away. While it's recording a meeting or saving a Browser download to a chat, it asks **Bearly is still working** instead, with **Keep Bearly open** and **Quit when finished**.
 - **Updates** download in the background; an **Update** button at the top of the window installs them.
 - **Desktop-only areas**: the **Work locally** chip, **Open Browser**, the **Desktop**, **Runtime**, and **Browser** settings panes, syncing a folder into a project, and running routines.
 
@@ -202,7 +204,7 @@ See [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md).
 
 ## On phones and in the iOS app
 
-Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, install the app from Google Play or use Bearly in your phone's browser. On a phone-sized screen, Bearly tells the AI you're on a phone and asks it to keep answers brief and prefer lists over tables.
+Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. On iPhone and iPad with iOS/iPadOS 26 or later, install the native app from the App Store; on Android, install the app from Google Play or use Bearly in your phone's browser. On a phone-sized screen, Bearly tells the AI you're on a phone and asks it to keep answers brief and prefer lists over tables. The table below compares phone browsers with the earlier web-based iOS app (iOS 17 through 25).
 
 | Area | Phone browser | iOS app |
 |---|---|---|
@@ -227,7 +229,7 @@ Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, i
 | Billing | Web billing | App Store purchase and **Restore**; Credit Boost isn't offered in the iOS app |
 | **Get desktop app** | **Choose a computer** | Same |
 
-The iOS app has no share extension, widgets, or push notifications. Most Bearly updates reach the iOS app without an App Store update, because the app loads the live Bearly app; changes to the app's own features, such as purchases, need a new App Store version.
+The earlier iOS app has no share extension, widgets, or push notifications. Most Bearly updates reach it without an App Store update, because it loads the live Bearly app; changes to the app's own features, such as purchases, need a new App Store version.
 
 ## Related
 

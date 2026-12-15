@@ -1,6 +1,6 @@
 ---
 title: "Privacy and security controls"
-description: "Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls."
+description: "Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls."
 canonical: "https://bearly.ai/docs/manual/privacy-and-security/"
 markdown: "https://bearly.ai/docs/manual/privacy-and-security.md"
 ---
@@ -9,7 +9,7 @@ markdown: "https://bearly.ai/docs/manual/privacy-and-security.md"
 
 HTML: [https://bearly.ai/docs/manual/privacy-and-security/](https://bearly.ai/docs/manual/privacy-and-security/)
 
-> Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
+> Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
 
 This page lists every control that changes what Bearly stores, what reaches an AI model, and who can open your work, with the exact path to each one.
 
@@ -33,6 +33,7 @@ What you type, attach, or let a tool read still goes to the model handling your 
 | **EU-hosted models only** | **Settings** → **Privacy and security** | Chat models, OCR, and transcription use EU-hosted models | Turn it off unless your organization requires it |
 | End-to-end encryption | **Settings** → **Privacy and security**, and the lock at the foot of the composer | New chats are encrypted on your devices | Choose standard encryption for a new chat. Existing encrypted chats stay encrypted. |
 | **Encrypt all new chats with this key** | Same pane, after setup | Makes end-to-end encryption the default for new chats | Turn it off |
+| **Incognito chat** | The incognito icon next to **New chat**, or the chat's title menu | Starts a chat that opens only on this device and deletes itself 1 hour after your last message | Change the timer, or select **Delete now** |
 | **Use in chats** | **Settings** → **Personalization** (open Settings from a chat) | Controls whether your name, occupation, and About you go to the model | Turn it on or off |
 | **Memories** | **This chat**, **New chats**, or the composer | Off stops recall of earlier chats | Set it back to **Auto** |
 | **Web Search** | **This chat**, **New chats**, or the composer | Off stops the chat from searching the web on its own | Set it back to **Auto** |
@@ -66,8 +67,8 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 **Limits:**
 
 - It covers the language models that write and work in your chats, including the models Bearly uses inside chat tools such as Council's experts. Council can offer fewer experts when it's on.
-- It also covers text to speech: Read aloud and Voice Studio use only the **OpenAI** voice engine, which has zero data retention, and the other engines are refused. If your organization's policy doesn't allow that engine either, speech isn't made: "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created."
-- It also covers image and video models. Image tools and the image editor use only zero-retention models: if you or Bearly name one that isn't, such as GPT Image, the image is made with a zero-retention model and the reply says why, and the image editor names the model: "GPT Image 2.6 Flare doesn't meet your Zero Data Retention only setting. Choose another model for this action." Only GPT Image makes a transparent background, so with the setting on Bearly says "No image model that meets your Zero Data Retention only setting can make a transparent background." and offers a plain background. Changing just part of an image (Change area, Extend edges, or a masked edit in the chat) also needs GPT Image, so with the setting on Bearly says no model that meets it can do that. Remove background still works.
+- It also covers text to speech: Read aloud and Voice Studio use only the **OpenAI** and **AssemblyAI** voice engines, which have zero data retention, and the other engines are refused. If your organization's policy doesn't allow either of those engines, speech isn't made: "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created."
+- It also covers image and video models. Image tools and the image editor use only zero-retention models: if you or Bearly name one that isn't, such as GPT Image, the image is made with a zero-retention model and the reply says why, and the image editor names the model: "GPT Image 2.6 Flare doesn't meet your Zero Data Retention only setting. Choose another model for this action." Only GPT Image makes a transparent background, so with the setting on Bearly says "No image model that meets your Zero Data Retention only setting can make a transparent background." and offers a plain background. Changing just part of an image (**Change area**, **Extend edges**, or a masked edit in the chat) works with **Nano Banana 3**, which has zero data retention; if your organization's model policy also blocks it, Bearly says no model that meets the setting can do that. Remove background still works.
 - It also covers transcription: dictation, meeting transcripts, and transcribing audio and video files use only zero-retention transcription models. Every transcription model Bearly offers has zero data retention, so all of them keep working with the setting on.
 - It doesn't cover text extraction from files, voice calls, or other tool services. Deep Research, People Search, Scholar's academic web search, YouTube search, and reading web pages also reach their usual services.
 - The [live interpreter](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter) doesn't need it: every session runs on a zero-retention model, with the setting on or off.
@@ -130,7 +131,7 @@ Signing in isn't enough to open your encrypted chats. A new device needs approva
 2. Under **Name this device**, keep or edit the suggested name, such as "Bearly on iPhone" — you'll see this name when approving devices later. Select **Continue**.
 3. **Save your recovery phrase**: Bearly shows 24 words. Use **Copy** or **Download** (some phones show **Save**), or take a screenshot on a phone or a photo of the screen on a computer, and keep one copy somewhere other than this device.
 4. Check "I saved my recovery phrase. If I lose it and every approved device, Bearly can't recover my encrypted chats." and select **Continue**.
-5. Leave **Encrypt all new chats with this key** on — "Existing chats stay as they are." Optional: select **Store a passkey in my keychain**. Then select **Done**.
+5. Leave **Encrypt all new chats with this key** on — "Existing chats stay as they are." Optional: select **Store a passkey in my keychain** where offered. Then select **Done**.
 
 
 
@@ -196,10 +197,68 @@ Once this device is unlocked, the pane shows:
 - Bearly can still see when each encrypted chat was last saved and when you last read it.
 - Clearing a browser's site data removes that browser's key, so it needs approval again.
 - Desktop app versions 5.2.8 and earlier can't hold a key. They stay locked and can start standard chats.
-- Passkeys depend on your device's keychain. The option appears only where it works.
+- Passkeys depend on your device's keychain, and **Store a passkey in my keychain** appears only where it works. The Mac desktop app can't save a new passkey yet—save one in Bearly on the web or on an approved phone instead, and **Unlock with my keychain** still works in the Mac desktop app on macOS 15 or later.
 - If your organization later stops allowing it, setup and new encrypted chats stop, but existing ones stay available: "Your organization doesn't allow new end-to-end encrypted chats. Your existing ones stay available."
 
 **Combines with:** [Projects](https://bearly.ai/docs/manual/projects.md), since an encrypted chat's title and project link are encrypted too, and [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), with the storage note above.
+
+## Incognito chats
+
+An incognito chat opens only in the browser or desktop app you start it in, is answered only by models that keep nothing once they answer, and deletes itself 1 hour after your last message unless you change its timer. Memories, connectors, and sharing are off in it.
+
+**Use it when:** you want to ask something without it staying in your chat history, your memories, or on your other devices.
+
+**You need:** Pro or a higher plan, on the web (including in a browser on your phone) or in the Mac or Windows app. On Free, the incognito icon opens a preview of an incognito chat with **Upgrade to Pro**. On a team that uses policies, your admin turns on **Incognito chats** in **Policies**.
+
+
+
+1. Select the incognito icon (**Incognito chat**) next to **New chat** at the top of the sidebar. You can also select the chat's title → **Incognito chat**, or, in the Mac desktop app, **File** → **New Incognito Chat**. There's no keyboard shortcut.
+2. The chat opens as **Incognito**, with the timer at the top right showing **1 hour**. Above the composer, it lists how the chat is locked, which models answer, when it deletes itself, and which tools start off.
+3. Write your message. Turn on any tools you need under the composer.
+
+
+
+**What's stored:** like Bearly's other [end-to-end encrypted](#end-to-end-encryption) chats, an incognito chat is encrypted on your device. The difference is its key, which never leaves the device you started the chat on. In the latest Mac and Windows apps, the key is kept in the system's secure storage; on the web, in that browser's storage. Your other devices, other browsers, and other accounts don't list the chat and can't open it.
+
+**What's only processed:** to answer you, each message goes through Bearly to the model unencrypted while the reply is written. End-to-end encryption covers the stored chat, not this step. Only models that keep nothing answer, for images and video too: the model's provider sees each message while it answers, then keeps nothing and doesn't train on it. An incognito chat never falls back to a model that keeps data.
+
+### The timer
+
+Select the timer at the top right to change it. Under **Delete after last message**, choose **15 minutes**, **1 hour** (the default), **1 day**, **1 week**, or **Never**. The timer shows the time left, such as **42m** or **5h**, and the sidebar shows it beside the chat.
+
+- The timer starts again each time you send a message and each time a reply arrives. Leaving the chat open on screen doesn't extend it.
+- When the time runs out, the chat is deleted from this device and from Bearly's servers.
+- **Never** keeps the chat until you delete it, with one exception: if this device goes unused for 90 days, the chat is deleted, because its key has most likely gone with the device. The menu says "Deleted if this device goes unused for 90 days".
+- **Delete now**, in the same menu, deletes the chat at once.
+
+### Tools start off
+
+Memories, connectors, and sharing are off in incognito because they save or share what you write. Research, maps, weather, and transcribing audio or video files are off too, because they use services that keep data. Live dictation still works.
+
+**Web**, **Images**, **Code**, **Video**, and **Read aloud** sit under the composer, and each one starts off in every incognito chat. Turning one on sends the part of your chat it needs to that service:
+
+| Tool | What it uses |
+| --- | --- |
+| **Web** | A search service that keeps no record of your searches. Opening whole pages stays off. |
+| **Images** | Only models that keep nothing. If you or Bearly name one that keeps requests, the image is made with one that doesn't and the reply says why. |
+| **Video** | Google's Gemini Omni only, which keeps nothing. Editing an existing video isn't available in incognito. |
+| **Code** | Bearly's own service, not an outside company. Code it runs can reach the internet. |
+| **Read aloud** | Reads replies aloud and makes sound effects, only with models that keep nothing |
+
+### What changes in an incognito chat
+
+- It's listed in the sidebar with the incognito icon and its time left, and is called **Incognito** until it has a title.
+- It can't be pinned, archived, or moved into a project, and a meeting recording can't be sent to it.
+- Audio and video files can't be transcribed in it. The chat says: "Audio and video can't be transcribed in incognito, because the transcription service keeps the audio for a while. Transcribe it in a regular chat." Nothing is sent.
+- Signing out of Bearly on a device deletes that device's incognito chats, here and on Bearly's servers. So does clearing your browser's data, and so does changing your account email.
+- If your plan drops below Pro, or your organization turns off **Incognito chats**, you can't start new ones. The ones you have stay, with their timers, until they're deleted.
+
+**Limits:**
+
+- Anyone using this device while it's unlocked and signed in to your account can open its incognito chats until they're deleted.
+- Neither your organization's admins nor Bearly can read or recover an incognito chat. Once it's deleted, it's gone.
+
+**Combines with:** [Zero Data Retention only](#zero-data-retention-only), which keeps your standard chats on zero-retention models, and [End-to-end encryption](#end-to-end-encryption) for chats you want to keep on all your approved devices.
 
 ## Personalization
 
@@ -242,7 +301,7 @@ Routines have their own Full access setting in the routine editor. On a managed 
 
 ## Log out
 
-**Settings** → **Profile** → **Log out**, or **Log out** in the account menu: "Bearly syncs your recent changes, then clears its data from this device. You'll need to sign in again." If some changes haven't synced, Bearly asks before discarding them. In most chats, a message you just sent counts too, until the chat has saved it. Logging out also ends the session on Bearly's side. Other Bearly tabs and windows open in the same browser go to the sign-in page too.
+**Settings** → **Profile** → **Log out**, or **Log out** in the account menu: "Bearly syncs your recent changes, then clears its data from this device. You'll need to sign in again." If some changes haven't synced, Bearly asks before discarding them. In most chats, a message you just sent counts too, until the chat has saved it. Logging out also ends the session on Bearly's side. Other Bearly tabs and windows open in the same browser go to the sign-in page too. Logging out also deletes this device's [incognito chats](#incognito-chats).
 
 ## Change your account email
 
@@ -261,7 +320,7 @@ Use this only when you're losing access to your current email, for example when 
 
 When the change is done:
 
-- Every device signs out.
+- Every device signs out, and your [incognito chats](#incognito-chats) are deleted.
 - A paid plan is canceled right away, with no refund for the rest of the billing period. Subscribe again from the new email to keep paid features.
 - Usage history, credits, and receipts stay with the old email.
 - You leave every team you're in and lose access to projects other people share with you. Projects you shared with other people stay with the old email; the dialog lists them. To keep one, ask a collaborator to share it with your new email afterward.
@@ -315,12 +374,15 @@ Organization admins manage members, groups, policies, and billing. Being an admi
 
 **End-to-end encrypted chats.** End-to-end encryption is optional: you choose it for each new chat, and on a managed organization an admin must allow it in your policy first. Neither your organization's admins nor Bearly can read your end-to-end encrypted chats: not the messages, the titles, or the files. If your organization later stops allowing it, your existing encrypted chats stay available to you. Each message you send still reaches the model that answers it. Standard chats are encrypted at rest with keys Bearly holds. See [End-to-end encryption](#end-to-end-encryption).
 
+**Incognito chats.** Your organization's admins and Bearly can't read or recover your [incognito chats](#incognito-chats). An admin decides with the **Incognito chats** switch in your policy whether you can start them.
+
 ## Controls only an organization admin can set
 
 On a managed organization, admins can set these for members in a policy. The full list is in the [policy control catalog](https://bearly.ai/docs/manual/organizations.md).
 
 - **PII Blocker** replaces email addresses, phone numbers, credit card numbers, and US Social Security numbers with "[REDACTED: _type_]" before a message is sent, and shows **Personal Information Redacted**.
 - **End-to-end encryption** must be turned on before members can set up encrypted chats.
+- **Incognito chats** must be turned on before members can start incognito chats. Turning it off stops new ones; members keep the ones they have until they're deleted.
 - **Require local encryption** makes new chats open only on the device that created them, and blocks end-to-end encryption.
 - **Lock existing chats** converts existing chats to device-only. It can't be undone.
 - **File uploads** and **Memory Recall** turn off attachments and Memories.
