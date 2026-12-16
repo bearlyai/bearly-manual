@@ -316,6 +316,7 @@ Bearly may also offer an [install card in a desktop chat](https://bearly.ai/docs
 | "Computer Use is already working on another task." | One Computer Use task runs per chat | Wait, or select **Stop** on the **Computer** chip |
 | Bearly says Computer Use needs macOS 13 or later, and names the macOS version this Mac has | Computer Use doesn't run on macOS 12 or older | Update macOS, then ask again |
 | No **Windows Computer Use helper** section under **Settings** → **Runtime** | The helper isn't on this PC, and Bearly no longer installs it | Nothing to fix. Computer Use works without the helper |
+| A Windows administrator prompt about the Computer Use helper appears a few seconds after Bearly opens, without you selecting anything | From desktop version 5.2.15, Bearly asks Windows once to remove the helper from a PC that still has it | Approve it to remove the helper. If you decline, the helper stays and Bearly doesn't ask again; **Remove** stays under **Settings** → **Runtime** → **Windows Computer Use helper**. Computer Use works either way |
 | "Windows did not remove the Computer Use helper. Administrator approval may have been cancelled." | The Windows administrator prompt was declined, or Windows couldn't finish removing it | Select **Remove** again under **Settings** → **Runtime** → **Windows Computer Use helper** and approve the prompt. Computer Use works either way |
 | A message that Computer Use's models are blocked by your workspace's model policy | Your organization allows none of the models Computer Use needs | Ask your admin |
 
