@@ -692,7 +692,7 @@ HTML: [https://bearly.ai/docs/manual/workspace-tour/](https://bearly.ai/docs/man
 
 > A map of Bearly's screens and where each control lives — the sidebar and account menu, the New Chat launcher, the chat's title menu and Share button, thread, side panel, composer, and context strip, the command menu, the Settings window, the other pages, and what changes in the desktop app, on phones, and in the iOS app.
 
-The web app, a phone browser, the desktop app, and the iOS app all run the same Bearly app, so the screens on this page look alike everywhere. Each area below names its controls as the app shows them and links to the page that covers it in depth. The browser extension is separate: it has its own side panel for quick page actions, covered in [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md).
+This tour covers Bearly in a browser, including a phone browser, and the desktop app. The native iPhone and Android apps have different menus. Each area below names its controls as the app shows them and links to the page that covers it in depth. The browser extension is separate: it has its own side panel for quick page actions, covered in [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md).
 
 ## The sidebar
 
@@ -745,7 +745,7 @@ The launcher is the screen a new chat opens on. Get there with **New chat** or *
 - **Composer.** The same composer as in a chat, with the cursor already in it. Its placeholder rotates; the default is "How can I help today?" If the chat can't be prepared, your draft stays put and a notice offers **Try again**.
 - **Project chip.** In the context strip at the foot of the composer, it reads **No project** (tooltip "Start this chat in a project") or the project's name. It opens a picker with "Find or create a project...", **Recent**, **All projects**, **New project**, and **No project**. The project is fixed once the chat starts.
 - **Encryption.** One quiet line under the composer says how this chat will be encrypted, with one action. It never stops you sending: a chat that can't be end-to-end encrypted on this device starts with standard encryption instead.
-  - Before you set up end-to-end encryption: **Set up end-to-end encryption**, marked **Beta**. Dismissing it asks **Hide encryption setup?**; you can set it up later in **Settings** → **Privacy and security**.
+  - In a browser or the desktop app, before you set up end-to-end encryption: **Set up end-to-end encryption**, marked **Beta**. Dismissing it asks **Hide encryption setup?**; you can set it up later in **Settings** → **Privacy and security**. [Using the iPhone or Android app?](https://bearly.ai/docs/manual/privacy-and-security.md#set-it-up-on-your-first-device)
   - When this device hasn't been approved yet: "Encrypted chats are locked on this device" with **Approve**.
   - When this draft is set to end-to-end encryption but this device can't encrypt it yet: "Approve this device to send this chat end-to-end encrypted." (or "Finish setup to send…") with **Use standard encryption**. The send button reads **Approve this device to send** until you approve the device or switch.
   - When Bearly couldn't check your encryption settings in time: "This chat uses standard encryption." with **Turn on end-to-end encryption**.
@@ -10230,8 +10230,8 @@ What you type, attach, or let a tool read still goes to the model handling your 
 | --- | --- | --- | --- |
 | **Zero Data Retention only** | **Settings** → **Privacy and security** | Chats use only zero-retention models, and fallbacks stay on them | Turn it off, unless your organization requires it |
 | **EU-hosted models only** | **Settings** → **Privacy and security** | Chat models, OCR, and transcription use EU-hosted models | Turn it off unless your organization requires it |
-| End-to-end encryption | **Settings** → **Privacy and security**, and the lock at the foot of the composer | New chats are encrypted on your devices | Choose standard encryption for a new chat. Existing encrypted chats stay encrypted. |
-| **Encrypt all new chats with this key** | Same pane, after setup | Makes end-to-end encryption the default for new chats | Turn it off |
+| End-to-end encryption | [Set it up on the web or desktop](#set-it-up-on-your-first-device), then [approve the phone app](#approve-a-new-device) | New chats are encrypted on your devices | Choose standard encryption for a new chat. Existing encrypted chats stay encrypted. |
+| **Encrypt all new chats with this key** | **Settings** → **Privacy and security** on the web or desktop, after setup | Makes end-to-end encryption the default for new chats | Turn it off |
 | **Incognito chat** | The incognito icon next to **New chat**, or the chat's title menu | Starts a chat that opens only on this device and deletes itself 1 hour after your last message | Change the timer, or select **Delete now** |
 | **Use in chats** | **Settings** → **Personalization** (open Settings from a chat) | Controls whether your name, occupation, and About you go to the model | Turn it on or off |
 | **Memories** | **This chat**, **New chats**, or the composer | Off stops recall of earlier chats | Set it back to **Auto** |
@@ -10324,9 +10324,11 @@ Signing in isn't enough to open your encrypted chats. A new device needs approva
 
 ### Set it up on your first device
 
+**Using the iPhone or Android app?** The app hides **Privacy & Security** until you set up end-to-end encryption for your account. Open [Bearly in your browser](/dashboard) on your phone or use the desktop app. Sign in with the same account and follow the steps below. Then [approve the phone app](#approve-a-new-device).
 
 
-1. Open **Settings** → **Privacy and security** and, under **End-to-end encryption**, select **Set up end-to-end encryption** — the pane reads "Your chats are already encrypted. Keep the keys to end-to-end encrypted chats on devices you approve." You can also start from **Set up end-to-end encryption** under the new-chat composer.
+
+1. On the web or desktop, open **Settings** → **Privacy and security**. Under **End-to-end encryption**, select **Set up end-to-end encryption** — the pane reads "Your chats are already encrypted. Keep the keys to end-to-end encrypted chats on devices you approve." You can also start from **Set up end-to-end encryption** under the new-chat composer.
 2. Under **Name this device**, keep or edit the suggested name, such as "Bearly on iPhone" — you'll see this name when approving devices later. Select **Continue**.
 3. **Save your recovery phrase**: Bearly shows 24 words. Use **Copy** or **Download** (some phones show **Save**), or take a screenshot on a phone or a photo of the screen on a computer, and keep one copy somewhere other than this device.
 4. Check "I saved my recovery phrase. If I lose it and every approved device, Bearly can't recover my encrypted chats." and select **Continue**.
@@ -10340,7 +10342,7 @@ Signing in isn't enough to open your encrypted chats. A new device needs approva
 
 ### Choose encryption for each new chat
 
-After setup, a lock appears beside the project picker on a new chat. Orange and closed means "End-to-end encrypted". Gray and open means "Standard encryption". Select the lock to see how the chat is set up: the dialog says "This chat is end-to-end encrypted" or "This chat uses standard encryption".
+In a browser or the desktop app, open a new chat after setup. Look for the lock beside the project picker. Orange and closed means "End-to-end encrypted". Gray and open means "Standard encryption". Select the lock to see how the chat is set up: the dialog says "This chat is end-to-end encrypted" or "This chat uses standard encryption".
 
 - **Keep end-to-end** or **Keep standard** closes the dialog without changing anything.
 - **Switch to standard encryption** or **Encrypt this chat end-to-end** changes only this draft.
@@ -10360,7 +10362,23 @@ Encryption never stops you starting a chat. One quiet line under the new-chat co
 
 ### Approve a new device
 
-Each browser and app needs its own approval, even on the same computer.
+Each browser and app needs its own approval, even on the same device.
+
+**iPhone and Android apps**
+
+
+
+1. Open the app and sign in to the same account you used for setup.
+2. Go to **Settings** → **Privacy & Security**. Tap **Approve From Another Device**. If the app asks how you want to open your encrypted chats, choose **Approve From Another Device** again.
+3. In the browser or desktop app you used for setup, open **Settings** → **Privacy and security** → **Approve a device**. Choose your phone and enter the **Verification code** shown in the phone app.
+
+
+
+You can also choose **Use Recovery Phrase** in the phone app. Never send your recovery phrase to anyone, including support.
+
+If you left **Encrypt all new chats with this key** on during setup, wait for the app to confirm it can open your encrypted chats before starting a new chat. Existing chats keep their original encryption.
+
+**Web and desktop.** To approve a new browser or desktop app, follow these steps.
 
 
 
@@ -10782,6 +10800,8 @@ Saved on this device only. **Theme** shows each theme as a card; **Font** and **
 ## Privacy
 
 ### Privacy and security
+
+The table describes the web and desktop settings. In the iPhone and Android apps, **Privacy & Security** appears after you [set up end-to-end encryption on the web or desktop](https://bearly.ai/docs/manual/privacy-and-security.md#set-it-up-on-your-first-device). Then [approve the app](https://bearly.ai/docs/manual/privacy-and-security.md#approve-a-new-device) on the same account.
 
 | Control | Options and default | What it does |
 | --- | --- | --- |
@@ -11366,6 +11386,10 @@ Other chats that look broken:
 ## End-to-end encrypted chats
 
 Signing in isn't enough to open your encrypted chats. A new device needs approval from one you already use, your recovery phrase, or a passkey.
+
+### I can't find Privacy & Security on my phone
+
+The iPhone and Android apps hide this row before first setup. [Set up end-to-end encryption in a browser or the desktop app](https://bearly.ai/docs/manual/privacy-and-security.md#set-it-up-on-your-first-device). If you already set it up, check that you're signed in to the same account in both places. Then [approve the phone app](https://bearly.ai/docs/manual/privacy-and-security.md#approve-a-new-device).
 
 ### "Approve this device to open this chat"
 

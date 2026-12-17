@@ -183,6 +183,8 @@ Saved on this device only. **Theme** shows each theme as a card; **Font** and **
 
 ### Privacy and security
 
+The table describes the web and desktop settings. In the iPhone and Android apps, **Privacy & Security** appears after you [set up end-to-end encryption on the web or desktop](https://bearly.ai/docs/manual/privacy-and-security.md#set-it-up-on-your-first-device). Then [approve the app](https://bearly.ai/docs/manual/privacy-and-security.md#approve-a-new-device) on the same account.
+
 | Control | Options and default | What it does |
 | --- | --- | --- |
 | **Zero Data Retention only** | Switch, off by default. Saved to your account. | Bearly shows only zero-retention models, and automatic fallbacks stay on them too. Applies to chat models, text to speech, image and video models, and transcription. When your organization requires it, the switch is on and locked, with "Your organization requires this." See [Zero Data Retention only](https://bearly.ai/docs/manual/chat/models.md#zero-data-retention-only). |

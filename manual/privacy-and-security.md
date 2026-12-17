@@ -31,8 +31,8 @@ What you type, attach, or let a tool read still goes to the model handling your 
 | --- | --- | --- | --- |
 | **Zero Data Retention only** | **Settings** → **Privacy and security** | Chats use only zero-retention models, and fallbacks stay on them | Turn it off, unless your organization requires it |
 | **EU-hosted models only** | **Settings** → **Privacy and security** | Chat models, OCR, and transcription use EU-hosted models | Turn it off unless your organization requires it |
-| End-to-end encryption | **Settings** → **Privacy and security**, and the lock at the foot of the composer | New chats are encrypted on your devices | Choose standard encryption for a new chat. Existing encrypted chats stay encrypted. |
-| **Encrypt all new chats with this key** | Same pane, after setup | Makes end-to-end encryption the default for new chats | Turn it off |
+| End-to-end encryption | [Set it up on the web or desktop](#set-it-up-on-your-first-device), then [approve the phone app](#approve-a-new-device) | New chats are encrypted on your devices | Choose standard encryption for a new chat. Existing encrypted chats stay encrypted. |
+| **Encrypt all new chats with this key** | **Settings** → **Privacy and security** on the web or desktop, after setup | Makes end-to-end encryption the default for new chats | Turn it off |
 | **Incognito chat** | The incognito icon next to **New chat**, or the chat's title menu | Starts a chat that opens only on this device and deletes itself 1 hour after your last message | Change the timer, or select **Delete now** |
 | **Use in chats** | **Settings** → **Personalization** (open Settings from a chat) | Controls whether your name, occupation, and About you go to the model | Turn it on or off |
 | **Memories** | **This chat**, **New chats**, or the composer | Off stops recall of earlier chats | Set it back to **Auto** |
@@ -125,9 +125,11 @@ Signing in isn't enough to open your encrypted chats. A new device needs approva
 
 ### Set it up on your first device
 
+**Using the iPhone or Android app?** The app hides **Privacy & Security** until you set up end-to-end encryption for your account. Open [Bearly in your browser](/dashboard) on your phone or use the desktop app. Sign in with the same account and follow the steps below. Then [approve the phone app](#approve-a-new-device).
 
 
-1. Open **Settings** → **Privacy and security** and, under **End-to-end encryption**, select **Set up end-to-end encryption** — the pane reads "Your chats are already encrypted. Keep the keys to end-to-end encrypted chats on devices you approve." You can also start from **Set up end-to-end encryption** under the new-chat composer.
+
+1. On the web or desktop, open **Settings** → **Privacy and security**. Under **End-to-end encryption**, select **Set up end-to-end encryption** — the pane reads "Your chats are already encrypted. Keep the keys to end-to-end encrypted chats on devices you approve." You can also start from **Set up end-to-end encryption** under the new-chat composer.
 2. Under **Name this device**, keep or edit the suggested name, such as "Bearly on iPhone" — you'll see this name when approving devices later. Select **Continue**.
 3. **Save your recovery phrase**: Bearly shows 24 words. Use **Copy** or **Download** (some phones show **Save**), or take a screenshot on a phone or a photo of the screen on a computer, and keep one copy somewhere other than this device.
 4. Check "I saved my recovery phrase. If I lose it and every approved device, Bearly can't recover my encrypted chats." and select **Continue**.
@@ -141,7 +143,7 @@ Signing in isn't enough to open your encrypted chats. A new device needs approva
 
 ### Choose encryption for each new chat
 
-After setup, a lock appears beside the project picker on a new chat. Orange and closed means "End-to-end encrypted". Gray and open means "Standard encryption". Select the lock to see how the chat is set up: the dialog says "This chat is end-to-end encrypted" or "This chat uses standard encryption".
+In a browser or the desktop app, open a new chat after setup. Look for the lock beside the project picker. Orange and closed means "End-to-end encrypted". Gray and open means "Standard encryption". Select the lock to see how the chat is set up: the dialog says "This chat is end-to-end encrypted" or "This chat uses standard encryption".
 
 - **Keep end-to-end** or **Keep standard** closes the dialog without changing anything.
 - **Switch to standard encryption** or **Encrypt this chat end-to-end** changes only this draft.
@@ -161,7 +163,23 @@ Encryption never stops you starting a chat. One quiet line under the new-chat co
 
 ### Approve a new device
 
-Each browser and app needs its own approval, even on the same computer.
+Each browser and app needs its own approval, even on the same device.
+
+**iPhone and Android apps**
+
+
+
+1. Open the app and sign in to the same account you used for setup.
+2. Go to **Settings** → **Privacy & Security**. Tap **Approve From Another Device**. If the app asks how you want to open your encrypted chats, choose **Approve From Another Device** again.
+3. In the browser or desktop app you used for setup, open **Settings** → **Privacy and security** → **Approve a device**. Choose your phone and enter the **Verification code** shown in the phone app.
+
+
+
+You can also choose **Use Recovery Phrase** in the phone app. Never send your recovery phrase to anyone, including support.
+
+If you left **Encrypt all new chats with this key** on during setup, wait for the app to confirm it can open your encrypted chats before starting a new chat. Existing chats keep their original encryption.
+
+**Web and desktop.** To approve a new browser or desktop app, follow these steps.
 
 
 

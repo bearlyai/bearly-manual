@@ -169,6 +169,10 @@ Other chats that look broken:
 
 Signing in isn't enough to open your encrypted chats. A new device needs approval from one you already use, your recovery phrase, or a passkey.
 
+### I can't find Privacy & Security on my phone
+
+The iPhone and Android apps hide this row before first setup. [Set up end-to-end encryption in a browser or the desktop app](https://bearly.ai/docs/manual/privacy-and-security.md#set-it-up-on-your-first-device). If you already set it up, check that you're signed in to the same account in both places. Then [approve the phone app](https://bearly.ai/docs/manual/privacy-and-security.md#approve-a-new-device).
+
 ### "Approve this device to open this chat"
 
 You see a lock on encrypted chats in the sidebar, **Encrypted chats locked** at the top of the sidebar, or "Encrypted chats are locked on this device" under the new-chat composer. This browser or app hasn't been approved yet. Browsers and apps need separate approval, even on the same computer, and clearing a browser's site data removes its approval.
