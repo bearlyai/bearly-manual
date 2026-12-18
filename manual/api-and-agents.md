@@ -58,7 +58,7 @@ The Bearly API accepts requests in the Chat Completions, Responses, and Messages
 
 | Format | Base URL |
 |---|---|
-| Chat Completions and Responses | `https://api.bearly.ai/v1` |
+| Chat Completions, Responses, and Embeddings | `https://api.bearly.ai/v1` |
 | Messages | `https://api.bearly.ai` |
 
 | Operation | Path |
@@ -66,6 +66,7 @@ The Bearly API accepts requests in the Chat Completions, Responses, and Messages
 | Create a chat completion | `POST /v1/chat/completions` |
 | Create a response | `POST /v1/responses` |
 | Create a message | `POST /v1/messages` |
+| Create a text embedding | `POST /v1/embeddings` |
 | Ask Jev a question | `POST /typesafe/v1/systemone` |
 | Read a document with Mistral OCR | `POST /mistral/v1/ocr` |
 | List models | `GET /v1/models` |
@@ -78,6 +79,10 @@ curl https://api.bearly.ai/v1/chat/completions \
   -H "Content-Type: application/json" \
   -d '{"model": "bearly-fast", "messages": [{"role": "user", "content": "Hello"}]}'
 ```
+
+### Create text embeddings
+
+Send text to `POST /v1/embeddings` with a Bearly API key to get vectors for search or similarity. Send several strings as an array to get one vector per string. Use the same model and vector dimensions when indexing documents and embedding search queries. See the [text embeddings reference](https://bearly.ai/docs/api-access.md#create-text-embeddings) for supported models and an example.
 
 ### Models
 
@@ -92,7 +97,7 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 - Continuing from an earlier response with `previous_response_id`, or retrieving a past response, isn't available. Send the conversation history with each request.
 - A team's list of allowed models doesn't cover Jev or Mistral OCR. Turning off **Bearly API** does.
 - Organization API credit doesn't cover Jev or Mistral OCR yet.
-- The API covers model calls only. It doesn't offer embeddings, image generation, audio, or file endpoints. Bearly doesn't offer a hosted MCP server or webhooks.
+- The API covers model calls only. It doesn't offer image generation, audio, or file endpoints. Bearly doesn't offer a hosted MCP server or webhooks.
 
 ### Errors
 

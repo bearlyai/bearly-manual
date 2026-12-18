@@ -96,7 +96,7 @@ Turn on **EU-hosted models only** to run chat models, OCR (reading text from PDF
 | Model | EU hosting |
 | --- | --- |
 | Bearly Pro, Bearly Ultra, Bearly Fast | EU-hosted versions of the same picker choices |
-| GPT 6 Luna, GPT 6 Sol, GPT 6.2 Sol, GPT 6.1 Terra, GPT 6.2 Astra | Azure EU Data Zone, set up in Sweden. Processing can take place in other EU member states. |
+| GPT 6 Luna, GPT 6 Sol, GPT 6.2 Sol, GPT 6.1 Terra, GPT 6.2 Astra, GPT 6.3 Astra | Azure EU Data Zone, set up in Sweden. Processing can take place in other EU member states. |
 | Opus 5.5, Sonnet 5.5, Haiku 5.5 | Claude models on AWS Bedrock, via Frankfurt |
 | Gemini 4 Carbon, Gemini 4 Neon, Gemini 4 Hydrogen, Gemini 3.8 Flash | Google Cloud's EU region covers EU member states and excludes the UK and Switzerland. |
 | Mistral OCR | EU-hosted text extraction |
@@ -105,7 +105,8 @@ Turn on **EU-hosted models only** to run chat models, OCR (reading text from PDF
 **Limits:**
 
 - Bearly's servers, database, files, and backups are in the US. Requests pass through the US, so this switch changes where models process requests and provides no EU data residency.
-- Fable, GPT 6.3 Astra, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
+- Fable, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
+- GPT 6.3 Astra can't listen to attached audio files on its EU host. It uses transcription to read them instead.
 - Only the organization switch moves Memory processing to the EU. Outside tools such as web search can still run in the US unless an organization admin turns on **Also turn off outside tools**.
 - With **Also turn off outside tools** on, outside tools without an EU or EEA source are refused. Maps and Weather keep working: Maps comes from TomTom's EU service and covers finding places and addresses, place details, and driving, walking, and cycling routes and travel times. Weather comes from MET Norway, the Norwegian Meteorological Institute in Oslo, and covers current conditions and forecasts. Place reviews and ratings, transit directions, fuel prices and EV charger availability, search along a route, weather alerts, air quality, pollen, and past weather are unavailable. The iOS app refuses Maps and Weather under this option.
 - While settings load, the switch stays on and you can't change it. If sync fails, you see "Settings sync is unavailable. EU-hosted models remain required until Bearly reconnects." If your organization turns it on for you, the switch is locked on and reads "Your organization requires this."

@@ -10295,7 +10295,7 @@ Turn on **EU-hosted models only** to run chat models, OCR (reading text from PDF
 | Model | EU hosting |
 | --- | --- |
 | Bearly Pro, Bearly Ultra, Bearly Fast | EU-hosted versions of the same picker choices |
-| GPT 6 Luna, GPT 6 Sol, GPT 6.2 Sol, GPT 6.1 Terra, GPT 6.2 Astra | Azure EU Data Zone, set up in Sweden. Processing can take place in other EU member states. |
+| GPT 6 Luna, GPT 6 Sol, GPT 6.2 Sol, GPT 6.1 Terra, GPT 6.2 Astra, GPT 6.3 Astra | Azure EU Data Zone, set up in Sweden. Processing can take place in other EU member states. |
 | Opus 5.5, Sonnet 5.5, Haiku 5.5 | Claude models on AWS Bedrock, via Frankfurt |
 | Gemini 4 Carbon, Gemini 4 Neon, Gemini 4 Hydrogen, Gemini 3.8 Flash | Google Cloud's EU region covers EU member states and excludes the UK and Switzerland. |
 | Mistral OCR | EU-hosted text extraction |
@@ -10304,7 +10304,8 @@ Turn on **EU-hosted models only** to run chat models, OCR (reading text from PDF
 **Limits:**
 
 - Bearly's servers, database, files, and backups are in the US. Requests pass through the US, so this switch changes where models process requests and provides no EU data residency.
-- Fable, GPT 6.3 Astra, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
+- Fable, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
+- GPT 6.3 Astra can't listen to attached audio files on its EU host. It uses transcription to read them instead.
 - Only the organization switch moves Memory processing to the EU. Outside tools such as web search can still run in the US unless an organization admin turns on **Also turn off outside tools**.
 - With **Also turn off outside tools** on, outside tools without an EU or EEA source are refused. Maps and Weather keep working: Maps comes from TomTom's EU service and covers finding places and addresses, place details, and driving, walking, and cycling routes and travel times. Weather comes from MET Norway, the Norwegian Meteorological Institute in Oslo, and covers current conditions and forecasts. Place reviews and ratings, transit directions, fuel prices and EV charger availability, search along a route, weather alerts, air quality, pollen, and past weather are unavailable. The iOS app refuses Maps and Weather under this option.
 - While settings load, the switch stays on and you can't change it. If sync fails, you see "Settings sync is unavailable. EU-hosted models remain required until Bearly reconnects." If your organization turns it on for you, the switch is locked on and reads "Your organization requires this."
@@ -11062,7 +11063,7 @@ The Bearly API accepts requests in the Chat Completions, Responses, and Messages
 
 | Format | Base URL |
 |---|---|
-| Chat Completions and Responses | `https://api.bearly.ai/v1` |
+| Chat Completions, Responses, and Embeddings | `https://api.bearly.ai/v1` |
 | Messages | `https://api.bearly.ai` |
 
 | Operation | Path |
@@ -11070,6 +11071,7 @@ The Bearly API accepts requests in the Chat Completions, Responses, and Messages
 | Create a chat completion | `POST /v1/chat/completions` |
 | Create a response | `POST /v1/responses` |
 | Create a message | `POST /v1/messages` |
+| Create a text embedding | `POST /v1/embeddings` |
 | Ask Jev a question | `POST /typesafe/v1/systemone` |
 | Read a document with Mistral OCR | `POST /mistral/v1/ocr` |
 | List models | `GET /v1/models` |
@@ -11082,6 +11084,10 @@ curl https://api.bearly.ai/v1/chat/completions \
   -H "Content-Type: application/json" \
   -d '{"model": "bearly-fast", "messages": [{"role": "user", "content": "Hello"}]}'
 ```
+
+### Create text embeddings
+
+Send text to `POST /v1/embeddings` with a Bearly API key to get vectors for search or similarity. Send several strings as an array to get one vector per string. Use the same model and vector dimensions when indexing documents and embedding search queries. See the [text embeddings reference](https://bearly.ai/docs/api-access.md#create-text-embeddings) for supported models and an example.
 
 ### Models
 
@@ -11096,7 +11102,7 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 - Continuing from an earlier response with `previous_response_id`, or retrieving a past response, isn't available. Send the conversation history with each request.
 - A team's list of allowed models doesn't cover Jev or Mistral OCR. Turning off **Bearly API** does.
 - Organization API credit doesn't cover Jev or Mistral OCR yet.
-- The API covers model calls only. It doesn't offer embeddings, image generation, audio, or file endpoints. Bearly doesn't offer a hosted MCP server or webhooks.
+- The API covers model calls only. It doesn't offer image generation, audio, or file endpoints. Bearly doesn't offer a hosted MCP server or webhooks.
 
 ### Errors
 
