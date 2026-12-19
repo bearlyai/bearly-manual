@@ -64,7 +64,7 @@ There's no notifications pane and no setting for the app's display language. Rep
 | **Delete account** | "Review what is deleted and retained, then verify this request by email." **Delete** opens the deletion steps. |
 | **Log out** | "Sign out of your Bearly account." Bearly syncs your recent changes, then clears its data from this device. |
 
-See [Delete your account](https://bearly.ai/docs/manual/privacy-and-security.md).
+When a deletion is pending, **Account deletion scheduled** shows the date and time. **Cancel deletion** appears while cancellation is available. After a successful cancellation, the notice says **Account deletion canceled**. See [Delete your account](https://bearly.ai/docs/manual/privacy-and-security.md#delete-your-account).
 
 ### Billing
 
@@ -293,7 +293,7 @@ Appears only when your organization's policy turns on **Personal remote modules*
 | Setting | Where |
 | --- | --- |
 | Web, Scholar, Style, Reasoning, Memories, History for one chat | The sliders icon beside the composer. See [Chat settings](https://bearly.ai/docs/manual/chat/settings.md). |
-| **Execution Mode** for one chat: **Classic** (default in most accounts), "Bearly calls tools one at a time.", or **Code Mode**, "Bearly writes code that runs many tool calls at once." Applies from the next message. | The sliders icon beside the composer. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode). |
+| **Execution Mode** for one chat: **Classic**, "Bearly calls tools one at a time.", or **Code Mode**, "Bearly writes code that runs many tool calls at once." New chats start in Code Mode on personal accounts and in Classic on accounts an organization manages. Applies from the next message. | The sliders icon beside the composer. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode). |
 | **Permissions** (**Ask first** or Full access, and **This chat** answers) for one chat | **Permissions** at the foot of the composer. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md). |
 | Project defaults and skills | The project's **Settings** tab. Sharing and passwords are on its **Sharing** tab, and folder sync on its **Files** tab. See [Projects](https://bearly.ai/docs/manual/projects.md). |
 | Organization members, policies, seats | Admins: account menu → **Bearly Platform**. Members: account menu → **Organizations**, or the organization's row in Settings. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md). |

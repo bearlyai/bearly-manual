@@ -71,7 +71,7 @@ The Bearly API accepts requests in the Chat Completions, Responses, and Messages
 | Read a document with Mistral OCR | `POST /mistral/v1/ocr` |
 | List models | `GET /v1/models` |
 
-Send the key as `Authorization: Bearer YOUR_KEY` or `X-Api-Key: YOUR_KEY`. Jev and Mistral OCR use their makers' own formats; see [Jev and Mistral OCR](https://bearly.ai/docs/api-access.md#jev-and-mistral-ocr) for examples. Listing models needs no key. Every API request goes to a zero-retention route. For a first call with each SDK, follow [Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md).
+Send the key as `Authorization: Bearer YOUR_KEY` or `X-Api-Key: YOUR_KEY`. Jev and Mistral OCR use their makers' own formats; see [Ask Jev about text](https://bearly.ai/docs/api-access/jev.md) and [Read documents with OCR](https://bearly.ai/docs/api-access/ocr.md) for examples. Listing models needs no key. Every API request goes to a zero-retention route. For a first call with each SDK, follow [Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md).
 
 ```bash
 curl https://api.bearly.ai/v1/chat/completions \
@@ -82,7 +82,13 @@ curl https://api.bearly.ai/v1/chat/completions \
 
 ### Create text embeddings
 
-Send text to `POST /v1/embeddings` with a Bearly API key to get vectors for search or similarity. Send several strings as an array to get one vector per string. Use the same model and vector dimensions when indexing documents and embedding search queries. See the [text embeddings reference](https://bearly.ai/docs/api-access.md#create-text-embeddings) for supported models and an example.
+Send text to `POST /v1/embeddings` with a Bearly API key to get vectors for search or similarity. Send several strings as an array to get one vector per string. Use the same model and vector dimensions when indexing documents and embedding search queries. See [Create text embeddings](https://bearly.ai/docs/api-access/embeddings.md) for the models, limits, and a search example.
+
+For teams that require EU-hosted models, use `text-embedding-3-small`. Requests for `text-embedding-3-large` return `403` under this policy.
+
+### Images, PDFs, tools, and structured output
+
+Most chat models read images, and GPT, Claude, Bearly Pro, and Bearly Ultra also read PDFs. Send the file inside the request; see [Send images and PDFs](https://bearly.ai/docs/api-access/images-and-pdfs.md). Models can [call functions your code runs](https://bearly.ai/docs/api-access/tool-calling.md) and [reply in JSON that matches a schema](https://bearly.ai/docs/api-access/structured-output.md). Some models take tools only in the Responses format; the tool page lists them.
 
 ### Models
 
@@ -96,7 +102,7 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 - Only tools your own code defines and runs work. Tools hosted by a model provider, background mode, and priority processing return `400`.
 - Continuing from an earlier response with `previous_response_id`, or retrieving a past response, isn't available. Send the conversation history with each request.
 - A team's list of allowed models doesn't cover Jev or Mistral OCR. Turning off **Bearly API** does.
-- Organization API credit doesn't cover Jev or Mistral OCR yet.
+- Organization API credit covers text requests and embeddings. It doesn't cover images, PDFs, Jev, or Mistral OCR yet.
 - The API covers model calls only. It doesn't offer image generation, audio, or file endpoints. Bearly doesn't offer a hosted MCP server or webhooks.
 
 ### Errors
@@ -110,7 +116,7 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 | `404` | `model_not_found`: the model name is wrong, doesn't support that format, or isn't offered any more |
 | `429` | Your account already has its limit of requests running: 10, unless Bearly raised it. For an organization key: it reached its requests per minute, or it, its service account, its group, or the organization reached a monthly spending limit, which resets on the 1st |
 
-Other errors come from the model provider, passed through unchanged. Full examples are in [Use the Bearly API](https://bearly.ai/docs/api-access.md).
+Other errors come from the model provider, passed through unchanged. [Handle errors and limits](https://bearly.ai/docs/api-access/errors-and-limits.md) has fixes for each one and a retry example.
 
 ## Scripts inside Bearly
 
@@ -210,7 +216,7 @@ An outside agent that answers "how do I…" questions about Bearly from the manu
 ## Related
 
 - [Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md) — a first call with the OpenAI or Anthropic SDK, model discovery, and errors.
-- [Use the Bearly API](https://bearly.ai/docs/api-access.md) — full SDK examples and the current model table.
+- [Use the Bearly API](https://bearly.ai/docs/api-access.md) — the endpoints, and a guide for each: text, tools, structured output, images and PDFs, embeddings, OCR, and errors.
 - [Bearly Platform](https://bearly.ai/docs/manual/platform.md) — organization keys, service accounts, API credit, and usage.
 - [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md) — connectors and skills inside Bearly.
 - [Guide for AI assistants](https://bearly.ai/docs/manual/for-ai-assistants.md) — how an assistant should use this manual to help people.
@@ -222,6 +228,6 @@ An outside agent that answers "how do I…" questions about Bearly from the manu
 - [Previous: Guide for AI assistants](https://bearly.ai/docs/manual/for-ai-assistants.md)
 - [Next: Fix common problems](https://bearly.ai/docs/manual/troubleshooting.md)
 - [Related: Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md)
-- [Related: Use the Bearly API](https://bearly.ai/docs/api-access.md)
+- [Related: Ask Jev about text with the Bearly API](https://bearly.ai/docs/api-access/jev.md)
+- [Related: Read documents with OCR in the Bearly API](https://bearly.ai/docs/api-access/ocr.md)
 - [Related: Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md)
-- [Related: Choose and compare models](https://bearly.ai/docs/manual/chat/models.md)

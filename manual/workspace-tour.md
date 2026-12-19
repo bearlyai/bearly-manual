@@ -99,7 +99,7 @@ The chat's title sits at the top center, and the thread scrolls up behind it. In
 - **Result cards.** Interactive results such as a Deep Research report, a **Chart**, a YouTube video card, or the image editor. Research results such as sources start folded to one line; select them to expand.
 - **Timeline rail.** In windows at least 1,280 pixels wide, chats with 5 or more prompts get a slim rail of ticks on the right edge, one per prompt. Hover a tick for "Prompt N of M" and a preview; select it to jump. Ticks marked **Chapter** label a stretch of the conversation. <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>↑</kbd> and <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>↓</kbd> (<kbd>Ctrl</kbd> on Windows and Linux) jump between prompts.
 - **Scroll to bottom.** A button that appears when you've scrolled up.
-- **Running on another device** or **Stopped responding.** In most chats, if a running answer gets no updates for 2 minutes, a notice above the composer says so, with **Stop**.
+- **Still waiting for a reply**, **Running on another device**, or **Stopped responding in another tab** (**window** in the desktop app). In most chats, if a running answer gets no updates for 2 minutes, a notice above the composer says so, with **Stop**.
 
 ### The side panel
 
@@ -158,7 +158,7 @@ Settings open in a window over the page you're on, which stays as it was underne
 
 What each pane holds:
 
-- **Profile**: **Version**, **Lock all data**, **Change email**, **Delete account**, and **Log out**.
+- **Profile** shows **Version**, **Lock all data**, **Change email**, **Delete account**, and **Log out**. When deletion is scheduled, it also shows the date and time. See [Delete your account](https://bearly.ai/docs/manual/privacy-and-security.md#delete-your-account).
 - **Billing**: **Current Plan**, **Credit Boost**, and the plan picker. **Usage**: **Current Period** and **Usage by service**.
 - **This chat**: settings for this conversation only, under **Model** (**Model**, **Reasoning Effort**), **Responses** (**Language**, **Response Style**, **Temperature**), and **Context** (**Memories**, **Web Search**, **Instructions**), plus **Reset all to defaults**.
 - **New chats**: the same settings as defaults for new chats, with **Recommended** as a model choice. Project chats use the project's settings instead.

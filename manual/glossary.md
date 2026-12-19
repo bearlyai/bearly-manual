@@ -73,9 +73,9 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **Chrome control**: In the desktop app, Bearly can read and act in your regular Chrome tabs through the Bearly extension, with your approval. See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#control-chrome).
 
-**Classic (Execution Mode)**: The **Execution Mode** new chats start in on most accounts: "Bearly calls tools one at a time." Not the same as the **Classic** response style. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+**Classic (Execution Mode)**: The **Execution Mode** choice where "Bearly calls tools one at a time." New chats start in it on accounts an organization manages. Not the same as the **Classic** response style. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
-**Code Mode**: The **Execution Mode** choice where "Bearly writes code that runs many tool calls at once", so tasks that read or check many things finish in fewer model steps. Set per chat in the sliders menu; an organization can turn it off. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+**Code Mode**: The **Execution Mode** choice where "Bearly writes code that runs many tool calls at once", so tasks that read or check many things finish in fewer model steps. New chats start in it on personal accounts. Set per chat in the sliders menu; an organization can turn it off. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
 **Command menu**: Opens with <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd> on Windows and Linux) or **All commands** in the chat's title menu. It holds chat actions such as **New**, **Rename**, **Download as Markdown**, and **New Routine**, and a list for switching chats. See [Organize chats](https://bearly.ai/docs/manual/chat/organize.md#the-command-menu).
 
@@ -117,7 +117,7 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **EU-hosted models only**: An account switch in **Settings** → **Privacy and security** that restricts chat, OCR, and transcription to EU-hosted models. Organization admins can require it for their managed domains. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
 
-**Execution Mode**: A per-chat setting in the sliders menu: **Classic** (default in most accounts) or **Code Mode**. It applies from the next message. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+**Execution Mode**: A per-chat setting in the sliders menu: **Classic** or **Code Mode**. New chats start in Code Mode on personal accounts and in Classic on accounts an organization manages. A change applies from the next message. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
 ## F
 

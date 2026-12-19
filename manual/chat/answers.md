@@ -139,6 +139,10 @@ Details for each are on [Research](https://bearly.ai/docs/manual/capabilities/re
 
 ## When an answer fails
 
+If the connection to the AI breaks partway through an answer while you're online, Bearly tries again on its own. Text you've already seen can change, because the new attempt replaces it. If the retries don't work, the answer shows an error.
+
+If nothing new arrives for 2 minutes, "Still waiting for a reply" appears above the message box. Keep waiting, or select **Stop**, then **Retry** on the stopped answer.
+
 A failed answer shows its error, or "An error occurred. Please wait and try again." when there's no specific message. **Get help** next to it opens a support dialog. If an answer stopped because the page closed or reloaded, or because it reached its step limit, the latest answer also shows **Continue**, which picks up where it stopped, and **Retry**, which asks the question again. A message that can't be displayed shows "Unable to load message."
 
 In most chats, if the chat itself can't open, the bar at the bottom of the message box says "Couldn't open this chat." or "Waiting for this chat to sync.", with **Retry**; a chat that's waiting to sync opens on its own once it catches up. "This chat has changes from a newer version of Bearly. Update Bearly to keep using it." means this copy of the app is out of date.
@@ -164,6 +168,16 @@ Long conversations get a map and shortcuts so you can get back to any point quic
 - **Chapters:** About every five turns, Bearly labels the recent stretch of the conversation in the background. Labeled ticks are highlighted; hover one to see **Chapter** and its title. Chats you can only read don't get chapters.
 - **Jump between prompts:** <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>↑</kbd> and <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>↓</kbd> move to the previous and next prompt (<kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>↑</kbd> and <kbd>↓</kbd> on Windows and Linux).
 - **Scroll to bottom:** When you've scrolled up, a button appears to take you back to the latest message.
+
+### Search earlier messages
+
+In most chats, Bearly can search the messages before your latest one. In a very long chat, the AI no longer reads every early message in full, so ask for the search directly and name a word to look for:
+
+```text
+Search earlier messages in this chat for "delivery". What day did I give you?
+```
+
+The answer's [**Steps**](#thinking-steps) show the search and what it found. If Bearly says you never mentioned something you remember writing, ask it to search. Deleted messages aren't included.
 
 **Combines with:** [Download as Markdown](https://bearly.ai/docs/manual/chat/organize.md#download-a-chat-as-markdown) to keep a full record of a long chat.
 

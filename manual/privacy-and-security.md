@@ -45,7 +45,7 @@ What you type, attach, or let a tool read still goes to the model handling your 
 | **Devices** | **Settings** → **Devices** | Signs out other devices and removes extension or API keys | Sign in again |
 | **Log out** | **Settings** → **Profile**, or the account menu | Syncs, then clears Bearly's data from this device | Sign in |
 | **Change email** | **Settings** → **Profile** | Asks Bearly support to move your account to a new email after you confirm both addresses | **Cancel request** until support starts the change |
-| **Delete account** | **Settings** → **Profile** | Schedules permanent deletion after email verification | **Cancel scheduled deletion** before the final reminder |
+| **Delete account** | **Settings** → **Account** → **Profile** | Schedules permanent deletion after email verification | **Cancel deletion** before the final reminder |
 | Text messages | **Settings** → **Phone and SMS** | Stops texts or deletes your number | Set it up again |
 | Browser data | **Settings** → **Browser** (desktop app) | Resets tabs and approvals, deletes cookies and site data, blocks trackers | — |
 
@@ -105,7 +105,7 @@ Turn on **EU-hosted models only** to run chat models, OCR (reading text from PDF
 **Limits:**
 
 - Bearly's servers, database, files, and backups are in the US. Requests pass through the US, so this switch changes where models process requests and provides no EU data residency.
-- Fable, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
+- Fable, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Translating a document into a Word file, sound effects, and background removal are off for the same reason. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
 - GPT 6.3 Astra can't listen to attached audio files on its EU host. It uses transcription to read them instead.
 - Only the organization switch moves Memory processing to the EU. Outside tools such as web search can still run in the US unless an organization admin turns on **Also turn off outside tools**.
 - With **Also turn off outside tools** on, outside tools without an EU or EEA source are refused. Maps and Weather keep working: Maps comes from TomTom's EU service and covers finding places and addresses, place details, and driving, walking, and cycling routes and travel times. Weather comes from MET Norway, the Norwegian Meteorological Institute in Oslo, and covers current conditions and forecasts. Place reviews and ratings, transit directions, fuel prices and EV charger availability, search along a route, weather alerts, air quality, pollen, and past weather are unavailable. The iOS app refuses Maps and Weather under this option.
@@ -352,7 +352,7 @@ To stop a request, open **Change email** again and select **Cancel request**. On
 
 
 
-1. Open **Settings** → **Profile** and, beside **Delete account**, select **Delete** — the dialog lists what's deleted and what's kept.
+1. Open **Settings** and select **Profile** under **Account**. Select **Delete** beside **Delete account** to see what's deleted and what's kept.
 2. Review the subscription note. A web subscription is canceled when the deletion runs, so cancel first if it could renew in the next 24 hours. An App Store subscription isn't canceled, and unused time and credits aren't refunded. **Manage subscription** helps you cancel.
 3. Select **Email verification code** — while the code is on its way, **Before you go** asks why you're deleting your account. Answering is optional: pick a reason or write a note and select **Continue**, or select **Skip**. Bearly stores only your answer, without your email or account, and it has no effect on the deletion. Anything you write in the note is kept as written.
 4. Enter the six-digit **Verification code** and your full **Account email**, then select **Schedule account deletion**. If the email doesn't match, the field says "Type the complete account email to confirm deletion." Editing either field clears an earlier error.
@@ -366,7 +366,11 @@ To stop a request, open **Change email** again and select **Cancel request**. On
 | Settings, saved prompts, phone profile, and team membership | Usage and transaction totals needed for reconciliation |
 | API keys, extension credentials, and Bearly sessions | Required fraud, dispute, consent, tax, and legal records |
 
-Deletion runs 24 hours after you verify. You can keep using Bearly until then. To cancel, select **Delete** again and **Cancel scheduled deletion**. Cancelling closes when Bearly sends the final reminder, about one hour before deletion.
+Deletion runs 24 hours after you verify. You can keep using Bearly until then.
+
+To check the scheduled date and time, open **Settings** and select **Profile** under **Account**. In the **Account deletion scheduled** notice, select **Cancel deletion** while it's available. The notice changes to **Account deletion canceled** when you succeed. You can also select **Delete** again and use **Cancel scheduled deletion** in the dialog.
+
+Cancellation closes when Bearly sends the final reminder, about one hour before deletion. The notice still shows the scheduled date and time.
 
 ## Phone and SMS
 

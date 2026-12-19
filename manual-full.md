@@ -780,7 +780,7 @@ The chat's title sits at the top center, and the thread scrolls up behind it. In
 - **Result cards.** Interactive results such as a Deep Research report, a **Chart**, a YouTube video card, or the image editor. Research results such as sources start folded to one line; select them to expand.
 - **Timeline rail.** In windows at least 1,280 pixels wide, chats with 5 or more prompts get a slim rail of ticks on the right edge, one per prompt. Hover a tick for "Prompt N of M" and a preview; select it to jump. Ticks marked **Chapter** label a stretch of the conversation. <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>↑</kbd> and <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>↓</kbd> (<kbd>Ctrl</kbd> on Windows and Linux) jump between prompts.
 - **Scroll to bottom.** A button that appears when you've scrolled up.
-- **Running on another device** or **Stopped responding.** In most chats, if a running answer gets no updates for 2 minutes, a notice above the composer says so, with **Stop**.
+- **Still waiting for a reply**, **Running on another device**, or **Stopped responding in another tab** (**window** in the desktop app). In most chats, if a running answer gets no updates for 2 minutes, a notice above the composer says so, with **Stop**.
 
 ### The side panel
 
@@ -839,7 +839,7 @@ Settings open in a window over the page you're on, which stays as it was underne
 
 What each pane holds:
 
-- **Profile**: **Version**, **Lock all data**, **Change email**, **Delete account**, and **Log out**.
+- **Profile** shows **Version**, **Lock all data**, **Change email**, **Delete account**, and **Log out**. When deletion is scheduled, it also shows the date and time. See [Delete your account](https://bearly.ai/docs/manual/privacy-and-security.md#delete-your-account).
 - **Billing**: **Current Plan**, **Credit Boost**, and the plan picker. **Usage**: **Current Period** and **Usage by service**.
 - **This chat**: settings for this conversation only, under **Model** (**Model**, **Reasoning Effort**), **Responses** (**Language**, **Response Style**, **Temperature**), and **Context** (**Memories**, **Web Search**, **Instructions**), plus **Reset all to defaults**.
 - **New chats**: the same settings as defaults for new chats, with **Recommended** as a model choice. Project chats use the project's settings instead.
@@ -1152,7 +1152,8 @@ Stop an answer that's going the wrong way, or stop one slow or wrong step and le
 In most chats, if a running answer stops updating for 2 minutes, a notice above the composer says so, with **Stop**:
 
 - **Running on another device** — "No updates for 2 minutes. If that device is closed, stop the response here."
-- **Stopped responding** — "No updates for 2 minutes." It reads **Stopped responding in another tab**, or **window** in the desktop app, when the answer runs in another one on this computer.
+- **Still waiting for a reply** — "No updates for 2 minutes. Stop the reply to try again." The answer runs in this tab or window.
+- **Stopped responding in another tab**, or **window** in the desktop app — "No updates for 2 minutes." The answer runs in another one on this computer.
 
 **What you get:** Partial work kept, and the conversation moving in the direction you want. In most chats, a stopped answer ends with the line "You stopped this reply.", after whatever it had written or on its own if it had written nothing.
 **Limits:** No keyboard shortcut stops an answer; use **Stop**. A step can only be stopped while it's running, from the tab or window where the answer is running. Pressing **Stop** twice within 2 seconds also pauses anything waiting under **Up next**.
@@ -1351,13 +1352,12 @@ AI companies shut down older models on a set date. If your account used a model 
 
 
 
-**Settings that change** when you move from GPT-4o, GPT-4o Mini, GPT 4.1 or GPT 4.1 Mini to GPT 6 Luna:
+**Settings that work differently** when you move from GPT-4o, GPT-4o Mini, GPT 4.1 or GPT 4.1 Mini to GPT 6 Luna. Requests that send them still get an answer:
 
-| What your code sends | What to do |
+| What your code sends | What happens |
 |---|---|
-| `max_tokens` | Send `max_completion_tokens` instead |
-| `temperature` | Also send `"reasoning_effort": "none"`, or leave `temperature` out |
-| `presence_penalty` or `frequency_penalty` | Remove them |
+| `max_tokens` | Still limits the reply, but the limit now includes the model's reasoning. Raise a very low limit, or the reply can end before any text appears |
+| `temperature`, `top_p`, `presence_penalty` or `frequency_penalty` | Ignored while the model reasons. To use them, also send `"reasoning_effort": "none"` |
 
 **What you get:** If you're an organization admin, you also get one summary per reminder. It lists each member who still uses the model, once, with their teams, however many teams you run.
 **Limits:** After the date, the old model stops working. If your organization allows only certain models, add the replacement before the date, or those members will be blocked.
@@ -1557,6 +1557,10 @@ Details for each are on [Research](https://bearly.ai/docs/manual/capabilities/re
 
 ## When an answer fails
 
+If the connection to the AI breaks partway through an answer while you're online, Bearly tries again on its own. Text you've already seen can change, because the new attempt replaces it. If the retries don't work, the answer shows an error.
+
+If nothing new arrives for 2 minutes, "Still waiting for a reply" appears above the message box. Keep waiting, or select **Stop**, then **Retry** on the stopped answer.
+
 A failed answer shows its error, or "An error occurred. Please wait and try again." when there's no specific message. **Get help** next to it opens a support dialog. If an answer stopped because the page closed or reloaded, or because it reached its step limit, the latest answer also shows **Continue**, which picks up where it stopped, and **Retry**, which asks the question again. A message that can't be displayed shows "Unable to load message."
 
 In most chats, if the chat itself can't open, the bar at the bottom of the message box says "Couldn't open this chat." or "Waiting for this chat to sync.", with **Retry**; a chat that's waiting to sync opens on its own once it catches up. "This chat has changes from a newer version of Bearly. Update Bearly to keep using it." means this copy of the app is out of date.
@@ -1582,6 +1586,16 @@ Long conversations get a map and shortcuts so you can get back to any point quic
 - **Chapters:** About every five turns, Bearly labels the recent stretch of the conversation in the background. Labeled ticks are highlighted; hover one to see **Chapter** and its title. Chats you can only read don't get chapters.
 - **Jump between prompts:** <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>↑</kbd> and <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>↓</kbd> move to the previous and next prompt (<kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>↑</kbd> and <kbd>↓</kbd> on Windows and Linux).
 - **Scroll to bottom:** When you've scrolled up, a button appears to take you back to the latest message.
+
+### Search earlier messages
+
+In most chats, Bearly can search the messages before your latest one. In a very long chat, the AI no longer reads every early message in full, so ask for the search directly and name a word to look for:
+
+```text
+Search earlier messages in this chat for "delivery". What day did I give you?
+```
+
+The answer's [**Steps**](#thinking-steps) show the search and what it found. If Bearly says you never mentioned something you remember writing, ask it to search. Deleted messages aren't included.
 
 **Combines with:** [Download as Markdown](https://bearly.ai/docs/manual/chat/organize.md#download-a-chat-as-markdown) to keep a full record of a long chat.
 
@@ -2031,12 +2045,12 @@ While the model reasons, the line under the answer reads "Thinking", and the rea
 
 | Option | What it does |
 |---|---|
-| **Classic** (default in most accounts) | "Bearly calls tools one at a time." The model asks for each call, sometimes several together, and reads every result before it decides the next step. |
-| **Code Mode** | "Bearly writes code that runs many tool calls at once." The code makes the calls, then counts, matches, or adds up their results, and only what it works out goes back to the model. |
+| **Classic** | "Bearly calls tools one at a time." The model asks for each call, sometimes several together, and reads every result before it decides the next step. |
+| **Code Mode** (default on personal accounts) | "Bearly writes code that runs many tool calls at once." The code makes the calls, then counts, matches, or adds up their results, and only what it works out goes back to the model. |
 
 Code Mode makes a difference when a task needs many tool calls, such as reading 20 chats, pages, or files and then totaling, comparing, or listing what they say. Bearly finishes those tasks in far fewer model steps, so they take less time and use less of your plan. For a question that needs one or two tool calls, the two modes work about the same. How often Bearly writes code for a task also depends on the chat's model.
 
-New chats start in **Classic**. On some personal accounts they start in **Code Mode** instead, because Bearly is introducing Code Mode as the default a few accounts at a time. Either way, the mode you select in a chat is saved for that chat. Accounts that an organization manages start in Classic.
+On a personal account, new chats start in **Code Mode**. On an account that an organization manages, they start in **Classic**. Either way, the mode you select in a chat is saved for that chat, and a chat you started earlier keeps the mode it had.
 
 
 
@@ -2101,7 +2115,7 @@ Some older chats that Bearly hasn't upgraded yet, mostly end-to-end encrypted on
 
 In every chat, a single very long message or tool result is shortened when the AI rereads it.
 
-**Use it when:** a long, tool-heavy chat starts losing track of what happened early on. Restate the facts that matter, or start a new chat with a short summary of this one. In a chat that shows **History**, you can also switch it to **Agentic (Compaction)** so the early work survives as a summary rather than being trimmed away.
+**Use it when:** a long, tool-heavy chat starts losing track of what happened early on. Ask Bearly to [search earlier messages](https://bearly.ai/docs/manual/chat/answers.md#search-earlier-messages), restate the facts that matter, or start a new chat with a short summary of this one. In a chat that shows **History**, you can also switch it to **Agentic (Compaction)** so the early work survives as a summary rather than being trimmed away.
 
 ## Memories
 
@@ -10244,7 +10258,7 @@ What you type, attach, or let a tool read still goes to the model handling your 
 | **Devices** | **Settings** → **Devices** | Signs out other devices and removes extension or API keys | Sign in again |
 | **Log out** | **Settings** → **Profile**, or the account menu | Syncs, then clears Bearly's data from this device | Sign in |
 | **Change email** | **Settings** → **Profile** | Asks Bearly support to move your account to a new email after you confirm both addresses | **Cancel request** until support starts the change |
-| **Delete account** | **Settings** → **Profile** | Schedules permanent deletion after email verification | **Cancel scheduled deletion** before the final reminder |
+| **Delete account** | **Settings** → **Account** → **Profile** | Schedules permanent deletion after email verification | **Cancel deletion** before the final reminder |
 | Text messages | **Settings** → **Phone and SMS** | Stops texts or deletes your number | Set it up again |
 | Browser data | **Settings** → **Browser** (desktop app) | Resets tabs and approvals, deletes cookies and site data, blocks trackers | — |
 
@@ -10304,7 +10318,7 @@ Turn on **EU-hosted models only** to run chat models, OCR (reading text from PDF
 **Limits:**
 
 - Bearly's servers, database, files, and backups are in the US. Requests pass through the US, so this switch changes where models process requests and provides no EU data residency.
-- Fable, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
+- Fable, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Translating a document into a Word file, sound effects, and background removal are off for the same reason. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
 - GPT 6.3 Astra can't listen to attached audio files on its EU host. It uses transcription to read them instead.
 - Only the organization switch moves Memory processing to the EU. Outside tools such as web search can still run in the US unless an organization admin turns on **Also turn off outside tools**.
 - With **Also turn off outside tools** on, outside tools without an EU or EEA source are refused. Maps and Weather keep working: Maps comes from TomTom's EU service and covers finding places and addresses, place details, and driving, walking, and cycling routes and travel times. Weather comes from MET Norway, the Norwegian Meteorological Institute in Oslo, and covers current conditions and forecasts. Place reviews and ratings, transit directions, fuel prices and EV charger availability, search along a route, weather alerts, air quality, pollen, and past weather are unavailable. The iOS app refuses Maps and Weather under this option.
@@ -10551,7 +10565,7 @@ To stop a request, open **Change email** again and select **Cancel request**. On
 
 
 
-1. Open **Settings** → **Profile** and, beside **Delete account**, select **Delete** — the dialog lists what's deleted and what's kept.
+1. Open **Settings** and select **Profile** under **Account**. Select **Delete** beside **Delete account** to see what's deleted and what's kept.
 2. Review the subscription note. A web subscription is canceled when the deletion runs, so cancel first if it could renew in the next 24 hours. An App Store subscription isn't canceled, and unused time and credits aren't refunded. **Manage subscription** helps you cancel.
 3. Select **Email verification code** — while the code is on its way, **Before you go** asks why you're deleting your account. Answering is optional: pick a reason or write a note and select **Continue**, or select **Skip**. Bearly stores only your answer, without your email or account, and it has no effect on the deletion. Anything you write in the note is kept as written.
 4. Enter the six-digit **Verification code** and your full **Account email**, then select **Schedule account deletion**. If the email doesn't match, the field says "Type the complete account email to confirm deletion." Editing either field clears an earlier error.
@@ -10565,7 +10579,11 @@ To stop a request, open **Change email** again and select **Cancel request**. On
 | Settings, saved prompts, phone profile, and team membership | Usage and transaction totals needed for reconciliation |
 | API keys, extension credentials, and Bearly sessions | Required fraud, dispute, consent, tax, and legal records |
 
-Deletion runs 24 hours after you verify. You can keep using Bearly until then. To cancel, select **Delete** again and **Cancel scheduled deletion**. Cancelling closes when Bearly sends the final reminder, about one hour before deletion.
+Deletion runs 24 hours after you verify. You can keep using Bearly until then.
+
+To check the scheduled date and time, open **Settings** and select **Profile** under **Account**. In the **Account deletion scheduled** notice, select **Cancel deletion** while it's available. The notice changes to **Account deletion canceled** when you succeed. You can also select **Delete** again and use **Cancel scheduled deletion** in the dialog.
+
+Cancellation closes when Bearly sends the final reminder, about one hour before deletion. The notice still shows the scheduled date and time.
 
 ## Phone and SMS
 
@@ -10683,7 +10701,7 @@ There's no notifications pane and no setting for the app's display language. Rep
 | **Delete account** | "Review what is deleted and retained, then verify this request by email." **Delete** opens the deletion steps. |
 | **Log out** | "Sign out of your Bearly account." Bearly syncs your recent changes, then clears its data from this device. |
 
-See [Delete your account](https://bearly.ai/docs/manual/privacy-and-security.md).
+When a deletion is pending, **Account deletion scheduled** shows the date and time. **Cancel deletion** appears while cancellation is available. After a successful cancellation, the notice says **Account deletion canceled**. See [Delete your account](https://bearly.ai/docs/manual/privacy-and-security.md#delete-your-account).
 
 ### Billing
 
@@ -10912,7 +10930,7 @@ Appears only when your organization's policy turns on **Personal remote modules*
 | Setting | Where |
 | --- | --- |
 | Web, Scholar, Style, Reasoning, Memories, History for one chat | The sliders icon beside the composer. See [Chat settings](https://bearly.ai/docs/manual/chat/settings.md). |
-| **Execution Mode** for one chat: **Classic** (default in most accounts), "Bearly calls tools one at a time.", or **Code Mode**, "Bearly writes code that runs many tool calls at once." Applies from the next message. | The sliders icon beside the composer. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode). |
+| **Execution Mode** for one chat: **Classic**, "Bearly calls tools one at a time.", or **Code Mode**, "Bearly writes code that runs many tool calls at once." New chats start in Code Mode on personal accounts and in Classic on accounts an organization manages. Applies from the next message. | The sliders icon beside the composer. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode). |
 | **Permissions** (**Ask first** or Full access, and **This chat** answers) for one chat | **Permissions** at the foot of the composer. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md). |
 | Project defaults and skills | The project's **Settings** tab. Sharing and passwords are on its **Sharing** tab, and folder sync on its **Files** tab. See [Projects](https://bearly.ai/docs/manual/projects.md). |
 | Organization members, policies, seats | Admins: account menu → **Bearly Platform**. Members: account menu → **Organizations**, or the organization's row in Settings. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md). |
@@ -10980,7 +10998,7 @@ Bearly's features pass work to each other through the chat: text in the conversa
 4. Check every block against the user's plan, device, organization, and chat type. If the chain will run on a schedule, use only the blocks that run in Routines.
 5. Write one prompt per step, and tell the user what to check before the next step.
 
-When a step reads or checks many things, such as every chat in a project, a list of pages, or a folder of files, and then totals or compares them, suggest setting **Execution Mode** to **Code Mode** in the sliders menu before sending it. In Code Mode, Bearly writes code that runs many tool calls at once, so the step takes far fewer model steps. It applies from the next message, uses the same approvals and per-reply limits, and makes little difference to a request that needs one or two tool calls. Classic is the default. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+When a step reads or checks many things, such as every chat in a project, a list of pages, or a folder of files, and then totals or compares them, suggest checking that **Execution Mode** is set to **Code Mode** in the sliders menu before sending it. In Code Mode, Bearly writes code that runs many tool calls at once, so the step takes far fewer model steps. It applies from the next message, uses the same approvals and per-reply limits, and makes little difference to a request that needs one or two tool calls. New chats start in Code Mode on personal accounts and in Classic on accounts an organization manages. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
 Prefer the shortest chain that reaches the result. When you show a combination, say why each step can feed the next, so the user can adapt it.
 
@@ -11076,7 +11094,7 @@ The Bearly API accepts requests in the Chat Completions, Responses, and Messages
 | Read a document with Mistral OCR | `POST /mistral/v1/ocr` |
 | List models | `GET /v1/models` |
 
-Send the key as `Authorization: Bearer YOUR_KEY` or `X-Api-Key: YOUR_KEY`. Jev and Mistral OCR use their makers' own formats; see [Jev and Mistral OCR](https://bearly.ai/docs/api-access.md#jev-and-mistral-ocr) for examples. Listing models needs no key. Every API request goes to a zero-retention route. For a first call with each SDK, follow [Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md).
+Send the key as `Authorization: Bearer YOUR_KEY` or `X-Api-Key: YOUR_KEY`. Jev and Mistral OCR use their makers' own formats; see [Ask Jev about text](https://bearly.ai/docs/api-access/jev.md) and [Read documents with OCR](https://bearly.ai/docs/api-access/ocr.md) for examples. Listing models needs no key. Every API request goes to a zero-retention route. For a first call with each SDK, follow [Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md).
 
 ```bash
 curl https://api.bearly.ai/v1/chat/completions \
@@ -11087,7 +11105,13 @@ curl https://api.bearly.ai/v1/chat/completions \
 
 ### Create text embeddings
 
-Send text to `POST /v1/embeddings` with a Bearly API key to get vectors for search or similarity. Send several strings as an array to get one vector per string. Use the same model and vector dimensions when indexing documents and embedding search queries. See the [text embeddings reference](https://bearly.ai/docs/api-access.md#create-text-embeddings) for supported models and an example.
+Send text to `POST /v1/embeddings` with a Bearly API key to get vectors for search or similarity. Send several strings as an array to get one vector per string. Use the same model and vector dimensions when indexing documents and embedding search queries. See [Create text embeddings](https://bearly.ai/docs/api-access/embeddings.md) for the models, limits, and a search example.
+
+For teams that require EU-hosted models, use `text-embedding-3-small`. Requests for `text-embedding-3-large` return `403` under this policy.
+
+### Images, PDFs, tools, and structured output
+
+Most chat models read images, and GPT, Claude, Bearly Pro, and Bearly Ultra also read PDFs. Send the file inside the request; see [Send images and PDFs](https://bearly.ai/docs/api-access/images-and-pdfs.md). Models can [call functions your code runs](https://bearly.ai/docs/api-access/tool-calling.md) and [reply in JSON that matches a schema](https://bearly.ai/docs/api-access/structured-output.md). Some models take tools only in the Responses format; the tool page lists them.
 
 ### Models
 
@@ -11101,7 +11125,7 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 - Only tools your own code defines and runs work. Tools hosted by a model provider, background mode, and priority processing return `400`.
 - Continuing from an earlier response with `previous_response_id`, or retrieving a past response, isn't available. Send the conversation history with each request.
 - A team's list of allowed models doesn't cover Jev or Mistral OCR. Turning off **Bearly API** does.
-- Organization API credit doesn't cover Jev or Mistral OCR yet.
+- Organization API credit covers text requests and embeddings. It doesn't cover images, PDFs, Jev, or Mistral OCR yet.
 - The API covers model calls only. It doesn't offer image generation, audio, or file endpoints. Bearly doesn't offer a hosted MCP server or webhooks.
 
 ### Errors
@@ -11115,7 +11139,7 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 | `404` | `model_not_found`: the model name is wrong, doesn't support that format, or isn't offered any more |
 | `429` | Your account already has its limit of requests running: 10, unless Bearly raised it. For an organization key: it reached its requests per minute, or it, its service account, its group, or the organization reached a monthly spending limit, which resets on the 1st |
 
-Other errors come from the model provider, passed through unchanged. Full examples are in [Use the Bearly API](https://bearly.ai/docs/api-access.md).
+Other errors come from the model provider, passed through unchanged. [Handle errors and limits](https://bearly.ai/docs/api-access/errors-and-limits.md) has fixes for each one and a retry example.
 
 ## Scripts inside Bearly
 
@@ -11215,7 +11239,7 @@ An outside agent that answers "how do I…" questions about Bearly from the manu
 ## Related
 
 - [Call Bearly's zero-retention API](https://bearly.ai/docs/api-quickstart.md) — a first call with the OpenAI or Anthropic SDK, model discovery, and errors.
-- [Use the Bearly API](https://bearly.ai/docs/api-access.md) — full SDK examples and the current model table.
+- [Use the Bearly API](https://bearly.ai/docs/api-access.md) — the endpoints, and a guide for each: text, tools, structured output, images and PDFs, embeddings, OCR, and errors.
 - [Bearly Platform](https://bearly.ai/docs/manual/platform.md) — organization keys, service accounts, API credit, and usage.
 - [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md) — connectors and skills inside Bearly.
 - [Guide for AI assistants](https://bearly.ai/docs/manual/for-ai-assistants.md) — how an assistant should use this manual to help people.
@@ -11274,7 +11298,8 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | A message you sent shows under **Adding to this answer** above the composer | Bearly reads a message added to a running answer once its current tool finishes | Wait, or select **Undo** to move it to **Up next** |
 | Several messages sent while Bearly was answering got one answer | **Send** adds each message to the answer that's running | To get a separate answer for each, select **Queue** instead |
 | **Running on another device** above the composer | An answer running on another device hasn't updated for 2 minutes; that device may be closed or offline | Open the chat on that device, or select **Stop** here and send again |
-| **Stopped responding** above the composer | An answer running in this window, or in another tab or window on this computer, hasn't updated for 2 minutes, often after the computer slept | Select **Stop**, then send again |
+| **Still waiting for a reply** above the composer | The answer running in this window hasn't updated for 2 minutes | Keep waiting, or select **Stop**, then **Retry** on the stopped answer (or **Continue**, if you added a message while it ran) |
+| **Stopped responding in another tab** (**window** in the desktop app) above the composer | An answer running in another tab or window on this computer hasn't updated for 2 minutes, often after the computer slept | Select **Stop**, then send again |
 | "**Not sent.** Another tab started a chat first. Send again." above the composer | You sent the first message of a New Chat in two tabs at once, and the other tab's arrived first | Your message is still in the box, in a fresh New Chat. Select **Send** to start your own chat |
 | "Couldn't open this chat." with **Retry** | The chat couldn't load | Check your connection and select **Retry** |
 | "Waiting for this chat to sync." with **Retry** | The chat hasn't caught up with the server yet | Wait; it opens on its own once it catches up. Or select **Retry** |
@@ -11282,9 +11307,9 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | **Message not sent** — "Your message is back in the message box. Try sending it again." | The message couldn't be sent | Send it again |
 | Bearly stops searching the web partway through an answer | Web Search runs at most twice per answer | Ask a follow-up, and the next answer can search again |
 | An answer has no web sources | The chat's **Web** setting is **Off**, which also removes `/web-search` | Open the sliders button and set **Web** to **Auto** |
-| Bearly seems to forget the start of a long chat | Once a chat is long, Bearly shortens older tool results and long earlier messages, then drops the oldest messages if that isn't enough | Restate the key facts, or start a new chat with a short summary of this one. If this chat's sliders menu shows **History**, you can also choose **Agentic (Compaction)**; "Conversation compacted so you can keep going" is normal there. See [Long conversations and History](https://bearly.ai/docs/manual/chat/settings.md#long-conversations-and-history) |
+| Bearly seems to forget the start of a long chat | Once a chat is long, Bearly shortens older tool results and long earlier messages, then drops the oldest messages if that isn't enough | Ask Bearly to [search earlier messages](https://bearly.ai/docs/manual/chat/answers.md#search-earlier-messages) for a word you remember, restate the key facts, or start a new chat with a short summary of this one. If this chat's sliders menu shows **History**, you can also choose **Agentic (Compaction)**; "Conversation compacted so you can keep going" is normal there. See [Long conversations and History](https://bearly.ai/docs/manual/chat/settings.md#long-conversations-and-history) |
 | A task that reads or checks many things, such as every chat in a project, takes a long time, with one tool call after another in **Steps** | The chat's **Execution Mode** is **Classic**, which calls tools one at a time | Open the sliders button, set **Execution Mode** to **Code Mode**, and send the request again. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode) |
-| A new chat shows **Code Mode** under **Execution Mode** and you didn't select it | Bearly is introducing Code Mode as the default for new chats, a few personal accounts at a time | Nothing to fix. To use Classic in a chat, open the sliders button and set **Execution Mode** to **Classic**; the choice is saved for that chat. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode) |
+| A new chat shows **Code Mode** under **Execution Mode** and you didn't select it | Code Mode is the default for new chats on personal accounts | Nothing to fix. To use Classic in a chat, open the sliders button and set **Execution Mode** to **Classic**; the choice is saved for that chat. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode) |
 | **Execution Mode** shows a lock and can't be changed | Your organization turned off **Code Mode**; hover the lock to see "Set by your team's policy" | Ask your organization's admin |
 | The AI used a different file or tool than you meant | It chose on its own | Name the file with `@` and the tool with `/` or `@`. See [Write, attach, and send](https://bearly.ai/docs/manual/chat/compose.md#reference-tools-files-and-skills) |
 
@@ -11722,9 +11747,9 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **Chrome control**: In the desktop app, Bearly can read and act in your regular Chrome tabs through the Bearly extension, with your approval. See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#control-chrome).
 
-**Classic (Execution Mode)**: The **Execution Mode** new chats start in on most accounts: "Bearly calls tools one at a time." Not the same as the **Classic** response style. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+**Classic (Execution Mode)**: The **Execution Mode** choice where "Bearly calls tools one at a time." New chats start in it on accounts an organization manages. Not the same as the **Classic** response style. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
-**Code Mode**: The **Execution Mode** choice where "Bearly writes code that runs many tool calls at once", so tasks that read or check many things finish in fewer model steps. Set per chat in the sliders menu; an organization can turn it off. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+**Code Mode**: The **Execution Mode** choice where "Bearly writes code that runs many tool calls at once", so tasks that read or check many things finish in fewer model steps. New chats start in it on personal accounts. Set per chat in the sliders menu; an organization can turn it off. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
 **Command menu**: Opens with <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd> on Windows and Linux) or **All commands** in the chat's title menu. It holds chat actions such as **New**, **Rename**, **Download as Markdown**, and **New Routine**, and a list for switching chats. See [Organize chats](https://bearly.ai/docs/manual/chat/organize.md#the-command-menu).
 
@@ -11766,7 +11791,7 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **EU-hosted models only**: An account switch in **Settings** → **Privacy and security** that restricts chat, OCR, and transcription to EU-hosted models. Organization admins can require it for their managed domains. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
 
-**Execution Mode**: A per-chat setting in the sliders menu: **Classic** (default in most accounts) or **Code Mode**. It applies from the next message. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+**Execution Mode**: A per-chat setting in the sliders menu: **Classic** or **Code Mode**. New chats start in Code Mode on personal accounts and in Classic on accounts an organization manages. A change applies from the next message. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
 ## F
 

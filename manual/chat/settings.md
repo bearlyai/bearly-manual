@@ -106,12 +106,12 @@ While the model reasons, the line under the answer reads "Thinking", and the rea
 
 | Option | What it does |
 |---|---|
-| **Classic** (default in most accounts) | "Bearly calls tools one at a time." The model asks for each call, sometimes several together, and reads every result before it decides the next step. |
-| **Code Mode** | "Bearly writes code that runs many tool calls at once." The code makes the calls, then counts, matches, or adds up their results, and only what it works out goes back to the model. |
+| **Classic** | "Bearly calls tools one at a time." The model asks for each call, sometimes several together, and reads every result before it decides the next step. |
+| **Code Mode** (default on personal accounts) | "Bearly writes code that runs many tool calls at once." The code makes the calls, then counts, matches, or adds up their results, and only what it works out goes back to the model. |
 
 Code Mode makes a difference when a task needs many tool calls, such as reading 20 chats, pages, or files and then totaling, comparing, or listing what they say. Bearly finishes those tasks in far fewer model steps, so they take less time and use less of your plan. For a question that needs one or two tool calls, the two modes work about the same. How often Bearly writes code for a task also depends on the chat's model.
 
-New chats start in **Classic**. On some personal accounts they start in **Code Mode** instead, because Bearly is introducing Code Mode as the default a few accounts at a time. Either way, the mode you select in a chat is saved for that chat. Accounts that an organization manages start in Classic.
+On a personal account, new chats start in **Code Mode**. On an account that an organization manages, they start in **Classic**. Either way, the mode you select in a chat is saved for that chat, and a chat you started earlier keeps the mode it had.
 
 
 
@@ -176,7 +176,7 @@ Some older chats that Bearly hasn't upgraded yet, mostly end-to-end encrypted on
 
 In every chat, a single very long message or tool result is shortened when the AI rereads it.
 
-**Use it when:** a long, tool-heavy chat starts losing track of what happened early on. Restate the facts that matter, or start a new chat with a short summary of this one. In a chat that shows **History**, you can also switch it to **Agentic (Compaction)** so the early work survives as a summary rather than being trimmed away.
+**Use it when:** a long, tool-heavy chat starts losing track of what happened early on. Ask Bearly to [search earlier messages](https://bearly.ai/docs/manual/chat/answers.md#search-earlier-messages), restate the facts that matter, or start a new chat with a short summary of this one. In a chat that shows **History**, you can also switch it to **Agentic (Compaction)** so the early work survives as a summary rather than being trimmed away.
 
 ## Memories
 

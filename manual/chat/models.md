@@ -144,13 +144,12 @@ AI companies shut down older models on a set date. If your account used a model 
 
 
 
-**Settings that change** when you move from GPT-4o, GPT-4o Mini, GPT 4.1 or GPT 4.1 Mini to GPT 6 Luna:
+**Settings that work differently** when you move from GPT-4o, GPT-4o Mini, GPT 4.1 or GPT 4.1 Mini to GPT 6 Luna. Requests that send them still get an answer:
 
-| What your code sends | What to do |
+| What your code sends | What happens |
 |---|---|
-| `max_tokens` | Send `max_completion_tokens` instead |
-| `temperature` | Also send `"reasoning_effort": "none"`, or leave `temperature` out |
-| `presence_penalty` or `frequency_penalty` | Remove them |
+| `max_tokens` | Still limits the reply, but the limit now includes the model's reasoning. Raise a very low limit, or the reply can end before any text appears |
+| `temperature`, `top_p`, `presence_penalty` or `frequency_penalty` | Ignored while the model reasons. To use them, also send `"reasoning_effort": "none"` |
 
 **What you get:** If you're an organization admin, you also get one summary per reminder. It lists each member who still uses the model, once, with their teams, however many teams you run.
 **Limits:** After the date, the old model stops working. If your organization allows only certain models, add the replacement before the date, or those members will be blocked.
