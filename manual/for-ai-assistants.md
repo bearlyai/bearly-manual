@@ -28,7 +28,7 @@ Most wrong answers about Bearly come from steps that don't apply to the person a
 | Check | Why it matters | Where it's described |
 |---|---|---|
 | Plan | Routines, Best Pick, and Council need Pro; Deep Research and People Search need Analyst; Deep Research Ultra needs Research; some models need Pro or Analyst. | [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) |
-| Device | Bearly Browser, Work locally, Computer Use, installed skills, and running Routines need the desktop app. The iOS app signs in with email only. Phones send with the send button. | [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md) |
+| Device | Bearly Browser, Work locally, Computer Use, local desktop-installed skills (and skill scripts), and running Routines need the desktop app. Skills saved in Bearly work on the web, mobile web, and desktop app (not native iPhone or Android apps). The iOS app signs in with email only. Phones send with the send button. | [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md) |
 | Organization | An admin can turn features off, lock chat settings, or require **Zero Data Retention only**. A missing feature or model on a work account is often a policy, not a bug. | [Organizations](https://bearly.ai/docs/manual/organizations.md) |
 | Chat type | End-to-end encrypted chats have no Memories and no document search, and aren't in chat search. Read-only project chats can't send. | [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md) |
 | Privacy settings | With **Zero Data Retention only** on, the picker hides models without a zero-retention route. | [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md) |

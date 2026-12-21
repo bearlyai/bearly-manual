@@ -191,7 +191,8 @@ Bearly has no passwords. On the sign-in screen, enter your **Email** and select 
 | Connectors with a token, headers, or no sign-in | Yes | Yes | Yes | Yes | No |
 | npm MCP servers | No | No | Yes | No | No |
 | Built-in skills (Visualize, Bearly AI Models) | Yes | Yes | Yes | Yes | No |
-| Installed skills and skill scripts | No | No | Yes | No | No |
+| Skills saved in Bearly (personal and organization) | Yes | Yes | Yes | No | No |
+| Local installed skills and skill scripts | No | No | Yes | No | No |
 | Work locally | No | No | Yes | No | No |
 | Bearly Browser | No | No | Yes | No | No |
 | Control Chrome | No | No | Yes, with Chrome and the extension | No | Needed for it |

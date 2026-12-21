@@ -128,7 +128,7 @@ The picker groups items under these headings:
 | Heading | What's there |
 |---|---|
 | **Assets** | Files in this chat and its project, listed by file name |
-| **Skills** | Built-in **Visualize** (`/visualize`) and **Bearly AI Models**, skills you installed in the desktop app, and your Prompt Templates, listed by title |
+| **Skills** | Built-in **Visualize** (`/visualize`) and **Bearly AI Models**, skills saved in Bearly (yours and your organization's), skills you installed in the desktop app, and your Prompt Templates, listed by title |
 | **Research** | `/recall`, `/deep-research`, `/scholar`, `/bestpick`, `/council`, `/web-search`, `/read-site`, `/image-search`, `/people-search`, `/maps`, `/weather`, `/seo`, `/search-x`, and more |
 | **Tools** | `/youtube`, `/share` (prepare a shareable Page of the chat's key takeaways), `/python`, `/document`, `/chart`, `/image`, `/edit-image`, `/video`, `/transcribe`, `/say`, `/grammar`, `/email`, `/sms`, `/summarize`, `/computer`, tools from your connectors, and more |
 | **Local files** | Files and folders in the working folder you chose in the desktop app |
@@ -144,7 +144,7 @@ Until you type a filter, the picker shows up to eight items per heading.
 **Prompt templates.** Your saved Prompt Templates appear under **Skills**, by title. Choosing one opens its fill-in form instead of inserting text. Fill it in and select **Submit** (or press <kbd>Shift</kbd> <kbd>Enter</kbd>); **Cancel** closes it. Blank fields are sent as "N/A". The filled form stays in the chat, so you can change a value and **Submit** again to get a new version.
 
 **What you get:** A request the AI reads exactly as you meant it, with the named tool, file, or skill used for that turn.
-**Limits:** Only one `/` command per message, and it must come first. Installed skills and local files appear in the desktop app only.
+**Limits:** Only one `/` command per message, and it must come first. Desktop-installed skills and local files appear in the desktop app only; skills saved in Bearly work on the web, mobile web, and desktop app.
 **Combines with:** [Research](https://bearly.ai/docs/manual/capabilities/research.md), [Data and code](https://bearly.ai/docs/manual/capabilities/data-and-code.md), and [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md), where each tool you can reference is explained; [Building blocks](https://bearly.ai/docs/manual/combine/building-blocks.md) for chains of tools.
 
 ## Make a prompt template

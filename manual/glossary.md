@@ -259,9 +259,9 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **Side panel**: The panel to the right of a chat where files, previews, Canvas, and an answer's **Steps** open as tabs. See [Tour the workspace](https://bearly.ai/docs/manual/workspace-tour.md#the-side-panel).
 
-**Skill**: A packaged set of instructions, with optional files and scripts, that Bearly loads when a task calls for it. Install skills in the desktop app from **Settings** → **Skills**; **Visualize** and **Bearly AI Models** are built in. See [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#skills).
+**Skill**: A packaged set of instructions, with optional text files and (on desktop) scripts, that Bearly loads when a task calls for it. Create or import Skills saved in Bearly from **Chat Settings** → **Skills** on the web, mobile web, and desktop app, or install local Skills with scripts in the desktop app; **Visualize** and **Bearly AI Models** are built in. See [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#skills).
 
-**Skill Store**: The section of **Settings** → **Skills** in the desktop app for finding and installing skills. See [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#skills).
+**Skill Store**: The **Add from this computer** section of **Chat Settings** → **Skills** in the desktop app for finding and installing local third-party skills. See [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#skills).
 
 **Standard (routine permissions)**: A routine's default permission mode: a run can use only the tools you turned on for that routine, and anything else that needs approval is denied. See [Routines](https://bearly.ai/docs/manual/capabilities/routines.md#permission-mode).
 

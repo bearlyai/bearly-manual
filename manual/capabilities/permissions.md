@@ -36,7 +36,7 @@ Bearly Browser's site card, **Let this chat use this site?**, is the one where *
 
 After you answer, the card shows **Allowed**, **Allowed in this chat**, **Always allowed**, **Denied**, **Stopped**, or **Allowed by Full access**. A card for a kind you've just allowed with **This chat** or **Always** closes by itself, except a card for a destructive action, such as deleting or overwriting, which always waits for its own answer.
 
-In most chats, a card waiting for an answer shows on every device where the chat is open, and you can answer it on any of them; on the others it reads "Asked on another device". In a shared chat, only the person who sent the message can approve its actions; everyone else sees "Waiting for the person who sent this message".
+In most chats, a card waiting for an answer shows on every device where the chat is open, and you can answer it on any of them; on the others it reads "Asked on another device". In a shared chat, only the person who sent the message can approve its actions; everyone else sees "Waiting for the person who sent this message". To review **Arguments** on an MCP connector card, open **Show details** on the device running the chat.
 
 **Deny** blocks that action, and Bearly continues without it where it can. In the answer's **Steps**, that call opens to "You declined this." **Stop** ends the whole task. A step's time in **Steps** leaves out the time it waited for your answer.
 

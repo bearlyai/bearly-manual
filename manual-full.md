@@ -34,7 +34,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 - [Make images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md): How to generate and edit images, upscale a photo, remove a photo's background, make and edit short videos, turn text into speech with Read aloud and Voice Studio, make sound effects, transcribe audio and video, and have Bearly look at images and video, with each tool's options, limits, and admin controls.
 - [Record and use meetings](https://bearly.ai/docs/manual/capabilities/meetings.md): How to record calls, in-person meetings, and voice notes in Bearly's Meetings page, take notes while you record, get an automatic summary and speaker names, ask about a meeting, copy or download it, hand it to a chat or project, and hide chat names on a call with meeting mode.
 - [Let Bearly use a browser, your files, and your computer](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md): How a Bearly desktop chat browses sites in Bearly Browser, works in your signed-in Chrome tabs, offers to install the Chrome extension in chat, reads and edits files and runs commands with Work locally, and operates apps with Computer Use, including the approvals each asks for and how to choose between them.
-- [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md): How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and install and run skills, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
+- [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md): How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
 - [Automate with Routines](https://bearly.ai/docs/manual/capabilities/routines.md): How to create, schedule, equip, and deliver Bearly routines, including the Pro requirement, where routines run, exactly which tools a scheduled run can use, connectors, skills, Deep Research, permission mode, unattended local access, browser access, the notification filter, email and text delivery, and run history.
 - [Send email and texts](https://bearly.ai/docs/manual/capabilities/email-and-text.md): How Bearly emails you or your teammates and texts your verified phone from a chat or a routine, how to set up Phone and SMS, who can receive messages, attachment and rate limits, and what to do when a send fails.
 - [Approvals, permissions, and Full access](https://bearly.ai/docs/manual/capabilities/permissions.md): How Bearly asks before it acts outside the chat, answering a card Once, This chat, or Always for each kind of action, the one card that covers a whole Code Mode step, the per-reply limits on sending and spending, what always asks, reviewing and changing answers in the Permissions panel and Settings, Full access, organization Agent access, routine permission mode, and spoken approvals.
@@ -53,7 +53,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 
 - [Projects: shared context, files, and settings](https://bearly.ai/docs/manual/projects.md): How Bearly projects work, including creating one, the project page and its Chats, Files, Sharing, and Settings tabs, roles and sharing, every project setting, project files and desktop folder sync, how project chats inherit settings and memory, password protection, archiving, and tested setups.
 - [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md): How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Zero Data Retention only, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see.
-- [Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md): How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export.
+- [Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md): How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, writing and publishing organization skills, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export.
 - [Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md): Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
 - [Settings reference](https://bearly.ai/docs/manual/settings-reference.md): Every pane and control in Bearly's Settings window, in the order the app shows them, with options, defaults, and what each control does, plus how to open Settings, read its save status, and find the panes that only appear on some platforms or plans.
 
@@ -415,7 +415,8 @@ Bearly has no passwords. On the sign-in screen, enter your **Email** and select 
 | Connectors with a token, headers, or no sign-in | Yes | Yes | Yes | Yes | No |
 | npm MCP servers | No | No | Yes | No | No |
 | Built-in skills (Visualize, Bearly AI Models) | Yes | Yes | Yes | Yes | No |
-| Installed skills and skill scripts | No | No | Yes | No | No |
+| Skills saved in Bearly (personal and organization) | Yes | Yes | Yes | No | No |
+| Local installed skills and skill scripts | No | No | Yes | No | No |
 | Work locally | No | No | Yes | No | No |
 | Bearly Browser | No | No | Yes | No | No |
 | Control Chrome | No | No | Yes, with Chrome and the extension | No | Needed for it |
@@ -846,7 +847,7 @@ What each pane holds:
 - **Permissions**: **Start new chats in Full access**, for this device only. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md).
 - **Personalization**: what you write in **Name**, **Occupation**, and **About you**, added to your chats only while **Use in chats** is on. See [Personalization](https://bearly.ai/docs/manual/chat/settings.md#personalization).
 - **Voice**: the model voice calls use. **Dictation**: **Enable dictation**, the push-to-talk shortcut, what happens after dictation, transcript cleanup, and words and names.
-- **Skills**: the **Skill Store** and your installed skills. Installing needs the desktop app.
+- **Skills**: create, import, and manage Skills saved in Bearly (**Yours**), view Skills shared by your organization, and (in the desktop app) browse **Add from this computer** for local Skills and scripts.
 - **Appearance**: **Theme**, then **Font** and **Font size** under **Text**, for this device only.
 - **Phone and SMS**: add and verify a US or Canadian mobile number for texts and codes, or turn texts off.
 - **Privacy and security**: **Zero Data Retention only** and **End-to-end encryption** with your approved devices and recovery options.
@@ -1052,7 +1053,7 @@ The picker groups items under these headings:
 | Heading | What's there |
 |---|---|
 | **Assets** | Files in this chat and its project, listed by file name |
-| **Skills** | Built-in **Visualize** (`/visualize`) and **Bearly AI Models**, skills you installed in the desktop app, and your Prompt Templates, listed by title |
+| **Skills** | Built-in **Visualize** (`/visualize`) and **Bearly AI Models**, skills saved in Bearly (yours and your organization's), skills you installed in the desktop app, and your Prompt Templates, listed by title |
 | **Research** | `/recall`, `/deep-research`, `/scholar`, `/bestpick`, `/council`, `/web-search`, `/read-site`, `/image-search`, `/people-search`, `/maps`, `/weather`, `/seo`, `/search-x`, and more |
 | **Tools** | `/youtube`, `/share` (prepare a shareable Page of the chat's key takeaways), `/python`, `/document`, `/chart`, `/image`, `/edit-image`, `/video`, `/transcribe`, `/say`, `/grammar`, `/email`, `/sms`, `/summarize`, `/computer`, tools from your connectors, and more |
 | **Local files** | Files and folders in the working folder you chose in the desktop app |
@@ -1068,7 +1069,7 @@ Until you type a filter, the picker shows up to eight items per heading.
 **Prompt templates.** Your saved Prompt Templates appear under **Skills**, by title. Choosing one opens its fill-in form instead of inserting text. Fill it in and select **Submit** (or press <kbd>Shift</kbd> <kbd>Enter</kbd>); **Cancel** closes it. Blank fields are sent as "N/A". The filled form stays in the chat, so you can change a value and **Submit** again to get a new version.
 
 **What you get:** A request the AI reads exactly as you meant it, with the named tool, file, or skill used for that turn.
-**Limits:** Only one `/` command per message, and it must come first. Installed skills and local files appear in the desktop app only.
+**Limits:** Only one `/` command per message, and it must come first. Desktop-installed skills and local files appear in the desktop app only; skills saved in Bearly work on the web, mobile web, and desktop app.
 **Combines with:** [Research](https://bearly.ai/docs/manual/capabilities/research.md), [Data and code](https://bearly.ai/docs/manual/capabilities/data-and-code.md), and [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md), where each tool you can reference is explained; [Building blocks](https://bearly.ai/docs/manual/combine/building-blocks.md) for chains of tools.
 
 ## Make a prompt template
@@ -5827,7 +5828,7 @@ A chart of numbers that only exist in a native app's window.
 
 ---
 title: "Connect apps and add skills"
-description: "How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and install and run skills, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals."
+description: "How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals."
 canonical: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills/"
 markdown: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md"
 ---
@@ -5836,7 +5837,7 @@ markdown: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md"
 
 HTML: [https://bearly.ai/docs/manual/capabilities/connectors-and-skills/](https://bearly.ai/docs/manual/capabilities/connectors-and-skills/)
 
-> How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and install and run skills, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
+> How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
 
 Connectors give a chat another app's own tools: find a page in your workspace, read an issue, check a deployment. Skills give Bearly a reusable method for a kind of work, with instructions and, sometimes, scripts it can run on your computer. Both are set up once in **Settings** and then used by name in chats and routines.
 
@@ -5895,7 +5896,7 @@ Tokens and header values you enter are stored in this Bearly profile on this dev
    Using Linear, list the issues assigned to me that changed this week, grouped by project. Don't edit anything.
    ```
 
-4. At **Allow Linear?** (the card names your connector), read the warning, "This connected server controls what its tools do.", then answer. **Once** allows that one tool call. **This chat** covers **Use connected apps** in this chat, including tools that change data; set **This chat and Always cover** to **Only** first to allow just this connector.
+4. At **Allow Linear?** (the card names your connector), read the warning, "This connected server controls what its tools do." On the device running the chat, select **Show details** and check **Arguments** to see what the tool will receive. Then answer. **Once** allows that one tool call. **This chat** covers **Use connected apps** in this chat, including tools that change data; set **This chat and Always cover** to **Only** first to allow just this connector.
 
 
 
@@ -5944,48 +5945,82 @@ npm servers off the desktop app show **Desktop required** and "npm MCP servers r
 
 ## Skills
 
-A skill is a folder with an instruction file and, often, supporting files and scripts. When you ask for it, or when your request clearly matches what it's for, Bearly opens the skill and follows its method. Scripts in a skill run on your computer, with your approval.
+A skill is a reusable set of instructions—and optional supporting text files—that gives Bearly a consistent method for a job. When you reference a skill with `@` (or `/` at the start of a message), or when your request clearly matches what it's for, Bearly loads the skill and follows its method.
 
-**Use it when:** you want the same method every time, such as a house style for documents, a review checklist, a report built the same way each week, or a workflow your team shares.
-**You need:** the desktop app to install skills and run their scripts; your organization allows **Skills**, and **Add Skills** to install them. Built-in skills work on every platform.
+You can save skills directly in your Bearly account so they work across the web (desktop and mobile browsers) and the desktop app, or install local skills with scripts in the desktop app.
+
+**Use it when:** you want the same method every time, such as a weekly update format, a review checklist, a house style guide, or a workflow your organization shares.
+**You need:** any Bearly plan (including Free) on the web, mobile web, or desktop app for skills saved in Bearly; the desktop app to install local skills from repositories or folders and run scripts; your organization allows **Skills** (and **Add Skills** to create, edit, or import your own). Organization skills require Bearly Platform and **Policies** → **Access** → **Organization skills** to be on. Built-in skills work on every platform.
 
 ### Built-in skills
 
 - **Visualize** — type `/visualize` and describe what you want to see. It turns an idea, layout, process, or dataset into a focused visual: an interactive planner or simulation when controls help, and a generated picture only when you ask for one.
 - **Bearly AI Models** — lets scripts Bearly writes call Bearly's models with a short-lived token: chat models, image generation, document text recognition, web search, HTML-to-PDF, and audio transcription. In Work locally and skill scripts, the token is supplied to each run automatically and lasts about five minutes. See the recipe [Classify a folder of files with Bearly's models](#classify-a-folder-of-files-with-bearlys-models).
 
-### Install a skill
+### Create or import a skill in Bearly
 
 
 
-1. In the desktop app, open a chat, then **Settings** → **Skills** — the **Skill Store** opens. **Skills** is listed under **Chats**, which appears when you open Settings from a chat.
-2. Under **Skill repositories**, expand a repository to see its skills, and select **Install** beside one.
-3. Read **Install third-party skill?** — it shows the source and warns that a skill "can include instructions and scripts. It may be wrong or malicious, and local execution can modify or delete data". Select **I understand the risks** only for a source you trust.
-4. The skill appears under **Installed** as **Enabled**.
+1. Open a chat on the web, mobile web, or desktop app, select the sliders icon beside the message box, and choose **Chat Settings** → **Skills**.
+2. Select **New skill** to write one directly, or **Import SKILL.md** to upload a Markdown skill file.
+3. Enter **Name** (lowercase letters, numbers, and single hyphens, such as `weekly-report`; fixed after the first save), **When to use it** (one line), and **Instructions**, then select **Save skill**.
+4. The skill appears under **Yours** and is ready in chats and routines across the web, mobile web, and desktop app.
 
 
 
-To install from somewhere else, use **Install from source**: **Git** with **Add** (paste a link to a skill's folder to install it, or a repository link to list it under **Skill repositories**; **Folder** and **Branch** are optional), an HTTPS **URL ZIP** with its **SHA-256** and **Install**, or a **Folder** with **Import Folder** (copies it) or **Link Folder** (uses it in place). Under **Installed**, **Pause** hides a skill from chats, **Enable** brings it back, **Uninstall** removes a copied skill, and **Unlink** disconnects a linked folder without deleting it.
+Skills published by your organization in **Bearly Platform** → **Shared resources** appear in the same list with your organization's name and open read-only. See [Share skills with your organization](https://bearly.ai/docs/manual/platform.md#share-skills-with-your-organization).
 
-If your organization limits who adds skills, the pane says "Admins can add and remove Skills. You can browse repositories and pause Skills already available here."
+### Install local skills and copy them to Bearly (desktop app)
+
+In the desktop app, expand **Add from this computer** under **Chat Settings** → **Skills** to browse **Skill repositories** or use **Install from source** (**Git** with **Add**, HTTPS **URL ZIP** with its **SHA-256**, or **Folder** with **Import Folder** or **Link Folder**). Read **Install third-party skill?** and select **I understand the risks** only for a source you trust.
+
+Under your skills list, desktop-installed skills show **This computer** and offer **Pause** / **Enable**, **Uninstall** or **Unlink**, and **Use on all your devices** (which copies up to 50 readable text files, 1 MB total, 100 KB per file to your Bearly account as **Yours · This computer**; edit locally and choose **Update copy** to sync changes).
+
+If your organization limits who adds skills, **New skill**, **Import SKILL.md**, and local install controls are hidden or show that admins manage skills; you keep and can still use the skills you have, and can still delete your existing personal skills or pause local ones.
 
 ### Use a skill in a chat
 
 
 
-1. Type `/skill` in the message box — enabled skills appear in the list, each as `/skill-` followed by its name.
-2. Pick one and describe the job — Bearly opens that skill before answering.
-3. If the skill needs a script, a card titled with the skill and the script's path appears, showing the command, under **Run commands**. Select **Show details** for the file, runtime, any packages it installs, and the timeout. Answer **Once**, **This chat**, or **Always**, or **Deny**.
+1. Type `@` anywhere in the message box (or `/` at the start of a message) and pick the skill by name under **Skills**.
+2. Describe the job or paste your source notes, then send — Bearly loads the skill before answering.
+3. If a desktop-installed skill needs to run a local script, a card titled with the skill and the script's path appears under **Run commands**. Select **Show details** to inspect the command, runtime, and timeout, then answer **Once**, **This chat**, **Always**, or **Deny**.
 
 
 
-**What you get:** work done the skill's way. **This chat** with **Only** chosen in the card's menu is listed in **Permissions** as "Run" plus the skill's name plus "scripts" and covers that skill's scripts in this chat.
-**Limits:** scripts run as you on your computer; it isn't a sandbox. Installed skills and their files are on this desktop only; on the web and phones, chats that used one stay readable, but Bearly can't open its files there.
-**Combines with:** [Routines](https://bearly.ai/docs/manual/capabilities/routines.md#tools-and-skills), where a skill's **Allow scripts** switch lets its scripts run unattended; [Work locally](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#work-locally); [Projects](https://bearly.ai/docs/manual/projects.md), where owners and writers can attach skills to every chat in the project.
+**What you get:** work done the skill's way on web, mobile web, or desktop. For desktop scripts, **This chat** with **Only** chosen in the card's menu is listed in **Permissions** as "Run" plus the skill's name plus "scripts".
+**Limits:** skills saved in Bearly hold up to 50 text files (1 MB total, 100 KB per file) and do not run scripts. Personal skills are off inside organization chat apps, and native iPhone and Android apps do not support skills saved in Bearly yet. Desktop skill scripts run as you on your computer (not a sandbox), and binary files or local-only skills stay on that computer.
+**Combines with:** [Routines](https://bearly.ai/docs/manual/capabilities/routines.md#tools-and-skills), where you can attach hosted or desktop skills (and turn on **Allow scripts** for desktop scripts); [Work locally](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#work-locally); [Projects](https://bearly.ai/docs/manual/projects.md), where owners and writers can attach skills to project chats.
 
-Your organization can also turn off **Skill scripts** separately from **Work locally**.
+Your organization can also turn off **Skill scripts** separately from **Work locally**, and toggle **Organization skills** under **Bearly Platform** → **Policies** → **Access**.
 
 ## Try this
+
+### Turn rough weekly notes into a leadership update from any browser
+
+A scannable Friday update under 300 words, formatted the same way every week from web, desktop, or mobile web.
+
+**Why it works:** a skill saved in Bearly travels with your account, so you import `SKILL.md` once and invoke it with `@` on any browser without installing the desktop app.
+**You need:** any Bearly plan on the web, mobile web, or desktop app; your organization allows **Skills** and **Add Skills**.
+
+
+
+1. Open a chat → sliders icon → **Chat Settings** → **Skills**, select **New skill** (or **Import SKILL.md**), name it `weekly-report`, set **When to use it** to `Turn rough weekly notes into a crisp Friday leadership update with outcomes, metrics, risks, and next week's priorities.`, paste your update structure into **Instructions**, and select **Save skill**.
+2. Start a new chat on the web or your phone's browser.
+3. Type `@weekly-report`, pick the skill from the list, and paste your raw notes:
+
+   ```text
+   @weekly-report Turn these notes into this week's leadership update:
+   - Checkout retry logic shipped Tuesday; failed card recoveries rose from 18% to 31%.
+   - Fixed mobile Safari cart reset after sign-in redirect.
+   - 3 of 4 mid-market prospects asked for ACH invoicing; finance needs to decide by Monday.
+   - Next week: finish onboarding checklist, add partial index to bring search p95 under 250 ms, launch 20% pricing test.
+   ```
+
+
+
+**Swap in:** a `brand-voice` skill published by an admin in **Bearly Platform** → **Shared resources** so the whole team applies the same editorial rules; `/share` afterward to publish the update as a Page; a [routine](https://bearly.ai/docs/manual/capabilities/routines.md#tools-and-skills) to run the skill on a schedule.
+**If it stalls:** if `@weekly-report` does not appear, confirm the skill is saved under **Chat Settings** → **Skills** and that you are not inside an organization chat app (where personal skills are off).
 
 ### Get a weekly issue digest by email
 
@@ -6164,7 +6199,7 @@ Give each routine only what it needs. Under **Tools**, select **Plugin**:
 
 - **Bearly** → **Deep Research** ("Uses plan allowance") — each run does one full Deep Research report on the instructions and emails you the PDF. Choose the **Tier**: **Standard** needs the Analyst plan or higher, **Ultra** needs Research. The plan is checked when the run starts. See [Research](https://bearly.ai/docs/manual/capabilities/research.md).
 - **Connectors** — pick connected services. Each has a **Tools** setting: **All**, or **Read-only** to keep the run to tools that only look things up. Gmail & Google Calendar, Google Docs & Drive, and Outlook Mail & Calendar are available only in chats. Selected connectors are used without asking during runs. Connect them on the device that runs the routine; a run notes when one isn't connected there.
-- **Skills** — pick installed skills. A skill with scripts has **Allow scripts** ("Runs this skill's scripts unattended, with your Bearly token."). Leave it off unless you trust the skill to run without you.
+- **Skills** — pick skills saved in Bearly (personal or organization) or local skills installed on the desktop. A local skill with scripts has **Allow scripts** ("Runs this skill's scripts unattended, with your Bearly token."). Leave it off unless you trust the skill to run without you.
 - **Manage connectors…** and **Manage skills…** open their settings. See [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
 ### What a scheduled run can use
@@ -6605,7 +6640,7 @@ Bearly Browser's site card, **Let this chat use this site?**, is the one where *
 
 After you answer, the card shows **Allowed**, **Allowed in this chat**, **Always allowed**, **Denied**, **Stopped**, or **Allowed by Full access**. A card for a kind you've just allowed with **This chat** or **Always** closes by itself, except a card for a destructive action, such as deleting or overwriting, which always waits for its own answer.
 
-In most chats, a card waiting for an answer shows on every device where the chat is open, and you can answer it on any of them; on the others it reads "Asked on another device". In a shared chat, only the person who sent the message can approve its actions; everyone else sees "Waiting for the person who sent this message".
+In most chats, a card waiting for an answer shows on every device where the chat is open, and you can answer it on any of them; on the others it reads "Asked on another device". In a shared chat, only the person who sent the message can approve its actions; everyone else sees "Waiting for the person who sent this message". To review **Arguments** on an MCP connector card, open **Show details** on the device running the chat.
 
 **Deny** blocks that action, and Bearly continues without it where it can. In the answer's **Steps**, that call opens to "You declined this." **Stop** ends the whole task. A step's time in **Steps** leaves out the time it waited for your answer.
 
@@ -6984,7 +7019,7 @@ Details: [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), [Co
 |---|---|---|---|---|---|---|
 | **Routines** (sidebar **Routines**, or ask in a chat) | A prompt, a schedule, and the tools you allow | One run per scheduled time in the routine's own chat, optionally emailed or texted to you | Pro | Manage anywhere; runs only in the desktop app | — | — |
 | **Connectors** (**Connectors** chip in the composer) | A service you connect, turned on for this chat | That service's tool results, such as issues, pages, records, messages, or calendar events | Any | All; services that need a sign-in can't be set up in the iOS app; npm servers need the desktop app | Selected connectors only. Gmail & Google Calendar, Google Docs & Drive, and Outlook Mail & Calendar are chat-only | No |
-| **Skills** (`/skill-<name>`; built-ins **Visualize** and **Bearly AI Models**) | A skill's instructions, files, and scripts | Whatever the skill makes; its scripts run on your computer | Any | Installed skills: Desktop; built-ins: All | Yes, the ones you add to the routine | No |
+| **Skills** (`@<name>` or `/skill-<name>`; built-ins **Visualize** and **Bearly AI Models**) | A skill's instructions, optional text reference files, and (on desktop) scripts | Whatever the skill makes; local scripts run on your computer | Any | Hosted skills (yours & org): Web, mobile web, Desktop; local skills & scripts: Desktop; built-ins: All | Yes, the ones you add to the routine | No |
 | **Bearly Browser** | Sites you approve | Page text, screenshots, clicks, typing, form submissions, and downloads saved to the chat (one file up to 50 MiB) | Any | Desktop | Only with the routine's **Browser access**, on the sites you list | No |
 | **Chrome control** | Your open Chrome tabs | Page text, screenshots, clicks, typing and form fills, console and network detail | Any | Desktop app (5.2.14 or later on Windows), with Chrome and the Bearly extension | No | No |
 | **Computer Use** `/computer` | A task in an app that's open on screen | The task done by clicking and typing, and a **Computer Use** step listing the actions | Any | Desktop; a Mac needs macOS 13 or later | No | No |
@@ -7099,7 +7134,7 @@ Most other blocks have their own control: **Images**, **Video**, **Transcription
 
 ### Desktop-only blocks
 
-These need the desktop app: Work locally, Computer Use, Bearly Browser, Chrome control, installed skills and their scripts, npm connector servers, running routines, recording a meeting's computer audio, Get Video for YouTube links, and **Sync a folder** for projects. On the web or a phone, most of them show a prompt to get the desktop app. See [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md).
+These need the desktop app: Work locally, Computer Use, Bearly Browser, Chrome control, local desktop-installed skills and skill scripts, npm connector servers, running routines, recording a meeting's computer audio, Get Video for YouTube links, and **Sync a folder** for projects. On the web or a phone, most of them show a prompt to get the desktop app. See [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md).
 
 ### Routines run a smaller toolset
 
@@ -9799,7 +9834,7 @@ Both actions appear in the **Audit log**. Admins see project titles, owners, and
 | --- | --- |
 | **Policy** | **Policy name** (4 to 18 characters). **Monthly spend limit** in USD per month: "Applies per managed-domain member. Leave blank to use the plan allowance." A limit below $0.01 is refused with "A spend limit must be at least $0.01. Leave it blank to use the plan allowance." |
 | **Chat defaults** | **Enable chat defaults** sets **Model**, **Instructions**, **Language**, and **Temperature** for members' chats outside projects. Select the lock beside a field to lock it ("Members can't change this") or unlock it ("Members can change this"). When off: "Chat defaults are off. Members use their own model, instructions, language, and temperature." |
-| **Models** | **Model access**: **Off**, **Allow-list**, or **Deny-list**. Search **Filter models** by model, provider, family, or ZDR to narrow both **Available models** and **Allowed models** or **Denied models**, and move entries between the lists. "A provider or model family also covers versions released later." An allow-list can't be empty. **Export CSV** below the lists downloads every model with its ID, maker, ZDR status, and whether it's allowed or denied, including unsaved edits. |
+| **Models** | **Model access**: **Off**, **Allow-list**, or **Deny-list**. Search **Filter models** by model, provider, family, or ZDR to narrow both **Available models** and **Allowed models** or **Denied models**, and move entries between the lists. "A provider or model family also covers versions released later." An allow-list can't be empty. **Export CSV** below the lists downloads every model with its ID, maker, ZDR status, and whether it's allowed or denied, including unsaved edits. **Copy to other policies** lists the organization's other policies with their current model access; the ones you pick get this policy's saved model access ("Their current model settings are replaced; nothing else changes."). Save model edits first: until then it says "Save your model changes to copy them." It isn't offered in a group's policy. |
 | **Feature access** | **New feature default**: **Enabled by default** ("Features added later are available automatically.") or **Disabled by default** ("Features added later must be enabled here."), then the feature switches in the catalog below |
 | **Skills** extras | **Policy Skills**: "Skills available in free chats for users on this policy. Project skills add to these." |
 | **Code & Automation** extras | **Team MCP servers**: "Servers added here appear automatically for members on this policy. Members provide their own authentication values." **Add server** takes an HTTPS address or an npm package. |
@@ -9913,6 +9948,8 @@ Turning on **Lock existing chats** asks "This will lock all existing chats to lo
 | **Add Skills** | Allow members to install, remove, and distribute Skills. | Installing and removing Skills, including project Skills | Skills | Follows default |
 | **Skill scripts** | Allow Skills to run installed skill files. | Skills that run files | Skills | Follows default |
 
+**Skills** and **Add Skills** cover members' own skills: ones they write or import in **Chat Settings** → **Skills** and ones installed in the desktop app. With **Skills** off, members can't use their own skills, but skills your organization publishes still load. With **Add Skills** off, members keep, use, and can delete the skills they have, but can't write, import, or change them. Chat apps never use a member's own skills. Organization skills have their own switch, **Organization skills**, at the top of **Policies** in Bearly Platform; see [Share skills with your organization](https://bearly.ai/docs/manual/platform.md#share-skills-with-your-organization).
+
 ### Projects
 
 | Control | Description in the editor | What it changes | Needs | Starts |
@@ -10005,7 +10042,7 @@ Select **Export CSV** to download the entries that match the current filters, ne
 
 ---
 title: "Run your organization in Bearly Platform"
-description: "How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export."
+description: "How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, writing and publishing organization skills, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export."
 canonical: "https://bearly.ai/docs/manual/platform/"
 markdown: "https://bearly.ai/docs/manual/platform.md"
 ---
@@ -10014,7 +10051,7 @@ markdown: "https://bearly.ai/docs/manual/platform.md"
 
 HTML: [https://bearly.ai/docs/manual/platform/](https://bearly.ai/docs/manual/platform/)
 
-> How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export.
+> How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, writing and publishing organization skills, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export.
 
 These instructions cover Bearly Platform in a web browser on a computer or phone.
 
@@ -10070,7 +10107,7 @@ Chat apps are available by arrangement; email support@bearly.ai.
 
 ## Turn the API and CLI on or off
 
-The **Access** section at the top of **Policies** has two switches for your organization:
+The **Access** section at the top of **Policies** has two switches for the API and CLI, followed by **Organization skills** (see [Share skills with your organization](#share-skills-with-your-organization)):
 
 | Switch | When it's on |
 | --- | --- |
@@ -10080,6 +10117,31 @@ The **Access** section at the top of **Policies** has two switches for your orga
 Turning a switch on saves right away. Turning one off asks first, such as **Turn off the Bearly API?** ("Active API keys and service accounts stop working right away. Nothing is deleted; turn it back on to restore them."), with **Keep it on** and **Turn off**. The API and CLI switches are separate: turning off one doesn't stop the other. While the policy editor below has unsaved changes, the switches wait: "Save or discard your policy changes first."
 
 The switches set your default policy. The same two controls appear in the policy editor under **Access**, so a group's policy can turn them off for that group.
+
+## Share skills with your organization
+
+Organization admins write a skill once under **Shared resources** → **Organization skills**, choose who gets it, and publish it. Members then use it in their chats and routines alongside their own skills.
+
+**Use it when:** several people should follow the same instructions, such as a brand voice, a report format, or a review checklist.
+
+**You need:** organization admin, with Bearly Platform on for your organization. The **Organization skills** switch in **Policies** → **Access** must be on for members to get published skills. Admins can write and publish while it's off.
+
+
+
+1. **Shared resources** → **Organization skills** → **New skill**. Enter a **Name** (lowercase letters, numbers, and single hyphens; it can't change later), **When to use it** (the agent reads it to decide when to load the skill), and **Instructions**, then **Save draft**.
+2. Under **Who gets it**, choose **Everyone** or **Specific groups**, then **Save who gets it**.
+3. Select **Publish**. Members you chose get it right away.
+4. To change it, select **Edit** and save. That makes a new version, and members keep the published one until you publish the new one. Under **Versions**, **Publish this version** restores an earlier one.
+
+
+
+**What you get:** members see the skill in **Chat Settings** → **Skills** under your organization's name, read-only, and can type `@` and its name or let the agent load it. **Usage** on the skill's page shows its loads over the last 30 days, as totals. Publishing, restoring, withdrawing, deleting, and changing who gets a skill appear in the **Audit log**.
+
+**Limits:** a version that contains a key or token, hidden characters, a download piped into a shell, or scripts can't be published. Organization skills don't run scripts. They work on the web, in phone browsers, and in the desktop app. Turning **Organization skills** off in **Access** stops every published skill for members right away, and nothing is deleted. Until an admin switches it, it follows the default policy's **Feature access**: on with **Enabled by default**, off with **Disabled by default**.
+
+**Combines with:** [Groups](https://bearly.ai/docs/manual/organizations.md#groups) to give a skill to one team first; the policy's **Skills** and **Add Skills** controls, which govern members' own skills, not the organization's (see [Policy control catalog](https://bearly.ai/docs/manual/organizations.md#skills)); [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), whose skill picker lists them.
+
+For every step and its messages, see [Share skills with your organization](https://bearly.ai/docs/platform/skill-stores.md).
 
 ## Give a script or service its own key
 
@@ -10206,6 +10268,7 @@ A scheduled job that calls Bearly with its own key, a $50 monthly cap, and a 30-
 
 - [Bearly Platform guides](https://bearly.ai/docs/platform.md) — step-by-step guides for each admin task, from adding members to creating API keys.
 - [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md) — members, groups, the policy control catalog, billing, and the audit log.
+- [Share skills with your organization](https://bearly.ai/docs/platform/skill-stores.md) — writing, publishing, and restoring organization skills, step by step.
 - [Use Bearly from scripts and agents](https://bearly.ai/docs/manual/api-and-agents.md) — the Bearly API, models, and errors.
 - [Recipes for teams and projects](https://bearly.ai/docs/manual/combine/team-recipes.md) — team setups that combine these pages.
 
@@ -10790,7 +10853,7 @@ If your organization blocks it, the pane reads "Your team has disabled audio tra
 
 ### Skills
 
-On the web, a phone browser, or the iOS app this pane reads "Use Skills in the desktop app" — "Skills install local files and can run approval-gated commands, so they need Bearly for desktop." with **Get Bearly**. In the desktop app, this is where you add and manage Skills. See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
+Manage Skills saved in Bearly (**New skill**, **Import SKILL.md**, edit, or **Delete**) and view Skills shared by your organization on the web, mobile web, and desktop app. In the desktop app, this pane also lists local Skills (**This computer**), lets you copy a local Skill to Bearly (**Use on all your devices**), and offers **Add from this computer** for Skill repositories, Git, URL ZIP, and folders. See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
 ## Preferences
 
@@ -10971,7 +11034,7 @@ Most wrong answers about Bearly come from steps that don't apply to the person a
 | Check | Why it matters | Where it's described |
 |---|---|---|
 | Plan | Routines, Best Pick, and Council need Pro; Deep Research and People Search need Analyst; Deep Research Ultra needs Research; some models need Pro or Analyst. | [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) |
-| Device | Bearly Browser, Work locally, Computer Use, installed skills, and running Routines need the desktop app. The iOS app signs in with email only. Phones send with the send button. | [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md) |
+| Device | Bearly Browser, Work locally, Computer Use, local desktop-installed skills (and skill scripts), and running Routines need the desktop app. Skills saved in Bearly work on the web, mobile web, and desktop app (not native iPhone or Android apps). The iOS app signs in with email only. Phones send with the send button. | [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md) |
 | Organization | An admin can turn features off, lock chat settings, or require **Zero Data Retention only**. A missing feature or model on a work account is often a policy, not a bug. | [Organizations](https://bearly.ai/docs/manual/organizations.md) |
 | Chat type | End-to-end encrypted chats have no Memories and no document search, and aren't in chat search. Read-only project chats can't send. | [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md) |
 | Privacy settings | With **Zero Data Retention only** on, the picker hides models without a zero-retention route. | [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md) |
@@ -11209,7 +11272,7 @@ Your editor's AI assistant, or any tool that accepts a custom base URL, running 
 
 
 1. Create a key under **Developers** → **API keys**.
-2. In the tool's model settings, set the base URL to `https://api.bearly.ai/v1` for Chat Completions or Responses, or `https://api.bearly.ai` for Messages, and paste the key.
+2. In the tool's model settings, set the base URL to `https://api.bearly.ai/v1` for Chat Completions or Responses, or `https://api.bearly.ai` for Messages, and paste the key. For Claude Code, Codex, or OpenCode, follow its own page instead: [Claude Code](https://bearly.ai/docs/api-access/claude-code.md) runs only Claude models, [Codex](https://bearly.ai/docs/api-access/codex.md) only models that support Responses, and [OpenCode](https://bearly.ai/docs/api-access/opencode.md) needs one provider for each format.
 3. Set the model to `bearly-pro`, or pick one from `GET https://api.bearly.ai/v1/models` that supports the tool's format.
 4. Send a test prompt and check **Settings** → **Usage** for the request (paid plans).
 
@@ -11406,7 +11469,7 @@ Other chats that look broken:
 | "Use Bearly on desktop" or "_Feature_ needs Bearly on a Mac, Windows, or Linux desktop." | Same, on a phone, a tablet, or the iOS app | Open Bearly on a computer with the desktop app |
 | **Work locally** opens the download pane: "Work locally lets Bearly read, edit, and run files in a folder you choose — available on the Bearly desktop app." | Local files need the desktop app | Install the desktop app |
 | "npm MCP servers require the Bearly desktop app." or **Desktop required** | npm connector servers run on your computer | Add the server in the desktop app |
-| "Use Skills in the desktop app" | Installed skills run local files | Install and use them in the desktop app |
+| "Use Skills in the desktop app" | An older web or desktop version before Skills saved in Bearly rolled out, or a desktop-only local skill | Refresh Bearly on the web or update the desktop app. Local installed skills and scripts still need the desktop app |
 | No `/computer` in the `/` menu | Computer Use controls apps on your computer, so it's offered only in the desktop app | Ask from a chat in the desktop app |
 | "Records your microphone. To record Zoom, Meet or Teams calls, get the desktop app." under **Start recording** | Recording a call's computer audio needs the desktop app | Use **Call + microphone** in the desktop app on Windows or macOS 13 or later, or record your microphone where you are |
 | "_Feature_ needs a newer Bearly desktop app." or **Update Bearly** | Your desktop app is too old for the feature | Select **Update** at the top of the window if it shows, or install the latest version from bearly.ai |
@@ -11492,7 +11555,7 @@ See [Routines](https://bearly.ai/docs/manual/capabilities/routines.md).
 | A connected service isn't used in a chat | A connector does nothing until it's on for that chat | Open the **Connectors** chip and turn it on (**Active**) |
 | **Retry** next to a connector | The connection failed | Select **Retry** |
 | "Managed by your team policy" | Your admin added this server for you | Ask your admin to change it |
-| Your installed skills aren't in the `/` menu | Installed skills work only in the desktop app | Use the desktop app. **Visualize** and **Bearly AI Models** work everywhere |
+| Your installed skills aren't in the `@` or `/` menu | Local desktop-installed skills work only in the desktop app | Use the desktop app, or copy a text-only local skill with **Use on all your devices** in **Chat Settings** → **Skills**. Skills saved in Bearly and built-ins (**Visualize**, **Bearly AI Models**) work on the web, mobile web, and desktop app |
 
 See [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
@@ -11933,9 +11996,9 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **Side panel**: The panel to the right of a chat where files, previews, Canvas, and an answer's **Steps** open as tabs. See [Tour the workspace](https://bearly.ai/docs/manual/workspace-tour.md#the-side-panel).
 
-**Skill**: A packaged set of instructions, with optional files and scripts, that Bearly loads when a task calls for it. Install skills in the desktop app from **Settings** → **Skills**; **Visualize** and **Bearly AI Models** are built in. See [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#skills).
+**Skill**: A packaged set of instructions, with optional text files and (on desktop) scripts, that Bearly loads when a task calls for it. Create or import Skills saved in Bearly from **Chat Settings** → **Skills** on the web, mobile web, and desktop app, or install local Skills with scripts in the desktop app; **Visualize** and **Bearly AI Models** are built in. See [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#skills).
 
-**Skill Store**: The section of **Settings** → **Skills** in the desktop app for finding and installing skills. See [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#skills).
+**Skill Store**: The **Add from this computer** section of **Chat Settings** → **Skills** in the desktop app for finding and installing local third-party skills. See [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#skills).
 
 **Standard (routine permissions)**: A routine's default permission mode: a run can use only the tools you turned on for that routine, and anything else that needs approval is denied. See [Routines](https://bearly.ai/docs/manual/capabilities/routines.md#permission-mode).
 

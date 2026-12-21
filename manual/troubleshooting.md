@@ -158,7 +158,7 @@ Other chats that look broken:
 | "Use Bearly on desktop" or "_Feature_ needs Bearly on a Mac, Windows, or Linux desktop." | Same, on a phone, a tablet, or the iOS app | Open Bearly on a computer with the desktop app |
 | **Work locally** opens the download pane: "Work locally lets Bearly read, edit, and run files in a folder you choose — available on the Bearly desktop app." | Local files need the desktop app | Install the desktop app |
 | "npm MCP servers require the Bearly desktop app." or **Desktop required** | npm connector servers run on your computer | Add the server in the desktop app |
-| "Use Skills in the desktop app" | Installed skills run local files | Install and use them in the desktop app |
+| "Use Skills in the desktop app" | An older web or desktop version before Skills saved in Bearly rolled out, or a desktop-only local skill | Refresh Bearly on the web or update the desktop app. Local installed skills and scripts still need the desktop app |
 | No `/computer` in the `/` menu | Computer Use controls apps on your computer, so it's offered only in the desktop app | Ask from a chat in the desktop app |
 | "Records your microphone. To record Zoom, Meet or Teams calls, get the desktop app." under **Start recording** | Recording a call's computer audio needs the desktop app | Use **Call + microphone** in the desktop app on Windows or macOS 13 or later, or record your microphone where you are |
 | "_Feature_ needs a newer Bearly desktop app." or **Update Bearly** | Your desktop app is too old for the feature | Select **Update** at the top of the window if it shows, or install the latest version from bearly.ai |
@@ -244,7 +244,7 @@ See [Routines](https://bearly.ai/docs/manual/capabilities/routines.md).
 | A connected service isn't used in a chat | A connector does nothing until it's on for that chat | Open the **Connectors** chip and turn it on (**Active**) |
 | **Retry** next to a connector | The connection failed | Select **Retry** |
 | "Managed by your team policy" | Your admin added this server for you | Ask your admin to change it |
-| Your installed skills aren't in the `/` menu | Installed skills work only in the desktop app | Use the desktop app. **Visualize** and **Bearly AI Models** work everywhere |
+| Your installed skills aren't in the `@` or `/` menu | Local desktop-installed skills work only in the desktop app | Use the desktop app, or copy a text-only local skill with **Use on all your devices** in **Chat Settings** → **Skills**. Skills saved in Bearly and built-ins (**Visualize**, **Bearly AI Models**) work on the web, mobile web, and desktop app |
 
 See [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 

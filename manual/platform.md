@@ -1,6 +1,6 @@
 ---
 title: "Run your organization in Bearly Platform"
-description: "How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export."
+description: "How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, writing and publishing organization skills, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export."
 canonical: "https://bearly.ai/docs/manual/platform/"
 markdown: "https://bearly.ai/docs/manual/platform.md"
 ---
@@ -9,7 +9,7 @@ markdown: "https://bearly.ai/docs/manual/platform.md"
 
 HTML: [https://bearly.ai/docs/manual/platform/](https://bearly.ai/docs/manual/platform/)
 
-> How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export.
+> How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, writing and publishing organization skills, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export.
 
 These instructions cover Bearly Platform in a web browser on a computer or phone.
 
@@ -65,7 +65,7 @@ Chat apps are available by arrangement; email support@bearly.ai.
 
 ## Turn the API and CLI on or off
 
-The **Access** section at the top of **Policies** has two switches for your organization:
+The **Access** section at the top of **Policies** has two switches for the API and CLI, followed by **Organization skills** (see [Share skills with your organization](#share-skills-with-your-organization)):
 
 | Switch | When it's on |
 | --- | --- |
@@ -75,6 +75,31 @@ The **Access** section at the top of **Policies** has two switches for your orga
 Turning a switch on saves right away. Turning one off asks first, such as **Turn off the Bearly API?** ("Active API keys and service accounts stop working right away. Nothing is deleted; turn it back on to restore them."), with **Keep it on** and **Turn off**. The API and CLI switches are separate: turning off one doesn't stop the other. While the policy editor below has unsaved changes, the switches wait: "Save or discard your policy changes first."
 
 The switches set your default policy. The same two controls appear in the policy editor under **Access**, so a group's policy can turn them off for that group.
+
+## Share skills with your organization
+
+Organization admins write a skill once under **Shared resources** → **Organization skills**, choose who gets it, and publish it. Members then use it in their chats and routines alongside their own skills.
+
+**Use it when:** several people should follow the same instructions, such as a brand voice, a report format, or a review checklist.
+
+**You need:** organization admin, with Bearly Platform on for your organization. The **Organization skills** switch in **Policies** → **Access** must be on for members to get published skills. Admins can write and publish while it's off.
+
+
+
+1. **Shared resources** → **Organization skills** → **New skill**. Enter a **Name** (lowercase letters, numbers, and single hyphens; it can't change later), **When to use it** (the agent reads it to decide when to load the skill), and **Instructions**, then **Save draft**.
+2. Under **Who gets it**, choose **Everyone** or **Specific groups**, then **Save who gets it**.
+3. Select **Publish**. Members you chose get it right away.
+4. To change it, select **Edit** and save. That makes a new version, and members keep the published one until you publish the new one. Under **Versions**, **Publish this version** restores an earlier one.
+
+
+
+**What you get:** members see the skill in **Chat Settings** → **Skills** under your organization's name, read-only, and can type `@` and its name or let the agent load it. **Usage** on the skill's page shows its loads over the last 30 days, as totals. Publishing, restoring, withdrawing, deleting, and changing who gets a skill appear in the **Audit log**.
+
+**Limits:** a version that contains a key or token, hidden characters, a download piped into a shell, or scripts can't be published. Organization skills don't run scripts. They work on the web, in phone browsers, and in the desktop app. Turning **Organization skills** off in **Access** stops every published skill for members right away, and nothing is deleted. Until an admin switches it, it follows the default policy's **Feature access**: on with **Enabled by default**, off with **Disabled by default**.
+
+**Combines with:** [Groups](https://bearly.ai/docs/manual/organizations.md#groups) to give a skill to one team first; the policy's **Skills** and **Add Skills** controls, which govern members' own skills, not the organization's (see [Policy control catalog](https://bearly.ai/docs/manual/organizations.md#skills)); [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), whose skill picker lists them.
+
+For every step and its messages, see [Share skills with your organization](https://bearly.ai/docs/platform/skill-stores.md).
 
 ## Give a script or service its own key
 
@@ -201,6 +226,7 @@ A scheduled job that calls Bearly with its own key, a $50 monthly cap, and a 30-
 
 - [Bearly Platform guides](https://bearly.ai/docs/platform.md) — step-by-step guides for each admin task, from adding members to creating API keys.
 - [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md) — members, groups, the policy control catalog, billing, and the audit log.
+- [Share skills with your organization](https://bearly.ai/docs/platform/skill-stores.md) — writing, publishing, and restoring organization skills, step by step.
 - [Use Bearly from scripts and agents](https://bearly.ai/docs/manual/api-and-agents.md) — the Bearly API, models, and errors.
 - [Recipes for teams and projects](https://bearly.ai/docs/manual/combine/team-recipes.md) — team setups that combine these pages.
 
@@ -210,6 +236,7 @@ A scheduled job that calls Bearly with its own key, a $50 monthly cap, and a 30-
 - [Documentation index](https://bearly.ai/docs.md): Browse every Bearly guide.
 - [Previous: Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md)
 - [Next: Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md)
+- [Related: Automate with Routines](https://bearly.ai/docs/manual/capabilities/routines.md)
+- [Related: Share skills with your organization](https://bearly.ai/docs/platform/skill-stores.md)
 - [Related: Use Bearly from scripts and agents](https://bearly.ai/docs/manual/api-and-agents.md)
 - [Related: Get started with Bearly Platform](https://bearly.ai/docs/platform.md)
-- [Related: Recipes for teams and projects](https://bearly.ai/docs/manual/combine/team-recipes.md)

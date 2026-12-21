@@ -165,7 +165,7 @@ What each pane holds:
 - **Permissions**: **Start new chats in Full access**, for this device only. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md).
 - **Personalization**: what you write in **Name**, **Occupation**, and **About you**, added to your chats only while **Use in chats** is on. See [Personalization](https://bearly.ai/docs/manual/chat/settings.md#personalization).
 - **Voice**: the model voice calls use. **Dictation**: **Enable dictation**, the push-to-talk shortcut, what happens after dictation, transcript cleanup, and words and names.
-- **Skills**: the **Skill Store** and your installed skills. Installing needs the desktop app.
+- **Skills**: create, import, and manage Skills saved in Bearly (**Yours**), view Skills shared by your organization, and (in the desktop app) browse **Add from this computer** for local Skills and scripts.
 - **Appearance**: **Theme**, then **Font** and **Font size** under **Text**, for this device only.
 - **Phone and SMS**: add and verify a US or Canadian mobile number for texts and codes, or turn texts off.
 - **Privacy and security**: **Zero Data Retention only** and **End-to-end encryption** with your approved devices and recovery options.

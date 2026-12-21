@@ -186,7 +186,7 @@ Your editor's AI assistant, or any tool that accepts a custom base URL, running 
 
 
 1. Create a key under **Developers** → **API keys**.
-2. In the tool's model settings, set the base URL to `https://api.bearly.ai/v1` for Chat Completions or Responses, or `https://api.bearly.ai` for Messages, and paste the key.
+2. In the tool's model settings, set the base URL to `https://api.bearly.ai/v1` for Chat Completions or Responses, or `https://api.bearly.ai` for Messages, and paste the key. For Claude Code, Codex, or OpenCode, follow its own page instead: [Claude Code](https://bearly.ai/docs/api-access/claude-code.md) runs only Claude models, [Codex](https://bearly.ai/docs/api-access/codex.md) only models that support Responses, and [OpenCode](https://bearly.ai/docs/api-access/opencode.md) needs one provider for each format.
 3. Set the model to `bearly-pro`, or pick one from `GET https://api.bearly.ai/v1/models` that supports the tool's format.
 4. Send a test prompt and check **Settings** → **Usage** for the request (paid plans).
 
