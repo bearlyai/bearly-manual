@@ -22,7 +22,7 @@ An organization holds your members, groups, and policies in one place. Admins ad
 | | Unmanaged | Managed |
 | --- | --- | --- |
 | Who sets it up | Anyone can create one | Bearly sets it up for your email domain after you request it with **Upgrade to Managed** |
-| Members | Added by an admin, active right away | Same, plus people on your email domain can join automatically |
+| Members | Added by an admin. Someone whose email isn't on your organization's own domain gets an [invitation](#invitations) to accept | Added by an admin, active right away, plus people on your email domain can join automatically |
 | Groups, shared projects, access banner, audit log | Yes | Yes |
 | Seat billing | Yes, when offered | Yes, unless Bearly provides your plan directly |
 | Policies, spending limits, usage reports | No (**Policies** shows **Managed only**) | Yes |
@@ -150,7 +150,7 @@ Turn on **Zero Data Retention only** to hold everyone on your managed domain to 
 Under the switch, "Not available while this is on:" lists what members lose:
 
 - Chat models without a Zero Data Retention version. For example, on November 23, 2026, this read "Chat models: Fable 5.2, Muse Spark 1.3, Muse Ember, Gemini 4 Carbon and Gemini 4 Neon".
-- "Images from GPT Image and Muse Image"
+- "Images from Muse Image"
 - "Gemini text-to-speech voices"
 - "Voice calls on GPT-Live, GPT Realtime and Gemini Live. On paid plans, calls use Grok Voice instead."
 
@@ -158,7 +158,7 @@ Under the switch, "Not available while this is on:" lists what members lose:
 
 - **Settings** → **Privacy and security** shows **Zero Data Retention only** on and locked, with "Your organization requires this." Their own choice is kept, and applies again if you turn the switch off.
 - The model picker says "Your organization allows only ZDR models · Some models hidden", with no **Change**. A chat set to a hidden model answers with an allowed one. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md#when-models-are-hidden-or-locked).
-- Images are made with zero-retention models, and the reply says why when you named another one. Transparent backgrounds aren't available, and Bearly says so: "Your organization allows only Zero Data Retention models, and none of them can make a transparent background." **Change area**, **Extend edges**, and masked edits still work with **Nano Banana 3** unless your policy blocks it too. See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md).
+- Images are made with zero-retention models, and the reply says why when you named another one. **GPT Image** switches to its zero-retention version, so transparent backgrounds, **Change area**, **Extend edges**, and masked edits keep working. If your policy blocks GPT Image, Bearly refuses a transparent background: "Your organization allows only Zero Data Retention models, and none of them can make a transparent background." If it also blocks **Nano Banana 3**, edits to just part of an image are refused too. See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md).
 - Read aloud and Voice Studio use only the **OpenAI** and **AssemblyAI** voice engines.
 - Voice calls use Grok Voice, whatever voice model the member picked. Grok Voice needs a paid plan, so members on the Free plan can't start a call. See [Voice calls](https://bearly.ai/docs/manual/chat/voice.md#voice-calls).
 - Deep Research runs as Bearly's own research on zero-retention models: it starts right away, with no plan to review, no tiers, and no PDF or email. A Deep Research card made before you turned the switch on, and a routine's **Deep Research**, can't run: "Your organization allows only zero-data-retention models, and this model isn't one." A run already going finishes. See [Deep Research under Zero Data Retention only](https://bearly.ai/docs/manual/capabilities/research.md#deep-research-under-zero-data-retention-only).
@@ -218,17 +218,37 @@ Admins see **Members** as a list with each person's role, policy, and badges suc
 1. Select **Add member** and enter a **Name** and **Email**.
 2. Turn on **Organization admin** only for someone who needs full management permissions.
 3. For an email on your managed domain, pick a **Policy** (the default policy is preselected) and, optionally, a **Limit** that overrides the policy's spending limit.
-4. Select **Add Member** — the person is a member right away.
+4. Select **Add Member** to add the person right away. If you see **Send invitation** instead, select it to invite them.
 
 
 
-Admins add members directly. There's no invitation for the person to accept. If the email already belongs to a member, Bearly says "A member with this email already exists."
+If the email already belongs to a member, Bearly says "A member with this email already exists."
+
+### Invitations
+
+You can add people directly if their email matches your organization's managed or verified domain. If Bearly set up a managed domain for your organization, you can only add people on that domain.
+
+Otherwise, people whose addresses fall outside your organization's verified domains get an invitation. They become members only when they accept. Until then, they can't use a seat or appear in the member list.
+
+**What admins see:** **Invitations** ("They become members when they accept.") below the member list on **Members**, with each address, an **Admin** badge for admin invitations, and "Invited _date_". Select **Cancel** to withdraw a pending invitation; you can invite the address again right away. When someone declines, their row shows **Declined** and "You can invite them again _date_". Bearly waits 30 days after a decline before the organization can invite that address again, and after a second decline it can't invite them again ("You can't invite them again"). Each admin can send up to 50 invitations a day across all their organizations, or 500 from an organization that pays for seats or has a plan from Bearly.
+
+**What the invited person sees:**
+
+
+
+1. Look for the invitation on the **Organizations** page in Bearly. You may also get an email titled "You're invited to an organization on Bearly". Select **View invitation** in the email to open that page. If an admin cancels and invites you again within 24 hours, check Bearly for the new invitation. You won't get a second email from that organization during that time.
+2. When Bearly opens, a dialog asks **Join _organization_?** with what joining means: "If you join, its members can see your name and email address and share chats and projects with you. Your own chats stay private. You can leave at any time." An admin invitation adds that they could manage its members, billing, and settings. Several invitations show as a list, each with **Decline** and **Join**.
+3. Select **Join organization** (or **Join**) to become a member, or **Decline**. Closing the dialog answers nothing: the invitations stay at the top of the **Organizations** page under **Invitations** ("You're only added to the ones you join. You can leave at any time.").
+
+
+
+If the organization cancelled the invitation, closed, or can no longer add that person, answering says why, for example "This invitation is no longer open." Someone who doesn't recognize an invitation can decline it or ignore the email; nothing changes until they join. After joining, they can leave from [Your membership](#your-membership).
 
 ### Bulk add members
 
 Select **Bulk add members**, then **Select CSV File** under **Upload CSV File**. The file needs two columns, name and email, in either order, and a header row is detected automatically. **Ready to Add Members** shows who will be added, who already exists, and the current count. On a managed organization, pick a **Policy** for everyone in the file (the default policy is preselected). It's saved on each new member, so changing the default policy later doesn't change them; **No Policy** leaves them on the organization's default.
 
-**Sync Mode** ("Remove members not in CSV") treats the file as the full roster and lists members who will be removed. The button changes to **Add _N_ Members**, **Add _N_ & Remove _N_**, or **Remove _N_ Members**. Results show Added, Removed, Skipped, and Errors. On a managed organization, every email must use the managed domain.
+**Sync Mode** ("Remove members not in CSV") treats the file as the full roster and lists members who will be removed. The button changes to **Add _N_ Members**, **Add _N_ & Remove _N_**, or **Remove _N_ Members**. Results show Added, Removed, Skipped, and Errors, plus **Invited** when some addresses got an [invitation](#invitations) instead. An address that declined an invitation from your organization is listed under Errors: "They declined an invitation from this organization, so it can't invite them again yet." On a managed organization, every email must use the managed domain.
 
 ### Edit or remove a member
 
@@ -350,6 +370,7 @@ Where two switches use the same service, the servers allow it while either one i
 | **Work locally** | Allow members to use local shell, file-reading, writing, and editing tools. | Local files and commands in the desktop app | — | Follows default |
 | **Computer Use** | Allow members to let Bearly inspect and control local desktop apps. | Computer Use in the desktop app | — | Follows default |
 | **Browser** | Allow members to use the isolated Bearly Browser. | Bearly Browser in the desktop app | — | Follows default |
+| **Overnight desktop updates** | Let the desktop app restart overnight to install an update it has already downloaded. Turn off if your IT manages Bearly updates. | Shown only in the organization's default policy, and applies to everyone whose email address is on your organization's domain, whatever policy they're on. On: starting with desktop 5.2.16, a Mac desktop app nobody has used for an hour may restart between 1 and 5 AM to install an update it already downloaded ([Updates](https://bearly.ai/docs/manual/get-bearly.md#updates)). Off: it waits for the person to select **Update** | — | On |
 | **Chrome extension browser** | Allow members to let Bearly inspect and control their regular Chrome profile. | Chrome control. The desktop **Chrome extension** pane shows **Disabled by your workspace** when off. | — | Follows default |
 | **MCP Connectors** | Allow members to connect external MCP services. | Connectors and the **Connectors** pane | — | Follows default |
 | **Personal MCP servers** | Allow members to add and use their own custom HTTPS and npm MCP servers. | Members' own custom servers | MCP Connectors | On |
@@ -451,7 +472,7 @@ Usage is on Bearly Platform's **Usage** page: spend and requests across Chat, th
 
 **You need:** the admin role.
 
-The **Audit log** ("Changes people made to this organization, newest first.") is a tab in Chat and a page in Bearly Platform. It lists changes to the organization, settings, agent access, policies, members (added, edited, removed, suspended, resumed), billing, identity, groups, and projects (access removed or deleted), with **Load more** for older entries. Entries show what changed, such as a spending limit or feature controls, with before and after values. On a computer, hover over a time for the full date. History starts from when the log was added, so older changes aren't listed. An empty log reads "No organization changes recorded yet."
+The **Audit log** ("Changes people made to this organization, newest first.") is a tab in Chat and a page in Bearly Platform. It lists changes to the organization, settings, agent access, policies, members (added, edited, removed, suspended, resumed), invitations (sent, declined, cancelled), billing, identity, groups, and projects (access removed or deleted), with **Load more** for older entries. Entries show what changed, such as a spending limit or feature controls, with before and after values. On a computer, hover over a time for the full date. History starts from when the log was added, so older changes aren't listed. An empty log reads "No organization changes recorded yet."
 
 The log also lists two things that aren't settings changes:
 

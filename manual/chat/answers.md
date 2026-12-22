@@ -104,6 +104,8 @@ When the answer ends, the line becomes a summary of the work, such as "Worked 28
 
 In most chats, an answer you started also shows live on your other devices where the chat is open, with its line and **Stop**, so you can follow it or stop it from any of them. See [Stop an answer or a single step](https://bearly.ai/docs/manual/chat/compose.md#stop-an-answer-or-a-single-step).
 
+On personal accounts (outside teams, incognito chats, and private usage), once a multi-step answer has completed at least two steps and settled at least $0.01, a quiet inline chip above the composer shows `Working · step N · $X.XX so far`, updated from Bearly's settled usage ledger between steps. It clears as soon as the answer finishes or stops.
+
 Select the line ("See steps"), while it runs or after, to open the answer's **Steps** tab in the side panel. It lists every step in order, live while the answer runs:
 
 - **Thinking**: the model's reasoning. Select it and open **Summary** to read it. If a model writes its reasoning into the answer between thinking tags, Bearly moves that here too.
@@ -124,6 +126,10 @@ Answers render as formatted text:
 
 For a chart or diagram, ask for one: `/chart` makes charts, and `/visualize` turns an idea, process, or dataset into a focused visual, such as an interactive Page, a chart, or a diagram. See [Data and code](https://bearly.ai/docs/manual/capabilities/data-and-code.md) and [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md).
 
+### Images from websites
+
+Bearly loads a remote image inside a reply automatically only when its exact address appeared in your messages, a search result, or a page Bearly read. Any other remote image is held and shows "Image from _hostname_ not shown: this address isn't in your messages or anything Bearly read." (or "Image not shown: …" when the address has no valid hostname). Select **Show** to load it.
+
 ## Citations
 
 When an answer draws on sources, it cites them so you can check the claim:
@@ -141,9 +147,9 @@ Details for each are on [Research](https://bearly.ai/docs/manual/capabilities/re
 
 If the connection to the AI breaks partway through an answer while you're online, Bearly tries again on its own. Text you've already seen can change, because the new attempt replaces it. If the retries don't work, the answer shows an error.
 
-If nothing new arrives for 2 minutes, "Still waiting for a reply" appears above the message box. Keep waiting, or select **Stop**, then **Retry** on the stopped answer.
+If nothing new arrives for 2 minutes, "Still waiting for a reply" appears above the message box. Keep waiting, or select **Stop**, then **Retry** on the stopped answer (or **Continue**, if the stopped reply included a **Send now** follow-up you added while it ran — **Continue** keeps that follow-up and completed tool results).
 
-A failed answer shows its error, or "An error occurred. Please wait and try again." when there's no specific message. **Get help** next to it opens a support dialog. If an answer stopped because the page closed or reloaded, or because it reached its step limit, the latest answer also shows **Continue**, which picks up where it stopped, and **Retry**, which asks the question again. A message that can't be displayed shows "Unable to load message."
+A failed answer explains what happened when it can, such as "The connection dropped before the reply finished. Try again.", "The model service couldn’t finish this reply. Wait a moment, then try again.", "Bearly couldn’t finish this reply. Try again.", "The model’s response couldn’t be used. Try again.", or, if your organization's policy blocks the chat's model, "Your team’s policy blocks this model. Choose _models_." (naming up to four allowed models on your plan, or "Choose an available model from the model picker."). When Bearly couldn't save your message, **Message not sent** says "Bearly couldn’t save your message. Copy it from the message box, reopen the chat, and try sending it again." When there's no specific message, the answer shows "An error occurred. Please wait and try again." **Get help** next to it opens a support dialog. If an answer stopped because the page closed or reloaded, or because it reached its step limit, the latest answer also shows **Continue**, which picks up where it stopped, and **Retry**, which asks the question again. A message that can't be displayed shows "Unable to load message."
 
 In most chats, if the chat itself can't open, the bar at the bottom of the message box says "Couldn't open this chat." or "Waiting for this chat to sync.", with **Retry**; a chat that's waiting to sync opens on its own once it catches up. "This chat has changes from a newer version of Bearly. Update Bearly to keep using it." means this copy of the app is out of date.
 

@@ -91,13 +91,13 @@ A voice call is a live conversation: you talk, Bearly answers out loud, and you 
 
 If the connection fails before the call starts, Bearly sends what you said as a normal message instead. The call bar shows "Voice couldn't connect. Sending what you said as a message…" and then "Voice couldn't connect, so what you said was sent as a message." If the message can't be sent, your words come back to the message box, or to the queue if you've already typed something there, so nothing you said is lost. This needs your organization to allow **Dictation** and **Cloud dictation**; without them, words said before a call that never connects aren't sent.
 
-**What you get:** a call card in the chat with the status, length, and model, and **Show transcript** with "You:" and "Bearly:" lines. Later typed messages in the chat can see that transcript. The card has no audio playback.
+**What you get:** a call card in the chat with the status, length, and model, and **Show transcript** with "You:" and "Bearly:" lines. In web calls, a Bearly reply you interrupted mid-sentence is marked "· Cut off" in the transcript. Later typed messages in the chat can see that transcript. The card has no audio playback.
 
 ### What Bearly can do during a call
 
 - **Run actions.** It works through the chat's tools one at a time. Each question can take up to 12 action rounds; past that Bearly answers with what it has, and the call stays open for your next question.
 - **Ask for approval.** The call bar shows "Approval needed". Some voice models accept spoken answers: "yes", "no", "don't ask me again" (the same as **This chat**), or "stop". Others need you to select the on-screen approval card. Connector sign-in always happens on screen.
-- **Use the chat so far.** A call starts with the chat's recent turns as background, so you can pick up a typed conversation by voice.
+- **Use the chat so far.** A call starts with the chat's recent turns as background, including what each side said in earlier calls in the chat (keeping the newest turns whole), so you can pick up a typed or spoken conversation by voice.
 - **Name its sources.** When Bearly looks something up during a call, it says where the information came from, such as "according to the planning memo", instead of reading out source markers or links.
 
 ### Ask Bearly to show you pictures
@@ -128,6 +128,7 @@ Your own **Zero Data Retention only** setting doesn't filter the voice models. W
 **Limits:**
 
 - A call ends after 30 seconds of silence, including while you're muted.
+- If you start a call while offline, it fails and ends right away with **Call failed** and "Voice connection failed."
 - If the connection stops making progress, the call ends with "Voice connection stalled."
 - Each call has a usage limit. When it's reached, the call bar shows "Voice limit reached" and the card says "This voice session reached its limit. Start a fresh one anytime." In most chats, the card reads **Call ended** instead.
 - In most chats, **Start voice call** is unavailable while Bearly is answering or messages are waiting to send; its tooltip reads "Voice can start once this reply finishes."
@@ -161,7 +162,7 @@ The live interpreter lets you hold a spoken conversation with someone who speaks
   alt="A Live interpreter card under the request Interpret for me, English and Spanish. The header reads Interpreting with a timer, then the English and Spanish pair with the swap arrows, a microphone button, and a red stop button. Below are You, English, and Them, Spanish, with Them highlighted as speaking. The transcript has an English column and a Spanish column: what each person said in their own language, and what Bearly spoke aloud in the other."
 />
 
-On a computer, the card shows the two languages side by side: what each person said, marked **You said** or **They said**, and what Bearly said, marked **Spoken aloud**. In a narrow window or on a phone, it shows one conversation: each line in the listener's language in large text with what was said under it, and **Mute** and **Stop** buttons that stay in view at the bottom of the chat while you talk. The status line under the microphone says what's happening, such as "Hearing Spanish · speaking English next".
+On a computer, the card shows the two languages side by side: what each person said, marked **You said** or **They said**, and what Bearly said, marked **Spoken aloud**. In a narrow window or on a phone, it shows one conversation: each line in the listener's language in large text with what was said under it, and **Mute** and **Stop** buttons that stay in view at the bottom of the chat while you talk. The status line shows what's happening on both wide and narrow screens, such as "Listening for English or Spanish" or "Hearing Spanish · speaking English next".
 
 **What you get:** a card in the chat with every finished line in both languages. Bearly doesn't keep the audio. Later typed messages in the chat can read the transcript, so you can ask for a summary, a list of what was agreed, or a reply to send.
 

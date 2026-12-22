@@ -23,7 +23,7 @@ The model button sits at the right of the composer and shows the current model's
 You can also choose a model in three other places:
 
 - **Settings** → **This chat** → **Model**, for the open chat.
-- **Settings** → **New chats** → **Model**, the default for chats you start later. It adds a **Recommended** option.
+- **Settings** → **New chats** → **Model**, the default for new and existing chats that use the default. It adds a **Recommended** option.
 - The **Rerun** menu under any message, to answer that one message with another model. See [Compare models on the same prompt](#compare-models-on-the-same-prompt).
 
 ## How the picker is laid out
@@ -68,7 +68,7 @@ A model you pick in the composer applies to the open chat only, and it's saved w
 
 
 1. For one chat, pick a model in the composer, or open **Settings** → **This chat** → **Model** — only this chat changes.
-2. For new chats, open **Settings** → **New chats** → **Model** and choose a model, or **Recommended** to follow Bearly's default for your plan — chats you start from now on use it.
+2. For defaults, open **Settings** → **New chats** → **Model** and choose a model, or **Recommended** to follow Bearly's default for your plan — new chats and existing chats that still use the default use it.
 
 
 
@@ -97,7 +97,7 @@ Your settings or your organization can narrow the picker. A line at the top of t
 | "ZDR on, managed account · Some models hidden" | Both at once. |
 | "Your organization allows only ZDR models · Some models hidden" | Your organization turned on **Zero Data Retention only** for its managed domain. It has no **Change**, because only an admin can turn it off. It replaces the other lines while it's on. |
 
-If a chat's saved model isn't allowed anymore, Bearly answers with the first available model in the picker instead. Your saved choice stays as it was, so the chat goes back to it if it becomes allowed again.
+If a chat's saved model isn't allowed anymore, Bearly answers with the first available model in the picker instead. Your saved choice stays as it was, so the chat goes back to it if it becomes allowed again. If a request reaches a model your organization's policy blocks, Bearly stops and says "Your team’s policy blocks this model. Choose _models_." (naming up to four allowed models on your plan) or "Your team’s policy blocks this model. Choose an available model from the model picker."
 
 When an organization's allow-list names fewer than five models, every allowed model shows as featured. When an organization or project locks the model, most chats keep the model button, showing the model with a lock: it can't be changed, and its tooltip says "Set by your team's policy" or "Set by this project". In the other chats, the model button and the **Rerun** menu disappear, and **This chat** no longer shows **Model**.
 

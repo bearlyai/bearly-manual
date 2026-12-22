@@ -40,7 +40,7 @@ Organization admins who open their organization's page in Bearly see a summary, 
 - **Top spenders this month**: the five biggest spenders, such as members or service accounts, with **See usage on Platform**. With no spend yet: "No spending yet this month."
 - **Recent activity**: the last five audit log entries, with **See audit log on Platform**.
 - **Access**: whether the API and CLI are on. Select it to open the switches on **Policies**.
-- **Invite**: **Add member** adds someone by email.
+- Under **Invite**, select **Add member** to add someone directly or send an [invitation](https://bearly.ai/docs/manual/organizations.md#invitations).
 
 Each section loads on its own. If one can't load, it says so, with **Try again**. Group admins and members don't see this summary.
 

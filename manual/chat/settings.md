@@ -11,7 +11,7 @@ HTML: [https://bearly.ai/docs/manual/chat/settings/](https://bearly.ai/docs/manu
 
 > Every Bearly chat setting explained, including This chat versus New chats, which setting wins when projects and organizations set their own, Response Style, Reasoning Effort, Execution Mode (Classic or Code Mode), Temperature, Instructions, Language, Web Search, how long conversations are kept, Memories, Personalization, and how Bearly tells the AI today's date.
 
-Each chat has its own model, reply language, style, reasoning level, instructions, and memory settings. You can change them for the chat in front of you, set defaults for every chat you start later, and tell Bearly about yourself once so every chat can use it. This page covers every chat setting and how they combine with project and organization settings.
+Each chat has its own model, reply language, style, reasoning level, instructions, and memory settings. You can change them for the chat in front of you, set defaults for new and existing chats that use them, and tell Bearly about yourself once so every chat can use it. This page covers every chat setting and how they combine with project and organization settings.
 
 ## Open chat settings
 
@@ -27,7 +27,7 @@ The sliders button in the composer holds quick per-chat switches: **Web**, **Sty
 
 ## This chat and New chats
 
-**This chat** ("Applies to this chat only") changes only the open chat: "Settings for this conversation only. Changes here don't affect other chats." **New chats** ("Applies to every new chat") sets the starting point for chats you start later: "These settings apply to all new chats by default." Both have the same controls, grouped under **Model**, **Responses**, and **Context**:
+**This chat** ("Applies to this chat only") changes only the open chat: "Settings for this conversation only. Changes here don't affect other chats." **New chats** ("Applies to new and existing chats that use the defaults") sets the starting point for new chats and also affects existing chats that still use those defaults: "Changing a setting here also affects existing chats that use that default. Project chats use Project Settings instead." Both have the same controls, grouped under **Model**, **Responses**, and **Context**:
 
 | Group | Control | Options | New chats starts at |
 |---|---|---|---|
@@ -107,11 +107,11 @@ While the model reasons, the line under the answer reads "Thinking", and the rea
 | Option | What it does |
 |---|---|
 | **Classic** | "Bearly calls tools one at a time." The model asks for each call, sometimes several together, and reads every result before it decides the next step. |
-| **Code Mode** (default on personal accounts) | "Bearly writes code that runs many tool calls at once." The code makes the calls, then counts, matches, or adds up their results, and only what it works out goes back to the model. |
+| **Code Mode** (default) | "Bearly writes code that runs many tool calls at once." The code makes the calls, then counts, matches, or adds up their results, and only what it works out goes back to the model. |
 
 Code Mode makes a difference when a task needs many tool calls, such as reading 20 chats, pages, or files and then totaling, comparing, or listing what they say. Bearly finishes those tasks in far fewer model steps, so they take less time and use less of your plan. For a question that needs one or two tool calls, the two modes work about the same. How often Bearly writes code for a task also depends on the chat's model.
 
-On a personal account, new chats start in **Code Mode**. On an account that an organization manages, they start in **Classic**. Either way, the mode you select in a chat is saved for that chat, and a chat you started earlier keeps the mode it had.
+New web chats start in **Code Mode** by default. Existing chats keep their current mode.
 
 
 

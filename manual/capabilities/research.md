@@ -243,9 +243,9 @@ Scholar searches an index of academic papers from preprint servers and the biome
 
 ## Council of Experts
 
-Council of Experts sends one self-contained question to two to five AI models at once. Each expert can search the web, read pages, search papers, and read documents you name, and Bearly then writes a synthesis that names where they agree and where they differ. It runs only when you type `/council`.
+Council of Experts sends one self-contained question to two to five AI models at once. Each expert can search the web, read pages, search papers, and read documents you name, and Bearly then writes a synthesis of their answers. The synthesis doesn't always say when one model disagreed, so read each tab before a decision that matters. It runs only when you type `/council`.
 
-**Use it when:** a decision is consequential, you want to see whether models agree on a claim, or you want competing recommendations side by side.
+**Use it when:** a decision is consequential, you want to see whether models agree on a claim, or you want competing recommendations to compare.
 
 **You need:** the **Pro** plan or higher. Admin control: **Council** (under **Collaboration**). At least two models that your plan and organization allow.
 
@@ -265,7 +265,7 @@ Council of Experts sends one self-contained question to two to five AI models at
 
 
 
-**What you get:** each model's full answer in its own tab, and a synthesis that names consensus and disagreement. In most chats, a very long answer is also saved to the chat's **Files** as "_model_ answer.md".
+**What you get:** each model's full answer in its own tab, and one synthesis underneath. In most chats, a very long answer is also saved to the chat's **Files** as "_model_ answer.md".
 
 **Limits:** one council per answer; another asks **Start another model run?** first. A council needs at least two experts to finish. If a model you chose isn't available in the chat, for example because your organization blocks it, another allowed model takes its place for that council; your saved **Council models** don't change. Each expert can take up to eight tool steps, and each answer is cut to 4,000 characters for the synthesis. The model list follows your plan and organization; with **Zero Data Retention only** on, it offers only zero-retention models. Experts can use Web Search, Read Site, Scholar, Search Docs, Read Doc, Scan Doc, and a YouTube video's transcript and saved claims check. They can't use Image Search, Deep Research, X, Maps, Weather, SEO data, Domain research, People Search, Best Pick, hotel search, company filings and economic data, the property, sanctions, and package lookups, the everyday lookups, or connectors. Search Docs isn't available in end-to-end encrypted chats.
 

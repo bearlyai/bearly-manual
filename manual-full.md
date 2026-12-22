@@ -11,7 +11,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 - [Bearly Manual](https://bearly.ai/docs/manual.md): The complete guide to using Bearly, covering every setting and capability, how features connect, and step-by-step recipes that combine them, for people, AI assistants, and agents.
 - [What Bearly is](https://bearly.ai/docs/manual/what-is-bearly.md): The facts about Bearly in one place, including what it does, who it's for, which models and platforms it covers, how plans and privacy work, and where to go next.
 - [Get Bearly on every device](https://bearly.ai/docs/manual/get-bearly.md): Where Bearly runs (web app, phone browsers, desktop app, iOS and Android apps, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform.
-- [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md): Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, and how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat.
+- [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md): Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link.
 - [Tour the workspace](https://bearly.ai/docs/manual/workspace-tour.md): A map of Bearly's screens and where each control lives — the sidebar and account menu, the New Chat launcher, the chat's title menu and Share button, thread, side panel, composer, and context strip, the command menu, the Settings window, the other pages, and what changes in the desktop app, on phones, and in the iOS app.
 
 ### Chat
@@ -34,7 +34,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 - [Make images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md): How to generate and edit images, upscale a photo, remove a photo's background, make and edit short videos, turn text into speech with Read aloud and Voice Studio, make sound effects, transcribe audio and video, and have Bearly look at images and video, with each tool's options, limits, and admin controls.
 - [Record and use meetings](https://bearly.ai/docs/manual/capabilities/meetings.md): How to record calls, in-person meetings, and voice notes in Bearly's Meetings page, take notes while you record, get an automatic summary and speaker names, ask about a meeting, copy or download it, hand it to a chat or project, and hide chat names on a call with meeting mode.
 - [Let Bearly use a browser, your files, and your computer](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md): How a Bearly desktop chat browses sites in Bearly Browser, works in your signed-in Chrome tabs, offers to install the Chrome extension in chat, reads and edits files and runs commands with Work locally, and operates apps with Computer Use, including the approvals each asks for and how to choose between them.
-- [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md): How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
+- [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md): How to connect Google Docs & Drive, Outlook, SharePoint, OneDrive, Microsoft Teams, other services, and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
 - [Automate with Routines](https://bearly.ai/docs/manual/capabilities/routines.md): How to create, schedule, equip, and deliver Bearly routines, including the Pro requirement, where routines run, exactly which tools a scheduled run can use, connectors, skills, Deep Research, permission mode, unattended local access, browser access, the notification filter, email and text delivery, and run history.
 - [Send email and texts](https://bearly.ai/docs/manual/capabilities/email-and-text.md): How Bearly emails you or your teammates and texts your verified phone from a chat or a routine, how to set up Phone and SMS, who can receive messages, attachment and rate limits, and what to do when a send fails.
 - [Approvals, permissions, and Full access](https://bearly.ai/docs/manual/capabilities/permissions.md): How Bearly asks before it acts outside the chat, answering a card Once, This chat, or Always for each kind of action, the one card that covers a whole Code Mode step, the per-reply limits on sending and spending, what always asks, reviewing and changing answers in the Permissions panel and Settings, Full access, organization Agent access, routine permission mode, and spoken approvals.
@@ -104,13 +104,14 @@ New to Bearly? Read [What Bearly is](https://bearly.ai/docs/manual/what-is-bearl
 | Run something every morning without asking | [Routines](https://bearly.ai/docs/manual/capabilities/routines.md) |
 | Get results by email or text | [Email and text](https://bearly.ai/docs/manual/capabilities/email-and-text.md) |
 | Compare models, or ask several at once | [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md) |
-| Encrypt chats end to end, or use only zero-retention models | [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md) |
+| Encrypt chats end to end, start an incognito chat, or use only zero-retention models | [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md) |
 | Find, organize, share, or export chats | [Organize, find, and share](https://bearly.ai/docs/manual/chat/organize.md) |
 | Set a tone, language, or instructions for every chat | [Tune a chat](https://bearly.ai/docs/manual/chat/settings.md) |
 | Speed up a task that reads many chats, pages, or files | [Tune a chat → Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode) |
 | Share files and instructions across chats or with people | [Projects](https://bearly.ai/docs/manual/projects.md) |
 | Set up Bearly for a company | [Organizations](https://bearly.ai/docs/manual/organizations.md) |
 | Understand plans, credits, and limits | [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) |
+| Pay for Pro with Bitcoin or Monero, or redeem a code | [Pay with Bitcoin or Monero](https://bearly.ai/docs/manual/plans-and-credits.md#pay-with-bitcoin-or-monero) |
 | Call Bearly from code or another agent | [API and agents](https://bearly.ai/docs/manual/api-and-agents.md) |
 | Combine features in a way I haven't seen | [Building blocks](https://bearly.ai/docs/manual/combine/building-blocks.md) |
 | Fix something that isn't working | [Troubleshooting](https://bearly.ai/docs/manual/troubleshooting.md) |
@@ -185,9 +186,9 @@ Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, install the app 
 
 ## Plans
 
-- Free to start with a personal email: your first answer is free, then you get a Pro offer or a small daily allowance, depending on your account.
-- Pro is $20 a month or $200 a year. Analyst is $60 a month, and Research is $100 a month (prices as of October 2026). Each paid plan gives you its price in AI credits every month, with no rate limits.
-- Some features need a plan: Routines, Best Pick, and Council of Experts need Pro; Deep Research and People Search need Analyst; Deep Research's deeper Ultra tier needs Research.
+- Free to start with a personal email, with a small daily allowance and no credit card.
+- Pro is $20 a month or $200 a year. Analyst is $60 a month, and Research is $100 a month (prices as of October 2026). Each paid plan gives you its price in AI credits every month, with no rate limits in the app.
+- Some features need a plan: Incognito chats, Routines, Best Pick, and Council of Experts need Pro; Deep Research and People Search need Analyst; Deep Research's deeper Ultra tier needs Research.
 - Organizations buy plan seats for their members on one company billing account.
 
 [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) explains usage, boosts, and what happens at a limit.
@@ -200,6 +201,7 @@ Compared with ChatGPT, Claude, Gemini, Microsoft Copilot, Microsoft 365 Copilot,
 - AI labs never learn who is asking: no name, account, or IP address reaches them. Anything you type about yourself is still part of your message.
 - Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It covers chat, text-to-speech, image, video, and transcription models.
 - Turn on end-to-end encryption and your new chats are encrypted on your devices. Bearly stores and syncs only the locked copies, and can't read those chats: not the messages, the titles, or the files. It's opt-in and in beta. Each message still goes to the model you chose to get an answer.
+- Start an **Incognito chat** (Pro and higher) for a chat that is end-to-end encrypted and locked to one device, answered only by models that keep nothing after they answer, and deletes itself after a timer (1 hour by default).
 - Chats and files are encrypted at rest, each with its own key.
 - Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers.
 - Computer use runs on your device.
@@ -263,6 +265,7 @@ On a phone or a narrow window, the sidebar becomes a drawer: select **Show sideb
 **You need:** a current mobile browser.
 
 - Connectors that need a service sign-in work in a normal mobile browser. On Android, they don't work in the in-app browser another app opens when you tap a link; those show **Web browser required**. Open the link in your browser app instead.
+- On an Android phone browser, if you close the top "Bearly has an Android app. Same account, same chats." banner, Bearly shows it once more above the message box after a reply finishes on a later day. Closing or tapping it hides it for 30 days.
 - You can add Bearly to your home screen from your browser's menu. It still needs a connection.
 - The camera button **Take photo** appears on phones, tablets, and touch screens.
 
@@ -271,7 +274,7 @@ On a phone or a narrow window, the sidebar becomes a drawer: select **Show sideb
 The desktop app is Bearly in its own window, plus the tools that work on your computer. It loads Bearly from the internet, so it needs a connection. If it can't connect, it shows "We can't reach Bearly." and keeps retrying.
 
 **Use it when:** you want Bearly to work with files on your computer, browse sites for you, control apps, run routines on a schedule, or record online meetings with computer audio.
-**You need:** a Mac (one download works on every Mac processor type; upcoming versions need macOS 13 or later), a Windows x64 PC, or a Linux x64 computer.
+**You need:** a Mac (one download works on every Mac processor type; desktop 5.2.16 and later need macOS 13 or later), a Windows x64 PC, or a Linux x64 computer.
 
 
 **Mac**
@@ -283,6 +286,16 @@ The desktop app is Bearly in its own window, plus the tools that work on your co
 3. Open Bearly and sign in.
 
 
+
+If you use Homebrew on macOS 13 or later, you can install the same app from Terminal instead:
+
+```sh
+brew tap bearlyai/tap
+brew trust bearlyai/tap
+brew install --cask bearly
+```
+
+After that, the app [updates itself](#updates) the same way as a download.
 
 
 **Windows**
@@ -334,13 +347,15 @@ Open **Settings** and look under the **Desktop app** group: **Desktop**, **Runti
 | **Launch on boot** | **Enabled** starts Bearly when you sign in to your computer. Off by default. |
 | **Latest version** | Shows your installed version and whether a newer one exists. |
 
-The app also puts an icon in the menu bar (Mac) or system tray (Windows and Linux); select it to show the window. Closing the window quits Bearly right away. If Bearly is recording a meeting or saving a download, **Bearly is still working** offers **Keep Bearly open** or **Quit when finished**.
+The app also puts an icon in the menu bar (Mac) or system tray (Windows and Linux); select it to show the window. Closing the window quits Bearly right away. If Bearly is recording a meeting or saving a download, **Bearly is still working** offers **Keep Bearly open** or **Quit when finished**. Starting with desktop 5.2.16 on a Mac, files Bearly saves to your computer are marked as downloaded so macOS checks them the first time you open them.
 
 ### Updates
 
-The desktop app downloads updates in the background. When one is ready, an **Update** button appears at the top of the window, under the chat's title or, on pages without one, beside the sidebar button. Select it to restart into the new version. Most improvements arrive without a new download, because the app loads the current Bearly from the web. A feature that needs a newer app shows **Update Bearly**.
+The desktop app downloads updates in the background. When one is ready, an **Update** button appears at the top of the window, under the chat's title or, on pages without one, beside the sidebar button. Select it to restart into the new version. If a reply or meeting recording is running when you select **Update**, the button switches to a clock icon ("Waiting for your reply to finish. Click again to restart now.") and restarts as soon as it finishes; selecting **Update** a second time restarts right away. Most improvements arrive without a new download, because the app loads the current Bearly from the web. A feature that needs a newer app shows **Update Bearly**.
 
-Bearly will soon need macOS 13 or later. On a Mac with macOS 12 or older, a note at the top of the page says so: update macOS in **System Preferences** to keep getting Bearly updates and security fixes. **How to update** opens Apple's steps in your browser. Close the note to hide it; it shows once more after each app update.
+Starting with version 5.2.16, on a Mac, if an update has downloaded and nobody has used the desktop app's window for an hour, it may restart between 1 and 5 AM by your computer's clock to install it, and reopens on its own when only one Bearly window is open. A note then says "Bearly restarted overnight to install version _version_." It tries once for each version, and it doesn't restart while the window is in use or has something unfinished: a reply, a routine, a meeting recording, a Browser download, a local command, a lesson, or a message you haven't sent. It also skips Macs where installing would ask for an administrator. On Windows, Bearly waits for you to select **Update**. If you don't want overnight restarts, select **Update** yourself during the day; an organization can turn them off for everyone on its domain with **Overnight desktop updates** in its default policy ([Organizations](https://bearly.ai/docs/manual/organizations.md#code--automation)).
+
+Desktop 5.2.16 and later need macOS 13 or later. Macs on macOS 12 or older stay on version 5.2.15 and no longer receive updates or security fixes. A note at the top of the page says "Bearly will soon need macOS 13 or later. Update macOS in System Preferences to keep getting Bearly updates and security fixes.", with **How to update** opening Apple's steps in your browser. Close the note to hide it.
 
 ## iOS app
 
@@ -377,7 +392,7 @@ The earlier iOS app loads the current Bearly from the web, so most improvements 
 
 
 **What you get:** above the composer, **Summarize** (main points, then key takeaways), **Explain** (the page in plain language), and **Explain selection** (needs selected text). The **Ask this page** box answers questions from the page; follow-ups can compare pages you visited in the same window. A small **Open Bearly actions** button at the bottom-right of pages runs the same actions and shows answers in the panel; its menu also has **Hide on this page**, **Don't show on this site**, and **Hide Forever**.
-**Limits:** one conversation per Chrome window, kept until you select **Clear conversation**, close the window, quit Chrome, or disconnect. Questions can be up to 4,000 characters. Quick actions can't click, navigate, or use other tools, and they use one fixed model. The extension has no keyboard shortcut or right-click menu.
+**Limits:** one conversation per Chrome window, kept until you select **Clear conversation**, close the window, quit Chrome, or disconnect. Questions can be up to 4,000 characters. Quick actions can't click, navigate, or use other tools, and they use one fixed model. The extension has no keyboard shortcut or right-click menu. Starting with version 2.3.3, when your free allowance runs out, the panel shows your free-allowance limit message (such as "You've used today's free allowance. It resets tomorrow. Go Pro to keep going now.") with a **Go Pro** button that opens Billing.
 
 When you run an action, the extension sends the page's readable text (or only your selection, for **Explain selection**) and a picture of the visible part of the tab. Scroll away from anything you don't want in that picture.
 
@@ -385,7 +400,7 @@ Settings live behind the gear in the panel: **Response language**, **Quick actio
 
 ## Sign in
 
-Bearly has no passwords. On the sign-in screen, enter your **Email** and select **Continue**; Bearly emails you a code made of three words. Type or paste it and select **Sign in**. Below the email field, the web and desktop apps also offer **Continue with Google** and **Continue with Microsoft (work or school)**, for signing in with an existing account, including your organization's single sign-on where an administrator has set it up. Microsoft sign-in takes work and school accounts, not personal Microsoft accounts. Google doesn't allow sign-in inside the browser that Instagram, Facebook, TikTok, or LinkedIn opens when you tap a link, so there the sign-in screen shows "To sign in with Google, open this page in Safari or Chrome." instead of the Google button; email sign-in works there. The earlier iOS app offers email sign-in only.
+Bearly has no passwords. On the sign-in screen, enter your **Email** and select **Continue**; Bearly emails you a code made of three words. The email notes: "Enter these three words on bearly.ai or in the Bearly app to finish signing in. Any other page asking for them isn't Bearly." Bearly never asks for sign-in on `bearly.sh` — private Pages redirect to `bearly.ai` first. Type or paste the code and select **Sign in**. Below the email field, the web and desktop apps also offer **Continue with Google** and **Continue with Microsoft (work or school)**, for signing in with an existing account, including your organization's single sign-on where an administrator has set it up. Microsoft sign-in takes work and school accounts, not personal Microsoft accounts. Google doesn't allow sign-in inside the browser that Instagram, Facebook, TikTok, or LinkedIn opens when you tap a link, so there the sign-in screen shows "To sign in with Google, open this page in Safari or Chrome." instead of the Google button; email sign-in works there. The earlier iOS app offers email sign-in only.
 
 - **Desktop app:** account-button sign-in opens your default browser. Finish there, and the browser hands you back to the app. If it doesn't, the browser page offers **Retry desktop sign-in**.
 - **Staying signed in:** you stay signed in until you sign out. **Settings** → **Devices** lists every device signed in to your account, with **Sign out** on each and **Sign out all other devices**.
@@ -409,6 +424,7 @@ Bearly has no passwords. On the sign-in screen, enter your **Email** and select 
 | Projects | Yes | Yes | Yes | Yes | No |
 | Project **Sync a folder** | No | No | Yes | No | No |
 | End-to-end encrypted chats | Yes | Yes | Yes | Yes | No |
+| Incognito chats | Yes (Pro and higher) | Yes (Pro and higher) | Mac and Windows (Pro and higher) | No | No |
 | Create and manage routines | Yes | Yes | Yes | Yes | No |
 | Run routines | No | No | Yes, on the installed device | No | No |
 | Connectors with a service sign-in | Yes | Yes, not in Android in-app browsers | Yes | No | No |
@@ -441,7 +457,7 @@ Your organization's policy can turn many of these features off, and some feature
 
 ---
 title: "Plans, credits, and limits"
-description: "Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, and how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat."
+description: "Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link."
 canonical: "https://bearly.ai/docs/manual/plans-and-credits/"
 markdown: "https://bearly.ai/docs/manual/plans-and-credits.md"
 ---
@@ -450,7 +466,7 @@ markdown: "https://bearly.ai/docs/manual/plans-and-credits.md"
 
 HTML: [https://bearly.ai/docs/manual/plans-and-credits/](https://bearly.ai/docs/manual/plans-and-credits/)
 
-> Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, and how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat.
+> Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link.
 
 Every Bearly plan comes with an allowance of AI credits. This page covers what each plan includes, how usage is counted, what happens when you reach a limit, and where to change, cancel, or pause a plan.
 
@@ -459,12 +475,14 @@ Every Bearly plan comes with an allowance of AI credits. This page covers what e
 | Plan | Price | AI credits | What it adds |
 | --- | --- | --- | --- |
 | **Free** | $0 | A daily allowance and a monthly allowance | Light daily use of low-cost models, with a preview of most features |
-| **Pro** | $20/mo | $20 of AI credits each month | Routines, Best Pick, Council, your choice of voice model, and models that need Pro |
+| **Pro** | $20/mo | $20 of AI credits each month | Incognito chats, Routines, Best Pick, Council, your choice of voice model, and models that need Pro |
 | **Analyst** | $60/mo | $60 of AI credits each month | Everything in Pro, plus Deep Research, People Search, and models that need Analyst |
 | **Research** | $100/mo | $100 of AI credits each month | Everything in Analyst, plus the Ultra tier of Deep Research |
 | **Max** | Organization seats only | $200 of AI credits each month | Everything in Research, for organizations that buy seats |
 
 Yearly billing costs ten times the monthly price, so you pay for ten months and get twelve. The plan picker labels it **Yearly** **17% off**; organization billing calls it **Yearly · 2 months free**. Current prices are also on [bearly.ai/pricing](https://bearly.ai/pricing).
+
+You can also buy a year of Pro for $240 in Bitcoin or Monero. See [Pay with Bitcoin or Monero](#pay-with-bitcoin-or-monero).
 
 Max is not sold to personal accounts. An organization admin buys it as a seat in the organization's **Billing** tab. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md).
 
@@ -485,6 +503,7 @@ A seat bought at an earlier price keeps renewing at that price. Seats you add ar
 
 | Feature | Minimum plan | What happens on a lower plan |
 | --- | --- | --- |
+| [Incognito chats](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats) | Pro | Free accounts see a preview of an incognito chat with **Upgrade to Pro** |
 | [Routines](https://bearly.ai/docs/manual/capabilities/routines.md) (scheduled chats) | Pro | Free accounts see the Routines page with an upgrade prompt |
 | [Best Pick](https://bearly.ai/docs/manual/capabilities/research.md) (product research) | Pro | An upgrade card appears in the chat |
 | [Council](https://bearly.ai/docs/manual/capabilities/research.md) (ask several models at once) | Pro | The chat shows "Council of Experts requires Pro or higher." with **Upgrade to Pro** |
@@ -515,6 +534,8 @@ Each request uses credits according to the work it takes. A long answer from a l
 
 The account row at the bottom of the sidebar shows your email and, under it, your plan and how much of your allowance you've used, such as "Pro · 42%". The number turns red at 90%. **+boost** appears after it while you have boost credits. On a paid plan, **Settings** → **Usage** has the full breakdown. On Free, the sidebar also shows **Unlock more AI — Go Pro**, which opens **Billing**.
 
+On an active, non-cancelling personal Pro plan (outside organizations and seats), once you reach 95% of your monthly allowance and are still below 100%, a quiet line appears above the composer when idle: "$X left of $Y this month · resets _Month_ 1 at 00:00 UTC", with **Usage**, and **Claim free $5** (when eligible, confirming "Free $5 added · expires at month end") or **View boosts** (both hidden in the iOS app). Selecting the **×** hides it for the rest of the UTC month.
+
 ### Which model new chats use
 
 Free accounts start new chats on **Bearly Fast**. Paid accounts start on **Bearly Pro** until 95% of the allowance is used, then on **Bearly Fast**. A model you picked yourself is never changed. See [Models](https://bearly.ai/docs/manual/chat/models.md).
@@ -537,6 +558,7 @@ Once you've used three quarters of the day's free allowance, a line under the co
 | Free daily allowance used up (current version) | "Free AI is back at _time_." or "Free AI is back tomorrow at _time_.", with the time left and the Pro line | **Go Pro** or **Wait until _time_** (or **Wait until tomorrow at _time_**) |
 | Free monthly allowance used up (current version) | "Free AI is back on _date_ at _time_.", with the Pro line | **Go Pro** or **Wait until _date_, _time_** |
 | A Free account signed up with an email address Free doesn't cover, such as a work address | "Free AI works with personal email addresses like Gmail, iCloud, Outlook and Proton. Go Pro for $20 a month to use Bearly with this address." | **Go Pro** |
+| A managed-team member's domain doesn't qualify for free AI requests | **Free AI isn't available for your domain** — "Your team's domain doesn't qualify for free AI requests. A paid seat removes this limit — ask your admin about adding one. If something seems wrong, contact support@bearly.ai." | **Email admin** and **View Allowance** |
 | A Free request comes from a VPN or cloud network | "Free AI doesn't work over a VPN or cloud network. Turn off your VPN to keep going free, or go Pro to use Bearly from any network." | **Go Pro** |
 | A Free account's email address uses a "+" | "Free AI doesn't work with email addresses that use a "+". Sign in with your main address to keep going free, or go Pro to use this one." | **Go Pro** |
 | A Free account uses a temporary email address | "Free AI doesn't work with temporary email addresses. Sign in with a personal address like Gmail or iCloud to keep going free, or go Pro to use this one." | **Go Pro** |
@@ -580,11 +602,11 @@ A Credit Boost buys one-time credits on top of your plan. Use it when one month 
 
 ## The Billing pane
 
-Open it from the account menu with **Billing**, or from **Settings** → **Billing**. It shows, in order: seat cards if an organization gives you a seat, the **Current Plan** card, **Credit Boost** on eligible plans, and the plan picker.
+Open it from the account menu with **Billing**, or from **Settings** → **Billing**. It shows, in order: seat cards if an organization gives you a seat, the **Current Plan** card, **Credit Boost** on eligible plans, the plan picker, and, on the web and in the desktop app, [**Pay with crypto**](#pay-with-bitcoin-or-monero).
 
 ### Current Plan
 
-The card shows your plan badge and, when a cancellation is scheduled, **Cancels on** with the date. While a pause is scheduled it shows **Pauses on** with the start and end dates, and during the pause **Paused until** with the date your plan comes back (see [Pause for a month](#pause-for-a-month)). It offers these buttons, and what each one does depends on where you bought the plan (see the table below):
+The card shows your plan badge and, when a cancellation is scheduled, **Cancels on** with the date (shown in UTC for subscriptions bought on the web). While a pause is scheduled it shows **Pauses on** with the start and end dates, and during the pause **Paused until** with the date your plan comes back (see [Pause for a month](#pause-for-a-month)). It offers these buttons, and what each one does depends on where you bought the plan (see the table below):
 
 - **Manage billing** — payment method, account details, and past invoices.
 - **Restore** — re-checks your subscription, for example after buying on another device.
@@ -606,7 +628,7 @@ Choose **Monthly** or **Yearly**, then compare the cards for **Pro**, **Analyst*
 | An organization seat | Only an organization admin can change a seat, in the organization's **Billing** tab. An admin who holds a seat can also use these buttons in their own **Billing** pane. | For an admin: ends the seat at the end of its billing period, and **Reinstate** keeps it | For an admin: the organization's payment and invoice page | For an admin: reinstates an ending seat |
 | Billing managed by a team admin | Not available | Not available | Not available | Not available |
 
-Outside the iOS app, an App Store subscription's plan buttons read **Manage in iOS App** and can't be selected: "Plan changes for App Store subscriptions happen in the iOS app." Accounts whose billing a team admin manages see **Team-Managed Billing**: "This account's billing is managed by a team admin. Contact support for billing assistance." with **Contact Support**.
+Outside the iOS app, an App Store subscription's plan buttons read **Manage in iOS App** and can't be selected: "Plan changes for App Store subscriptions happen in the iOS app." Accounts whose billing a team admin manages see **Team-Managed Billing**: "This account's billing is managed by a team admin. Contact support for billing assistance." with **Contact Support**. When you reach **Billing** from a gated model or feature, **Team-Managed Billing** names what you tried to open and prefills **Contact Support** with it.
 
 ### When a renewal payment doesn't go through
 
@@ -619,6 +641,77 @@ If your card is declined when a plan bought on the web renews, the plan pauses a
 - If your personal plan is higher, **Your personal plan still provides more access** explains: "Bearly uses the higher plan and never adds the allowances together."
 - If the organization's payment is past due: "Team seat access is blocked until an admin fixes the payment. Every team admin has been notified."
 - **Add teammates** → **Open teams** takes you to the Organizations console, where an organization buys seats on its own billing account.
+
+## Pay with Bitcoin or Monero
+
+You can buy a year of Pro for $240 in Bitcoin or Monero. You pay without giving us a card, name or email, and get a code to redeem on any Bearly account.
+
+It costs more than paying by card. $240 is 12 months at the monthly price of $20, and a yearly Pro plan by card is $200. Sales are final, with no refunds.
+
+**You need:** a web browser and a wallet with enough Bitcoin or Monero. You don't need a Bearly account to pay, only to redeem the code. Pay from a wallet you control, not an exchange. If you lose your link, you can't prove that an exchange payment is yours.
+
+
+
+1. Open [bearly.ai/dashboard/crypto](https://bearly.ai/dashboard/crypto). You can also select **Pay with crypto** in **Settings** → **Billing**; the desktop app opens the checkout in your browser.
+2. Select **Start checkout**. **Save your link before you pay** appears with your link. You have 60 minutes from here to pay.
+3. Select the **Copy link** icon and save the link somewhere you'll find it again, such as a password manager. It's the only way to get your code, and anyone who has it can see the code.
+4. Select **I've saved this link**, then **Continue to payment**.
+5. Choose Bitcoin or Monero, and send the full amount shown before the checkout expires.
+6. Open your saved link. It shows **Payment received** while the network confirms the payment, which can take up to an hour with Bitcoin. The page updates on its own, and you can close it and come back.
+7. When the page shows **Your Pro code**, redeem the code. Keep the link until you have.
+
+
+
+### Redeem a crypto code
+
+
+
+1. Sign in to the Bearly account that should get Pro, and open **Settings** → **Billing**.
+2. Under **Pay with crypto**, enter the code in **Redeem a code** and select **Redeem**. If you open your saved link in a browser where you're signed in, you can select **Redeem on _your email_** there instead.
+
+
+
+**What you get:** 12 months of Pro, starting when you redeem. **Billing** shows the end date next to **Paid with crypto until**. The plan doesn't renew. Redeeming another code adds 12 months to the end.
+
+**Limits:**
+
+- **You can't redeem a code while another plan is set to renew.** The code stays valid, and you can redeem it on another Bearly account instead. What to do first depends on how you pay:
+  - **Card:** cancel the plan in **Billing**, then redeem.
+  - **Google Play:** cancel the plan in Google Play, then redeem.
+  - **App Store:** wait until the plan ends, even if you've already canceled it.
+- **The 12 months don't wait for a canceled plan to finish.** If you still have paid time left, redeem the code after that plan ends so the two don't overlap.
+- **A new plan doesn't pause your crypto time.** If you buy another plan, it starts when you pay. The crypto time keeps running alongside it and isn't refunded.
+- **It isn't in the iPhone or Android apps.** Pay in a web browser, and redeem on the web or in the desktop app. Pro then works everywhere you sign in to that account.
+- **Pay with crypto** doesn't appear in **Billing** when a team admin manages your billing.
+
+### If you lose your crypto link
+
+Support can't look up your code by name or email. First, try the browser you paid in. Unless you used a private or Tor window, it may still open the page from its history.
+
+If that doesn't work and you've already paid, you have to prove the payment is yours to get a new link:
+
+
+
+1. Email support@bearly.ai with the day you paid, the coin, the transaction ID, and your invoice ID if you have it. A transaction ID alone isn't proof, because other people can see it.
+2. Support replies with a message for you to use in the proof:
+   - **Bitcoin:** sign the message in your wallet with an address the payment was sent from. Send back the address and the signature.
+   - **Monero:** make a payment proof for the transaction in your wallet, with the message included. Send back the proof.
+3. If the proof matches the payment, support sends you a new link. The old link and any code it showed stop working.
+
+
+
+Support can't replace the code if you paid from an exchange or from a wallet that can't make this proof, or if the code has already been redeemed.
+
+> **Caution — Keep your wallet keys to yourself**
+> Proving a payment never takes your seed phrase or private keys. Don't send them to anyone, including Bearly support.
+
+
+### If a crypto payment is short or late
+
+A payment that's short, or that arrives after the checkout expires, can leave you without a code. If your wallet or exchange takes its fee out of the amount you send, the payment arrives short.
+
+- **We need to check this payment** means the payment didn't match the checkout. Email support@bearly.ai with the invoice ID on the page. Support reviews these by hand.
+- **This checkout expired** means no payment arrived in time. Don't send anything to that checkout, because Bearly may never see it. Select **Start a new checkout** instead.
 
 ## Cancel, reactivate, or restore
 
@@ -703,7 +796,7 @@ From top to bottom:
 
 | Area | What it does | More |
 |---|---|---|
-| Top row | **Hide sidebar**, then a magnifier (**Search chats**, which opens **Search chats and files**, with **Chats** and **Files** tabs) and **New chat**, which opens the New Chat launcher outside any project. On a project's page and on **Routines**, **Prompt templates**, and **Meetings**, <kbd>⌘</kbd> <kbd>F</kbd> (<kbd>Ctrl</kbd> <kbd>F</kbd> on Windows and Linux) opens search too | [Organize chats](https://bearly.ai/docs/manual/chat/organize.md) |
+| Top row | **Hide sidebar**, then a magnifier (**Search chats**, which opens **Search chats and files**, with **Chats** and **Files** tabs), **Incognito chat** (Pro and higher, or an organization policy that allows it), and **New chat**, which opens the New Chat launcher outside any project. On a project's page and on **Routines**, **Prompt templates**, and **Meetings**, <kbd>⌘</kbd> <kbd>F</kbd> (<kbd>Ctrl</kbd> <kbd>F</kbd> on Windows and Linux) opens search too | [Organize chats](https://bearly.ai/docs/manual/chat/organize.md), [Incognito chats](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats) |
 | **Meeting mode** | Appears below the top row while meeting mode is on, with chat and project names shown as blank bars. Select it to turn meeting mode off | [Meeting mode](https://bearly.ai/docs/manual/capabilities/meetings.md#hide-chat-names-on-a-call-meeting-mode) |
 | **Encrypted chats locked** | Appears when this device can't open your end-to-end encrypted chats yet. **Approve** starts device approval | [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md) |
 | **Chat** | Opens the New Chat launcher, as **New chat** in the top row does | [The New Chat launcher](#the-new-chat-launcher) |
@@ -768,6 +861,7 @@ The chat's title sits at the top center, and the thread scrolls up behind it. In
 - **Files.** Appears once the chat has files, with their count. It opens the side panel on **Files**; while that tab is showing, it reads **Hide files** and closes the panel. See [The side panel](#the-side-panel).
 - **Open Browser.** In the desktop app, opens Bearly Browser. When agents have tabs open, it shows how many, and how many are working. It's hidden while Browser is open. See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md).
 - **New chat** (<kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>N</kbd>, or <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>N</kbd> on Windows and Linux). Starts a new chat, in the same project when you're in a project chat.
+- **Incognito chat.** Starts an incognito chat locked to this device when available to your plan and organization. See [Incognito chats](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats).
 - **All commands** (<kbd>⌘</kbd> <kbd>K</kbd>, or <kbd>Ctrl</kbd> <kbd>K</kbd>). Opens the command menu. See [The command menu](#the-command-menu).
 
 **Share**, the round button in the top-right corner, turns the substance of the conversation into a Page you review before publishing. See [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md).
@@ -782,6 +876,8 @@ The chat's title sits at the top center, and the thread scrolls up behind it. In
 - **Timeline rail.** In windows at least 1,280 pixels wide, chats with 5 or more prompts get a slim rail of ticks on the right edge, one per prompt. Hover a tick for "Prompt N of M" and a preview; select it to jump. Ticks marked **Chapter** label a stretch of the conversation. <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>↑</kbd> and <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>↓</kbd> (<kbd>Ctrl</kbd> on Windows and Linux) jump between prompts.
 - **Scroll to bottom.** A button that appears when you've scrolled up.
 - **Still waiting for a reply**, **Running on another device**, or **Stopped responding in another tab** (**window** in the desktop app). In most chats, if a running answer gets no updates for 2 minutes, a notice above the composer says so, with **Stop**.
+- **Working · step _N_ · $_X.XX_ so far.** On personal accounts (outside teams and incognito chats), during a multi-step reply after at least two completed steps and $0.01 settled, a quiet chip above the composer shows live settled spend for the turn. See [Thinking steps](https://bearly.ai/docs/manual/chat/answers.md#thinking-steps).
+- **Monthly allowance line.** On an active personal Pro account at 95% or more of monthly usage (and below 100%), a quiet line above the composer shows how much is left for the month with **Usage**, and **Claim free $5** or **View boosts** when available. See [Your usage at a glance](https://bearly.ai/docs/manual/plans-and-credits.md#your-usage-at-a-glance).
 
 ### The side panel
 
@@ -843,7 +939,7 @@ What each pane holds:
 - **Profile** shows **Version**, **Lock all data**, **Change email**, **Delete account**, and **Log out**. When deletion is scheduled, it also shows the date and time. See [Delete your account](https://bearly.ai/docs/manual/privacy-and-security.md#delete-your-account).
 - **Billing**: **Current Plan**, **Credit Boost**, and the plan picker. **Usage**: **Current Period** and **Usage by service**.
 - **This chat**: settings for this conversation only, under **Model** (**Model**, **Reasoning Effort**), **Responses** (**Language**, **Response Style**, **Temperature**), and **Context** (**Memories**, **Web Search**, **Instructions**), plus **Reset all to defaults**.
-- **New chats**: the same settings as defaults for new chats, with **Recommended** as a model choice. Project chats use the project's settings instead.
+- **New chats**: the same settings as defaults for new and existing chats that use the defaults, with **Recommended** as a model choice. Project chats use the project's settings instead.
 - **Permissions**: **Start new chats in Full access**, for this device only. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md).
 - **Personalization**: what you write in **Name**, **Occupation**, and **About you**, added to your chats only while **Use in chats** is on. See [Personalization](https://bearly.ai/docs/manual/chat/settings.md#personalization).
 - **Voice**: the model voice calls use. **Dictation**: **Enable dictation**, the push-to-talk shortcut, what happens after dictation, transcript cleanup, and words and names.
@@ -879,7 +975,7 @@ The desktop app for Mac, Windows, and Linux has the same screens plus a few of i
 - **Summon Bearly from anywhere** with <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>P</kbd> (<kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>P</kbd> on Windows and Linux). Change it in **Settings** → **Desktop** → **Keyboard shortcut**.
 - **The menu bar or tray icon** shows the window when you click it.
 - **Closing the window quits Bearly** right away. While it's recording a meeting or saving a Browser download to a chat, it asks **Bearly is still working** instead, with **Keep Bearly open** and **Quit when finished**.
-- **Updates** download in the background; an **Update** button at the top of the window installs them.
+- **Updates** download in the background; an **Update** button at the top of the window installs them (waiting for a running reply or meeting recording unless you click a second time). Starting with 5.2.16 on a Mac, an idle single window may also restart overnight between 1 and 5 AM to install a downloaded update.
 - **Desktop-only areas**: the **Work locally** chip, **Open Browser**, the **Desktop**, **Runtime**, and **Browser** settings panes, syncing a folder into a project, and running routines.
 
 See [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md).
@@ -1156,7 +1252,7 @@ In most chats, if a running answer stops updating for 2 minutes, a notice above 
 - **Still waiting for a reply** — "No updates for 2 minutes. Stop the reply to try again." The answer runs in this tab or window.
 - **Stopped responding in another tab**, or **window** in the desktop app — "No updates for 2 minutes." The answer runs in another one on this computer.
 
-**What you get:** Partial work kept, and the conversation moving in the direction you want. In most chats, a stopped answer ends with the line "You stopped this reply.", after whatever it had written or on its own if it had written nothing.
+**What you get:** Partial work kept, and the conversation moving in the direction you want. In most chats, a stopped answer ends with the line "You stopped this reply.", after whatever it had written or on its own if it had written nothing. On the latest stopped answer, **Retry** asks the message again; if that stopped answer included a **Send now** follow-up you added while it ran, **Continue** appears instead and keeps your follow-up and completed tool results.
 **Limits:** No keyboard shortcut stops an answer; use **Stop**. A step can only be stopped while it's running, from the tab or window where the answer is running. Pressing **Stop** twice within 2 seconds also pauses anything waiting under **Up next**.
 
 ## PII Blocker
@@ -1232,7 +1328,7 @@ The model button sits at the right of the composer and shows the current model's
 You can also choose a model in three other places:
 
 - **Settings** → **This chat** → **Model**, for the open chat.
-- **Settings** → **New chats** → **Model**, the default for chats you start later. It adds a **Recommended** option.
+- **Settings** → **New chats** → **Model**, the default for new and existing chats that use the default. It adds a **Recommended** option.
 - The **Rerun** menu under any message, to answer that one message with another model. See [Compare models on the same prompt](#compare-models-on-the-same-prompt).
 
 ## How the picker is laid out
@@ -1277,7 +1373,7 @@ A model you pick in the composer applies to the open chat only, and it's saved w
 
 
 1. For one chat, pick a model in the composer, or open **Settings** → **This chat** → **Model** — only this chat changes.
-2. For new chats, open **Settings** → **New chats** → **Model** and choose a model, or **Recommended** to follow Bearly's default for your plan — chats you start from now on use it.
+2. For defaults, open **Settings** → **New chats** → **Model** and choose a model, or **Recommended** to follow Bearly's default for your plan — new chats and existing chats that still use the default use it.
 
 
 
@@ -1306,7 +1402,7 @@ Your settings or your organization can narrow the picker. A line at the top of t
 | "ZDR on, managed account · Some models hidden" | Both at once. |
 | "Your organization allows only ZDR models · Some models hidden" | Your organization turned on **Zero Data Retention only** for its managed domain. It has no **Change**, because only an admin can turn it off. It replaces the other lines while it's on. |
 
-If a chat's saved model isn't allowed anymore, Bearly answers with the first available model in the picker instead. Your saved choice stays as it was, so the chat goes back to it if it becomes allowed again.
+If a chat's saved model isn't allowed anymore, Bearly answers with the first available model in the picker instead. Your saved choice stays as it was, so the chat goes back to it if it becomes allowed again. If a request reaches a model your organization's policy blocks, Bearly stops and says "Your team’s policy blocks this model. Choose _models_." (naming up to four allowed models on your plan) or "Your team’s policy blocks this model. Choose an available model from the model picker."
 
 When an organization's allow-list names fewer than five models, every allowed model shows as featured. When an organization or project locks the model, most chats keep the model button, showing the model with a lock: it can't be changed, and its tooltip says "Set by your team's policy" or "Set by this project". In the other chats, the model button and the **Rerun** menu disappear, and **This chat** no longer shows **Model**.
 
@@ -1523,6 +1619,8 @@ When the answer ends, the line becomes a summary of the work, such as "Worked 28
 
 In most chats, an answer you started also shows live on your other devices where the chat is open, with its line and **Stop**, so you can follow it or stop it from any of them. See [Stop an answer or a single step](https://bearly.ai/docs/manual/chat/compose.md#stop-an-answer-or-a-single-step).
 
+On personal accounts (outside teams, incognito chats, and private usage), once a multi-step answer has completed at least two steps and settled at least $0.01, a quiet inline chip above the composer shows `Working · step N · $X.XX so far`, updated from Bearly's settled usage ledger between steps. It clears as soon as the answer finishes or stops.
+
 Select the line ("See steps"), while it runs or after, to open the answer's **Steps** tab in the side panel. It lists every step in order, live while the answer runs:
 
 - **Thinking**: the model's reasoning. Select it and open **Summary** to read it. If a model writes its reasoning into the answer between thinking tags, Bearly moves that here too.
@@ -1543,6 +1641,10 @@ Answers render as formatted text:
 
 For a chart or diagram, ask for one: `/chart` makes charts, and `/visualize` turns an idea, process, or dataset into a focused visual, such as an interactive Page, a chart, or a diagram. See [Data and code](https://bearly.ai/docs/manual/capabilities/data-and-code.md) and [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md).
 
+### Images from websites
+
+Bearly loads a remote image inside a reply automatically only when its exact address appeared in your messages, a search result, or a page Bearly read. Any other remote image is held and shows "Image from _hostname_ not shown: this address isn't in your messages or anything Bearly read." (or "Image not shown: …" when the address has no valid hostname). Select **Show** to load it.
+
 ## Citations
 
 When an answer draws on sources, it cites them so you can check the claim:
@@ -1560,9 +1662,9 @@ Details for each are on [Research](https://bearly.ai/docs/manual/capabilities/re
 
 If the connection to the AI breaks partway through an answer while you're online, Bearly tries again on its own. Text you've already seen can change, because the new attempt replaces it. If the retries don't work, the answer shows an error.
 
-If nothing new arrives for 2 minutes, "Still waiting for a reply" appears above the message box. Keep waiting, or select **Stop**, then **Retry** on the stopped answer.
+If nothing new arrives for 2 minutes, "Still waiting for a reply" appears above the message box. Keep waiting, or select **Stop**, then **Retry** on the stopped answer (or **Continue**, if the stopped reply included a **Send now** follow-up you added while it ran — **Continue** keeps that follow-up and completed tool results).
 
-A failed answer shows its error, or "An error occurred. Please wait and try again." when there's no specific message. **Get help** next to it opens a support dialog. If an answer stopped because the page closed or reloaded, or because it reached its step limit, the latest answer also shows **Continue**, which picks up where it stopped, and **Retry**, which asks the question again. A message that can't be displayed shows "Unable to load message."
+A failed answer explains what happened when it can, such as "The connection dropped before the reply finished. Try again.", "The model service couldn’t finish this reply. Wait a moment, then try again.", "Bearly couldn’t finish this reply. Try again.", "The model’s response couldn’t be used. Try again.", or, if your organization's policy blocks the chat's model, "Your team’s policy blocks this model. Choose _models_." (naming up to four allowed models on your plan, or "Choose an available model from the model picker."). When Bearly couldn't save your message, **Message not sent** says "Bearly couldn’t save your message. Copy it from the message box, reopen the chat, and try sending it again." When there's no specific message, the answer shows "An error occurred. Please wait and try again." **Get help** next to it opens a support dialog. If an answer stopped because the page closed or reloaded, or because it reached its step limit, the latest answer also shows **Continue**, which picks up where it stopped, and **Retry**, which asks the question again. A message that can't be displayed shows "Unable to load message."
 
 In most chats, if the chat itself can't open, the bar at the bottom of the message box says "Couldn't open this chat." or "Waiting for this chat to sync.", with **Retry**; a chat that's waiting to sync opens on its own once it catches up. "This chat has changes from a newer version of Bearly. Update Bearly to keep using it." means this copy of the app is out of date.
 
@@ -1951,7 +2053,7 @@ HTML: [https://bearly.ai/docs/manual/chat/settings/](https://bearly.ai/docs/manu
 
 > Every Bearly chat setting explained, including This chat versus New chats, which setting wins when projects and organizations set their own, Response Style, Reasoning Effort, Execution Mode (Classic or Code Mode), Temperature, Instructions, Language, Web Search, how long conversations are kept, Memories, Personalization, and how Bearly tells the AI today's date.
 
-Each chat has its own model, reply language, style, reasoning level, instructions, and memory settings. You can change them for the chat in front of you, set defaults for every chat you start later, and tell Bearly about yourself once so every chat can use it. This page covers every chat setting and how they combine with project and organization settings.
+Each chat has its own model, reply language, style, reasoning level, instructions, and memory settings. You can change them for the chat in front of you, set defaults for new and existing chats that use them, and tell Bearly about yourself once so every chat can use it. This page covers every chat setting and how they combine with project and organization settings.
 
 ## Open chat settings
 
@@ -1967,7 +2069,7 @@ The sliders button in the composer holds quick per-chat switches: **Web**, **Sty
 
 ## This chat and New chats
 
-**This chat** ("Applies to this chat only") changes only the open chat: "Settings for this conversation only. Changes here don't affect other chats." **New chats** ("Applies to every new chat") sets the starting point for chats you start later: "These settings apply to all new chats by default." Both have the same controls, grouped under **Model**, **Responses**, and **Context**:
+**This chat** ("Applies to this chat only") changes only the open chat: "Settings for this conversation only. Changes here don't affect other chats." **New chats** ("Applies to new and existing chats that use the defaults") sets the starting point for new chats and also affects existing chats that still use those defaults: "Changing a setting here also affects existing chats that use that default. Project chats use Project Settings instead." Both have the same controls, grouped under **Model**, **Responses**, and **Context**:
 
 | Group | Control | Options | New chats starts at |
 |---|---|---|---|
@@ -2047,11 +2149,11 @@ While the model reasons, the line under the answer reads "Thinking", and the rea
 | Option | What it does |
 |---|---|
 | **Classic** | "Bearly calls tools one at a time." The model asks for each call, sometimes several together, and reads every result before it decides the next step. |
-| **Code Mode** (default on personal accounts) | "Bearly writes code that runs many tool calls at once." The code makes the calls, then counts, matches, or adds up their results, and only what it works out goes back to the model. |
+| **Code Mode** (default) | "Bearly writes code that runs many tool calls at once." The code makes the calls, then counts, matches, or adds up their results, and only what it works out goes back to the model. |
 
 Code Mode makes a difference when a task needs many tool calls, such as reading 20 chats, pages, or files and then totaling, comparing, or listing what they say. Bearly finishes those tasks in far fewer model steps, so they take less time and use less of your plan. For a question that needs one or two tool calls, the two modes work about the same. How often Bearly writes code for a task also depends on the chat's model.
 
-On a personal account, new chats start in **Code Mode**. On an account that an organization manages, they start in **Classic**. Either way, the mode you select in a chat is saved for that chat, and a chat you started earlier keeps the mode it had.
+New web chats start in **Code Mode** by default. Existing chats keep their current mode.
 
 
 
@@ -2273,13 +2375,13 @@ A voice call is a live conversation: you talk, Bearly answers out loud, and you 
 
 If the connection fails before the call starts, Bearly sends what you said as a normal message instead. The call bar shows "Voice couldn't connect. Sending what you said as a message…" and then "Voice couldn't connect, so what you said was sent as a message." If the message can't be sent, your words come back to the message box, or to the queue if you've already typed something there, so nothing you said is lost. This needs your organization to allow **Dictation** and **Cloud dictation**; without them, words said before a call that never connects aren't sent.
 
-**What you get:** a call card in the chat with the status, length, and model, and **Show transcript** with "You:" and "Bearly:" lines. Later typed messages in the chat can see that transcript. The card has no audio playback.
+**What you get:** a call card in the chat with the status, length, and model, and **Show transcript** with "You:" and "Bearly:" lines. In web calls, a Bearly reply you interrupted mid-sentence is marked "· Cut off" in the transcript. Later typed messages in the chat can see that transcript. The card has no audio playback.
 
 ### What Bearly can do during a call
 
 - **Run actions.** It works through the chat's tools one at a time. Each question can take up to 12 action rounds; past that Bearly answers with what it has, and the call stays open for your next question.
 - **Ask for approval.** The call bar shows "Approval needed". Some voice models accept spoken answers: "yes", "no", "don't ask me again" (the same as **This chat**), or "stop". Others need you to select the on-screen approval card. Connector sign-in always happens on screen.
-- **Use the chat so far.** A call starts with the chat's recent turns as background, so you can pick up a typed conversation by voice.
+- **Use the chat so far.** A call starts with the chat's recent turns as background, including what each side said in earlier calls in the chat (keeping the newest turns whole), so you can pick up a typed or spoken conversation by voice.
 - **Name its sources.** When Bearly looks something up during a call, it says where the information came from, such as "according to the planning memo", instead of reading out source markers or links.
 
 ### Ask Bearly to show you pictures
@@ -2310,6 +2412,7 @@ Your own **Zero Data Retention only** setting doesn't filter the voice models. W
 **Limits:**
 
 - A call ends after 30 seconds of silence, including while you're muted.
+- If you start a call while offline, it fails and ends right away with **Call failed** and "Voice connection failed."
 - If the connection stops making progress, the call ends with "Voice connection stalled."
 - Each call has a usage limit. When it's reached, the call bar shows "Voice limit reached" and the card says "This voice session reached its limit. Start a fresh one anytime." In most chats, the card reads **Call ended** instead.
 - In most chats, **Start voice call** is unavailable while Bearly is answering or messages are waiting to send; its tooltip reads "Voice can start once this reply finishes."
@@ -2343,7 +2446,7 @@ The live interpreter lets you hold a spoken conversation with someone who speaks
   alt="A Live interpreter card under the request Interpret for me, English and Spanish. The header reads Interpreting with a timer, then the English and Spanish pair with the swap arrows, a microphone button, and a red stop button. Below are You, English, and Them, Spanish, with Them highlighted as speaking. The transcript has an English column and a Spanish column: what each person said in their own language, and what Bearly spoke aloud in the other."
 />
 
-On a computer, the card shows the two languages side by side: what each person said, marked **You said** or **They said**, and what Bearly said, marked **Spoken aloud**. In a narrow window or on a phone, it shows one conversation: each line in the listener's language in large text with what was said under it, and **Mute** and **Stop** buttons that stay in view at the bottom of the chat while you talk. The status line under the microphone says what's happening, such as "Hearing Spanish · speaking English next".
+On a computer, the card shows the two languages side by side: what each person said, marked **You said** or **They said**, and what Bearly said, marked **Spoken aloud**. In a narrow window or on a phone, it shows one conversation: each line in the listener's language in large text with what was said under it, and **Mute** and **Stop** buttons that stay in view at the bottom of the chat while you talk. The status line shows what's happening on both wide and narrow screens, such as "Listening for English or Spanish" or "Hearing Spanish · speaking English next".
 
 **What you get:** a card in the chat with every finished line in both languages. Bearly doesn't keep the audio. Later typed messages in the chat can read the transcript, so you can ask for a summary, a list of what was agreed, or a reply to send.
 
@@ -2515,7 +2618,7 @@ Typing an item's exact label followed by a space or punctuation, such as `@web-s
 | Turn meeting mode on or off, from any page and even while typing | <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>M</kbd> | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>M</kbd> |
 | Dictate while you hold the key, with Bearly focused (push to talk) | Right <kbd>Shift</kbd> | Right <kbd>Shift</kbd> |
 
-To search your chats and files, select **Search chats** (the magnifier at the top of the sidebar); on a project's page and on **Routines**, **Prompt templates**, and **Meetings**, <kbd>⌘</kbd> <kbd>F</kbd> (<kbd>Ctrl</kbd> <kbd>F</kbd>) opens it too. Pressing the new-chat shortcut while you're already on a new chat puts the cursor in the composer and shows "You're already in a new chat". Right Shift is the default dictation key; change it in **Settings** → **Dictation** → **Keyboard shortcut**. See [Voice](https://bearly.ai/docs/manual/chat/voice.md). Meeting mode hides your chat and project names while you're on a call or sharing your screen; the command menu and the account menu turn it on and off too. See [Meeting mode](https://bearly.ai/docs/manual/capabilities/meetings.md#hide-chat-names-on-a-call-meeting-mode).
+To search your chats and files, select **Search chats** (the magnifier at the top of the sidebar); on a project's page and on **Routines**, **Prompt templates**, and **Meetings**, <kbd>⌘</kbd> <kbd>F</kbd> (<kbd>Ctrl</kbd> <kbd>F</kbd>) opens it too. Pressing the new-chat shortcut while you're already on a new chat puts the cursor in the composer and shows "You're already in a new chat". Right Shift is the default dictation key; change it in **Settings** → **Dictation** → **Keyboard shortcut**. See [Voice](https://bearly.ai/docs/manual/chat/voice.md). Meeting mode hides your chat and project names while you're on a call or sharing your screen; toggling it with the shortcut shows a brief "Meeting mode on" or "Meeting mode off" notice, and the command menu and the account menu turn it on and off too. See [Meeting mode](https://bearly.ai/docs/manual/capabilities/meetings.md#hide-chat-names-on-a-call-meeting-mode).
 
 Web browsers keep some key combinations for themselves, and some browsers use <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>M</kbd> for their own command. If a shortcut does something in your browser instead of in Bearly, use the matching button or the command menu, or use the desktop app.
 
@@ -2805,9 +2908,9 @@ Scholar searches an index of academic papers from preprint servers and the biome
 
 ## Council of Experts
 
-Council of Experts sends one self-contained question to two to five AI models at once. Each expert can search the web, read pages, search papers, and read documents you name, and Bearly then writes a synthesis that names where they agree and where they differ. It runs only when you type `/council`.
+Council of Experts sends one self-contained question to two to five AI models at once. Each expert can search the web, read pages, search papers, and read documents you name, and Bearly then writes a synthesis of their answers. The synthesis doesn't always say when one model disagreed, so read each tab before a decision that matters. It runs only when you type `/council`.
 
-**Use it when:** a decision is consequential, you want to see whether models agree on a claim, or you want competing recommendations side by side.
+**Use it when:** a decision is consequential, you want to see whether models agree on a claim, or you want competing recommendations to compare.
 
 **You need:** the **Pro** plan or higher. Admin control: **Council** (under **Collaboration**). At least two models that your plan and organization allow.
 
@@ -2827,7 +2930,7 @@ Council of Experts sends one self-contained question to two to five AI models at
 
 
 
-**What you get:** each model's full answer in its own tab, and a synthesis that names consensus and disagreement. In most chats, a very long answer is also saved to the chat's **Files** as "_model_ answer.md".
+**What you get:** each model's full answer in its own tab, and one synthesis underneath. In most chats, a very long answer is also saved to the chat's **Files** as "_model_ answer.md".
 
 **Limits:** one council per answer; another asks **Start another model run?** first. A council needs at least two experts to finish. If a model you chose isn't available in the chat, for example because your organization blocks it, another allowed model takes its place for that council; your saved **Council models** don't change. Each expert can take up to eight tool steps, and each answer is cut to 4,000 characters for the synthesis. The model list follows your plan and organization; with **Zero Data Retention only** on, it offers only zero-retention models. Experts can use Web Search, Read Site, Scholar, Search Docs, Read Doc, Scan Doc, and a YouTube video's transcript and saved claims check. They can't use Image Search, Deep Research, X, Maps, Weather, SEO data, Domain research, People Search, Best Pick, hotel search, company filings and economic data, the property, sanctions, and package lookups, the everyday lookups, or connectors. Search Docs isn't available in end-to-end encrypted chats.
 
@@ -3901,6 +4004,8 @@ Ask Bearly to delete a file it made in the chat and it asks first: **Delete "fil
 
 Open any file in the side panel to get its controls: a version dropdown for files Bearly has edited, **Copy** where the content can be copied, **Share file** (when sharing is allowed and you can edit the chat), and **Download**. PDFs add page arrows and **Zoom in** and **Zoom out**. On a phone, **Copy**, **Share file**, and the versions are under **More** (**…**). Each file opens in its own tab; close it with the tab's close button, or close the panel with **Close panel** or <kbd>Esc</kbd>. For documents previewed as PDF, **Download** lists the original first, such as **Word (.docx)**, **Excel (.xlsx)**, **PowerPoint (.pptx)**, or **Original (.odt)**, then **PDF**; choose the first for the editable file.
 
+In a shared chat or a shared project, downloading a file that can run programs or change settings when opened (such as an installer, script, shortcut, or disk image; not source files like `.py` or `.sh`) asks **Download _file name_?** (**Cancel** or **Download**). The dialog names the file's real extension and warns when a double extension or hidden characters make it look like an ordinary document.
+
 CSV files are editable in the side panel:
 
 
@@ -4049,7 +4154,7 @@ Translate Document translates an attached document into another language and ret
 
 **What you get:** a new Word file named after the original with the language added, shown as a file card in the chat.
 
-**Limits:** Word, PDF (scanned ones included), PowerPoint, Markdown, and plain text files; images, audio, video, and spreadsheets aren't translated. Only `.docx` keeps its formatting and layout—macro-enabled Word files (`.docm`) and Word templates (`.dotx`, `.dotm`) are translated from their extracted text. Up to 50 MB and about 100,000 characters of text (roughly 40 pages); documents with many formatting changes reach the limit sooner. A longer document is refused before anything is charged: split a Word file into smaller `.docx` files or a long PDF by page range, and translate each part. Translated text can wrap differently, so line breaks and page breaks may move. A read-only chat can't save the translation. A translation that fails, that the model declines, or that runs too long to finish saves no file, isn't charged, and isn't retried automatically. Each translation counts toward the 5 paid lookups one answer makes before it asks; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
+**Limits:** Word, PDF (scanned ones included), PowerPoint, Markdown, and plain text files; images, audio, video, and spreadsheets aren't translated. Only `.docx` keeps its formatting and layout—macro-enabled Word files (`.docm`) and Word templates (`.dotx`, `.dotm`) are translated from their extracted text. Up to 50 MB and about 100,000 characters of text (roughly 40 pages); documents with many formatting changes reach the limit sooner. A longer document is refused before anything is charged: split it into separate smaller files of at most about 100,000 characters each and translate each file. Translated text can wrap differently, so line breaks and page breaks may move. A read-only chat can't save the translation. When [**EU-hosted models only**](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only) is on (your personal setting or your organization's), Translate Document is refused and explains which setting blocked it, because it has no EU-hosted route. A translation that fails, that the model declines, or that runs too long to finish saves no file, isn't charged, and isn't retried automatically. Each translation counts toward the 5 paid lookups one answer makes before it asks; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
 
 **Runs in:** every app platform. Routines: yes, on a supported file in the routine's chat. Council experts: no.
 
@@ -4526,7 +4631,7 @@ Make a one-page trip summary with the three photos I attached as a header strip 
 - When a Page uses files from the chat or its project, such as images, saving embeds copies of them, so they also show in a downloaded copy. Images larger than 2,000 pixels on their longest side are scaled down to 2,000 first. Each file can be up to 10 MB and all embedded files together up to 25 MB; links to larger or unavailable files are removed and Bearly is told which.
 - A Page is saved to the chat. To save it into the chat's project, ask for that explicitly; you need write access to the project.
 - In a read-only chat you can view and download Pages but not change them.
-- A Page can save a file it makes, such as a CSV export, only when you select a button in it. Bearly asks first with **Save _file name_?** and the file's size; select **Save** to save it to your device. A file over 25 MB shows **Can't save _file name_** instead. Copying to your clipboard also works only from a click in the Page.
+- A Page can save a file it makes, such as a CSV export, only when you select a button in it. For an ordinary export, Bearly shows **Save _file name_?** and the file's size; select **Save** to save it to your device. If the file can run commands when opened, Bearly shows **Download _file name_?** and explains the risk; select **Download** only if you know who made the file and why. Hidden format characters are stripped from the saved name. A file over 25 MB shows **Can't save _file name_** instead. Copying to your clipboard also works only from a click in the Page.
 
 **Combines with:** [Run Python](https://bearly.ai/docs/manual/capabilities/data-and-code.md#run-python), which cleans and aggregates data that Bearly then bakes into the Page; [Charts](https://bearly.ai/docs/manual/capabilities/data-and-code.md#charts) for a quick chart without a full Page; [Visualize](https://bearly.ai/docs/manual/capabilities/data-and-code.md#visualize) to let Bearly choose between a Page and a static visual.
 
@@ -4573,8 +4678,8 @@ To share the whole conversation instead of one file, select **Share** in the top
 - **Unpublish** takes the link down after you confirm **Unpublish this page?** ("The link stops working for anyone who has it."). **Retry cleanup** appears if an unpublish didn't finish.
 - The link stays the same when you republish, rename the file, or change the audience. The address is built from the file name on the first publish, for example `mortgage-calculator-` followed by a short code, on bearly.sh.
 - Updates to a public link can take up to a minute to reach people who already opened it.
-- People on a **People and teams** link sign in to Bearly to open it.
-- Images, video, audio, and PDFs in a published Page show inline; other included files download.
+- People on a **People and teams** link sign in on `bearly.ai` to open it (Bearly never asks for sign-in on `bearly.sh`). Opening a private Page signed out redirects to `bearly.ai` ("This Page is private." and "Sign in with the email the owner shared it with."). If their browser blocks cookies for `bearly.sh`, Bearly shows **Allow cookies to open this Page.** ("You signed in, but your browser didn't keep the cookie this Page needs. Allow cookies for bearly.sh, then open the Page's link again."). Restricted Pages also tell search crawlers not to index them.
+- Images, video, audio, and PDFs in a published Page show inline; other included files download under a cleaned name with hidden, direction-reversing, and control characters removed (capped at 255 bytes).
 - Published Pages carry **Continue conversation in Bearly**. It opens a new draft chat with the Page's brief and a link to the source, ready for the reader to send. It never imports your original chat and never sends or spends anything on its own.
 
 **Limits:**
@@ -4779,9 +4884,11 @@ Imagine generates an image from your description. The result opens in an image e
 
 **What you get:** an image in the chat with **Copy image**, **Download**, and **View full size**. Full view shows the chat's images with arrows and thumbnails, plus **Copy image** and **Download**. Zoom by double-clicking, scrolling, or pinching, or with <kbd>+</kbd> and <kbd>-</kbd>; <kbd>0</kbd> resets the zoom, the arrow keys move between images, and <kbd>Esc</kbd> closes it.
 
-**Transparent backgrounds:** ask for one in the chat, for a logo, icon, sticker, or cutout, and Bearly makes a PNG with a transparent background. Only some models can do this, so Bearly switches to one that can, and the reply names the model it used. If you named a model that can't, the reply says so. If no model that can is available, Bearly tells you and offers the image on a plain background instead. With **Zero Data Retention only** on, yours or your organization's, that's always the case: only GPT Image makes transparent backgrounds, and it has no zero-retention route. The image editor's model buttons run exactly the model you pick and don't add transparency.
+**Transparent backgrounds:** ask for one in the chat, for a logo, icon, sticker, or cutout, and Bearly makes a PNG with a transparent background. Only some models can do this, so Bearly switches to one that can, and the reply names the model it used. If you named a model that can't, the reply says so. If no model that can is available, Bearly tells you and offers the image on a plain background instead. This also works with **Zero Data Retention only** on, yours or your organization's: only GPT Image makes transparent backgrounds, and it switches to its zero-retention version. The image editor's model buttons run exactly the model you pick and don't add transparency.
 
 **Limits:** there's no size or aspect-ratio setting; the output shape depends on the model. One answer makes up to 4 images or speech clips before it asks **Make more images or speech?**; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits). When Bearly runs an image request from the chat and the model's service fails, it switches to a backup model.
+
+When [**EU-hosted models only**](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only) is on and no EU-hosted model can make or edit your image, Bearly stops the request and explains whether your personal setting, your organization's rule, or unreadable privacy settings stopped it. If your privacy settings couldn't load, wait for them to reconnect before asking again. The explanation appears in **Steps** and on the failed image's thumbnail when the chat shows one.
 
 ## The image editor
 
@@ -4814,7 +4921,7 @@ Each click starts its own run, so you can start several models at once and compa
 
 **Limits:** only some models support **Change area** and **Extend edges**, and the editor marks the others with "No area edits". Models are also marked "Edits only", "Create only", "One input image", or "Up to N input images" when they can't do the current action. For area edits, the model uses your selection as a guide; it isn't guaranteed to leave every other pixel untouched.
 
-When **Zero Data Retention only** is on (your own setting or your organization's), the editor refuses models without zero data retention—for example, "GPT Image 2.6 Flare doesn't meet your Zero Data Retention only setting. Choose another model for this action." or "Your organization allows only Zero Data Retention models, and _model_ isn't one. Choose another model for this action." **Change area** and **Extend edges** still work with **Nano Banana 3** (under **Featured** for **Change area**, and under **All models** for **Extend edges**). If your organization's model policy also blocks every zero-retention model that supports area edits, the editor refuses them: "Your organization allows only Zero Data Retention models, and none of them can change just part of an image." or "… none of them can extend an image's edges."
+When **Zero Data Retention only** is on (your own setting or your organization's), the editor refuses models without zero data retention—for example, "Muse Image 1.0 doesn't meet your Zero Data Retention only setting. Choose another model for this action." or "Your organization allows only Zero Data Retention models, and _model_ isn't one. Choose another model for this action." **GPT Image** switches to its zero-retention version, so **Change area** and **Extend edges** work with it and with **Nano Banana 3** (under **Featured** for **Change area**, and under **All models** for **Extend edges**). If your organization's model policy also blocks every zero-retention model that supports area edits, the editor refuses them: "Your organization allows only Zero Data Retention models, and none of them can change just part of an image." or "… none of them can extend an image's edges."
 
 To edit from the chat instead, type `/edit-image` (**Touch Up**) and describe the change. If the chat has several images, type `@` and pick the one you mean under **Assets**.
 
@@ -4886,7 +4993,7 @@ Remove background cuts the subject out of a photo and saves it as a PNG with a t
 
 **What you get:** a new PNG named after the original with `-cutout` at the end, shown in the chat like an edited image. The original stays as it is.
 
-**Limits:** JPEG, PNG, and GIF photos up to 20 MB; Bearly first converts other formats your browser can open, such as WebP. Fine hair and glass edges are approximations. An image that's already transparent is refused before anything runs, and isn't charged. When the model declines a photo or can't separate the subject cleanly, no cutout is saved, nothing is charged, and Bearly doesn't retry on its own. Each cutout counts toward the 4 images or speech clips one answer makes before it asks.
+**Limits:** JPEG, PNG, and GIF photos up to 20 MB; Bearly first converts other formats your browser can open, such as WebP. Fine hair and glass edges are approximations. An image that's already transparent is refused before anything runs, and isn't charged. When [**EU-hosted models only**](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only) is on (your personal setting or your organization's), Remove background is refused because it has no EU-hosted route. When the model declines a photo or can't separate the subject cleanly, no cutout is saved, nothing is charged, and Bearly doesn't retry on its own. Each cutout counts toward the 4 images or speech clips one answer makes before it asks.
 
 **Combines with:** [Upscale](#upscale) before the cutout, and the [image editor](#the-image-editor)'s **Combine images** to place the cutout in a new scene.
 
@@ -5025,7 +5132,7 @@ Sound effects makes a short sound or ambience from a description: a door creakin
 
 **What you get:** a **Sound effect** card with your description, a player for each take with a waveform, and **Download**. **Make variations** (or **More versions**) asks for 3 more takes; **Edit prompt** puts the description in the message box so you can change it. When every take is in the chat's files, the card says **Saved to Files**; a take you delete shows "This take is no longer in Files."
 
-**Limits:** 1 to 30 seconds per take (6 by default), up to 3 takes per request, and descriptions up to 400 characters. Sound effects and ambience only: not music, songs, or speech; use [Text to speech](#text-to-speech) for a voice. The first sound after a quiet spell can take about 2 minutes while the sound model starts, and the reply shows "Warming up the sound model, about 2 minutes"; the wait itself isn't charged. A failed sound isn't retried automatically.
+**Limits:** 1 to 30 seconds per take (6 by default), up to 3 takes per request, and descriptions up to 400 characters. Sound effects and ambience only: not music, songs, or speech; use [Text to speech](#text-to-speech) for a voice. The first sound after a quiet spell can take about 2 minutes while the sound model starts, and the reply shows "Warming up the sound model, about 2 minutes"; the wait itself isn't charged. When [**EU-hosted models only**](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only) is on (your personal setting or your organization's), sound effects are refused before running—and rechecked before a warm-up retry—because they have no EU-hosted route; if your organization's policy turns off **Text to speech**, the reply says which policy refused it. A failed sound isn't retried automatically.
 
 **Combines with:** [Make Video](#make-video) and [Edit Video](#edit-video) for a clip's soundtrack, and [Text to speech](#text-to-speech) for a voiceover with ambience underneath.
 
@@ -5397,7 +5504,7 @@ For an audio or video file you already have, use [Transcribe](https://bearly.ai/
 
 Meeting mode hides your chat and project names while you're on a call or sharing your screen. It works anywhere in Bearly, not only on the Meetings page.
 
-**Turn it on or off** with <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>M</kbd> (<kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>M</kbd> on Windows and Linux), **Turn on meeting mode** in the command menu, or the account menu → **Turn on meeting mode**. While it's on, a **Meeting mode** pill sits at the top of the sidebar; select it to turn the mode off. The menus then read **Turn off meeting mode**. In some browsers the browser's own <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>M</kbd> command runs instead; use the command menu or the account menu there. On a phone, use the account menu.
+**Turn it on or off** with <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>M</kbd> (<kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>M</kbd> on Windows and Linux), **Turn on meeting mode** in the command menu, or the account menu → **Turn on meeting mode**. Toggling it with the shortcut shows a brief "Meeting mode on" or "Meeting mode off" notice. While it's on, a **Meeting mode** pill sits at the top of the sidebar; select it to turn the mode off. The menus then read **Turn off meeting mode**. In some browsers the browser's own <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>M</kbd> command runs instead; use the command menu or the account menu there. On a phone, use the account menu.
 
 **What it does:**
 
@@ -5828,7 +5935,7 @@ A chart of numbers that only exist in a native app's window.
 
 ---
 title: "Connect apps and add skills"
-description: "How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals."
+description: "How to connect Google Docs & Drive, Outlook, SharePoint, OneDrive, Microsoft Teams, other services, and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals."
 canonical: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills/"
 markdown: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md"
 ---
@@ -5837,7 +5944,7 @@ markdown: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md"
 
 HTML: [https://bearly.ai/docs/manual/capabilities/connectors-and-skills/](https://bearly.ai/docs/manual/capabilities/connectors-and-skills/)
 
-> How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
+> How to connect Google Docs & Drive, Outlook, SharePoint, OneDrive, Microsoft Teams, other services, and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
 
 Connectors give a chat another app's own tools: find a page in your workspace, read an issue, check a deployment. Skills give Bearly a reusable method for a kind of work, with instructions and, sometimes, scripts it can run on your computer. Both are set up once in **Settings** and then used by name in chats and routines.
 
@@ -5856,13 +5963,13 @@ A connector goes through three states:
 
 ### Add a built-in connector
 
-The **Built-in connectors** list offers Google Docs & Drive, Gmail & Google Calendar, Outlook Mail & Calendar, Notion, Linear, Calendly, Vercel, Cloudflare, GitHub, Stripe, Webflow, Atlassian, Sentry, and Intercom.
+The **Built-in connectors** list offers Google Docs & Drive, Gmail & Google Calendar, Outlook Mail & Calendar, SharePoint & OneDrive, Microsoft Teams, Notion, Linear, Calendly, Vercel, Cloudflare, GitHub, Stripe, Webflow, Atlassian, Sentry, and Intercom.
 
 
 
 1. Open the account menu at the bottom of the sidebar, select **Settings**, then **Connectors**.
 2. Under **Built-in connectors**, select **Add** beside the service — it moves to **Your connectors**, not yet signed in.
-3. Select **Connect** and finish the service's own sign-in in the window that opens — read the permissions it asks for before approving.
+3. Select **Connect** and finish the service's own sign-in in the window that opens — read the permissions it asks for before approving. Finishing sign-in shows "Signed in" ("Return to Bearly to finish connecting."); cancelling shows "Sign-in cancelled" in the tab and returns the row to **Connect**.
 4. Back in Bearly, the green dot shows it's connected.
 
 
@@ -5922,6 +6029,49 @@ Connect **Outlook Mail & Calendar** under **Settings** → **Connectors**, then 
 
 **Limits:** Outlook works in interactive chats only. Send drafts from Outlook. If Bearly detects an event changed since it was read, ask it to read the event before trying the update or deletion again. See the [Outlook connection guide](https://bearly.ai/docs/features/connectors.md#connect-outlook-mail--calendar) for action limits, approval choices, and how to revoke access.
 
+### Read Microsoft 365 files and Teams channels
+
+**Use it when** you want to find a document in **SharePoint & OneDrive** or check what people decided in a **Microsoft Teams** channel. Both connectors are read-only and work in interactive chats only.
+
+**You need** a Microsoft 365 work or school account. For Teams, your Microsoft 365 admin must approve access to channel membership and messages. If Microsoft blocks sign-in pending approval, try connecting again once your admin approves Bearly.
+
+
+
+1. Open **Settings** → **Connectors**. Select **Add** beside the connector you want, then **Connect**. Sign in separately for each connector, even if you already use Outlook in Bearly.
+2. When the green dot appears, open **Connectors** in your chat and select the service to make it **Active**.
+3. Ask about a file or channel. If Bearly asks to read from the service, review the action before approving it. Relevant content may go to your selected AI model.
+
+
+
+### SharePoint & OneDrive
+
+Ask Bearly to find a SharePoint site by name, list its document libraries, or search a library or your OneDrive by keyword. For example, “Find the travel policy in the Finance SharePoint site and summarize the rules for booking flights.”
+
+**What you get**
+
+Bearly can browse folders and answer questions about files you can open, including text files, PDFs, Word documents, Excel workbooks, and PowerPoint presentations.
+
+**File limits for both connectors**
+
+Microsoft converts Office files up to 2 MB to PDF. Bearly can read PDFs up to 4 MiB, including converted files. It reads the first 24,000 bytes of a text file and up to 24,000 characters of extracted PDF text. For a larger Office file, save the relevant pages as a smaller PDF.
+
+### Microsoft Teams
+
+Name the team and channel. For example, “In the Product team’s Launch channel, find posts about the release date and check the replies for changes.”
+
+**What you get**
+
+Bearly can read channel posts, replies, and files in the channel’s **Files** folder and its subfolders.
+
+Search by keyword, sender, or file name. Bearly checks one page at a time and returns the first matching reply per thread. If a page has no matches, ask Bearly to keep checking older posts. For more matches in a thread, ask it to read the rest of the replies.
+
+**Limits**
+
+- You can read standard channels in teams you belong to. Private and shared channels require direct channel membership, even if the channel is shared with your whole team.
+- Bearly reads up to 24,000 bytes per post or reply. The Teams connector can't read private chats, send messages, or open files outside the channel folder.
+
+**Combines with** [SharePoint & OneDrive](#sharepoint--onedrive) to compare a channel decision with a document stored elsewhere. Make both connectors **Active** in the same chat.
+
 ### Sign in on each device
 
 A connection belongs to the Bearly profile where you set it up: this browser, the desktop app, or the iOS app. It isn't copied to your other devices. Connect the service again on each one you use. Routines use the connections on the device that runs them; if a selected connector isn't connected there, the run says so.
@@ -5955,7 +6105,7 @@ You can save skills directly in your Bearly account so they work across the web 
 ### Built-in skills
 
 - **Visualize** — type `/visualize` and describe what you want to see. It turns an idea, layout, process, or dataset into a focused visual: an interactive planner or simulation when controls help, and a generated picture only when you ask for one.
-- **Bearly AI Models** — lets scripts Bearly writes call Bearly's models with a short-lived token: chat models, image generation, document text recognition, web search, HTML-to-PDF, and audio transcription. In Work locally and skill scripts, the token is supplied to each run automatically and lasts about five minutes. See the recipe [Classify a folder of files with Bearly's models](#classify-a-folder-of-files-with-bearlys-models).
+- **Bearly AI Models** — lets scripts Bearly writes call Bearly's models with a short-lived token: chat models, image generation, document text recognition, web search, HTML-to-PDF, and audio transcription. In Work locally and skill scripts, the token is supplied to each run automatically and lasts about five minutes. It carries your personal **Zero Data Retention only** and **EU-hosted models only** settings as well as your organization's rules. See the recipe [Classify a folder of files with Bearly's models](#classify-a-folder-of-files-with-bearlys-models).
 
 ### Create or import a skill in Bearly
 
@@ -5972,7 +6122,7 @@ Skills published by your organization in **Bearly Platform** → **Shared resour
 
 ### Install local skills and copy them to Bearly (desktop app)
 
-In the desktop app, expand **Add from this computer** under **Chat Settings** → **Skills** to browse **Skill repositories** or use **Install from source** (**Git** with **Add**, HTTPS **URL ZIP** with its **SHA-256**, or **Folder** with **Import Folder** or **Link Folder**). Read **Install third-party skill?** and select **I understand the risks** only for a source you trust.
+In the desktop app, expand **Add from this computer** under **Chat Settings** → **Skills** to browse **Skill repositories** or use **Install from source** (**Git** with **Add**, HTTPS **URL ZIP** with its **SHA-256**, or **Folder** with **Import Folder** or **Link Folder**). Read **Install third-party skill?** and select **I understand the risks** only for a source you trust. When you add a skill from **Git**, the result appears directly under **Add** and names the skill by its name.
 
 Under your skills list, desktop-installed skills show **This computer** and offer **Pause** / **Enable**, **Uninstall** or **Unlink**, and **Use on all your devices** (which copies up to 50 readable text files, 1 MB total, 100 KB per file to your Bearly account as **Yours · This computer**; edit locally and choose **Update copy** to sync changes).
 
@@ -6198,7 +6348,7 @@ Under **Repeats**, choose **Weekly** and pick the days, or **Monthly** and a **D
 Give each routine only what it needs. Under **Tools**, select **Plugin**:
 
 - **Bearly** → **Deep Research** ("Uses plan allowance") — each run does one full Deep Research report on the instructions and emails you the PDF. Choose the **Tier**: **Standard** needs the Analyst plan or higher, **Ultra** needs Research. The plan is checked when the run starts. See [Research](https://bearly.ai/docs/manual/capabilities/research.md).
-- **Connectors** — pick connected services. Each has a **Tools** setting: **All**, or **Read-only** to keep the run to tools that only look things up. Gmail & Google Calendar, Google Docs & Drive, and Outlook Mail & Calendar are available only in chats. Selected connectors are used without asking during runs. Connect them on the device that runs the routine; a run notes when one isn't connected there.
+- **Connectors** — pick connected services. Each has a **Tools** setting: **All**, or **Read-only** to keep the run to tools that only look things up. Gmail & Google Calendar, Google Docs & Drive, Outlook Mail & Calendar, SharePoint & OneDrive, and Microsoft Teams are available only in chats. Selected connectors are used without asking during runs. Connect them on the device that runs the routine; a run notes when one isn't connected there.
 - **Skills** — pick skills saved in Bearly (personal or organization) or local skills installed on the desktop. A local skill with scripts has **Allow scripts** ("Runs this skill's scripts unattended, with your Bearly token."). Leave it off unless you trust the skill to run without you.
 - **Manage connectors…** and **Manage skills…** open their settings. See [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
@@ -6296,14 +6446,14 @@ When a run couldn't use the browser, its note says why, for example: "It stopped
 Select a routine in the Routines list to open its page:
 
 - The header shows the name, the schedule and timezone, badges such as **Full access**, **Paused**, **Failing**, **Not installed**, or **Overdue**, **Edit** (**View settings** below Pro), and a **…** menu with **Open chat**, **Install on this device** or **Move to this device**, and **Delete**.
-- **Next run** says when the routine runs next, with **Run now** and **Pause**, and a timeline of recent and upcoming runs; select a past run on the timeline to open its result. **Run now** runs the last saved version right away on the device you're using, even if another device owns the schedule. It works in the desktop app; elsewhere it's unavailable ("Run it from the desktop app."). While a run is going, the card reads **Current run**, and on the device running it, **Stop run** stops that run and keeps the schedule. A paused routine shows why, with **Resume**; one that isn't installed anywhere offers **Install on this device** in the desktop app.
+- **Next run** says when the routine runs next, with **Run now** and **Pause**, and a timeline of recent and upcoming runs; select a past run on the timeline to open its result. **Run now** runs the last saved version right away on the device you're using, even if another device owns the schedule. It works in the desktop app; elsewhere it's unavailable ("Run it from the desktop app."). While a run is going, the card reads **Current run**, and on the device running it, **Stop run** stops that run and keeps the schedule. If another routine is already running on this desktop, a waiting routine shows **Queued** ("Starts when the routine running now finishes"). A paused routine shows why, with **Resume**; one that isn't installed anywhere offers **Install on this device** in the desktop app.
 - A line names where the routine posts: its chat, the chat's project if it has one, and the device that runs it. Select the chat or project to open it.
 - **Instructions** shows what the routine is told to do.
 - **Runs** lists each run, newest first: **Done**, **Stayed quiet**, **Failed**, **Skipped**, or **Didn't finish**, labeled **Catch-up run** or **Manual run** where it applies, with how long it took and why a run stayed quiet, was skipped, or failed. Select a run that reached the chat to jump to its result. Bearly keeps the last 30 runs of each routine.
 
 ## Manage your routines
 
-The Routines page lists your routines, with **New routine** at the top. Each row shows how the last run went, the schedule and device, and when it runs next, with **Paused** or **Not installed** when they apply. A row's **…** menu has **Run now** (desktop app) or **Stop run**, **Edit**, **Open chat**, **Pause** or **Resume**, **Install on this device** or **Move to this device**, and **Delete**.
+The Routines page lists your routines, with **New routine** at the top. Each row shows how the last run went, the schedule and device, and when it runs next, with **Queued**, **Paused**, or **Not installed** when they apply. A row's **…** menu has **Run now** (desktop app) or **Stop run**, **Edit**, **Open chat**, **Pause** or **Resume**, **Install on this device** or **Move to this device**, and **Delete**.
 
 - **Pause** stops the schedule and keeps the settings and history. **Resume** starts it again.
 - **Delete** asks to confirm: "The schedule stops everywhere. Its chat and past runs stay in your history." Select **Delete routine**.
@@ -6664,7 +6814,7 @@ Each action still shows in **Steps** as it happens. Cards that always ask, and t
 | **Run commands** | "Run shell commands and skill scripts on your computer." | Work locally commands, shown on the card; [skill scripts](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#skills), on a card titled with the skill and the script's path |
 | **Control your computer** | "Move the pointer, type and click in your apps." | [Computer Use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#computer-use): **Use your computer**, **Confirm this computer action** before a consequential step your request didn't cover, and **Use your keyboard and pointer briefly** |
 | **Use websites in your browser** | "Open sites, fill in forms and click in your signed-in browser." | [Bearly Browser](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#bearly-browser): **Let this chat use this site?**, **Confirm this Browser action**, **Allow this visual Browser action?**, **Save this website file to chat?**, **Run this website tool?**. [Chrome](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#control-chrome): **Read your Chrome tabs**, **Control Chrome**, **Use Chrome DevTools**; a higher level covers the lower ones |
-| **Use connected apps** | "Read and change data in Gmail, Calendar and your other connected apps." | [Connectors](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#connectors): **Allow** plus the connector's name; Gmail, Google Calendar, Google Docs & Drive, and Outlook Mail & Calendar cards such as **Create this Gmail draft?**, **Edit Google Doc?**, or **Create this Outlook draft?** |
+| **Use connected apps** | "Read and change data in Gmail, Calendar and your other connected apps." | [Connectors](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#connectors): **Allow** plus the connector's name; Gmail, Google Calendar, Google Docs & Drive, and Microsoft connector cards such as **Create this Gmail draft?**, **Edit Google Doc?**, **Create this Outlook draft?**, **Read from SharePoint & OneDrive?**, or **Read from Microsoft Teams?** |
 | **Send messages** | "Send email and texts beyond 3 in one reply." | **Send more messages?**; see [Per-reply limits](#per-reply-limits) |
 | **Spend from your plan** | "Paid lookups, images, speech, video and model runs beyond a reply's allowance." | The per-reply limit cards |
 
@@ -7018,7 +7168,9 @@ Details: [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), [Co
 | Block | Takes | Produces | Plan | Where | In Routines | Council experts |
 |---|---|---|---|---|---|---|
 | **Routines** (sidebar **Routines**, or ask in a chat) | A prompt, a schedule, and the tools you allow | One run per scheduled time in the routine's own chat, optionally emailed or texted to you | Pro | Manage anywhere; runs only in the desktop app | — | — |
-| **Connectors** (**Connectors** chip in the composer) | A service you connect, turned on for this chat | That service's tool results, such as issues, pages, records, messages, or calendar events | Any | All; services that need a sign-in can't be set up in the iOS app; npm servers need the desktop app | Selected connectors only. Gmail & Google Calendar, Google Docs & Drive, and Outlook Mail & Calendar are chat-only | No |
+| **Connectors** (**Connectors** chip in the composer) | A service you connect, turned on for this chat | That service's tool results, such as issues, pages, records, messages, or calendar events | Any | All; services that need a sign-in can't be set up in the iOS app; npm servers need the desktop app | Selected connectors only. Gmail & Google Calendar, Google Docs & Drive, Outlook Mail & Calendar, SharePoint & OneDrive, and Microsoft Teams are chat-only | No |
+| [SharePoint & OneDrive](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#sharepoint--onedrive) | A work or school account and a site, folder, or keyword | File listings and document text, read-only | Any with connectors | Web, phone browsers, desktop | No | No |
+| [Microsoft Teams](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#microsoft-teams) | A work or school account, admin approval, and a channel you belong to | Channel posts, replies, and files from the channel folder, read-only | Any with connectors | Web, phone browsers, desktop | No | No |
 | **Skills** (`@<name>` or `/skill-<name>`; built-ins **Visualize** and **Bearly AI Models**) | A skill's instructions, optional text reference files, and (on desktop) scripts | Whatever the skill makes; local scripts run on your computer | Any | Hosted skills (yours & org): Web, mobile web, Desktop; local skills & scripts: Desktop; built-ins: All | Yes, the ones you add to the routine | No |
 | **Bearly Browser** | Sites you approve | Page text, screenshots, clicks, typing, form submissions, and downloads saved to the chat (one file up to 50 MiB) | Any | Desktop | Only with the routine's **Browser access**, on the sites you list | No |
 | **Chrome control** | Your open Chrome tabs | Page text, screenshots, clicks, typing and form fills, console and network detail | Any | Desktop app (5.2.14 or later on Windows), with Chrome and the Bearly extension | No | No |
@@ -7112,7 +7264,7 @@ Check these before you plan a chain, and again when a step doesn't appear or sto
 
 | Plan needed | Blocks |
 |---|---|
-| Pro or higher | Routines, Council of Experts, Best Pick, choosing a voice-call model |
+| Pro or higher | Incognito chats, Routines, Council of Experts, Best Pick, choosing a voice-call model |
 | Analyst or higher | Deep Research (Standard), People Search |
 | Research or higher | Deep Research (Ultra) |
 
@@ -9343,7 +9495,7 @@ Projects have no public link. Only people you share with can open them.
 - Each upload shows **Waiting…**, "Uploading" with a percentage, then **Added**. You can cancel one in progress or dismiss a failed one. After upload, Bearly reads the file so chats can search it: the file shows **Reading…**, or **Couldn't read** with **Retry**. A file Bearly couldn't read stays saved, but chats may not be able to search it. If your account reaches its credit limit while Bearly is reading uploaded or synced files, the files stay saved, Bearly pauses reading the rest, and the tab shows the same credit-limit notice as chat. A file over 200 MB shows **Too large to read (over 200 MB)**, and a type Bearly doesn't read shows **This file type can't be read**; neither offers **Retry**, since trying again can't change it. Images, audio, and video aren't read as text and show no status.
 - **Search files** filters by name.
 - To work on several files, hover a file and tick its checkbox, or use <kbd>⌘</kbd>-click or <kbd>Shift</kbd>-click (<kbd>Ctrl</kbd>-click on Windows and Linux). A bar shows how many are selected, with **Select all**, **Clear**, and **Delete**.
-- Each file's **…** offers **Details**, **Download**, **Rename**, **Select**, and **Delete…**. **Details** opens a panel beside the list (a sheet on phones) with the file's size, type, and when it was added; **About this file** (topics, people, dates, and its text); its reading status, with **Get help** if a step failed; where it was synced from; **Download**; and delete.
+- Each file's **…** offers **Details**, **Download**, **Rename**, **Select**, and **Delete…**. **Details** opens a panel beside the list (a sheet on phones) with the file's size, type, and when it was added; **About this file** (topics, people, dates, and its text); its reading status, with **Get help** if a step failed; where it was synced from; **Download**; and delete. In a shared project, downloading a runnable file (such as an installer, script, shortcut, or disk image; not source files like `.py` or `.sh`) asks **Download _file name_?** (**Cancel** or **Download**), naming the real extension and warning if a double extension or hidden characters make it look like a document.
 
 To keep a file from a chat in the project, ask in a chat that's in the project, for example "Copy budget.xlsx into this project". Bearly saves a copy on the **Files** tab and shows it in the chat with the project's name under the file. The original stays in the chat. You need Writer access, and each file can be up to 100 MB. Project files aren't end-to-end encrypted, so when you copy a file out of an end-to-end encrypted chat, Bearly tells you the project copy is a regular project file.
 
@@ -9362,11 +9514,13 @@ Keep a folder on your computer copied into the project.
 1. On the **Files** tab, select **Sync a folder** — "Files in the folder are added to this project and kept up to date while the desktop app is open on this device."
 2. Select **Choose folder…** and pick the folder.
 3. Optional: list **Only these file types** as comma-separated extensions (leave it empty to sync every file), set **Skip files larger than** (1 to 1000 MB, default 100 MB), and turn on **Remove files deleted from the folder** so a file deleted from the folder is removed from the project too.
-4. Select **Start syncing**.
+4. Select **Start syncing** — Bearly runs the first sync pass right away, then keeps checking every 10 minutes while the desktop app is open on this device.
 
 
 
 Synced folders are listed above the files, each with the device it syncs from and when it last synced. On this device, a folder has a sync-now button and **…** → **Edit…** or **Delete…** ("Delete this synced folder?"; files already synced stay in the project). Folders synced from another device show that device's name and can only be deleted from here.
+
+A synced folder only runs automatically on the device that set it up. After you sign out and back in, or if a collaborator added a synced folder row matching this computer, Bearly holds it and shows **A folder sync is waiting** ("A folder sync for _path_ on this computer is waiting. Resume only if you set this up yourself — its files will upload to this project.") with **Resume** (which starts a pass right away) and **Not now**.
 
 ## Sharing tab
 
@@ -9412,7 +9566,9 @@ Each lockable field has a lock button beside it. Its tooltip names the field, su
 
 ### Skills
 
-"Skills available to chats in this project." Writers and Owners can add or remove project Skills when their policy allows adding Skills. Otherwise the section says "Your policy lets you use shared Skills, but not add or remove them." or "Only project writers and owners can change project Skills." See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
+"Skills available to chats in this project." Writers and Owners can add or remove project Skills when their policy allows adding Skills. Otherwise the section says "Your policy lets you use shared Skills, but not add or remove them." or "Only project writers and owners can change project Skills."
+
+In a shared project on the desktop app, a local skill configured by a project collaborator doesn't install automatically: Bearly asks once per device with **Install this project's skill?** (or **Install this project's skill? This one needs extra care.** if the source isn't HTTPS) and **Not now** or **Install**, and refuses local or network-share (`file://`, bare local, or UNC) paths. If an install fails after you approve it, the row shows **Couldn't install here** with a plain reason, and Bearly tries again while the skill isn't paused. See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
 ### Your chat settings
 
@@ -9575,7 +9731,7 @@ An organization holds your members, groups, and policies in one place. Admins ad
 | | Unmanaged | Managed |
 | --- | --- | --- |
 | Who sets it up | Anyone can create one | Bearly sets it up for your email domain after you request it with **Upgrade to Managed** |
-| Members | Added by an admin, active right away | Same, plus people on your email domain can join automatically |
+| Members | Added by an admin. Someone whose email isn't on your organization's own domain gets an [invitation](#invitations) to accept | Added by an admin, active right away, plus people on your email domain can join automatically |
 | Groups, shared projects, access banner, audit log | Yes | Yes |
 | Seat billing | Yes, when offered | Yes, unless Bearly provides your plan directly |
 | Policies, spending limits, usage reports | No (**Policies** shows **Managed only**) | Yes |
@@ -9703,7 +9859,7 @@ Turn on **Zero Data Retention only** to hold everyone on your managed domain to 
 Under the switch, "Not available while this is on:" lists what members lose:
 
 - Chat models without a Zero Data Retention version. For example, on November 23, 2026, this read "Chat models: Fable 5.2, Muse Spark 1.3, Muse Ember, Gemini 4 Carbon and Gemini 4 Neon".
-- "Images from GPT Image and Muse Image"
+- "Images from Muse Image"
 - "Gemini text-to-speech voices"
 - "Voice calls on GPT-Live, GPT Realtime and Gemini Live. On paid plans, calls use Grok Voice instead."
 
@@ -9711,7 +9867,7 @@ Under the switch, "Not available while this is on:" lists what members lose:
 
 - **Settings** → **Privacy and security** shows **Zero Data Retention only** on and locked, with "Your organization requires this." Their own choice is kept, and applies again if you turn the switch off.
 - The model picker says "Your organization allows only ZDR models · Some models hidden", with no **Change**. A chat set to a hidden model answers with an allowed one. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md#when-models-are-hidden-or-locked).
-- Images are made with zero-retention models, and the reply says why when you named another one. Transparent backgrounds aren't available, and Bearly says so: "Your organization allows only Zero Data Retention models, and none of them can make a transparent background." **Change area**, **Extend edges**, and masked edits still work with **Nano Banana 3** unless your policy blocks it too. See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md).
+- Images are made with zero-retention models, and the reply says why when you named another one. **GPT Image** switches to its zero-retention version, so transparent backgrounds, **Change area**, **Extend edges**, and masked edits keep working. If your policy blocks GPT Image, Bearly refuses a transparent background: "Your organization allows only Zero Data Retention models, and none of them can make a transparent background." If it also blocks **Nano Banana 3**, edits to just part of an image are refused too. See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md).
 - Read aloud and Voice Studio use only the **OpenAI** and **AssemblyAI** voice engines.
 - Voice calls use Grok Voice, whatever voice model the member picked. Grok Voice needs a paid plan, so members on the Free plan can't start a call. See [Voice calls](https://bearly.ai/docs/manual/chat/voice.md#voice-calls).
 - Deep Research runs as Bearly's own research on zero-retention models: it starts right away, with no plan to review, no tiers, and no PDF or email. A Deep Research card made before you turned the switch on, and a routine's **Deep Research**, can't run: "Your organization allows only zero-data-retention models, and this model isn't one." A run already going finishes. See [Deep Research under Zero Data Retention only](https://bearly.ai/docs/manual/capabilities/research.md#deep-research-under-zero-data-retention-only).
@@ -9771,17 +9927,37 @@ Admins see **Members** as a list with each person's role, policy, and badges suc
 1. Select **Add member** and enter a **Name** and **Email**.
 2. Turn on **Organization admin** only for someone who needs full management permissions.
 3. For an email on your managed domain, pick a **Policy** (the default policy is preselected) and, optionally, a **Limit** that overrides the policy's spending limit.
-4. Select **Add Member** — the person is a member right away.
+4. Select **Add Member** to add the person right away. If you see **Send invitation** instead, select it to invite them.
 
 
 
-Admins add members directly. There's no invitation for the person to accept. If the email already belongs to a member, Bearly says "A member with this email already exists."
+If the email already belongs to a member, Bearly says "A member with this email already exists."
+
+### Invitations
+
+You can add people directly if their email matches your organization's managed or verified domain. If Bearly set up a managed domain for your organization, you can only add people on that domain.
+
+Otherwise, people whose addresses fall outside your organization's verified domains get an invitation. They become members only when they accept. Until then, they can't use a seat or appear in the member list.
+
+**What admins see:** **Invitations** ("They become members when they accept.") below the member list on **Members**, with each address, an **Admin** badge for admin invitations, and "Invited _date_". Select **Cancel** to withdraw a pending invitation; you can invite the address again right away. When someone declines, their row shows **Declined** and "You can invite them again _date_". Bearly waits 30 days after a decline before the organization can invite that address again, and after a second decline it can't invite them again ("You can't invite them again"). Each admin can send up to 50 invitations a day across all their organizations, or 500 from an organization that pays for seats or has a plan from Bearly.
+
+**What the invited person sees:**
+
+
+
+1. Look for the invitation on the **Organizations** page in Bearly. You may also get an email titled "You're invited to an organization on Bearly". Select **View invitation** in the email to open that page. If an admin cancels and invites you again within 24 hours, check Bearly for the new invitation. You won't get a second email from that organization during that time.
+2. When Bearly opens, a dialog asks **Join _organization_?** with what joining means: "If you join, its members can see your name and email address and share chats and projects with you. Your own chats stay private. You can leave at any time." An admin invitation adds that they could manage its members, billing, and settings. Several invitations show as a list, each with **Decline** and **Join**.
+3. Select **Join organization** (or **Join**) to become a member, or **Decline**. Closing the dialog answers nothing: the invitations stay at the top of the **Organizations** page under **Invitations** ("You're only added to the ones you join. You can leave at any time.").
+
+
+
+If the organization cancelled the invitation, closed, or can no longer add that person, answering says why, for example "This invitation is no longer open." Someone who doesn't recognize an invitation can decline it or ignore the email; nothing changes until they join. After joining, they can leave from [Your membership](#your-membership).
 
 ### Bulk add members
 
 Select **Bulk add members**, then **Select CSV File** under **Upload CSV File**. The file needs two columns, name and email, in either order, and a header row is detected automatically. **Ready to Add Members** shows who will be added, who already exists, and the current count. On a managed organization, pick a **Policy** for everyone in the file (the default policy is preselected). It's saved on each new member, so changing the default policy later doesn't change them; **No Policy** leaves them on the organization's default.
 
-**Sync Mode** ("Remove members not in CSV") treats the file as the full roster and lists members who will be removed. The button changes to **Add _N_ Members**, **Add _N_ & Remove _N_**, or **Remove _N_ Members**. Results show Added, Removed, Skipped, and Errors. On a managed organization, every email must use the managed domain.
+**Sync Mode** ("Remove members not in CSV") treats the file as the full roster and lists members who will be removed. The button changes to **Add _N_ Members**, **Add _N_ & Remove _N_**, or **Remove _N_ Members**. Results show Added, Removed, Skipped, and Errors, plus **Invited** when some addresses got an [invitation](#invitations) instead. An address that declined an invitation from your organization is listed under Errors: "They declined an invitation from this organization, so it can't invite them again yet." On a managed organization, every email must use the managed domain.
 
 ### Edit or remove a member
 
@@ -9903,6 +10079,7 @@ Where two switches use the same service, the servers allow it while either one i
 | **Work locally** | Allow members to use local shell, file-reading, writing, and editing tools. | Local files and commands in the desktop app | — | Follows default |
 | **Computer Use** | Allow members to let Bearly inspect and control local desktop apps. | Computer Use in the desktop app | — | Follows default |
 | **Browser** | Allow members to use the isolated Bearly Browser. | Bearly Browser in the desktop app | — | Follows default |
+| **Overnight desktop updates** | Let the desktop app restart overnight to install an update it has already downloaded. Turn off if your IT manages Bearly updates. | Shown only in the organization's default policy, and applies to everyone whose email address is on your organization's domain, whatever policy they're on. On: starting with desktop 5.2.16, a Mac desktop app nobody has used for an hour may restart between 1 and 5 AM to install an update it already downloaded ([Updates](https://bearly.ai/docs/manual/get-bearly.md#updates)). Off: it waits for the person to select **Update** | — | On |
 | **Chrome extension browser** | Allow members to let Bearly inspect and control their regular Chrome profile. | Chrome control. The desktop **Chrome extension** pane shows **Disabled by your workspace** when off. | — | Follows default |
 | **MCP Connectors** | Allow members to connect external MCP services. | Connectors and the **Connectors** pane | — | Follows default |
 | **Personal MCP servers** | Allow members to add and use their own custom HTTPS and npm MCP servers. | Members' own custom servers | MCP Connectors | On |
@@ -10004,7 +10181,7 @@ Usage is on Bearly Platform's **Usage** page: spend and requests across Chat, th
 
 **You need:** the admin role.
 
-The **Audit log** ("Changes people made to this organization, newest first.") is a tab in Chat and a page in Bearly Platform. It lists changes to the organization, settings, agent access, policies, members (added, edited, removed, suspended, resumed), billing, identity, groups, and projects (access removed or deleted), with **Load more** for older entries. Entries show what changed, such as a spending limit or feature controls, with before and after values. On a computer, hover over a time for the full date. History starts from when the log was added, so older changes aren't listed. An empty log reads "No organization changes recorded yet."
+The **Audit log** ("Changes people made to this organization, newest first.") is a tab in Chat and a page in Bearly Platform. It lists changes to the organization, settings, agent access, policies, members (added, edited, removed, suspended, resumed), invitations (sent, declined, cancelled), billing, identity, groups, and projects (access removed or deleted), with **Load more** for older entries. Entries show what changed, such as a spending limit or feature controls, with before and after values. On a computer, hover over a time for the full date. History starts from when the log was added, so older changes aren't listed. An empty log reads "No organization changes recorded yet."
 
 The log also lists two things that aren't settings changes:
 
@@ -10082,7 +10259,7 @@ Organization admins who open their organization's page in Bearly see a summary, 
 - **Top spenders this month**: the five biggest spenders, such as members or service accounts, with **See usage on Platform**. With no spend yet: "No spending yet this month."
 - **Recent activity**: the last five audit log entries, with **See audit log on Platform**.
 - **Access**: whether the API and CLI are on. Select it to open the switches on **Policies**.
-- **Invite**: **Add member** adds someone by email.
+- Under **Invite**, select **Add member** to add someone directly or send an [invitation](https://bearly.ai/docs/manual/organizations.md#invitations).
 
 Each section loads on its own. If one can't load, it says so, with **Try again**. Group admins and members don't see this summary.
 
@@ -10342,9 +10519,10 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 
 **Limits:**
 
-- It covers the language models that write and work in your chats, including the models Bearly uses inside chat tools such as Council's experts. Council can offer fewer experts when it's on.
+- **Claude Opus 5.6** has a **Standard** badge. Anthropic retains its prompts and replies for 30 days when you use it through Bearly. The picker hides it when **Zero Data Retention only** is on. See [Anthropic's model-specific retention rules](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#model-specific-data-retention-requirements).
+- It covers the language models that write and work in your chats, including the models Bearly uses inside chat tools such as Council's experts, as well as scripts running inside Bearly with the **Bearly AI Models** token. Council can offer fewer experts when it's on.
 - It also covers text to speech: Read aloud and Voice Studio use only the **OpenAI** and **AssemblyAI** voice engines, which have zero data retention, and the other engines are refused. If your organization's policy doesn't allow either of those engines, speech isn't made: "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created."
-- It also covers image and video models. Image tools and the image editor use only zero-retention models: if you or Bearly name one that isn't, such as GPT Image, the image is made with a zero-retention model and the reply says why, and the image editor names the model: "GPT Image 2.6 Flare doesn't meet your Zero Data Retention only setting. Choose another model for this action." Only GPT Image makes a transparent background, so with the setting on Bearly says "No image model that meets your Zero Data Retention only setting can make a transparent background." and offers a plain background. Changing just part of an image (**Change area**, **Extend edges**, or a masked edit in the chat) works with **Nano Banana 3**, which has zero data retention; if your organization's model policy also blocks it, Bearly says no model that meets the setting can do that. Remove background still works.
+- It also covers image and video models. Image tools and the image editor use only zero-retention models: if you or Bearly name one that isn't, such as Muse Image, the image is made with a zero-retention model and the reply says why, and the image editor names the model: "Muse Image 1.0 doesn't meet your Zero Data Retention only setting. Choose another model for this action." **GPT Image** switches to its zero-retention version when the setting is on, so transparent backgrounds still work. If that version is busy or fails, the chat's image tools can make the image with another zero-retention model, and the reply says which one. If it refuses the request, or you picked the model in the image editor, Bearly shows the error. Neither goes to a service that keeps data. Changing just part of an image works with **GPT Image** and **Nano Banana 3**: the chat uses Nano Banana 3 unless you name a model, and **Change area** and **Extend edges** offer both. If your organization's model policy blocks the models an action needs, Bearly says no model that meets the setting can do it. Remove background still works.
 - It also covers transcription: dictation, meeting transcripts, and transcribing audio and video files use only zero-retention transcription models. Every transcription model Bearly offers has zero data retention, so all of them keep working with the setting on.
 - It doesn't cover text extraction from files, voice calls, or other tool services. Deep Research, People Search, Scholar's academic web search, YouTube search, and reading web pages also reach their usual services.
 - The [live interpreter](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter) doesn't need it: every session runs on a zero-retention model, with the setting on or off.
@@ -10381,7 +10559,9 @@ Turn on **EU-hosted models only** to run chat models, OCR (reading text from PDF
 **Limits:**
 
 - Bearly's servers, database, files, and backups are in the US. Requests pass through the US, so this switch changes where models process requests and provides no EU data residency.
-- Fable, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Translating a document into a Word file, sound effects, and background removal are off for the same reason. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
+- Claude Opus 5.6, Fable, Gemini Helium, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Translating a document into a Word file, sound effects, and background removal are off for the same reason, under both your personal setting and an organization rule. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
+- Image generation and edits need an eligible EU-hosted image model. If none can run your request, Bearly explains whether your personal setting, your organization's rule, or unreadable privacy settings stopped it. See [Make images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#imagine).
+- Scripts running inside Bearly with the **Bearly AI Models** token follow your personal **EU-hosted models only** setting as well as any organization rule.
 - GPT 6.3 Astra can't listen to attached audio files on its EU host. It uses transcription to read them instead.
 - Only the organization switch moves Memory processing to the EU. Outside tools such as web search can still run in the US unless an organization admin turns on **Also turn off outside tools**.
 - With **Also turn off outside tools** on, outside tools without an EU or EEA source are refused. Maps and Weather keep working: Maps comes from TomTom's EU service and covers finding places and addresses, place details, and driving, walking, and cycling routes and travel times. Weather comes from MET Norway, the Norwegian Meteorological Institute in Oslo, and covers current conditions and forecasts. Place reviews and ratings, transit directions, fuel prices and EV charger availability, search along a route, weather alerts, air quality, pollen, and past weather are unavailable. The iOS app refuses Maps and Weather under this option.
@@ -10768,7 +10948,7 @@ When a deletion is pending, **Account deletion scheduled** shows the date and ti
 
 ### Billing
 
-Your **Current Plan** card (**Manage billing**, **Restore**, **Cancel**, or **Reactivate**, and **Don't pause** or **Resume now** while a monthly plan is paused), **Credit Boost** on eligible plans, and the plan picker with **Monthly** and **Yearly** (**17% off**), hidden during a pause. Seat holders also see their organization seat. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
+Your **Current Plan** card (**Manage billing**, **Restore**, **Cancel**, or **Reactivate**, and **Don't pause** or **Resume now** while a monthly plan is paused), **Credit Boost** on eligible plans, and the plan picker with **Monthly** and **Yearly** (**17% off**), hidden during a pause. On the web and in the desktop app, **Pay with crypto** opens the checkout for a year of Pro in Bitcoin or Monero, and **Redeem a code** adds a code you bought to this account; see [Pay with Bitcoin or Monero](https://bearly.ai/docs/manual/plans-and-credits.md#pay-with-bitcoin-or-monero). Seat holders also see their organization seat. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
 ### Usage
 
@@ -10798,7 +10978,7 @@ Each organization you belong to has a row here. Selecting one closes Settings an
 
 ### New chats
 
-"These settings apply to all new chats by default." It has the same rows as **This chat**, plus **Recommended** under **Model**, which is the default and lets Bearly choose. Defaults: **Response Style** Normal, **Memories** Auto, **Web Search** Auto. In a project chat this pane reads "Default settings are not available in project chats. Use Project Settings to configure." Saved to your account. See [Projects](https://bearly.ai/docs/manual/projects.md).
+"Applies to new and existing chats that use the defaults" — "Changing a setting here also affects existing chats that use that default. Project chats use Project Settings instead." It has the same rows as **This chat**, plus **Recommended** under **Model**, which is the default and lets Bearly choose. Defaults: **Response Style** Normal, **Memories** Auto, **Web Search** Auto. In a project chat this pane reads "Default settings are not available in project chats. Use Project Settings to configure." Saved to your account. See [Projects](https://bearly.ai/docs/manual/projects.md).
 
 ### Permissions
 
@@ -10916,7 +11096,9 @@ The list refreshes on its own while it's open.
 | --- | --- |
 | **Your connectors** | "Connect services and MCP servers to use their tools in chats and Routines." Servers your organization supplies show "Managed by your team policy". |
 | **Add custom MCP server** | Adds a server by HTTPS address, or an npm package in the desktop app |
-| **Built-in connectors** | "Add a preconfigured service, then connect your account." Includes Notion, Linear, GitHub, Google Docs & Drive, Outlook Mail & Calendar, and more, each with **Add**. Google Docs & Drive also has **Choose files** once connected |
+| **Built-in connectors** | "Add a preconfigured service, then connect your account." Includes Notion, Linear, GitHub, Google Docs & Drive, Outlook Mail & Calendar, SharePoint & OneDrive, Microsoft Teams, and more, each with **Add**. Google Docs & Drive also has **Choose files** once connected |
+
+Use a work or school account to [connect Microsoft 365 files and Teams channels](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#read-microsoft-365-files-and-teams-channels). Each read-only connector requires a separate sign-in. Teams needs Microsoft 365 admin approval for channel membership and messages.
 
 See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
@@ -10993,7 +11175,7 @@ Appears only when your organization's policy turns on **Personal remote modules*
 | Setting | Where |
 | --- | --- |
 | Web, Scholar, Style, Reasoning, Memories, History for one chat | The sliders icon beside the composer. See [Chat settings](https://bearly.ai/docs/manual/chat/settings.md). |
-| **Execution Mode** for one chat: **Classic**, "Bearly calls tools one at a time.", or **Code Mode**, "Bearly writes code that runs many tool calls at once." New chats start in Code Mode on personal accounts and in Classic on accounts an organization manages. Applies from the next message. | The sliders icon beside the composer. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode). |
+| **Execution Mode** for one chat: **Classic**, "Bearly calls tools one at a time.", or **Code Mode**, "Bearly writes code that runs many tool calls at once." New web chats default to Code Mode unless your organization has turned it off. Applies from the next message. | The sliders icon beside the composer. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode). |
 | **Permissions** (**Ask first** or Full access, and **This chat** answers) for one chat | **Permissions** at the foot of the composer. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md). |
 | Project defaults and skills | The project's **Settings** tab. Sharing and passwords are on its **Sharing** tab, and folder sync on its **Files** tab. See [Projects](https://bearly.ai/docs/manual/projects.md). |
 | Organization members, policies, seats | Admins: account menu → **Bearly Platform**. Members: account menu → **Organizations**, or the organization's row in Settings. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md). |
@@ -11061,7 +11243,7 @@ Bearly's features pass work to each other through the chat: text in the conversa
 4. Check every block against the user's plan, device, organization, and chat type. If the chain will run on a schedule, use only the blocks that run in Routines.
 5. Write one prompt per step, and tell the user what to check before the next step.
 
-When a step reads or checks many things, such as every chat in a project, a list of pages, or a folder of files, and then totals or compares them, suggest checking that **Execution Mode** is set to **Code Mode** in the sliders menu before sending it. In Code Mode, Bearly writes code that runs many tool calls at once, so the step takes far fewer model steps. It applies from the next message, uses the same approvals and per-reply limits, and makes little difference to a request that needs one or two tool calls. New chats start in Code Mode on personal accounts and in Classic on accounts an organization manages. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+When a step reads or checks many things, such as every chat in a project, a list of pages, or a folder of files, and then totals or compares them, suggest checking that **Execution Mode** is set to **Code Mode** in the sliders menu before sending it. In Code Mode, Bearly writes code that runs many tool calls at once, so the step takes far fewer model steps. It applies from the next message, uses the same approvals and per-reply limits, and makes little difference to a request that needs one or two tool calls. New web chats default to Code Mode unless your organization has turned it off. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
 Prefer the shortest chain that reaches the result. When you show a combination, say why each step can feed the next, so the user can adapt it.
 
@@ -11200,13 +11382,13 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 | `402` | Your plan doesn't include the model, your allowance or credits can't cover the request, or a Free-plan check refused it. For a service-account key: your organization's API credit has run out, or the request is a kind API credit doesn't cover yet |
 | `403` | Your organization turned off the **Bearly API** for you, or its model policy or the key's model list blocks the model |
 | `404` | `model_not_found`: the model name is wrong, doesn't support that format, or isn't offered any more |
-| `429` | Your account already has its limit of requests running: 10, unless Bearly raised it. For an organization key: it reached its requests per minute, or it, its service account, its group, or the organization reached a monthly spending limit, which resets on the 1st |
+| `429` | Your account already has its limit of requests running: 10, unless Bearly raised it. For an organization key: it reached its requests per minute, or it, its service account, its group, or the organization reached a monthly spending limit, which resets on the 1st. When the model itself is rate limited upstream, Bearly returns `429` ("The model is rate limited. Retry after the delay in the Retry-After header.") with a `Retry-After` header |
 
 Other errors come from the model provider, passed through unchanged. [Handle errors and limits](https://bearly.ai/docs/api-access/errors-and-limits.md) has fixes for each one and a retry example.
 
 ## Scripts inside Bearly
 
-When Bearly writes and runs a script for you, in [Work locally](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#work-locally) or a skill script, the built-in **Bearly AI Models** skill lets that script call Bearly's models: chat models, image generation, document text recognition, web search, HTML-to-PDF, and audio transcription. The script gets a short-lived token, supplied to each run automatically and good for about five minutes; it works only for model calls. You don't create or paste an API key, and usage counts on your account. Your organization's policy applies to these calls just as it does in chat: if it turns off a feature such as **Images**, or turns off **Transcription**, **Meetings**, and **Cloud dictation** together, the script's request is refused before it runs or is charged, with a sentence such as "Your team's policy turns off image generation."
+When Bearly writes and runs a script for you, in [Work locally](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#work-locally) or a skill script, the built-in **Bearly AI Models** skill lets that script call Bearly's models: chat models, image generation, document text recognition, web search, HTML-to-PDF, and audio transcription. The script gets a short-lived token, supplied to each run automatically and good for about five minutes; it works only for model calls. You don't create or paste an API key, and usage counts on your account. The token carries your personal **Zero Data Retention only** and **EU-hosted models only** settings as well as your organization's policy: if a feature such as **Images** is off, or **Transcription**, **Meetings**, and **Cloud dictation** are all off, the script's request is refused before it runs or is charged, with a sentence such as "Your team's policy turns off image generation."
 
 ```text
 Use the Bearly AI Models skill. Write a script that reads every .txt file in this folder, asks a fast model for a one-line summary of each, and writes summaries.csv. Try 5 files first.
@@ -11351,6 +11533,8 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 |---|---|---|
 | **Tuning notes** in chat activity | Bearly is sending its team a note about a tool problem or a missing capability | Keep chatting; no action is needed |
 | "An error occurred. Please wait and try again." with **Get help** | The answer failed | Wait a moment, then select **Rerun with same model** under your message, or pick another model from the **Rerun** menu. **Get help** opens a support dialog |
+| "The connection dropped before the reply finished. Try again.", "The model service couldn’t finish this reply. Wait a moment, then try again.", "Bearly couldn’t finish this reply. Try again.", or "The model’s response couldn’t be used. Try again." | The connection, model service, or response failed before the reply finished | Wait a moment and select **Retry**, or rerun on another model from the **Rerun** menu |
+| "Image from _hostname_ not shown: this address isn't in your messages or anything Bearly read." | Bearly holds remote images in replies whose exact address hasn't appeared in your messages, a search result, or a page it read | Select **Show** if you recognize and trust the site |
 | "Unable to load message." | That message couldn't be shown | Open the command menu (<kbd>⌘</kbd> <kbd>K</kbd> or <kbd>Ctrl</kbd> <kbd>K</kbd>) and choose **Refresh Chat** |
 | "Queue paused — the last message failed." | Bearly stops the queue instead of sending into an error | Deal with the failed message, then select **Send now** on the next waiting one. The queue also restarts after a later answer finishes cleanly |
 | "Queue paused — usage limit reached." | You hit a usage limit | Wait for the reset or add credits (see [Usage limits and credits](#usage-limits-and-credits)), then select **Send now** |
@@ -11367,12 +11551,12 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | "Couldn't open this chat." with **Retry** | The chat couldn't load | Check your connection and select **Retry** |
 | "Waiting for this chat to sync." with **Retry** | The chat hasn't caught up with the server yet | Wait; it opens on its own once it catches up. Or select **Retry** |
 | "This chat has changes from a newer version of Bearly. Update Bearly to keep using it." | This copy of Bearly is older than one that already changed the chat | Reload the page, or update the desktop app |
-| **Message not sent** — "Your message is back in the message box. Try sending it again." | The message couldn't be sent | Send it again |
+| **Message not sent** — "Your message is back in the message box. Try sending it again." or "Bearly couldn’t save your message. Copy it from the message box, reopen the chat, and try sending it again." | The message couldn't be sent or saved | Send it again; if Bearly couldn't save it, copy your text, reopen the chat, and try sending again |
 | Bearly stops searching the web partway through an answer | Web Search runs at most twice per answer | Ask a follow-up, and the next answer can search again |
 | An answer has no web sources | The chat's **Web** setting is **Off**, which also removes `/web-search` | Open the sliders button and set **Web** to **Auto** |
 | Bearly seems to forget the start of a long chat | Once a chat is long, Bearly shortens older tool results and long earlier messages, then drops the oldest messages if that isn't enough | Ask Bearly to [search earlier messages](https://bearly.ai/docs/manual/chat/answers.md#search-earlier-messages) for a word you remember, restate the key facts, or start a new chat with a short summary of this one. If this chat's sliders menu shows **History**, you can also choose **Agentic (Compaction)**; "Conversation compacted so you can keep going" is normal there. See [Long conversations and History](https://bearly.ai/docs/manual/chat/settings.md#long-conversations-and-history) |
 | A task that reads or checks many things, such as every chat in a project, takes a long time, with one tool call after another in **Steps** | The chat's **Execution Mode** is **Classic**, which calls tools one at a time | Open the sliders button, set **Execution Mode** to **Code Mode**, and send the request again. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode) |
-| A new chat shows **Code Mode** under **Execution Mode** and you didn't select it | Code Mode is the default for new chats on personal accounts | Nothing to fix. To use Classic in a chat, open the sliders button and set **Execution Mode** to **Classic**; the choice is saved for that chat. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode) |
+| A new chat shows **Code Mode** under **Execution Mode** and you didn't select it | Code Mode is the default for new web chats | Nothing to fix. To use Classic in a chat, open the sliders button and set **Execution Mode** to **Classic**; the choice is saved for that chat. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode) |
 | **Execution Mode** shows a lock and can't be changed | Your organization turned off **Code Mode**; hover the lock to see "Set by your team's policy" | Ask your organization's admin |
 | The AI used a different file or tool than you meant | It chose on its own | Name the file with `@` and the tool with `/` or `@`. See [Write, attach, and send](https://bearly.ai/docs/manual/chat/compose.md#reference-tools-files-and-skills) |
 
@@ -11387,6 +11571,7 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | "Free AI is back on _date_ at _time_." | The Free plan's monthly allowance is used up. It resets at 00:00 UTC on the 1st, shown in your time zone | Wait for the date shown, or select **Go Pro** |
 | "You've used most of today's free AI. It's back at _time_." | You've used three quarters or more of today's Free allowance | Keep going until the limit, or select **Go Pro** |
 | "Free AI works with personal email addresses like Gmail, iCloud, Outlook and Proton. Go Pro for $20 a month to use Bearly with this address." | Free covers personal email providers and school addresses, and this account's address is neither | Select **Go Pro**, or use Free from an account with a personal or school address |
+| **Free AI isn't available for your domain** — "Your team's domain doesn't qualify for free AI requests. A paid seat removes this limit — ask your admin about adding one. If something seems wrong, contact support@bearly.ai." | Your managed-team account's domain isn't eligible for free AI requests | Select **Email admin** to ask about a paid seat, **View Allowance** to see your current allowance, or email support@bearly.ai if something looks wrong |
 | "Free AI doesn't work over a VPN or cloud network. Turn off your VPN to keep going free, or go Pro to use Bearly from any network." | Free requests can't come from a VPN or a cloud provider's network | Turn off the VPN and send the request again, or select **Go Pro** |
 | "This request tripped our free-plan checks. Go Pro to continue, or email support@bearly.ai if we've misread it." | Another Free-plan safety check flagged the request | Email support@bearly.ai if it's a mistake, or select **Go Pro** |
 | "You've used your plan credits. Buy a boost to keep going, or upgrade your plan." | Your paid plan's credits are used up | Choose a Credit Boost amount in the message, or **Upgrade Plan** |
@@ -11407,6 +11592,9 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | "Pausing isn't available for your plan right now. Refresh the page to see your options." | Your plan changed after **Before you go** opened | Close it and select **Cancel** again to see the current options |
 | "Your pause changed while this page was open, so nothing was changed or charged. Your options are up to date now." | The pause started, or was taken off on another device, while **Billing** was open | Use the button the **Current Plan** card shows now |
 | "Team seat access is blocked until an admin fixes the payment. Every team admin has been notified." | Your organization's payment is past due | Ask an organization admin to fix the payment |
+| "This account renews a plan by card.", "This account renews a plan through Google Play." or "This account pays for a plan through the App Store." when you redeem a crypto code | A code can't be redeemed while another plan is set to renew. An App Store plan counts until it ends | Cancel the card or Google Play plan, or wait for the App Store plan to end, then redeem. Or redeem on another Bearly account. The code stays valid. See [Redeem a crypto code](https://bearly.ai/docs/manual/plans-and-credits.md#redeem-a-crypto-code) |
+| **Open this page from the browser you paid in** | This browser doesn't have the key to your Bitcoin or Monero checkout | Open the link you saved before you paid. If you lost it, see [If you lose your crypto link](https://bearly.ai/docs/manual/plans-and-credits.md#if-you-lose-your-crypto-link) |
+| **We need to check this payment** | A Bitcoin or Monero payment was short, late, or didn't match the checkout | Email support@bearly.ai with the invoice ID on the page. See [If a crypto payment is short or late](https://bearly.ai/docs/manual/plans-and-credits.md#if-a-crypto-payment-is-short-or-late) |
 | **You have two paid plans** | Your team seat already includes your personal plan's access | Select **End personal plan** if you don't need it; it ends at its own period end, and nothing is canceled automatically |
 
 See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
@@ -11422,6 +11610,7 @@ See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits
 | "_Model_ needs the _Plan_ plan or higher. Upgrade to use this model and unlock the rest of its tier." | The model is above your plan | Upgrade from the **Billing** pane that opens, or choose another model |
 | A model marked **Unavailable** | The model is suspended | Select **Read the announcement** for details, and choose another model |
 | The chat answers with a different model than the one you picked | Your choice isn't allowed right now (organization policy, **Zero Data Retention only** in your settings or your organization's, or plan), so Bearly uses the first available model in the list without changing your saved choice | Pick a model that's allowed |
+| "Your team’s policy blocks this model. Choose _models_." (or "Choose an available model from the model picker.") | Your organization's model policy blocks the chat's model | Pick one of the listed models or another available model from the model picker |
 | No model button in the composer, and no **Model** in **This chat** | Your organization or project fixed the model | Ask the project owner or your admin |
 | **Read Aloud isn't available**, or "Your organization's model policy doesn't allow any speech model, so audio can't be created." | Your organization's policy denies every voice engine | Ask your admin |
 | "Your organization's model policy doesn't allow _engine_. Choose another speech model." in Voice Studio | The engine you picked isn't allowed, but another is | Pick another engine in the studio's model switch |
@@ -11644,6 +11833,7 @@ See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browse
 |---|---|---|
 | **Start voice call** unavailable: "Voice isn't available in this app.", "Voice needs a secure connection.", or "No microphone is available." | Calls need a microphone, a secure connection, and an app version that supports them | Connect a microphone, and open Bearly at bearly.ai or in an up-to-date desktop app |
 | "Voice is temporarily unavailable in Firefox. Use Chrome or the desktop app." | Voice calls don't work in that browser | Use another browser or the desktop app |
+| **Call failed** — "Voice connection failed." | You started a voice call while offline or Bearly couldn't reach the voice service | Check your connection and start a new call |
 | "Choosing a voice model needs a paid plan." | Free calls always use GPT-Live 1.1 | Upgrade to Pro or higher to choose the model |
 | A call ended by itself | Calls end after 30 seconds of silence, including while muted, or with "Voice connection stalled." | Start a new call |
 | "This voice session reached its limit. Start a fresh one anytime." | Each call has a usage limit | Start a new call |
@@ -11701,6 +11891,7 @@ See [Meetings](https://bearly.ai/docs/manual/capabilities/meetings.md).
 | "Building stopped. Nothing was published." | You selected **Stop building** | Select **Prepare again** |
 | "Your plan can't make a Page right now. The chat shows why and what to do next." | Your plan doesn't cover preparing a Page | Select **Back to chat** and follow the message there |
 | No **Share** button | The chat is read-only, or your organization turned off **Sharing** | Ask the project owner or your admin |
+| **Allow cookies to open this Page.** — "You signed in, but your browser didn't keep the cookie this Page needs. Allow cookies for bearly.sh, then open the Page's link again." | Private Pages sign in on `bearly.ai` and set a cookie for `bearly.sh`, which your browser blocked | Allow cookies for `bearly.sh` in your browser settings, then open the Page's link again |
 
 See [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md).
 
@@ -11713,6 +11904,8 @@ See [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canv
 | A project's chats are read-only and its tabs ask for a password | The project is locked with a password | Enter the project's password. **Lock all data** in **Settings** → **Profile** locks every password-protected project again |
 | "Only owners can manage encryption." | Only a project's owners can change its password | Ask the owner |
 | "Only project writers and owners can change shared project settings." | Your role can't change shared settings | Use **Your chat settings** on the project's **Settings** tab, or ask the owner |
+| **A folder sync is waiting** on a project's **Files** tab | Synced folders only run automatically on the device that set them up, and need confirmation again after signing out or if a collaborator added a folder matching this computer | Select **Resume** only if you set up that folder sync yourself; otherwise select **Not now** |
+| **Install this project's skill?** or **Couldn't install here** on a shared project's **Settings** tab | In the desktop app, local skills added by a shared-project collaborator ask once per device before installing (and refuse `file://`, bare local, and UNC paths) | Select **Install** only if you trust the source. If the row shows **Couldn't install here**, read the reason under it |
 
 See [Projects](https://bearly.ai/docs/manual/projects.md).
 
@@ -11726,7 +11919,7 @@ See [Projects](https://bearly.ai/docs/manual/projects.md).
 | "Too many sign-in attempts. Wait a few minutes and try again." | Too many wrong codes were entered in a short time | Wait a few minutes, then enter the code again |
 | No code email after a few minutes | Some school and work email systems hold messages for several minutes | Check spam, or wait: the code still works when it arrives within 30 minutes. A minute after the **Check your email** screen opens, **Send another code** emails a new one. If the screen then says "Either code works", use whichever email arrives first; otherwise use the newest. You can also sign in with Microsoft or Google instead |
 | "Desktop sign-in didn't finish. Make sure Bearly is open. If your browser blocks local network access, allow it for this site, then try again." | The browser couldn't hand the sign-in to the desktop app | Keep the desktop app open, allow local network access if asked, and select **Retry desktop sign-in** |
-| "Bearly will soon need macOS 13 or later. Update macOS in System Preferences to keep getting Bearly updates and security fixes." | The desktop app is on a Mac with macOS 12 or older, and upcoming versions need macOS 13 | Update macOS; **How to update** opens Apple's steps. Bearly still works on macOS 12 for now, and you can close the note |
+| "Bearly will soon need macOS 13 or later. Update macOS in System Preferences to keep getting Bearly updates and security fixes." | Desktop 5.2.16 and later need macOS 13 or later; Macs on macOS 12 or older stay on 5.2.15 and no longer receive updates or security fixes | Update macOS; **How to update** opens Apple's steps. You can close the note to hide it |
 | A device you don't recognize in **Settings** → **Devices** | Your account is signed in there | Select **Sign out** on it, or **Sign out all other devices** |
 | The browser extension shows **Connect Bearly** again, or says "You were signed out. Connect Bearly to continue." | It was disconnected, or its key was removed under **Settings** → **Devices** → **Browser extension and API keys**. Your extension conversations and settings stay | Open the extension and select **Sign in with Bearly** |
 | "Bearly needs to update to continue." in the browser extension | The extension is older than Bearly allows | Update the extension in Chrome, then try again |
@@ -11810,9 +12003,9 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **Chrome control**: In the desktop app, Bearly can read and act in your regular Chrome tabs through the Bearly extension, with your approval. See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#control-chrome).
 
-**Classic (Execution Mode)**: The **Execution Mode** choice where "Bearly calls tools one at a time." New chats start in it on accounts an organization manages. Not the same as the **Classic** response style. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+**Classic (Execution Mode)**: The **Execution Mode** choice where "Bearly calls tools one at a time." If your organization turns off Code Mode, your chats use Classic. Not the same as the **Classic** response style. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
-**Code Mode**: The **Execution Mode** choice where "Bearly writes code that runs many tool calls at once", so tasks that read or check many things finish in fewer model steps. New chats start in it on personal accounts. Set per chat in the sliders menu; an organization can turn it off. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+**Code Mode**: The **Execution Mode** choice where "Bearly writes code that runs many tool calls at once", so tasks that read or check many things finish in fewer model steps. New web chats use Code Mode by default. You can change it in the sliders menu unless your organization has turned it off. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
 **Command menu**: Opens with <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd> on Windows and Linux) or **All commands** in the chat's title menu. It holds chat actions such as **New**, **Rename**, **Download as Markdown**, and **New Routine**, and a list for switching chats. See [Organize chats](https://bearly.ai/docs/manual/chat/organize.md#the-command-menu).
 
@@ -11854,7 +12047,7 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **EU-hosted models only**: An account switch in **Settings** → **Privacy and security** that restricts chat, OCR, and transcription to EU-hosted models. Organization admins can require it for their managed domains. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
 
-**Execution Mode**: A per-chat setting in the sliders menu: **Classic** or **Code Mode**. New chats start in Code Mode on personal accounts and in Classic on accounts an organization manages. A change applies from the next message. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+**Execution Mode**: A per-chat setting in the sliders menu: **Classic** or **Code Mode**. New web chats default to Code Mode unless your organization has turned it off. A change applies from the next message. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
 ## F
 
@@ -11923,6 +12116,8 @@ Every term below is written the way the app shows it. Each definition links to t
 **Page**: A single-file interactive app, such as a calculator, dashboard, game, or planner, that Bearly writes as a file and runs live in the chat. You can publish a Page to a stable bearly.sh link. See [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md#what-a-page-is).
 
 **Pause for a month**: An option **Before you go** can offer when you cancel a monthly Pro, Analyst, or Research plan bought on the web: you keep the plan through the month you paid for, then you're on Free for a month with no charge, and the plan and its charge come back by themselves. **Resume now** ends it early. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md#pause-for-a-month).
+
+**Pay with crypto**: The **Billing** option, on the web and in the desktop app, to buy a year of Pro for $240 in Bitcoin or Monero. You get a code to redeem on any Bearly account. See [Pay with Bitcoin or Monero](https://bearly.ai/docs/manual/plans-and-credits.md#pay-with-bitcoin-or-monero).
 
 **People Search**: Identifies one named person after you confirm the right candidate, then builds a cited brief. It also finds people from a description and looks up work emails. Analyst and higher. See [Research](https://bearly.ai/docs/manual/capabilities/research.md#people-search).
 

@@ -231,7 +231,7 @@ In most chats, if a running answer stops updating for 2 minutes, a notice above 
 - **Still waiting for a reply** — "No updates for 2 minutes. Stop the reply to try again." The answer runs in this tab or window.
 - **Stopped responding in another tab**, or **window** in the desktop app — "No updates for 2 minutes." The answer runs in another one on this computer.
 
-**What you get:** Partial work kept, and the conversation moving in the direction you want. In most chats, a stopped answer ends with the line "You stopped this reply.", after whatever it had written or on its own if it had written nothing.
+**What you get:** Partial work kept, and the conversation moving in the direction you want. In most chats, a stopped answer ends with the line "You stopped this reply.", after whatever it had written or on its own if it had written nothing. On the latest stopped answer, **Retry** asks the message again; if that stopped answer included a **Send now** follow-up you added while it ran, **Continue** appears instead and keeps your follow-up and completed tool results.
 **Limits:** No keyboard shortcut stops an answer; use **Stop**. A step can only be stopped while it's running, from the tab or window where the answer is running. Pressing **Stop** twice within 2 seconds also pauses anything waiting under **Up next**.
 
 ## PII Blocker

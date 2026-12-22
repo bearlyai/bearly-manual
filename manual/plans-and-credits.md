@@ -1,6 +1,6 @@
 ---
 title: "Plans, credits, and limits"
-description: "Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, and how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat."
+description: "Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link."
 canonical: "https://bearly.ai/docs/manual/plans-and-credits/"
 markdown: "https://bearly.ai/docs/manual/plans-and-credits.md"
 ---
@@ -9,7 +9,7 @@ markdown: "https://bearly.ai/docs/manual/plans-and-credits.md"
 
 HTML: [https://bearly.ai/docs/manual/plans-and-credits/](https://bearly.ai/docs/manual/plans-and-credits/)
 
-> Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, and how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat.
+> Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link.
 
 Every Bearly plan comes with an allowance of AI credits. This page covers what each plan includes, how usage is counted, what happens when you reach a limit, and where to change, cancel, or pause a plan.
 
@@ -18,12 +18,14 @@ Every Bearly plan comes with an allowance of AI credits. This page covers what e
 | Plan | Price | AI credits | What it adds |
 | --- | --- | --- | --- |
 | **Free** | $0 | A daily allowance and a monthly allowance | Light daily use of low-cost models, with a preview of most features |
-| **Pro** | $20/mo | $20 of AI credits each month | Routines, Best Pick, Council, your choice of voice model, and models that need Pro |
+| **Pro** | $20/mo | $20 of AI credits each month | Incognito chats, Routines, Best Pick, Council, your choice of voice model, and models that need Pro |
 | **Analyst** | $60/mo | $60 of AI credits each month | Everything in Pro, plus Deep Research, People Search, and models that need Analyst |
 | **Research** | $100/mo | $100 of AI credits each month | Everything in Analyst, plus the Ultra tier of Deep Research |
 | **Max** | Organization seats only | $200 of AI credits each month | Everything in Research, for organizations that buy seats |
 
 Yearly billing costs ten times the monthly price, so you pay for ten months and get twelve. The plan picker labels it **Yearly** **17% off**; organization billing calls it **Yearly · 2 months free**. Current prices are also on [bearly.ai/pricing](https://bearly.ai/pricing).
+
+You can also buy a year of Pro for $240 in Bitcoin or Monero. See [Pay with Bitcoin or Monero](#pay-with-bitcoin-or-monero).
 
 Max is not sold to personal accounts. An organization admin buys it as a seat in the organization's **Billing** tab. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md).
 
@@ -44,6 +46,7 @@ A seat bought at an earlier price keeps renewing at that price. Seats you add ar
 
 | Feature | Minimum plan | What happens on a lower plan |
 | --- | --- | --- |
+| [Incognito chats](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats) | Pro | Free accounts see a preview of an incognito chat with **Upgrade to Pro** |
 | [Routines](https://bearly.ai/docs/manual/capabilities/routines.md) (scheduled chats) | Pro | Free accounts see the Routines page with an upgrade prompt |
 | [Best Pick](https://bearly.ai/docs/manual/capabilities/research.md) (product research) | Pro | An upgrade card appears in the chat |
 | [Council](https://bearly.ai/docs/manual/capabilities/research.md) (ask several models at once) | Pro | The chat shows "Council of Experts requires Pro or higher." with **Upgrade to Pro** |
@@ -74,6 +77,8 @@ Each request uses credits according to the work it takes. A long answer from a l
 
 The account row at the bottom of the sidebar shows your email and, under it, your plan and how much of your allowance you've used, such as "Pro · 42%". The number turns red at 90%. **+boost** appears after it while you have boost credits. On a paid plan, **Settings** → **Usage** has the full breakdown. On Free, the sidebar also shows **Unlock more AI — Go Pro**, which opens **Billing**.
 
+On an active, non-cancelling personal Pro plan (outside organizations and seats), once you reach 95% of your monthly allowance and are still below 100%, a quiet line appears above the composer when idle: "$X left of $Y this month · resets _Month_ 1 at 00:00 UTC", with **Usage**, and **Claim free $5** (when eligible, confirming "Free $5 added · expires at month end") or **View boosts** (both hidden in the iOS app). Selecting the **×** hides it for the rest of the UTC month.
+
 ### Which model new chats use
 
 Free accounts start new chats on **Bearly Fast**. Paid accounts start on **Bearly Pro** until 95% of the allowance is used, then on **Bearly Fast**. A model you picked yourself is never changed. See [Models](https://bearly.ai/docs/manual/chat/models.md).
@@ -96,6 +101,7 @@ Once you've used three quarters of the day's free allowance, a line under the co
 | Free daily allowance used up (current version) | "Free AI is back at _time_." or "Free AI is back tomorrow at _time_.", with the time left and the Pro line | **Go Pro** or **Wait until _time_** (or **Wait until tomorrow at _time_**) |
 | Free monthly allowance used up (current version) | "Free AI is back on _date_ at _time_.", with the Pro line | **Go Pro** or **Wait until _date_, _time_** |
 | A Free account signed up with an email address Free doesn't cover, such as a work address | "Free AI works with personal email addresses like Gmail, iCloud, Outlook and Proton. Go Pro for $20 a month to use Bearly with this address." | **Go Pro** |
+| A managed-team member's domain doesn't qualify for free AI requests | **Free AI isn't available for your domain** — "Your team's domain doesn't qualify for free AI requests. A paid seat removes this limit — ask your admin about adding one. If something seems wrong, contact support@bearly.ai." | **Email admin** and **View Allowance** |
 | A Free request comes from a VPN or cloud network | "Free AI doesn't work over a VPN or cloud network. Turn off your VPN to keep going free, or go Pro to use Bearly from any network." | **Go Pro** |
 | A Free account's email address uses a "+" | "Free AI doesn't work with email addresses that use a "+". Sign in with your main address to keep going free, or go Pro to use this one." | **Go Pro** |
 | A Free account uses a temporary email address | "Free AI doesn't work with temporary email addresses. Sign in with a personal address like Gmail or iCloud to keep going free, or go Pro to use this one." | **Go Pro** |
@@ -139,11 +145,11 @@ A Credit Boost buys one-time credits on top of your plan. Use it when one month 
 
 ## The Billing pane
 
-Open it from the account menu with **Billing**, or from **Settings** → **Billing**. It shows, in order: seat cards if an organization gives you a seat, the **Current Plan** card, **Credit Boost** on eligible plans, and the plan picker.
+Open it from the account menu with **Billing**, or from **Settings** → **Billing**. It shows, in order: seat cards if an organization gives you a seat, the **Current Plan** card, **Credit Boost** on eligible plans, the plan picker, and, on the web and in the desktop app, [**Pay with crypto**](#pay-with-bitcoin-or-monero).
 
 ### Current Plan
 
-The card shows your plan badge and, when a cancellation is scheduled, **Cancels on** with the date. While a pause is scheduled it shows **Pauses on** with the start and end dates, and during the pause **Paused until** with the date your plan comes back (see [Pause for a month](#pause-for-a-month)). It offers these buttons, and what each one does depends on where you bought the plan (see the table below):
+The card shows your plan badge and, when a cancellation is scheduled, **Cancels on** with the date (shown in UTC for subscriptions bought on the web). While a pause is scheduled it shows **Pauses on** with the start and end dates, and during the pause **Paused until** with the date your plan comes back (see [Pause for a month](#pause-for-a-month)). It offers these buttons, and what each one does depends on where you bought the plan (see the table below):
 
 - **Manage billing** — payment method, account details, and past invoices.
 - **Restore** — re-checks your subscription, for example after buying on another device.
@@ -165,7 +171,7 @@ Choose **Monthly** or **Yearly**, then compare the cards for **Pro**, **Analyst*
 | An organization seat | Only an organization admin can change a seat, in the organization's **Billing** tab. An admin who holds a seat can also use these buttons in their own **Billing** pane. | For an admin: ends the seat at the end of its billing period, and **Reinstate** keeps it | For an admin: the organization's payment and invoice page | For an admin: reinstates an ending seat |
 | Billing managed by a team admin | Not available | Not available | Not available | Not available |
 
-Outside the iOS app, an App Store subscription's plan buttons read **Manage in iOS App** and can't be selected: "Plan changes for App Store subscriptions happen in the iOS app." Accounts whose billing a team admin manages see **Team-Managed Billing**: "This account's billing is managed by a team admin. Contact support for billing assistance." with **Contact Support**.
+Outside the iOS app, an App Store subscription's plan buttons read **Manage in iOS App** and can't be selected: "Plan changes for App Store subscriptions happen in the iOS app." Accounts whose billing a team admin manages see **Team-Managed Billing**: "This account's billing is managed by a team admin. Contact support for billing assistance." with **Contact Support**. When you reach **Billing** from a gated model or feature, **Team-Managed Billing** names what you tried to open and prefills **Contact Support** with it.
 
 ### When a renewal payment doesn't go through
 
@@ -178,6 +184,77 @@ If your card is declined when a plan bought on the web renews, the plan pauses a
 - If your personal plan is higher, **Your personal plan still provides more access** explains: "Bearly uses the higher plan and never adds the allowances together."
 - If the organization's payment is past due: "Team seat access is blocked until an admin fixes the payment. Every team admin has been notified."
 - **Add teammates** → **Open teams** takes you to the Organizations console, where an organization buys seats on its own billing account.
+
+## Pay with Bitcoin or Monero
+
+You can buy a year of Pro for $240 in Bitcoin or Monero. You pay without giving us a card, name or email, and get a code to redeem on any Bearly account.
+
+It costs more than paying by card. $240 is 12 months at the monthly price of $20, and a yearly Pro plan by card is $200. Sales are final, with no refunds.
+
+**You need:** a web browser and a wallet with enough Bitcoin or Monero. You don't need a Bearly account to pay, only to redeem the code. Pay from a wallet you control, not an exchange. If you lose your link, you can't prove that an exchange payment is yours.
+
+
+
+1. Open [bearly.ai/dashboard/crypto](https://bearly.ai/dashboard/crypto). You can also select **Pay with crypto** in **Settings** → **Billing**; the desktop app opens the checkout in your browser.
+2. Select **Start checkout**. **Save your link before you pay** appears with your link. You have 60 minutes from here to pay.
+3. Select the **Copy link** icon and save the link somewhere you'll find it again, such as a password manager. It's the only way to get your code, and anyone who has it can see the code.
+4. Select **I've saved this link**, then **Continue to payment**.
+5. Choose Bitcoin or Monero, and send the full amount shown before the checkout expires.
+6. Open your saved link. It shows **Payment received** while the network confirms the payment, which can take up to an hour with Bitcoin. The page updates on its own, and you can close it and come back.
+7. When the page shows **Your Pro code**, redeem the code. Keep the link until you have.
+
+
+
+### Redeem a crypto code
+
+
+
+1. Sign in to the Bearly account that should get Pro, and open **Settings** → **Billing**.
+2. Under **Pay with crypto**, enter the code in **Redeem a code** and select **Redeem**. If you open your saved link in a browser where you're signed in, you can select **Redeem on _your email_** there instead.
+
+
+
+**What you get:** 12 months of Pro, starting when you redeem. **Billing** shows the end date next to **Paid with crypto until**. The plan doesn't renew. Redeeming another code adds 12 months to the end.
+
+**Limits:**
+
+- **You can't redeem a code while another plan is set to renew.** The code stays valid, and you can redeem it on another Bearly account instead. What to do first depends on how you pay:
+  - **Card:** cancel the plan in **Billing**, then redeem.
+  - **Google Play:** cancel the plan in Google Play, then redeem.
+  - **App Store:** wait until the plan ends, even if you've already canceled it.
+- **The 12 months don't wait for a canceled plan to finish.** If you still have paid time left, redeem the code after that plan ends so the two don't overlap.
+- **A new plan doesn't pause your crypto time.** If you buy another plan, it starts when you pay. The crypto time keeps running alongside it and isn't refunded.
+- **It isn't in the iPhone or Android apps.** Pay in a web browser, and redeem on the web or in the desktop app. Pro then works everywhere you sign in to that account.
+- **Pay with crypto** doesn't appear in **Billing** when a team admin manages your billing.
+
+### If you lose your crypto link
+
+Support can't look up your code by name or email. First, try the browser you paid in. Unless you used a private or Tor window, it may still open the page from its history.
+
+If that doesn't work and you've already paid, you have to prove the payment is yours to get a new link:
+
+
+
+1. Email support@bearly.ai with the day you paid, the coin, the transaction ID, and your invoice ID if you have it. A transaction ID alone isn't proof, because other people can see it.
+2. Support replies with a message for you to use in the proof:
+   - **Bitcoin:** sign the message in your wallet with an address the payment was sent from. Send back the address and the signature.
+   - **Monero:** make a payment proof for the transaction in your wallet, with the message included. Send back the proof.
+3. If the proof matches the payment, support sends you a new link. The old link and any code it showed stop working.
+
+
+
+Support can't replace the code if you paid from an exchange or from a wallet that can't make this proof, or if the code has already been redeemed.
+
+> **Caution — Keep your wallet keys to yourself**
+> Proving a payment never takes your seed phrase or private keys. Don't send them to anyone, including Bearly support.
+
+
+### If a crypto payment is short or late
+
+A payment that's short, or that arrives after the checkout expires, can leave you without a code. If your wallet or exchange takes its fee out of the amount you send, the payment arrives short.
+
+- **We need to check this payment** means the payment didn't match the checkout. Email support@bearly.ai with the invoice ID on the page. Support reviews these by hand.
+- **This checkout expired** means no payment arrived in time. Don't send anything to that checkout, because Bearly may never see it. Select **Start a new checkout** instead.
 
 ## Cancel, reactivate, or restore
 
@@ -244,6 +321,6 @@ If an organization admin set a spending limit for you, the limit shown here can 
 - [Previous: Get Bearly on every device](https://bearly.ai/docs/manual/get-bearly.md)
 - [Next: Tour the workspace](https://bearly.ai/docs/manual/workspace-tour.md)
 - [Related: Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md)
+- [Related: Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md)
 - [Related: Automate with Routines](https://bearly.ai/docs/manual/capabilities/routines.md)
 - [Related: Research the web, papers, people, products, and places](https://bearly.ai/docs/manual/capabilities/research.md)
-- [Related: Talk to Bearly: dictation, voice calls, and the live interpreter](https://bearly.ai/docs/manual/chat/voice.md)

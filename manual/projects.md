@@ -82,7 +82,7 @@ Projects have no public link. Only people you share with can open them.
 - Each upload shows **Waiting…**, "Uploading" with a percentage, then **Added**. You can cancel one in progress or dismiss a failed one. After upload, Bearly reads the file so chats can search it: the file shows **Reading…**, or **Couldn't read** with **Retry**. A file Bearly couldn't read stays saved, but chats may not be able to search it. If your account reaches its credit limit while Bearly is reading uploaded or synced files, the files stay saved, Bearly pauses reading the rest, and the tab shows the same credit-limit notice as chat. A file over 200 MB shows **Too large to read (over 200 MB)**, and a type Bearly doesn't read shows **This file type can't be read**; neither offers **Retry**, since trying again can't change it. Images, audio, and video aren't read as text and show no status.
 - **Search files** filters by name.
 - To work on several files, hover a file and tick its checkbox, or use <kbd>⌘</kbd>-click or <kbd>Shift</kbd>-click (<kbd>Ctrl</kbd>-click on Windows and Linux). A bar shows how many are selected, with **Select all**, **Clear**, and **Delete**.
-- Each file's **…** offers **Details**, **Download**, **Rename**, **Select**, and **Delete…**. **Details** opens a panel beside the list (a sheet on phones) with the file's size, type, and when it was added; **About this file** (topics, people, dates, and its text); its reading status, with **Get help** if a step failed; where it was synced from; **Download**; and delete.
+- Each file's **…** offers **Details**, **Download**, **Rename**, **Select**, and **Delete…**. **Details** opens a panel beside the list (a sheet on phones) with the file's size, type, and when it was added; **About this file** (topics, people, dates, and its text); its reading status, with **Get help** if a step failed; where it was synced from; **Download**; and delete. In a shared project, downloading a runnable file (such as an installer, script, shortcut, or disk image; not source files like `.py` or `.sh`) asks **Download _file name_?** (**Cancel** or **Download**), naming the real extension and warning if a double extension or hidden characters make it look like a document.
 
 To keep a file from a chat in the project, ask in a chat that's in the project, for example "Copy budget.xlsx into this project". Bearly saves a copy on the **Files** tab and shows it in the chat with the project's name under the file. The original stays in the chat. You need Writer access, and each file can be up to 100 MB. Project files aren't end-to-end encrypted, so when you copy a file out of an end-to-end encrypted chat, Bearly tells you the project copy is a regular project file.
 
@@ -101,11 +101,13 @@ Keep a folder on your computer copied into the project.
 1. On the **Files** tab, select **Sync a folder** — "Files in the folder are added to this project and kept up to date while the desktop app is open on this device."
 2. Select **Choose folder…** and pick the folder.
 3. Optional: list **Only these file types** as comma-separated extensions (leave it empty to sync every file), set **Skip files larger than** (1 to 1000 MB, default 100 MB), and turn on **Remove files deleted from the folder** so a file deleted from the folder is removed from the project too.
-4. Select **Start syncing**.
+4. Select **Start syncing** — Bearly runs the first sync pass right away, then keeps checking every 10 minutes while the desktop app is open on this device.
 
 
 
 Synced folders are listed above the files, each with the device it syncs from and when it last synced. On this device, a folder has a sync-now button and **…** → **Edit…** or **Delete…** ("Delete this synced folder?"; files already synced stay in the project). Folders synced from another device show that device's name and can only be deleted from here.
+
+A synced folder only runs automatically on the device that set it up. After you sign out and back in, or if a collaborator added a synced folder row matching this computer, Bearly holds it and shows **A folder sync is waiting** ("A folder sync for _path_ on this computer is waiting. Resume only if you set this up yourself — its files will upload to this project.") with **Resume** (which starts a pass right away) and **Not now**.
 
 ## Sharing tab
 
@@ -151,7 +153,9 @@ Each lockable field has a lock button beside it. Its tooltip names the field, su
 
 ### Skills
 
-"Skills available to chats in this project." Writers and Owners can add or remove project Skills when their policy allows adding Skills. Otherwise the section says "Your policy lets you use shared Skills, but not add or remove them." or "Only project writers and owners can change project Skills." See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
+"Skills available to chats in this project." Writers and Owners can add or remove project Skills when their policy allows adding Skills. Otherwise the section says "Your policy lets you use shared Skills, but not add or remove them." or "Only project writers and owners can change project Skills."
+
+In a shared project on the desktop app, a local skill configured by a project collaborator doesn't install automatically: Bearly asks once per device with **Install this project's skill?** (or **Install this project's skill? This one needs extra care.** if the source isn't HTTPS) and **Not now** or **Install**, and refuses local or network-share (`file://`, bare local, or UNC) paths. If an install fails after you approve it, the row shows **Couldn't install here** with a plain reason, and Bearly tries again while the skill isn't paused. See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
 ### Your chat settings
 

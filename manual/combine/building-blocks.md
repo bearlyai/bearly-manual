@@ -150,7 +150,9 @@ Details: [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), [Co
 | Block | Takes | Produces | Plan | Where | In Routines | Council experts |
 |---|---|---|---|---|---|---|
 | **Routines** (sidebar **Routines**, or ask in a chat) | A prompt, a schedule, and the tools you allow | One run per scheduled time in the routine's own chat, optionally emailed or texted to you | Pro | Manage anywhere; runs only in the desktop app | — | — |
-| **Connectors** (**Connectors** chip in the composer) | A service you connect, turned on for this chat | That service's tool results, such as issues, pages, records, messages, or calendar events | Any | All; services that need a sign-in can't be set up in the iOS app; npm servers need the desktop app | Selected connectors only. Gmail & Google Calendar, Google Docs & Drive, and Outlook Mail & Calendar are chat-only | No |
+| **Connectors** (**Connectors** chip in the composer) | A service you connect, turned on for this chat | That service's tool results, such as issues, pages, records, messages, or calendar events | Any | All; services that need a sign-in can't be set up in the iOS app; npm servers need the desktop app | Selected connectors only. Gmail & Google Calendar, Google Docs & Drive, Outlook Mail & Calendar, SharePoint & OneDrive, and Microsoft Teams are chat-only | No |
+| [SharePoint & OneDrive](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#sharepoint--onedrive) | A work or school account and a site, folder, or keyword | File listings and document text, read-only | Any with connectors | Web, phone browsers, desktop | No | No |
+| [Microsoft Teams](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#microsoft-teams) | A work or school account, admin approval, and a channel you belong to | Channel posts, replies, and files from the channel folder, read-only | Any with connectors | Web, phone browsers, desktop | No | No |
 | **Skills** (`@<name>` or `/skill-<name>`; built-ins **Visualize** and **Bearly AI Models**) | A skill's instructions, optional text reference files, and (on desktop) scripts | Whatever the skill makes; local scripts run on your computer | Any | Hosted skills (yours & org): Web, mobile web, Desktop; local skills & scripts: Desktop; built-ins: All | Yes, the ones you add to the routine | No |
 | **Bearly Browser** | Sites you approve | Page text, screenshots, clicks, typing, form submissions, and downloads saved to the chat (one file up to 50 MiB) | Any | Desktop | Only with the routine's **Browser access**, on the sites you list | No |
 | **Chrome control** | Your open Chrome tabs | Page text, screenshots, clicks, typing and form fills, console and network detail | Any | Desktop app (5.2.14 or later on Windows), with Chrome and the Bearly extension | No | No |
@@ -244,7 +246,7 @@ Check these before you plan a chain, and again when a step doesn't appear or sto
 
 | Plan needed | Blocks |
 |---|---|
-| Pro or higher | Routines, Council of Experts, Best Pick, choosing a voice-call model |
+| Pro or higher | Incognito chats, Routines, Council of Experts, Best Pick, choosing a voice-call model |
 | Analyst or higher | Deep Research (Standard), People Search |
 | Research or higher | Deep Research (Ultra) |
 

@@ -60,7 +60,7 @@ Make a one-page trip summary with the three photos I attached as a header strip 
 - When a Page uses files from the chat or its project, such as images, saving embeds copies of them, so they also show in a downloaded copy. Images larger than 2,000 pixels on their longest side are scaled down to 2,000 first. Each file can be up to 10 MB and all embedded files together up to 25 MB; links to larger or unavailable files are removed and Bearly is told which.
 - A Page is saved to the chat. To save it into the chat's project, ask for that explicitly; you need write access to the project.
 - In a read-only chat you can view and download Pages but not change them.
-- A Page can save a file it makes, such as a CSV export, only when you select a button in it. Bearly asks first with **Save _file name_?** and the file's size; select **Save** to save it to your device. A file over 25 MB shows **Can't save _file name_** instead. Copying to your clipboard also works only from a click in the Page.
+- A Page can save a file it makes, such as a CSV export, only when you select a button in it. For an ordinary export, Bearly shows **Save _file name_?** and the file's size; select **Save** to save it to your device. If the file can run commands when opened, Bearly shows **Download _file name_?** and explains the risk; select **Download** only if you know who made the file and why. Hidden format characters are stripped from the saved name. A file over 25 MB shows **Can't save _file name_** instead. Copying to your clipboard also works only from a click in the Page.
 
 **Combines with:** [Run Python](https://bearly.ai/docs/manual/capabilities/data-and-code.md#run-python), which cleans and aggregates data that Bearly then bakes into the Page; [Charts](https://bearly.ai/docs/manual/capabilities/data-and-code.md#charts) for a quick chart without a full Page; [Visualize](https://bearly.ai/docs/manual/capabilities/data-and-code.md#visualize) to let Bearly choose between a Page and a static visual.
 
@@ -107,8 +107,8 @@ To share the whole conversation instead of one file, select **Share** in the top
 - **Unpublish** takes the link down after you confirm **Unpublish this page?** ("The link stops working for anyone who has it."). **Retry cleanup** appears if an unpublish didn't finish.
 - The link stays the same when you republish, rename the file, or change the audience. The address is built from the file name on the first publish, for example `mortgage-calculator-` followed by a short code, on bearly.sh.
 - Updates to a public link can take up to a minute to reach people who already opened it.
-- People on a **People and teams** link sign in to Bearly to open it.
-- Images, video, audio, and PDFs in a published Page show inline; other included files download.
+- People on a **People and teams** link sign in on `bearly.ai` to open it (Bearly never asks for sign-in on `bearly.sh`). Opening a private Page signed out redirects to `bearly.ai` ("This Page is private." and "Sign in with the email the owner shared it with."). If their browser blocks cookies for `bearly.sh`, Bearly shows **Allow cookies to open this Page.** ("You signed in, but your browser didn't keep the cookie this Page needs. Allow cookies for bearly.sh, then open the Page's link again."). Restricted Pages also tell search crawlers not to index them.
+- Images, video, audio, and PDFs in a published Page show inline; other included files download under a cleaned name with hidden, direction-reversing, and control characters removed (capped at 255 bytes).
 - Published Pages carry **Continue conversation in Bearly**. It opens a new draft chat with the Page's brief and a link to the source, ready for the reader to send. It never imports your original chat and never sends or spends anything on its own.
 
 **Limits:**

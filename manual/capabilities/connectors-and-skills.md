@@ -1,6 +1,6 @@
 ---
 title: "Connect apps and add skills"
-description: "How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals."
+description: "How to connect Google Docs & Drive, Outlook, SharePoint, OneDrive, Microsoft Teams, other services, and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals."
 canonical: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills/"
 markdown: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md"
 ---
@@ -9,7 +9,7 @@ markdown: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md"
 
 HTML: [https://bearly.ai/docs/manual/capabilities/connectors-and-skills/](https://bearly.ai/docs/manual/capabilities/connectors-and-skills/)
 
-> How to connect Google Docs & Drive, Outlook, and other services and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
+> How to connect Google Docs & Drive, Outlook, SharePoint, OneDrive, Microsoft Teams, other services, and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
 
 Connectors give a chat another app's own tools: find a page in your workspace, read an issue, check a deployment. Skills give Bearly a reusable method for a kind of work, with instructions and, sometimes, scripts it can run on your computer. Both are set up once in **Settings** and then used by name in chats and routines.
 
@@ -28,13 +28,13 @@ A connector goes through three states:
 
 ### Add a built-in connector
 
-The **Built-in connectors** list offers Google Docs & Drive, Gmail & Google Calendar, Outlook Mail & Calendar, Notion, Linear, Calendly, Vercel, Cloudflare, GitHub, Stripe, Webflow, Atlassian, Sentry, and Intercom.
+The **Built-in connectors** list offers Google Docs & Drive, Gmail & Google Calendar, Outlook Mail & Calendar, SharePoint & OneDrive, Microsoft Teams, Notion, Linear, Calendly, Vercel, Cloudflare, GitHub, Stripe, Webflow, Atlassian, Sentry, and Intercom.
 
 
 
 1. Open the account menu at the bottom of the sidebar, select **Settings**, then **Connectors**.
 2. Under **Built-in connectors**, select **Add** beside the service — it moves to **Your connectors**, not yet signed in.
-3. Select **Connect** and finish the service's own sign-in in the window that opens — read the permissions it asks for before approving.
+3. Select **Connect** and finish the service's own sign-in in the window that opens — read the permissions it asks for before approving. Finishing sign-in shows "Signed in" ("Return to Bearly to finish connecting."); cancelling shows "Sign-in cancelled" in the tab and returns the row to **Connect**.
 4. Back in Bearly, the green dot shows it's connected.
 
 
@@ -94,6 +94,49 @@ Connect **Outlook Mail & Calendar** under **Settings** → **Connectors**, then 
 
 **Limits:** Outlook works in interactive chats only. Send drafts from Outlook. If Bearly detects an event changed since it was read, ask it to read the event before trying the update or deletion again. See the [Outlook connection guide](https://bearly.ai/docs/features/connectors.md#connect-outlook-mail--calendar) for action limits, approval choices, and how to revoke access.
 
+### Read Microsoft 365 files and Teams channels
+
+**Use it when** you want to find a document in **SharePoint & OneDrive** or check what people decided in a **Microsoft Teams** channel. Both connectors are read-only and work in interactive chats only.
+
+**You need** a Microsoft 365 work or school account. For Teams, your Microsoft 365 admin must approve access to channel membership and messages. If Microsoft blocks sign-in pending approval, try connecting again once your admin approves Bearly.
+
+
+
+1. Open **Settings** → **Connectors**. Select **Add** beside the connector you want, then **Connect**. Sign in separately for each connector, even if you already use Outlook in Bearly.
+2. When the green dot appears, open **Connectors** in your chat and select the service to make it **Active**.
+3. Ask about a file or channel. If Bearly asks to read from the service, review the action before approving it. Relevant content may go to your selected AI model.
+
+
+
+### SharePoint & OneDrive
+
+Ask Bearly to find a SharePoint site by name, list its document libraries, or search a library or your OneDrive by keyword. For example, “Find the travel policy in the Finance SharePoint site and summarize the rules for booking flights.”
+
+**What you get**
+
+Bearly can browse folders and answer questions about files you can open, including text files, PDFs, Word documents, Excel workbooks, and PowerPoint presentations.
+
+**File limits for both connectors**
+
+Microsoft converts Office files up to 2 MB to PDF. Bearly can read PDFs up to 4 MiB, including converted files. It reads the first 24,000 bytes of a text file and up to 24,000 characters of extracted PDF text. For a larger Office file, save the relevant pages as a smaller PDF.
+
+### Microsoft Teams
+
+Name the team and channel. For example, “In the Product team’s Launch channel, find posts about the release date and check the replies for changes.”
+
+**What you get**
+
+Bearly can read channel posts, replies, and files in the channel’s **Files** folder and its subfolders.
+
+Search by keyword, sender, or file name. Bearly checks one page at a time and returns the first matching reply per thread. If a page has no matches, ask Bearly to keep checking older posts. For more matches in a thread, ask it to read the rest of the replies.
+
+**Limits**
+
+- You can read standard channels in teams you belong to. Private and shared channels require direct channel membership, even if the channel is shared with your whole team.
+- Bearly reads up to 24,000 bytes per post or reply. The Teams connector can't read private chats, send messages, or open files outside the channel folder.
+
+**Combines with** [SharePoint & OneDrive](#sharepoint--onedrive) to compare a channel decision with a document stored elsewhere. Make both connectors **Active** in the same chat.
+
 ### Sign in on each device
 
 A connection belongs to the Bearly profile where you set it up: this browser, the desktop app, or the iOS app. It isn't copied to your other devices. Connect the service again on each one you use. Routines use the connections on the device that runs them; if a selected connector isn't connected there, the run says so.
@@ -127,7 +170,7 @@ You can save skills directly in your Bearly account so they work across the web 
 ### Built-in skills
 
 - **Visualize** — type `/visualize` and describe what you want to see. It turns an idea, layout, process, or dataset into a focused visual: an interactive planner or simulation when controls help, and a generated picture only when you ask for one.
-- **Bearly AI Models** — lets scripts Bearly writes call Bearly's models with a short-lived token: chat models, image generation, document text recognition, web search, HTML-to-PDF, and audio transcription. In Work locally and skill scripts, the token is supplied to each run automatically and lasts about five minutes. See the recipe [Classify a folder of files with Bearly's models](#classify-a-folder-of-files-with-bearlys-models).
+- **Bearly AI Models** — lets scripts Bearly writes call Bearly's models with a short-lived token: chat models, image generation, document text recognition, web search, HTML-to-PDF, and audio transcription. In Work locally and skill scripts, the token is supplied to each run automatically and lasts about five minutes. It carries your personal **Zero Data Retention only** and **EU-hosted models only** settings as well as your organization's rules. See the recipe [Classify a folder of files with Bearly's models](#classify-a-folder-of-files-with-bearlys-models).
 
 ### Create or import a skill in Bearly
 
@@ -144,7 +187,7 @@ Skills published by your organization in **Bearly Platform** → **Shared resour
 
 ### Install local skills and copy them to Bearly (desktop app)
 
-In the desktop app, expand **Add from this computer** under **Chat Settings** → **Skills** to browse **Skill repositories** or use **Install from source** (**Git** with **Add**, HTTPS **URL ZIP** with its **SHA-256**, or **Folder** with **Import Folder** or **Link Folder**). Read **Install third-party skill?** and select **I understand the risks** only for a source you trust.
+In the desktop app, expand **Add from this computer** under **Chat Settings** → **Skills** to browse **Skill repositories** or use **Install from source** (**Git** with **Add**, HTTPS **URL ZIP** with its **SHA-256**, or **Folder** with **Import Folder** or **Link Folder**). Read **Install third-party skill?** and select **I understand the risks** only for a source you trust. When you add a skill from **Git**, the result appears directly under **Add** and names the skill by its name.
 
 Under your skills list, desktop-installed skills show **This computer** and offer **Pause** / **Enable**, **Uninstall** or **Unlink**, and **Use on all your devices** (which copies up to 50 readable text files, 1 MB total, 100 KB per file to your Bearly account as **Yours · This computer**; edit locally and choose **Update copy** to sync changes).
 

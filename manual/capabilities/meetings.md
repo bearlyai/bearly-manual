@@ -171,7 +171,7 @@ For an audio or video file you already have, use [Transcribe](https://bearly.ai/
 
 Meeting mode hides your chat and project names while you're on a call or sharing your screen. It works anywhere in Bearly, not only on the Meetings page.
 
-**Turn it on or off** with <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>M</kbd> (<kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>M</kbd> on Windows and Linux), **Turn on meeting mode** in the command menu, or the account menu → **Turn on meeting mode**. While it's on, a **Meeting mode** pill sits at the top of the sidebar; select it to turn the mode off. The menus then read **Turn off meeting mode**. In some browsers the browser's own <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>M</kbd> command runs instead; use the command menu or the account menu there. On a phone, use the account menu.
+**Turn it on or off** with <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>M</kbd> (<kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>M</kbd> on Windows and Linux), **Turn on meeting mode** in the command menu, or the account menu → **Turn on meeting mode**. Toggling it with the shortcut shows a brief "Meeting mode on" or "Meeting mode off" notice. While it's on, a **Meeting mode** pill sits at the top of the sidebar; select it to turn the mode off. The menus then read **Turn off meeting mode**. In some browsers the browser's own <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>M</kbd> command runs instead; use the command menu or the account menu there. On a phone, use the account menu.
 
 **What it does:**
 

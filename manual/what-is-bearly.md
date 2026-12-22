@@ -47,9 +47,9 @@ Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, install the app 
 
 ## Plans
 
-- Free to start with a personal email: your first answer is free, then you get a Pro offer or a small daily allowance, depending on your account.
-- Pro is $20 a month or $200 a year. Analyst is $60 a month, and Research is $100 a month (prices as of October 2026). Each paid plan gives you its price in AI credits every month, with no rate limits.
-- Some features need a plan: Routines, Best Pick, and Council of Experts need Pro; Deep Research and People Search need Analyst; Deep Research's deeper Ultra tier needs Research.
+- Free to start with a personal email, with a small daily allowance and no credit card.
+- Pro is $20 a month or $200 a year. Analyst is $60 a month, and Research is $100 a month (prices as of October 2026). Each paid plan gives you its price in AI credits every month, with no rate limits in the app.
+- Some features need a plan: Incognito chats, Routines, Best Pick, and Council of Experts need Pro; Deep Research and People Search need Analyst; Deep Research's deeper Ultra tier needs Research.
 - Organizations buy plan seats for their members on one company billing account.
 
 [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) explains usage, boosts, and what happens at a limit.
@@ -62,6 +62,7 @@ Compared with ChatGPT, Claude, Gemini, Microsoft Copilot, Microsoft 365 Copilot,
 - AI labs never learn who is asking: no name, account, or IP address reaches them. Anything you type about yourself is still part of your message.
 - Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It covers chat, text-to-speech, image, video, and transcription models.
 - Turn on end-to-end encryption and your new chats are encrypted on your devices. Bearly stores and syncs only the locked copies, and can't read those chats: not the messages, the titles, or the files. It's opt-in and in beta. Each message still goes to the model you chose to get an answer.
+- Start an **Incognito chat** (Pro and higher) for a chat that is end-to-end encrypted and locked to one device, answered only by models that keep nothing after they answer, and deletes itself after a timer (1 hour by default).
 - Chats and files are encrypted at rest, each with its own key.
 - Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers.
 - Computer use runs on your device.

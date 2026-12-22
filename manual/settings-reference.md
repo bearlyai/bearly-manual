@@ -68,7 +68,7 @@ When a deletion is pending, **Account deletion scheduled** shows the date and ti
 
 ### Billing
 
-Your **Current Plan** card (**Manage billing**, **Restore**, **Cancel**, or **Reactivate**, and **Don't pause** or **Resume now** while a monthly plan is paused), **Credit Boost** on eligible plans, and the plan picker with **Monthly** and **Yearly** (**17% off**), hidden during a pause. Seat holders also see their organization seat. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
+Your **Current Plan** card (**Manage billing**, **Restore**, **Cancel**, or **Reactivate**, and **Don't pause** or **Resume now** while a monthly plan is paused), **Credit Boost** on eligible plans, and the plan picker with **Monthly** and **Yearly** (**17% off**), hidden during a pause. On the web and in the desktop app, **Pay with crypto** opens the checkout for a year of Pro in Bitcoin or Monero, and **Redeem a code** adds a code you bought to this account; see [Pay with Bitcoin or Monero](https://bearly.ai/docs/manual/plans-and-credits.md#pay-with-bitcoin-or-monero). Seat holders also see their organization seat. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
 ### Usage
 
@@ -98,7 +98,7 @@ Each organization you belong to has a row here. Selecting one closes Settings an
 
 ### New chats
 
-"These settings apply to all new chats by default." It has the same rows as **This chat**, plus **Recommended** under **Model**, which is the default and lets Bearly choose. Defaults: **Response Style** Normal, **Memories** Auto, **Web Search** Auto. In a project chat this pane reads "Default settings are not available in project chats. Use Project Settings to configure." Saved to your account. See [Projects](https://bearly.ai/docs/manual/projects.md).
+"Applies to new and existing chats that use the defaults" — "Changing a setting here also affects existing chats that use that default. Project chats use Project Settings instead." It has the same rows as **This chat**, plus **Recommended** under **Model**, which is the default and lets Bearly choose. Defaults: **Response Style** Normal, **Memories** Auto, **Web Search** Auto. In a project chat this pane reads "Default settings are not available in project chats. Use Project Settings to configure." Saved to your account. See [Projects](https://bearly.ai/docs/manual/projects.md).
 
 ### Permissions
 
@@ -216,7 +216,9 @@ The list refreshes on its own while it's open.
 | --- | --- |
 | **Your connectors** | "Connect services and MCP servers to use their tools in chats and Routines." Servers your organization supplies show "Managed by your team policy". |
 | **Add custom MCP server** | Adds a server by HTTPS address, or an npm package in the desktop app |
-| **Built-in connectors** | "Add a preconfigured service, then connect your account." Includes Notion, Linear, GitHub, Google Docs & Drive, Outlook Mail & Calendar, and more, each with **Add**. Google Docs & Drive also has **Choose files** once connected |
+| **Built-in connectors** | "Add a preconfigured service, then connect your account." Includes Notion, Linear, GitHub, Google Docs & Drive, Outlook Mail & Calendar, SharePoint & OneDrive, Microsoft Teams, and more, each with **Add**. Google Docs & Drive also has **Choose files** once connected |
+
+Use a work or school account to [connect Microsoft 365 files and Teams channels](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#read-microsoft-365-files-and-teams-channels). Each read-only connector requires a separate sign-in. Teams needs Microsoft 365 admin approval for channel membership and messages.
 
 See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
@@ -293,7 +295,7 @@ Appears only when your organization's policy turns on **Personal remote modules*
 | Setting | Where |
 | --- | --- |
 | Web, Scholar, Style, Reasoning, Memories, History for one chat | The sliders icon beside the composer. See [Chat settings](https://bearly.ai/docs/manual/chat/settings.md). |
-| **Execution Mode** for one chat: **Classic**, "Bearly calls tools one at a time.", or **Code Mode**, "Bearly writes code that runs many tool calls at once." New chats start in Code Mode on personal accounts and in Classic on accounts an organization manages. Applies from the next message. | The sliders icon beside the composer. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode). |
+| **Execution Mode** for one chat: **Classic**, "Bearly calls tools one at a time.", or **Code Mode**, "Bearly writes code that runs many tool calls at once." New web chats default to Code Mode unless your organization has turned it off. Applies from the next message. | The sliders icon beside the composer. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode). |
 | **Permissions** (**Ask first** or Full access, and **This chat** answers) for one chat | **Permissions** at the foot of the composer. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md). |
 | Project defaults and skills | The project's **Settings** tab. Sharing and passwords are on its **Sharing** tab, and folder sync on its **Files** tab. See [Projects](https://bearly.ai/docs/manual/projects.md). |
 | Organization members, policies, seats | Admins: account menu → **Bearly Platform**. Members: account menu → **Organizations**, or the organization's row in Settings. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md). |

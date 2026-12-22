@@ -39,6 +39,7 @@ On a phone or a narrow window, the sidebar becomes a drawer: select **Show sideb
 **You need:** a current mobile browser.
 
 - Connectors that need a service sign-in work in a normal mobile browser. On Android, they don't work in the in-app browser another app opens when you tap a link; those show **Web browser required**. Open the link in your browser app instead.
+- On an Android phone browser, if you close the top "Bearly has an Android app. Same account, same chats." banner, Bearly shows it once more above the message box after a reply finishes on a later day. Closing or tapping it hides it for 30 days.
 - You can add Bearly to your home screen from your browser's menu. It still needs a connection.
 - The camera button **Take photo** appears on phones, tablets, and touch screens.
 
@@ -47,7 +48,7 @@ On a phone or a narrow window, the sidebar becomes a drawer: select **Show sideb
 The desktop app is Bearly in its own window, plus the tools that work on your computer. It loads Bearly from the internet, so it needs a connection. If it can't connect, it shows "We can't reach Bearly." and keeps retrying.
 
 **Use it when:** you want Bearly to work with files on your computer, browse sites for you, control apps, run routines on a schedule, or record online meetings with computer audio.
-**You need:** a Mac (one download works on every Mac processor type; upcoming versions need macOS 13 or later), a Windows x64 PC, or a Linux x64 computer.
+**You need:** a Mac (one download works on every Mac processor type; desktop 5.2.16 and later need macOS 13 or later), a Windows x64 PC, or a Linux x64 computer.
 
 
 **Mac**
@@ -59,6 +60,16 @@ The desktop app is Bearly in its own window, plus the tools that work on your co
 3. Open Bearly and sign in.
 
 
+
+If you use Homebrew on macOS 13 or later, you can install the same app from Terminal instead:
+
+```sh
+brew tap bearlyai/tap
+brew trust bearlyai/tap
+brew install --cask bearly
+```
+
+After that, the app [updates itself](#updates) the same way as a download.
 
 
 **Windows**
@@ -110,13 +121,15 @@ Open **Settings** and look under the **Desktop app** group: **Desktop**, **Runti
 | **Launch on boot** | **Enabled** starts Bearly when you sign in to your computer. Off by default. |
 | **Latest version** | Shows your installed version and whether a newer one exists. |
 
-The app also puts an icon in the menu bar (Mac) or system tray (Windows and Linux); select it to show the window. Closing the window quits Bearly right away. If Bearly is recording a meeting or saving a download, **Bearly is still working** offers **Keep Bearly open** or **Quit when finished**.
+The app also puts an icon in the menu bar (Mac) or system tray (Windows and Linux); select it to show the window. Closing the window quits Bearly right away. If Bearly is recording a meeting or saving a download, **Bearly is still working** offers **Keep Bearly open** or **Quit when finished**. Starting with desktop 5.2.16 on a Mac, files Bearly saves to your computer are marked as downloaded so macOS checks them the first time you open them.
 
 ### Updates
 
-The desktop app downloads updates in the background. When one is ready, an **Update** button appears at the top of the window, under the chat's title or, on pages without one, beside the sidebar button. Select it to restart into the new version. Most improvements arrive without a new download, because the app loads the current Bearly from the web. A feature that needs a newer app shows **Update Bearly**.
+The desktop app downloads updates in the background. When one is ready, an **Update** button appears at the top of the window, under the chat's title or, on pages without one, beside the sidebar button. Select it to restart into the new version. If a reply or meeting recording is running when you select **Update**, the button switches to a clock icon ("Waiting for your reply to finish. Click again to restart now.") and restarts as soon as it finishes; selecting **Update** a second time restarts right away. Most improvements arrive without a new download, because the app loads the current Bearly from the web. A feature that needs a newer app shows **Update Bearly**.
 
-Bearly will soon need macOS 13 or later. On a Mac with macOS 12 or older, a note at the top of the page says so: update macOS in **System Preferences** to keep getting Bearly updates and security fixes. **How to update** opens Apple's steps in your browser. Close the note to hide it; it shows once more after each app update.
+Starting with version 5.2.16, on a Mac, if an update has downloaded and nobody has used the desktop app's window for an hour, it may restart between 1 and 5 AM by your computer's clock to install it, and reopens on its own when only one Bearly window is open. A note then says "Bearly restarted overnight to install version _version_." It tries once for each version, and it doesn't restart while the window is in use or has something unfinished: a reply, a routine, a meeting recording, a Browser download, a local command, a lesson, or a message you haven't sent. It also skips Macs where installing would ask for an administrator. On Windows, Bearly waits for you to select **Update**. If you don't want overnight restarts, select **Update** yourself during the day; an organization can turn them off for everyone on its domain with **Overnight desktop updates** in its default policy ([Organizations](https://bearly.ai/docs/manual/organizations.md#code--automation)).
+
+Desktop 5.2.16 and later need macOS 13 or later. Macs on macOS 12 or older stay on version 5.2.15 and no longer receive updates or security fixes. A note at the top of the page says "Bearly will soon need macOS 13 or later. Update macOS in System Preferences to keep getting Bearly updates and security fixes.", with **How to update** opening Apple's steps in your browser. Close the note to hide it.
 
 ## iOS app
 
@@ -153,7 +166,7 @@ The earlier iOS app loads the current Bearly from the web, so most improvements 
 
 
 **What you get:** above the composer, **Summarize** (main points, then key takeaways), **Explain** (the page in plain language), and **Explain selection** (needs selected text). The **Ask this page** box answers questions from the page; follow-ups can compare pages you visited in the same window. A small **Open Bearly actions** button at the bottom-right of pages runs the same actions and shows answers in the panel; its menu also has **Hide on this page**, **Don't show on this site**, and **Hide Forever**.
-**Limits:** one conversation per Chrome window, kept until you select **Clear conversation**, close the window, quit Chrome, or disconnect. Questions can be up to 4,000 characters. Quick actions can't click, navigate, or use other tools, and they use one fixed model. The extension has no keyboard shortcut or right-click menu.
+**Limits:** one conversation per Chrome window, kept until you select **Clear conversation**, close the window, quit Chrome, or disconnect. Questions can be up to 4,000 characters. Quick actions can't click, navigate, or use other tools, and they use one fixed model. The extension has no keyboard shortcut or right-click menu. Starting with version 2.3.3, when your free allowance runs out, the panel shows your free-allowance limit message (such as "You've used today's free allowance. It resets tomorrow. Go Pro to keep going now.") with a **Go Pro** button that opens Billing.
 
 When you run an action, the extension sends the page's readable text (or only your selection, for **Explain selection**) and a picture of the visible part of the tab. Scroll away from anything you don't want in that picture.
 
@@ -161,7 +174,7 @@ Settings live behind the gear in the panel: **Response language**, **Quick actio
 
 ## Sign in
 
-Bearly has no passwords. On the sign-in screen, enter your **Email** and select **Continue**; Bearly emails you a code made of three words. Type or paste it and select **Sign in**. Below the email field, the web and desktop apps also offer **Continue with Google** and **Continue with Microsoft (work or school)**, for signing in with an existing account, including your organization's single sign-on where an administrator has set it up. Microsoft sign-in takes work and school accounts, not personal Microsoft accounts. Google doesn't allow sign-in inside the browser that Instagram, Facebook, TikTok, or LinkedIn opens when you tap a link, so there the sign-in screen shows "To sign in with Google, open this page in Safari or Chrome." instead of the Google button; email sign-in works there. The earlier iOS app offers email sign-in only.
+Bearly has no passwords. On the sign-in screen, enter your **Email** and select **Continue**; Bearly emails you a code made of three words. The email notes: "Enter these three words on bearly.ai or in the Bearly app to finish signing in. Any other page asking for them isn't Bearly." Bearly never asks for sign-in on `bearly.sh` — private Pages redirect to `bearly.ai` first. Type or paste the code and select **Sign in**. Below the email field, the web and desktop apps also offer **Continue with Google** and **Continue with Microsoft (work or school)**, for signing in with an existing account, including your organization's single sign-on where an administrator has set it up. Microsoft sign-in takes work and school accounts, not personal Microsoft accounts. Google doesn't allow sign-in inside the browser that Instagram, Facebook, TikTok, or LinkedIn opens when you tap a link, so there the sign-in screen shows "To sign in with Google, open this page in Safari or Chrome." instead of the Google button; email sign-in works there. The earlier iOS app offers email sign-in only.
 
 - **Desktop app:** account-button sign-in opens your default browser. Finish there, and the browser hands you back to the app. If it doesn't, the browser page offers **Retry desktop sign-in**.
 - **Staying signed in:** you stay signed in until you sign out. **Settings** → **Devices** lists every device signed in to your account, with **Sign out** on each and **Sign out all other devices**.
@@ -185,6 +198,7 @@ Bearly has no passwords. On the sign-in screen, enter your **Email** and select 
 | Projects | Yes | Yes | Yes | Yes | No |
 | Project **Sync a folder** | No | No | Yes | No | No |
 | End-to-end encrypted chats | Yes | Yes | Yes | Yes | No |
+| Incognito chats | Yes (Pro and higher) | Yes (Pro and higher) | Mac and Windows (Pro and higher) | No | No |
 | Create and manage routines | Yes | Yes | Yes | Yes | No |
 | Run routines | No | No | Yes, on the installed device | No | No |
 | Connectors with a service sign-in | Yes | Yes, not in Android in-app browsers | Yes | No | No |

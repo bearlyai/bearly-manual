@@ -21,7 +21,7 @@ From top to bottom:
 
 | Area | What it does | More |
 |---|---|---|
-| Top row | **Hide sidebar**, then a magnifier (**Search chats**, which opens **Search chats and files**, with **Chats** and **Files** tabs) and **New chat**, which opens the New Chat launcher outside any project. On a project's page and on **Routines**, **Prompt templates**, and **Meetings**, <kbd>⌘</kbd> <kbd>F</kbd> (<kbd>Ctrl</kbd> <kbd>F</kbd> on Windows and Linux) opens search too | [Organize chats](https://bearly.ai/docs/manual/chat/organize.md) |
+| Top row | **Hide sidebar**, then a magnifier (**Search chats**, which opens **Search chats and files**, with **Chats** and **Files** tabs), **Incognito chat** (Pro and higher, or an organization policy that allows it), and **New chat**, which opens the New Chat launcher outside any project. On a project's page and on **Routines**, **Prompt templates**, and **Meetings**, <kbd>⌘</kbd> <kbd>F</kbd> (<kbd>Ctrl</kbd> <kbd>F</kbd> on Windows and Linux) opens search too | [Organize chats](https://bearly.ai/docs/manual/chat/organize.md), [Incognito chats](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats) |
 | **Meeting mode** | Appears below the top row while meeting mode is on, with chat and project names shown as blank bars. Select it to turn meeting mode off | [Meeting mode](https://bearly.ai/docs/manual/capabilities/meetings.md#hide-chat-names-on-a-call-meeting-mode) |
 | **Encrypted chats locked** | Appears when this device can't open your end-to-end encrypted chats yet. **Approve** starts device approval | [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md) |
 | **Chat** | Opens the New Chat launcher, as **New chat** in the top row does | [The New Chat launcher](#the-new-chat-launcher) |
@@ -86,6 +86,7 @@ The chat's title sits at the top center, and the thread scrolls up behind it. In
 - **Files.** Appears once the chat has files, with their count. It opens the side panel on **Files**; while that tab is showing, it reads **Hide files** and closes the panel. See [The side panel](#the-side-panel).
 - **Open Browser.** In the desktop app, opens Bearly Browser. When agents have tabs open, it shows how many, and how many are working. It's hidden while Browser is open. See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md).
 - **New chat** (<kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>N</kbd>, or <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>N</kbd> on Windows and Linux). Starts a new chat, in the same project when you're in a project chat.
+- **Incognito chat.** Starts an incognito chat locked to this device when available to your plan and organization. See [Incognito chats](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats).
 - **All commands** (<kbd>⌘</kbd> <kbd>K</kbd>, or <kbd>Ctrl</kbd> <kbd>K</kbd>). Opens the command menu. See [The command menu](#the-command-menu).
 
 **Share**, the round button in the top-right corner, turns the substance of the conversation into a Page you review before publishing. See [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md).
@@ -100,6 +101,8 @@ The chat's title sits at the top center, and the thread scrolls up behind it. In
 - **Timeline rail.** In windows at least 1,280 pixels wide, chats with 5 or more prompts get a slim rail of ticks on the right edge, one per prompt. Hover a tick for "Prompt N of M" and a preview; select it to jump. Ticks marked **Chapter** label a stretch of the conversation. <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>↑</kbd> and <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>↓</kbd> (<kbd>Ctrl</kbd> on Windows and Linux) jump between prompts.
 - **Scroll to bottom.** A button that appears when you've scrolled up.
 - **Still waiting for a reply**, **Running on another device**, or **Stopped responding in another tab** (**window** in the desktop app). In most chats, if a running answer gets no updates for 2 minutes, a notice above the composer says so, with **Stop**.
+- **Working · step _N_ · $_X.XX_ so far.** On personal accounts (outside teams and incognito chats), during a multi-step reply after at least two completed steps and $0.01 settled, a quiet chip above the composer shows live settled spend for the turn. See [Thinking steps](https://bearly.ai/docs/manual/chat/answers.md#thinking-steps).
+- **Monthly allowance line.** On an active personal Pro account at 95% or more of monthly usage (and below 100%), a quiet line above the composer shows how much is left for the month with **Usage**, and **Claim free $5** or **View boosts** when available. See [Your usage at a glance](https://bearly.ai/docs/manual/plans-and-credits.md#your-usage-at-a-glance).
 
 ### The side panel
 
@@ -161,7 +164,7 @@ What each pane holds:
 - **Profile** shows **Version**, **Lock all data**, **Change email**, **Delete account**, and **Log out**. When deletion is scheduled, it also shows the date and time. See [Delete your account](https://bearly.ai/docs/manual/privacy-and-security.md#delete-your-account).
 - **Billing**: **Current Plan**, **Credit Boost**, and the plan picker. **Usage**: **Current Period** and **Usage by service**.
 - **This chat**: settings for this conversation only, under **Model** (**Model**, **Reasoning Effort**), **Responses** (**Language**, **Response Style**, **Temperature**), and **Context** (**Memories**, **Web Search**, **Instructions**), plus **Reset all to defaults**.
-- **New chats**: the same settings as defaults for new chats, with **Recommended** as a model choice. Project chats use the project's settings instead.
+- **New chats**: the same settings as defaults for new and existing chats that use the defaults, with **Recommended** as a model choice. Project chats use the project's settings instead.
 - **Permissions**: **Start new chats in Full access**, for this device only. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md).
 - **Personalization**: what you write in **Name**, **Occupation**, and **About you**, added to your chats only while **Use in chats** is on. See [Personalization](https://bearly.ai/docs/manual/chat/settings.md#personalization).
 - **Voice**: the model voice calls use. **Dictation**: **Enable dictation**, the push-to-talk shortcut, what happens after dictation, transcript cleanup, and words and names.
@@ -197,7 +200,7 @@ The desktop app for Mac, Windows, and Linux has the same screens plus a few of i
 - **Summon Bearly from anywhere** with <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>P</kbd> (<kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>P</kbd> on Windows and Linux). Change it in **Settings** → **Desktop** → **Keyboard shortcut**.
 - **The menu bar or tray icon** shows the window when you click it.
 - **Closing the window quits Bearly** right away. While it's recording a meeting or saving a Browser download to a chat, it asks **Bearly is still working** instead, with **Keep Bearly open** and **Quit when finished**.
-- **Updates** download in the background; an **Update** button at the top of the window installs them.
+- **Updates** download in the background; an **Update** button at the top of the window installs them (waiting for a running reply or meeting recording unless you click a second time). Starting with 5.2.16 on a Mac, an idle single window may also restart overnight between 1 and 5 AM to install a downloaded update.
 - **Desktop-only areas**: the **Work locally** chip, **Open Browser**, the **Desktop**, **Runtime**, and **Browser** settings panes, syncing a folder into a project, and running routines.
 
 See [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md).
@@ -247,5 +250,5 @@ The earlier iOS app has no share extension, widgets, or push notifications. Most
 - [Next: Write, attach, and send](https://bearly.ai/docs/manual/chat/compose.md)
 - [Related: Get Bearly on every device](https://bearly.ai/docs/manual/get-bearly.md)
 - [Related: Organize, find, share, and export chats](https://bearly.ai/docs/manual/chat/organize.md)
-- [Related: Record and use meetings](https://bearly.ai/docs/manual/capabilities/meetings.md)
 - [Related: Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md)
+- [Related: Record and use meetings](https://bearly.ai/docs/manual/capabilities/meetings.md)

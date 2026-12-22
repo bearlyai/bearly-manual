@@ -73,9 +73,9 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **Chrome control**: In the desktop app, Bearly can read and act in your regular Chrome tabs through the Bearly extension, with your approval. See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#control-chrome).
 
-**Classic (Execution Mode)**: The **Execution Mode** choice where "Bearly calls tools one at a time." New chats start in it on accounts an organization manages. Not the same as the **Classic** response style. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+**Classic (Execution Mode)**: The **Execution Mode** choice where "Bearly calls tools one at a time." If your organization turns off Code Mode, your chats use Classic. Not the same as the **Classic** response style. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
-**Code Mode**: The **Execution Mode** choice where "Bearly writes code that runs many tool calls at once", so tasks that read or check many things finish in fewer model steps. New chats start in it on personal accounts. Set per chat in the sliders menu; an organization can turn it off. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+**Code Mode**: The **Execution Mode** choice where "Bearly writes code that runs many tool calls at once", so tasks that read or check many things finish in fewer model steps. New web chats use Code Mode by default. You can change it in the sliders menu unless your organization has turned it off. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
 **Command menu**: Opens with <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd> on Windows and Linux) or **All commands** in the chat's title menu. It holds chat actions such as **New**, **Rename**, **Download as Markdown**, and **New Routine**, and a list for switching chats. See [Organize chats](https://bearly.ai/docs/manual/chat/organize.md#the-command-menu).
 
@@ -117,7 +117,7 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **EU-hosted models only**: An account switch in **Settings** → **Privacy and security** that restricts chat, OCR, and transcription to EU-hosted models. Organization admins can require it for their managed domains. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
 
-**Execution Mode**: A per-chat setting in the sliders menu: **Classic** or **Code Mode**. New chats start in Code Mode on personal accounts and in Classic on accounts an organization manages. A change applies from the next message. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
+**Execution Mode**: A per-chat setting in the sliders menu: **Classic** or **Code Mode**. New web chats default to Code Mode unless your organization has turned it off. A change applies from the next message. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
 ## F
 
@@ -186,6 +186,8 @@ Every term below is written the way the app shows it. Each definition links to t
 **Page**: A single-file interactive app, such as a calculator, dashboard, game, or planner, that Bearly writes as a file and runs live in the chat. You can publish a Page to a stable bearly.sh link. See [Pages and Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md#what-a-page-is).
 
 **Pause for a month**: An option **Before you go** can offer when you cancel a monthly Pro, Analyst, or Research plan bought on the web: you keep the plan through the month you paid for, then you're on Free for a month with no charge, and the plan and its charge come back by themselves. **Resume now** ends it early. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md#pause-for-a-month).
+
+**Pay with crypto**: The **Billing** option, on the web and in the desktop app, to buy a year of Pro for $240 in Bitcoin or Monero. You get a code to redeem on any Bearly account. See [Pay with Bitcoin or Monero](https://bearly.ai/docs/manual/plans-and-credits.md#pay-with-bitcoin-or-monero).
 
 **People Search**: Identifies one named person after you confirm the right candidate, then builds a cited brief. It also finds people from a description and looks up work emails. Analyst and higher. See [Research](https://bearly.ai/docs/manual/capabilities/research.md#people-search).
 
