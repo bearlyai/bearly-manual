@@ -251,6 +251,8 @@ Translate Document translates an attached document into another language and ret
 
 **You need:** any plan; each translation uses your plan allowance. It has no admin control of its own; attaching files needs **File uploads**. A chat you can edit.
 
+**Before you attach a scan** — Bearly can start reading the text in a scanned PDF as soon as you attach it, before you send your message. Reading the scan counts toward your plan separately, even if you skip the translation or it fails. Scans have no translation price card. Keep each scan to about 100,000 characters.
+
 
 
 1. Attach the file, or type `@` and pick it under **Assets**, then name the language — Bearly detects the source language unless you name it.
@@ -259,15 +261,23 @@ Translate Document translates an attached document into another language and ret
    Translate the attached employee handbook into Spanish and keep the formatting.
    ```
 
-2. Wait for the file card — a long document can take up to two minutes.
+2. If Bearly shows **Translate this document for about…?**, check the estimated price and the most you could pay for that file. Select **Allow** to translate it or **Deny** to skip it.
 
-3. Open the new file and select **Download**.
+3. Wait for the file card — a long document can take up to two minutes.
+
+4. Open the new file and select **Download**.
 
 
 
 **What you get:** a new Word file named after the original with the language added, shown as a file card in the chat.
 
-**Limits:** Word, PDF (scanned ones included), PowerPoint, Markdown, and plain text files; images, audio, video, and spreadsheets aren't translated. Only `.docx` keeps its formatting and layout—macro-enabled Word files (`.docm`) and Word templates (`.dotx`, `.dotm`) are translated from their extracted text. Up to 50 MB and about 100,000 characters of text (roughly 40 pages); documents with many formatting changes reach the limit sooner. A longer document is refused before anything is charged: split it into separate smaller files of at most about 100,000 characters each and translate each file. Translated text can wrap differently, so line breaks and page breaks may move. A read-only chat can't save the translation. When [**EU-hosted models only**](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only) is on (your personal setting or your organization's), Translate Document is refused and explains which setting blocked it, because it has no EU-hosted route. A translation that fails, that the model declines, or that runs too long to finish saves no file, isn't charged, and isn't retried automatically. Each translation counts toward the 5 paid lookups one answer makes before it asks; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
+**When Bearly asks** — Bearly adds up the cost of translations in one reply, including separate parts of a long document. If the next translation would bring the total above a small amount, Bearly shows its price before it runs. You may see a card for a short file even if the first file needed no approval.
+
+**Your answer covers that one translation.** The card shows the file's length, estimated cost, and maximum cost. If you select **Deny**, Bearly skips that file and charges nothing for the translation. You can still approve another file. **Always** and Full access never answer the price card for you. A routine can't stop to ask, so it translates without the card.
+
+Each translation counts as a [paid lookup](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits). **After 5 paid lookups** in one reply, Bearly may ask **Run more paid lookups?** Selecting **Deny** on that card stops further paid lookups in the reply. If Bearly shows the price card, your answer also covers that lookup.
+
+**Limits:** Word, PDF (scanned ones included), PowerPoint, Markdown, and plain text files; images, audio, video, and spreadsheets aren't translated. Only `.docx` keeps its formatting and layout—macro-enabled Word files (`.docm`) and Word templates (`.dotx`, `.dotm`) are translated from their extracted text. Up to 50 MB and about 300,000 characters of text (roughly 100 pages), or about 180,000 characters in Chinese, Japanese, or Korean; documents with many short lines or formatting changes reach the limit sooner. A longer document is refused before the translation is charged: split it into separate files of at most about 150,000 characters each and translate each file. Translated text can wrap differently, so line breaks and page breaks may move. A read-only chat can't save the translation. When [**EU-hosted models only**](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only) is on (your personal setting or your organization's), Translate Document is refused and explains which setting blocked it, because it has no EU-hosted route. A translation that fails, that the model declines, or that runs too long to finish saves no file, isn't charged, and isn't retried automatically.
 
 **Runs in:** every app platform. Routines: yes, on a supported file in the routine's chat. Council experts: no.
 

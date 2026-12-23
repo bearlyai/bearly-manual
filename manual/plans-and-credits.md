@@ -1,6 +1,6 @@
 ---
 title: "Plans, credits, and limits"
-description: "Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link."
+description: "Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, extra credits, how to change, switch to yearly, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link."
 canonical: "https://bearly.ai/docs/manual/plans-and-credits/"
 markdown: "https://bearly.ai/docs/manual/plans-and-credits.md"
 ---
@@ -9,7 +9,7 @@ markdown: "https://bearly.ai/docs/manual/plans-and-credits.md"
 
 HTML: [https://bearly.ai/docs/manual/plans-and-credits/](https://bearly.ai/docs/manual/plans-and-credits/)
 
-> Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link.
+> Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, extra credits, how to change, switch to yearly, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link.
 
 Every Bearly plan comes with an allowance of AI credits. This page covers what each plan includes, how usage is counted, what happens when you reach a limit, and where to change, cancel, or pause a plan.
 
@@ -23,7 +23,7 @@ Every Bearly plan comes with an allowance of AI credits. This page covers what e
 | **Research** | $100/mo | $100 of AI credits each month | Everything in Analyst, plus the Ultra tier of Deep Research |
 | **Max** | Organization seats only | $200 of AI credits each month | Everything in Research, for organizations that buy seats |
 
-Yearly billing costs ten times the monthly price, so you pay for ten months and get twelve. The plan picker labels it **Yearly** **17% off**; organization billing calls it **Yearly · 2 months free**. Current prices are also on [bearly.ai/pricing](https://bearly.ai/pricing).
+Yearly billing costs ten times the monthly price, so you pay for ten months and get twelve. The plan picker labels it **Yearly** **17% off**; organization billing calls it **Yearly · 2 months free**. The Business seat is the exception: a year costs $240, which is $20 a month, and organization billing calls it **Yearly · save 20%**. Current prices are also on [bearly.ai/pricing](https://bearly.ai/pricing).
 
 You can also buy a year of Pro for $240 in Bitcoin or Monero. See [Pay with Bitcoin or Monero](#pay-with-bitcoin-or-monero).
 
@@ -35,10 +35,12 @@ Organizations buy plans as seats in the organization's **Billing** tab. Pro is s
 
 | Seat | Monthly | Yearly | AI credits |
 | --- | --- | --- | --- |
-| **Business** | $30/seat | $300/seat | $20 each month, with everything in Pro |
+| **Business** (up to 25 seats) | $25/seat | $240/seat | $20 each month, with everything in Pro |
 | **Analyst** | $60/seat | $600/seat | $60 each month, with everything in Business |
 | **Research** | $100/seat | $1,000/seat | $100 each month, with everything in Analyst |
 | **Max** | $200/seat | $2,000/seat | $200 each month, with everything in Research |
+
+An organization can have up to 25 Business seats. For more than 25, [ask for a quote](https://bearly.ai/schedule-demo?offer=quote).
 
 A seat bought at an earlier price keeps renewing at that price. Seats you add are charged at the current price.
 
@@ -56,7 +58,7 @@ A seat bought at an earlier price keeps renewing at that price. Seats you add ar
 | [People Search](https://bearly.ai/docs/manual/capabilities/research.md) | Analyst | An upgrade card appears in the chat |
 | Some chat models | Pro or Analyst, per model | Choosing the model opens an upgrade prompt instead of switching |
 | **Usage** pane in Settings | Any paid plan | Free accounts see the percentage used in the account menu |
-| Credit Boost | Any paid plan, outside the iOS app | Not shown |
+| Extra credits | Any paid plan, outside the iOS app | Not shown |
 
 Web search, image search, reading web pages, Scholar, YouTube, X posts, SEO data, domain research, Maps, Weather, hotel search, company filings and economic data, the property, sanctions, and package lookups, the everyday lookups, document tools, and Translate Document are on every plan. They draw on the same allowance as chat; the company-filings and everyday lookups themselves are free.
 
@@ -75,9 +77,9 @@ Each request uses credits according to the work it takes. A long answer from a l
 
 ### Your usage at a glance
 
-The account row at the bottom of the sidebar shows your email and, under it, your plan and how much of your allowance you've used, such as "Pro · 42%". The number turns red at 90%. **+boost** appears after it while you have boost credits. On a paid plan, **Settings** → **Usage** has the full breakdown. On Free, the sidebar also shows **Unlock more AI — Go Pro**, which opens **Billing**.
+The account row at the bottom of the sidebar shows your email and, under it, your plan and how much of your allowance you've used, such as "Pro · 42%". The number turns red at 90%. **+extra** appears after it while you have extra credits. On a paid plan, **Settings** → **Usage** has the full breakdown. On Free, the sidebar also shows **Unlock more AI — Go Pro**, which opens **Billing**.
 
-On an active, non-cancelling personal Pro plan (outside organizations and seats), once you reach 95% of your monthly allowance and are still below 100%, a quiet line appears above the composer when idle: "$X left of $Y this month · resets _Month_ 1 at 00:00 UTC", with **Usage**, and **Claim free $5** (when eligible, confirming "Free $5 added · expires at month end") or **View boosts** (both hidden in the iOS app). Selecting the **×** hides it for the rest of the UTC month.
+On an active, non-cancelling personal Pro plan (outside organizations and seats), once you reach 95% of your monthly allowance and are still below 100%, a quiet line appears above the composer when idle: "$X left of $Y this month · resets _date_ at _time_" (in your time zone), with **Usage**, and **Claim free $5** (when eligible, confirming "Free $5 added · expires at month end") or **Buy credits** when you can buy them. **Buy credits** opens **Settings** → **Billing** at **Extra credits** and is hidden in the iOS app, while a plan is ending or pausing, or when no extra-credit amount fits within your plan's limit. Selecting the **×** hides it for the rest of the UTC month.
 
 ### Which model new chats use
 
@@ -106,15 +108,15 @@ Once you've used three quarters of the day's free allowance, a line under the co
 | A Free account's email address uses a "+" | "Free AI doesn't work with email addresses that use a "+". Sign in with your main address to keep going free, or go Pro to use this one." | **Go Pro** |
 | A Free account uses a temporary email address | "Free AI doesn't work with temporary email addresses. Sign in with a personal address like Gmail or iCloud to keep going free, or go Pro to use this one." | **Go Pro** |
 | A Free request trips another of Bearly's free-plan checks | "This request tripped our free-plan checks. Go Pro to continue, or email support@bearly.ai if we've misread it." | **Go Pro** |
-| Paid plan used up, boost available | "You've used your plan credits. Buy a boost to keep going, or upgrade your plan." The boost amounts appear as buttons. | **Upgrade Plan**, or **View Billing** if your plan can't be changed here |
-| Paid plan and boost both used up | "You've used all your credits, including your boost. Buy another boost to keep going, or upgrade your plan." | **Upgrade Plan** or **View Billing** |
-| Anything else | "You've used your plan credits. Open billing to see your options." | **View Billing** |
+| Paid plan credits used up, extra credits available, plan can be changed here | "That needs more credits than you have left. Buy more, or upgrade your plan." The extra-credit amounts appear as buttons. | **Upgrade Plan** |
+| Paid plan credits used up, extra credits available, plan can't be changed here | "That needs more credits than you have left. Buy more to keep going." The extra-credit amounts appear as buttons. | **View Billing** |
+| Paid plan credits used up, nothing to buy or billing not loaded | "That needs more credits than you have left. Open Billing to see your options." | **View Billing** |
 
 After you add credits or change plans, go back to the chat and send the request again.
 
 ## After paid credits run out
 
-On Pro, Analyst, Research, and Max, running out of credits doesn't stop chat. Bearly keeps **Bearly Fast** and **Bearly Pro** available at no extra charge, up to a limited amount each day and each month. A notice above the composer reads "You're out of credits. Chat continues with Bearly Fast or Bearly Pro. Features like transcription need credits." with a **View billing** button.
+On Pro, Analyst, Research, and Max, running out of credits doesn't stop chat. Bearly keeps **Bearly Fast** and **Bearly Pro** available at no extra charge, up to a limited amount each day and each month. A notice above the composer reads "**You're out of credits.** Chat continues with Bearly Fast or Bearly Pro. Other models, images and transcription need credits." with **Buy credits** (or **View billing** in the iOS app, while a plan is ending or pausing, or when no extra-credit amount fits within your plan's limit).
 
 - While this applies, the model picker shows only Bearly Fast and Bearly Pro.
 - Paid tools still need credits.
@@ -125,27 +127,27 @@ On Pro, Analyst, Research, and Max, running out of credits doesn't stop chat. Be
 
 When your credits reset or you add more, the full model list comes back.
 
-## Credit Boost
+## Extra credits
 
-A Credit Boost buys one-time credits on top of your plan. Use it when one month runs heavier than usual.
+Buy extra credits when you need more than your plan includes this month.
 
-**You need:** a paid plan whose billing you manage yourself. Boosts aren't offered on Free, on billing managed by a team admin, or inside the iOS app. If you subscribe through the App Store, you can still buy a boost from Bearly on the web or the desktop app.
-
-
-
-1. Open the account menu and select **Billing**, or select **Billing** in **Usage** — this opens **Settings** → **Billing**.
-2. Under **Credit Boost**, pick an amount — each option shows the credits you get and the price you pay before you check out.
-3. Complete checkout, then open **Usage** — **Boost remaining** shows the new balance. In **Billing**, the **Credit Boost** card shows it as "_amount_ remaining".
+**You need:** a paid plan whose billing you manage yourself. Extra credits aren't offered on Free, on billing managed by a team admin, or inside the iOS app. If you subscribe through the App Store, you can still buy extra credits from Bearly on the web or the desktop app.
 
 
 
-**What you get:** extra credits on top of your plan allowance. The meter in **Usage** shows them as a separate segment, and the account menu shows **+boost**.
+1. Open the account menu and select **Billing**, or select **Billing** in **Usage** — this opens **Settings** → **Billing**. Selecting **Buy credits** on a low-credit notice jumps straight to **Extra credits**.
+2. Under **Extra credits**, pick an amount — each option shows the credits you get and the price you pay before you check out.
+3. Complete checkout, then open **Usage** — **Extra credits left** shows the new balance. In **Billing**, the **Extra credits** card shows it as "_amount_ left".
 
-**Limits:** boosts expire at the end of the calendar month, or at the end of the seat's billing period for an organization seat. Boosts only work while you're on a paid plan, so you can't buy one after canceling a plan that ends before the boost would expire. The card says when your plan ends; on a plan you pay for on the web, **Reactivate** keeps it and brings the boost options back. If boosts become routine, the card may suggest a plan that includes more credits each month. A full refund of a boost, or a payment dispute, removes it; a partial refund lowers the boost's credits by the refunded share.
+
+
+**What you get:** extra credits on top of your plan allowance. The meter in **Usage** shows them as a separate segment, and the account menu shows **+extra**.
+
+**Limits:** you pay once, and unused extra credits end when your plan resets at the end of the calendar month, or at the end of the seat's billing period for an organization seat. Buying extra credits repeatedly in the same month costs more, and each plan has a limit on extra credits. Extra credits only work while you're on a paid plan and don't carry over a pause, so you can't buy them after canceling a plan that ends before they would expire, or while a pause is scheduled or running. The card says when your plan ends; on a plan you pay for on the web, **Reactivate** keeps it and brings the options back. If you buy extra credits often, the card may suggest a plan that includes more credits each month. A full refund of extra credits, or a payment dispute, removes them; a partial refund lowers the balance by the refunded share.
 
 ## The Billing pane
 
-Open it from the account menu with **Billing**, or from **Settings** → **Billing**. It shows, in order: seat cards if an organization gives you a seat, the **Current Plan** card, **Credit Boost** on eligible plans, the plan picker, and, on the web and in the desktop app, [**Pay with crypto**](#pay-with-bitcoin-or-monero).
+Open it from the account menu with **Billing**, or from **Settings** → **Billing**. It shows, in order: seat cards if an organization gives you a seat, the **Current Plan** card, [**Switch to yearly**](#switch-pro-from-monthly-to-yearly) on some monthly Pro plans, **Extra credits** on eligible plans, the plan picker, and, on the web and in the desktop app, [**Pay with crypto**](#pay-with-bitcoin-or-monero).
 
 ### Current Plan
 
@@ -158,9 +160,26 @@ The card shows your plan badge and, when a cancellation is scheduled, **Cancels 
 - **Don't pause** — takes off a pause that hasn't started yet, with no charge.
 - **Resume now** — ends a pause early and charges for the plan today. Not offered while your account has a discount or credit, or on a plan paid by invoice.
 
+### Switch Pro from monthly to yearly
+
+If you pay for Pro monthly, you may see **Switch to yearly · $200/year · Save $40** under **Current Plan** after your third monthly payment, or once your plan is 80 days old. The $40 is the difference between a year at $200 and twelve months at $20. The row shows an estimate of what you pay today, with the unused days of your current month taken off, and the date your year starts.
+
+
+
+1. Select **Switch to yearly** in the row. A secure billing page opens with the final amount. It can differ slightly from the estimate.
+2. Check the amount, then confirm. You're charged and your yearly plan starts right away. If you go back without confirming, nothing changes and you aren't charged.
+
+
+
+To check the switch, choose **Yearly** in the plan picker: the **Pro** card is marked **CURRENT**. The plan renews every year at the yearly price unless you cancel.
+
+You still get $20 of AI credits each month, not a year's worth at once. Switching doesn't reset the credits you've already used this month.
+
+The row is for personal Pro plans bought on the web, and shows on the web and in the desktop app. You won't see it if you're in an organization, haven't used AI in the last 30 days, have a discount, or have a cancellation or pause scheduled. If the plan picker is showing, you can still choose **Yearly** there and select **Switch to yearly** on the **Pro** card. During a scheduled or running pause the picker is hidden, so select **Don't pause** or **Resume now** first, or wait for the pause to end.
+
 ### The plan picker
 
-Choose **Monthly** or **Yearly**, then compare the cards for **Pro**, **Analyst**, and **Research**. A **Free** card appears when you're on a paid plan. Your plan is marked **CURRENT** and its button reads **Current Plan**. Other buttons read **Upgrade to _Plan_** (from Free), **Switch to _Plan_**, or **Purchase _Plan_** in the iOS app. Choosing **Free** on a plan you bought on the web cancels it. While a pause is scheduled or running, the plan picker is hidden.
+Choose **Monthly** or **Yearly**, then compare the cards for **Pro**, **Analyst**, and **Research**. A **Free** card appears when you're on a paid plan. Your plan is marked **CURRENT** and its button reads **Current Plan**. On the web and in the desktop app, if you bought your plan on the web and choose the other billing period, your own plan's button reads **Switch to yearly** or **Switch to monthly**. Other buttons read **Upgrade to _Plan_** (from Free), **Switch to _Plan_**, or **Purchase _Plan_** in the iOS app. Choosing **Free** on a plan you bought on the web cancels it. While a pause is scheduled or running, the plan picker is hidden.
 
 ### Actions by where you bought the plan
 
@@ -254,7 +273,7 @@ Support can't replace the code if you paid from an exchange or from a wallet tha
 A payment that's short, or that arrives after the checkout expires, can leave you without a code. If your wallet or exchange takes its fee out of the amount you send, the payment arrives short.
 
 - **We need to check this payment** means the payment didn't match the checkout. Email support@bearly.ai with the invoice ID on the page. Support reviews these by hand.
-- **This checkout expired** means no payment arrived in time. Don't send anything to that checkout, because Bearly may never see it. Select **Start a new checkout** instead.
+- **This checkout expired** means no payment arrived in time. Don't send anything to that checkout, because Bearly may never see it. Select **Start a new checkout** instead. If you already sent a payment, email support@bearly.ai with the invoice ID on the page.
 
 ## Cancel, reactivate, or restore
 
@@ -301,7 +320,7 @@ If you subscribed in the iOS app, cancel from the iOS app. On other devices, Bea
 
 Paid plans get **Settings** → **Usage**. Free accounts don't have this pane.
 
-**Current Period** shows your plan badge, the percentage used, and when credits reset ("Credits reset in _N_ days"). It also shows **Used this month**, **Monthly limit**, **Today**, and **Boost remaining** when you have a boost. A **Billing** button opens **Settings** → **Billing**.
+**Current Period** shows your plan badge, the percentage used, and when credits reset (in your time zone). It also shows **Used this month**, **Monthly limit**, **Today**, and **Extra credits left** when you have extra credits. A **Billing** button opens **Settings** → **Billing**.
 
 **Usage by service** lists the models and paid data tools you used in a month, with **Service**, **Calls**, and **Cost** columns and a **Total** row. Paid data tools are named by what they did, such as "Maps · place search" or "Weather · daily forecast". Use the month arrows to go back as far as the month you joined. An empty month reads "No usage this month."
 

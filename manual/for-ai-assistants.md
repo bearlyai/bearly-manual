@@ -41,7 +41,7 @@ When a step needs something the user doesn't have, say so first and offer the cl
 - One action per step, and say what it does: "Select **Create Plan**, which drafts a research plan you can edit before anything runs."
 - Put text the user should type or paste in a code block, so they can copy it.
 - Name `/` and `@` references when they make a request reliable, for example `/deep-research` or `@web-search`. Typing `/` at the very start of a message, or `@` at the start of a word, opens the list.
-- Say when something costs money or asks for approval: a Deep Research run uses plan allowance, People Search asks you to confirm the person and approve the cost before it builds a brief, and agent actions ask for approval unless the person allowed that kind of action for the chat or always, or the chat is in **Full access**. One answer sends at most 3 messages and makes at most 4 images or speech clips, 1 video, 1 model run (a council or a Computer Use task), and 5 paid lookups before it asks, with a fresh count for each message.
+- Say when something costs money or asks for approval: a Deep Research run uses plan allowance, People Search asks you to confirm the person and approve the cost before it builds a brief, document translation costs add up across one reply and each price card covers one file, and agent actions ask for approval unless the person allowed that kind of action for the chat or always, or the chat is in **Full access**. One answer sends at most 3 messages and makes at most 4 images or speech clips, 1 video, 1 model run (a council or a Computer Use task), and 5 paid lookups before it asks, with a fresh count for each message.
 - Mark desktop-only steps.
 - Keep the user's goal in view; skip settings they don't need.
 

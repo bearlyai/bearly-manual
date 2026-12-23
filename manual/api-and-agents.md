@@ -102,7 +102,7 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 - Only tools your own code defines and runs work. Tools hosted by a model provider, background mode, and priority processing return `400`.
 - Continuing from an earlier response with `previous_response_id`, or retrieving a past response, isn't available. Send the conversation history with each request.
 - A team's list of allowed models doesn't cover Jev or Mistral OCR. Turning off **Bearly API** does.
-- Organization API credit covers text requests and embeddings. It doesn't cover images, PDFs, Jev, or Mistral OCR yet.
+- Organization API credit covers text requests and embeddings, including [Claude Code](https://bearly.ai/docs/api-access/claude-code.md) and [Codex](https://bearly.ai/docs/api-access/codex.md) on a service-account key. It doesn't cover images, PDFs, Jev, or Mistral OCR yet. Each running request sets aside credit until it finishes.
 - The API covers model calls only. It doesn't offer image generation, audio, or file endpoints. Bearly doesn't offer a hosted MCP server or webhooks.
 
 ### Errors

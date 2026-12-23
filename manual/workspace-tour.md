@@ -43,7 +43,7 @@ From top to bottom:
 
 ### The account menu
 
-Select the bottom row of the sidebar. The row shows your email, your plan, and how much of this month's plan you've used, plus "+boost" while a Credit Boost is active. The percentage turns red from 90%.
+Select the bottom row of the sidebar. The row shows your email, your plan, and how much of this month's plan you've used, plus "+extra" while you have extra credits. The percentage turns red from 90%.
 
 - **Settings** opens the Settings window where you left it (on a phone, at the list of panes).
 - **Turn on meeting mode** hides your chat and project names while you're on a call or sharing your screen, and becomes **Turn off meeting mode** while it's on. See [Meeting mode](https://bearly.ai/docs/manual/capabilities/meetings.md#hide-chat-names-on-a-call-meeting-mode).
@@ -102,7 +102,7 @@ The chat's title sits at the top center, and the thread scrolls up behind it. In
 - **Scroll to bottom.** A button that appears when you've scrolled up.
 - **Still waiting for a reply**, **Running on another device**, or **Stopped responding in another tab** (**window** in the desktop app). In most chats, if a running answer gets no updates for 2 minutes, a notice above the composer says so, with **Stop**.
 - **Working · step _N_ · $_X.XX_ so far.** On personal accounts (outside teams and incognito chats), during a multi-step reply after at least two completed steps and $0.01 settled, a quiet chip above the composer shows live settled spend for the turn. See [Thinking steps](https://bearly.ai/docs/manual/chat/answers.md#thinking-steps).
-- **Monthly allowance line.** On an active personal Pro account at 95% or more of monthly usage (and below 100%), a quiet line above the composer shows how much is left for the month with **Usage**, and **Claim free $5** or **View boosts** when available. See [Your usage at a glance](https://bearly.ai/docs/manual/plans-and-credits.md#your-usage-at-a-glance).
+- **Monthly allowance line.** On an active personal Pro account at 95% or more of monthly usage (and below 100%), a quiet line above the composer shows how much is left for the month and when it resets (in your time zone), with **Usage**, and **Claim free $5** or **Buy credits** when available. See [Your usage at a glance](https://bearly.ai/docs/manual/plans-and-credits.md#your-usage-at-a-glance).
 
 ### The side panel
 
@@ -162,7 +162,7 @@ Settings open in a window over the page you're on, which stays as it was underne
 What each pane holds:
 
 - **Profile** shows **Version**, **Lock all data**, **Change email**, **Delete account**, and **Log out**. When deletion is scheduled, it also shows the date and time. See [Delete your account](https://bearly.ai/docs/manual/privacy-and-security.md#delete-your-account).
-- **Billing**: **Current Plan**, **Credit Boost**, and the plan picker. **Usage**: **Current Period** and **Usage by service**.
+- **Billing**: **Current Plan**, **Extra credits**, and the plan picker. **Usage**: **Current Period** and **Usage by service**.
 - **This chat**: settings for this conversation only, under **Model** (**Model**, **Reasoning Effort**), **Responses** (**Language**, **Response Style**, **Temperature**), and **Context** (**Memories**, **Web Search**, **Instructions**), plus **Reset all to defaults**.
 - **New chats**: the same settings as defaults for new and existing chats that use the defaults, with **Recommended** as a model choice. Project chats use the project's settings instead.
 - **Permissions**: **Start new chats in Full access**, for this device only. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md).
@@ -229,7 +229,7 @@ Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. On iPhone and
 | Voice calls | Where the browser supports them; the screen can lock mid-call | The screen stays on during a call; keep the app in front |
 | PDFs | Preview in the app | Tapping a PDF opens it outside the app |
 | Downloads | A normal browser download | The iOS share sheet |
-| Billing | Web billing | App Store purchase and **Restore**; Credit Boost isn't offered in the iOS app |
+| Billing | Web billing | App Store purchase and **Restore**; extra credits aren't offered in the iOS app |
 | **Get desktop app** | **Choose a computer** | Same |
 
 The earlier iOS app has no share extension, widgets, or push notifications. Most Bearly updates reach it without an App Store update, because it loads the live Bearly app; changes to the app's own features, such as purchases, need a new App Store version.

@@ -166,7 +166,7 @@ Service-account requests spend the organization's prepaid API credit. Org admins
 
 
 
-API credit pays only for service-account requests. Organizations whose contract includes pooled usage have it set up by Bearly, and their **Usage** page shows the pool instead of API credit.
+API credit pays only for service-account requests, including from Claude Code and Codex. Each running request sets aside credit for the prompt and the longest reply it could write and gives back the rest when it finishes, so keep the balance well above what you expect to spend. Organizations whose contract includes pooled usage have it set up by Bearly, and their **Usage** page shows the pool instead of API credit.
 
 ## Spending limits
 

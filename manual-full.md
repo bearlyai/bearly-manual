@@ -11,7 +11,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 - [Bearly Manual](https://bearly.ai/docs/manual.md): The complete guide to using Bearly, covering every setting and capability, how features connect, and step-by-step recipes that combine them, for people, AI assistants, and agents.
 - [What Bearly is](https://bearly.ai/docs/manual/what-is-bearly.md): The facts about Bearly in one place, including what it does, who it's for, which models and platforms it covers, how plans and privacy work, and where to go next.
 - [Get Bearly on every device](https://bearly.ai/docs/manual/get-bearly.md): Where Bearly runs (web app, phone browsers, desktop app, iOS and Android apps, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform.
-- [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md): Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link.
+- [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md): Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, extra credits, how to change, switch to yearly, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link.
 - [Tour the workspace](https://bearly.ai/docs/manual/workspace-tour.md): A map of Bearly's screens and where each control lives — the sidebar and account menu, the New Chat launcher, the chat's title menu and Share button, thread, side panel, composer, and context strip, the command menu, the Settings window, the other pages, and what changes in the desktop app, on phones, and in the iOS app.
 
 ### Chat
@@ -54,7 +54,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 - [Projects: shared context, files, and settings](https://bearly.ai/docs/manual/projects.md): How Bearly projects work, including creating one, the project page and its Chats, Files, Sharing, and Settings tabs, roles and sharing, every project setting, project files and desktop folder sync, how project chats inherit settings and memory, password protection, archiving, and tested setups.
 - [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md): How to create and run a Bearly organization, including managed and unmanaged organizations, where admins manage it (Bearly Platform) and what members see in Chat, every setting (Agent access, Zero Data Retention only, Microsoft Entra and provisioning, Access banner and who accepted it, Members, Groups, shared projects, Policies, Billing seats, Usage, the Audit log with filters and CSV export), the complete policy control catalog including the Bearly API and Bearly CLI switches, and what admins can and can't see.
 - [Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md): How organization and group admins use Bearly Platform at platform.bearly.ai, including who can open it, every page (Overview, Members, Groups, Policies, Usage, Keys & access, Shared resources, Billing, Audit log, Settings), turning the Bearly API and Bearly CLI on or off, writing and publishing organization skills, organization API keys and service accounts with caps and rate limits, prepaid API credit, spending limits, and usage by source with CSV export.
-- [Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md): Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
+- [Privacy and security controls](https://bearly.ai/docs/manual/privacy-and-security.md): Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, sending a chat to Bearly support, what organization admins can and can't see, and admin-only controls.
 - [Settings reference](https://bearly.ai/docs/manual/settings-reference.md): Every pane and control in Bearly's Settings window, in the order the app shows them, with options, defaults, and what each control does, plus how to open Settings, read its save status, and find the panes that only appear on some platforms or plans.
 
 ### For AI & Agents
@@ -191,7 +191,7 @@ Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, install the app 
 - Some features need a plan: Incognito chats, Routines, Best Pick, and Council of Experts need Pro; Deep Research and People Search need Analyst; Deep Research's deeper Ultra tier needs Research.
 - Organizations buy plan seats for their members on one company billing account.
 
-[Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) explains usage, boosts, and what happens at a limit.
+[Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) explains usage, extra credits, and what happens at a limit.
 
 ## Privacy
 
@@ -364,7 +364,7 @@ On iPhone and iPad running iOS/iPadOS 26 or later, Bearly has a native App Store
 Devices on iOS 17 through 25 keep the earlier web-based iOS app, which is the same Bearly workspace with a few differences:
 
 - **Sign-in is by email only.** Enter your email, select **Continue**, and type the code Bearly emails you. The account buttons shown on other platforms are hidden in the app.
-- **Plans are bought through the App Store.** Plan cards read **Purchase** followed by the plan name. **Restore** checks the App Store for a subscription you already have. **Manage billing** and **Cancel** open the App Store's subscription settings. If **Cancel** shows **Before you go** first, answer or skip the question and select **Continue**. One-time Credit Boosts aren't sold in the app; buy them from the web or desktop app. If you subscribed through the App Store, other platforms show **Manage in iOS App**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
+- **Plans are bought through the App Store.** Plan cards read **Purchase** followed by the plan name. **Restore** checks the App Store for a subscription you already have. **Manage billing** and **Cancel** open the App Store's subscription settings. If **Cancel** shows **Before you go** first, answer or skip the question and select **Continue**. Extra credits aren't sold in the app; buy them from the web or desktop app. If you subscribed through the App Store, other platforms show **Manage in iOS App**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 - **Connectors that need a service sign-in** show **Web browser required**. Connect and use those in a regular browser. Custom servers that use a token, custom headers, or no sign-in work in the app.
 - **Desktop-only features** show a prompt to use Bearly on a computer. You can still create and edit routines in the app; they run in the desktop app.
 - **Downloads** open the iOS share sheet. Links Bearly opens go to Safari or the app that owns the link.
@@ -441,7 +441,7 @@ Bearly has no passwords. On the sign-in screen, enter your **Email** and select 
 | Send email and texts from a chat | Yes | Yes | Yes | Yes | No |
 | Summarize or ask about the page you're on | No | No | No | No | Yes |
 | Buy or change a plan | Yes | Yes | Yes | App Store | No |
-| Credit Boosts | Yes | Yes | Yes | No | No |
+| Extra credits | Yes | Yes | Yes | No | No |
 | API keys | Yes | Yes | Yes | Yes | No |
 | Global keyboard shortcut and tray icon | No | No | Yes | No | No |
 
@@ -457,7 +457,7 @@ Your organization's policy can turn many of these features off, and some feature
 
 ---
 title: "Plans, credits, and limits"
-description: "Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link."
+description: "Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, extra credits, how to change, switch to yearly, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link."
 canonical: "https://bearly.ai/docs/manual/plans-and-credits/"
 markdown: "https://bearly.ai/docs/manual/plans-and-credits.md"
 ---
@@ -466,7 +466,7 @@ markdown: "https://bearly.ai/docs/manual/plans-and-credits.md"
 
 HTML: [https://bearly.ai/docs/manual/plans-and-credits/](https://bearly.ai/docs/manual/plans-and-credits/)
 
-> Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, Credit Boost, how to change, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link.
+> Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, extra credits, how to change, switch to yearly, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link.
 
 Every Bearly plan comes with an allowance of AI credits. This page covers what each plan includes, how usage is counted, what happens when you reach a limit, and where to change, cancel, or pause a plan.
 
@@ -480,7 +480,7 @@ Every Bearly plan comes with an allowance of AI credits. This page covers what e
 | **Research** | $100/mo | $100 of AI credits each month | Everything in Analyst, plus the Ultra tier of Deep Research |
 | **Max** | Organization seats only | $200 of AI credits each month | Everything in Research, for organizations that buy seats |
 
-Yearly billing costs ten times the monthly price, so you pay for ten months and get twelve. The plan picker labels it **Yearly** **17% off**; organization billing calls it **Yearly · 2 months free**. Current prices are also on [bearly.ai/pricing](https://bearly.ai/pricing).
+Yearly billing costs ten times the monthly price, so you pay for ten months and get twelve. The plan picker labels it **Yearly** **17% off**; organization billing calls it **Yearly · 2 months free**. The Business seat is the exception: a year costs $240, which is $20 a month, and organization billing calls it **Yearly · save 20%**. Current prices are also on [bearly.ai/pricing](https://bearly.ai/pricing).
 
 You can also buy a year of Pro for $240 in Bitcoin or Monero. See [Pay with Bitcoin or Monero](#pay-with-bitcoin-or-monero).
 
@@ -492,10 +492,12 @@ Organizations buy plans as seats in the organization's **Billing** tab. Pro is s
 
 | Seat | Monthly | Yearly | AI credits |
 | --- | --- | --- | --- |
-| **Business** | $30/seat | $300/seat | $20 each month, with everything in Pro |
+| **Business** (up to 25 seats) | $25/seat | $240/seat | $20 each month, with everything in Pro |
 | **Analyst** | $60/seat | $600/seat | $60 each month, with everything in Business |
 | **Research** | $100/seat | $1,000/seat | $100 each month, with everything in Analyst |
 | **Max** | $200/seat | $2,000/seat | $200 each month, with everything in Research |
+
+An organization can have up to 25 Business seats. For more than 25, [ask for a quote](https://bearly.ai/schedule-demo?offer=quote).
 
 A seat bought at an earlier price keeps renewing at that price. Seats you add are charged at the current price.
 
@@ -513,7 +515,7 @@ A seat bought at an earlier price keeps renewing at that price. Seats you add ar
 | [People Search](https://bearly.ai/docs/manual/capabilities/research.md) | Analyst | An upgrade card appears in the chat |
 | Some chat models | Pro or Analyst, per model | Choosing the model opens an upgrade prompt instead of switching |
 | **Usage** pane in Settings | Any paid plan | Free accounts see the percentage used in the account menu |
-| Credit Boost | Any paid plan, outside the iOS app | Not shown |
+| Extra credits | Any paid plan, outside the iOS app | Not shown |
 
 Web search, image search, reading web pages, Scholar, YouTube, X posts, SEO data, domain research, Maps, Weather, hotel search, company filings and economic data, the property, sanctions, and package lookups, the everyday lookups, document tools, and Translate Document are on every plan. They draw on the same allowance as chat; the company-filings and everyday lookups themselves are free.
 
@@ -532,9 +534,9 @@ Each request uses credits according to the work it takes. A long answer from a l
 
 ### Your usage at a glance
 
-The account row at the bottom of the sidebar shows your email and, under it, your plan and how much of your allowance you've used, such as "Pro · 42%". The number turns red at 90%. **+boost** appears after it while you have boost credits. On a paid plan, **Settings** → **Usage** has the full breakdown. On Free, the sidebar also shows **Unlock more AI — Go Pro**, which opens **Billing**.
+The account row at the bottom of the sidebar shows your email and, under it, your plan and how much of your allowance you've used, such as "Pro · 42%". The number turns red at 90%. **+extra** appears after it while you have extra credits. On a paid plan, **Settings** → **Usage** has the full breakdown. On Free, the sidebar also shows **Unlock more AI — Go Pro**, which opens **Billing**.
 
-On an active, non-cancelling personal Pro plan (outside organizations and seats), once you reach 95% of your monthly allowance and are still below 100%, a quiet line appears above the composer when idle: "$X left of $Y this month · resets _Month_ 1 at 00:00 UTC", with **Usage**, and **Claim free $5** (when eligible, confirming "Free $5 added · expires at month end") or **View boosts** (both hidden in the iOS app). Selecting the **×** hides it for the rest of the UTC month.
+On an active, non-cancelling personal Pro plan (outside organizations and seats), once you reach 95% of your monthly allowance and are still below 100%, a quiet line appears above the composer when idle: "$X left of $Y this month · resets _date_ at _time_" (in your time zone), with **Usage**, and **Claim free $5** (when eligible, confirming "Free $5 added · expires at month end") or **Buy credits** when you can buy them. **Buy credits** opens **Settings** → **Billing** at **Extra credits** and is hidden in the iOS app, while a plan is ending or pausing, or when no extra-credit amount fits within your plan's limit. Selecting the **×** hides it for the rest of the UTC month.
 
 ### Which model new chats use
 
@@ -563,15 +565,15 @@ Once you've used three quarters of the day's free allowance, a line under the co
 | A Free account's email address uses a "+" | "Free AI doesn't work with email addresses that use a "+". Sign in with your main address to keep going free, or go Pro to use this one." | **Go Pro** |
 | A Free account uses a temporary email address | "Free AI doesn't work with temporary email addresses. Sign in with a personal address like Gmail or iCloud to keep going free, or go Pro to use this one." | **Go Pro** |
 | A Free request trips another of Bearly's free-plan checks | "This request tripped our free-plan checks. Go Pro to continue, or email support@bearly.ai if we've misread it." | **Go Pro** |
-| Paid plan used up, boost available | "You've used your plan credits. Buy a boost to keep going, or upgrade your plan." The boost amounts appear as buttons. | **Upgrade Plan**, or **View Billing** if your plan can't be changed here |
-| Paid plan and boost both used up | "You've used all your credits, including your boost. Buy another boost to keep going, or upgrade your plan." | **Upgrade Plan** or **View Billing** |
-| Anything else | "You've used your plan credits. Open billing to see your options." | **View Billing** |
+| Paid plan credits used up, extra credits available, plan can be changed here | "That needs more credits than you have left. Buy more, or upgrade your plan." The extra-credit amounts appear as buttons. | **Upgrade Plan** |
+| Paid plan credits used up, extra credits available, plan can't be changed here | "That needs more credits than you have left. Buy more to keep going." The extra-credit amounts appear as buttons. | **View Billing** |
+| Paid plan credits used up, nothing to buy or billing not loaded | "That needs more credits than you have left. Open Billing to see your options." | **View Billing** |
 
 After you add credits or change plans, go back to the chat and send the request again.
 
 ## After paid credits run out
 
-On Pro, Analyst, Research, and Max, running out of credits doesn't stop chat. Bearly keeps **Bearly Fast** and **Bearly Pro** available at no extra charge, up to a limited amount each day and each month. A notice above the composer reads "You're out of credits. Chat continues with Bearly Fast or Bearly Pro. Features like transcription need credits." with a **View billing** button.
+On Pro, Analyst, Research, and Max, running out of credits doesn't stop chat. Bearly keeps **Bearly Fast** and **Bearly Pro** available at no extra charge, up to a limited amount each day and each month. A notice above the composer reads "**You're out of credits.** Chat continues with Bearly Fast or Bearly Pro. Other models, images and transcription need credits." with **Buy credits** (or **View billing** in the iOS app, while a plan is ending or pausing, or when no extra-credit amount fits within your plan's limit).
 
 - While this applies, the model picker shows only Bearly Fast and Bearly Pro.
 - Paid tools still need credits.
@@ -582,27 +584,27 @@ On Pro, Analyst, Research, and Max, running out of credits doesn't stop chat. Be
 
 When your credits reset or you add more, the full model list comes back.
 
-## Credit Boost
+## Extra credits
 
-A Credit Boost buys one-time credits on top of your plan. Use it when one month runs heavier than usual.
+Buy extra credits when you need more than your plan includes this month.
 
-**You need:** a paid plan whose billing you manage yourself. Boosts aren't offered on Free, on billing managed by a team admin, or inside the iOS app. If you subscribe through the App Store, you can still buy a boost from Bearly on the web or the desktop app.
-
-
-
-1. Open the account menu and select **Billing**, or select **Billing** in **Usage** — this opens **Settings** → **Billing**.
-2. Under **Credit Boost**, pick an amount — each option shows the credits you get and the price you pay before you check out.
-3. Complete checkout, then open **Usage** — **Boost remaining** shows the new balance. In **Billing**, the **Credit Boost** card shows it as "_amount_ remaining".
+**You need:** a paid plan whose billing you manage yourself. Extra credits aren't offered on Free, on billing managed by a team admin, or inside the iOS app. If you subscribe through the App Store, you can still buy extra credits from Bearly on the web or the desktop app.
 
 
 
-**What you get:** extra credits on top of your plan allowance. The meter in **Usage** shows them as a separate segment, and the account menu shows **+boost**.
+1. Open the account menu and select **Billing**, or select **Billing** in **Usage** — this opens **Settings** → **Billing**. Selecting **Buy credits** on a low-credit notice jumps straight to **Extra credits**.
+2. Under **Extra credits**, pick an amount — each option shows the credits you get and the price you pay before you check out.
+3. Complete checkout, then open **Usage** — **Extra credits left** shows the new balance. In **Billing**, the **Extra credits** card shows it as "_amount_ left".
 
-**Limits:** boosts expire at the end of the calendar month, or at the end of the seat's billing period for an organization seat. Boosts only work while you're on a paid plan, so you can't buy one after canceling a plan that ends before the boost would expire. The card says when your plan ends; on a plan you pay for on the web, **Reactivate** keeps it and brings the boost options back. If boosts become routine, the card may suggest a plan that includes more credits each month. A full refund of a boost, or a payment dispute, removes it; a partial refund lowers the boost's credits by the refunded share.
+
+
+**What you get:** extra credits on top of your plan allowance. The meter in **Usage** shows them as a separate segment, and the account menu shows **+extra**.
+
+**Limits:** you pay once, and unused extra credits end when your plan resets at the end of the calendar month, or at the end of the seat's billing period for an organization seat. Buying extra credits repeatedly in the same month costs more, and each plan has a limit on extra credits. Extra credits only work while you're on a paid plan and don't carry over a pause, so you can't buy them after canceling a plan that ends before they would expire, or while a pause is scheduled or running. The card says when your plan ends; on a plan you pay for on the web, **Reactivate** keeps it and brings the options back. If you buy extra credits often, the card may suggest a plan that includes more credits each month. A full refund of extra credits, or a payment dispute, removes them; a partial refund lowers the balance by the refunded share.
 
 ## The Billing pane
 
-Open it from the account menu with **Billing**, or from **Settings** → **Billing**. It shows, in order: seat cards if an organization gives you a seat, the **Current Plan** card, **Credit Boost** on eligible plans, the plan picker, and, on the web and in the desktop app, [**Pay with crypto**](#pay-with-bitcoin-or-monero).
+Open it from the account menu with **Billing**, or from **Settings** → **Billing**. It shows, in order: seat cards if an organization gives you a seat, the **Current Plan** card, [**Switch to yearly**](#switch-pro-from-monthly-to-yearly) on some monthly Pro plans, **Extra credits** on eligible plans, the plan picker, and, on the web and in the desktop app, [**Pay with crypto**](#pay-with-bitcoin-or-monero).
 
 ### Current Plan
 
@@ -615,9 +617,26 @@ The card shows your plan badge and, when a cancellation is scheduled, **Cancels 
 - **Don't pause** — takes off a pause that hasn't started yet, with no charge.
 - **Resume now** — ends a pause early and charges for the plan today. Not offered while your account has a discount or credit, or on a plan paid by invoice.
 
+### Switch Pro from monthly to yearly
+
+If you pay for Pro monthly, you may see **Switch to yearly · $200/year · Save $40** under **Current Plan** after your third monthly payment, or once your plan is 80 days old. The $40 is the difference between a year at $200 and twelve months at $20. The row shows an estimate of what you pay today, with the unused days of your current month taken off, and the date your year starts.
+
+
+
+1. Select **Switch to yearly** in the row. A secure billing page opens with the final amount. It can differ slightly from the estimate.
+2. Check the amount, then confirm. You're charged and your yearly plan starts right away. If you go back without confirming, nothing changes and you aren't charged.
+
+
+
+To check the switch, choose **Yearly** in the plan picker: the **Pro** card is marked **CURRENT**. The plan renews every year at the yearly price unless you cancel.
+
+You still get $20 of AI credits each month, not a year's worth at once. Switching doesn't reset the credits you've already used this month.
+
+The row is for personal Pro plans bought on the web, and shows on the web and in the desktop app. You won't see it if you're in an organization, haven't used AI in the last 30 days, have a discount, or have a cancellation or pause scheduled. If the plan picker is showing, you can still choose **Yearly** there and select **Switch to yearly** on the **Pro** card. During a scheduled or running pause the picker is hidden, so select **Don't pause** or **Resume now** first, or wait for the pause to end.
+
 ### The plan picker
 
-Choose **Monthly** or **Yearly**, then compare the cards for **Pro**, **Analyst**, and **Research**. A **Free** card appears when you're on a paid plan. Your plan is marked **CURRENT** and its button reads **Current Plan**. Other buttons read **Upgrade to _Plan_** (from Free), **Switch to _Plan_**, or **Purchase _Plan_** in the iOS app. Choosing **Free** on a plan you bought on the web cancels it. While a pause is scheduled or running, the plan picker is hidden.
+Choose **Monthly** or **Yearly**, then compare the cards for **Pro**, **Analyst**, and **Research**. A **Free** card appears when you're on a paid plan. Your plan is marked **CURRENT** and its button reads **Current Plan**. On the web and in the desktop app, if you bought your plan on the web and choose the other billing period, your own plan's button reads **Switch to yearly** or **Switch to monthly**. Other buttons read **Upgrade to _Plan_** (from Free), **Switch to _Plan_**, or **Purchase _Plan_** in the iOS app. Choosing **Free** on a plan you bought on the web cancels it. While a pause is scheduled or running, the plan picker is hidden.
 
 ### Actions by where you bought the plan
 
@@ -711,7 +730,7 @@ Support can't replace the code if you paid from an exchange or from a wallet tha
 A payment that's short, or that arrives after the checkout expires, can leave you without a code. If your wallet or exchange takes its fee out of the amount you send, the payment arrives short.
 
 - **We need to check this payment** means the payment didn't match the checkout. Email support@bearly.ai with the invoice ID on the page. Support reviews these by hand.
-- **This checkout expired** means no payment arrived in time. Don't send anything to that checkout, because Bearly may never see it. Select **Start a new checkout** instead.
+- **This checkout expired** means no payment arrived in time. Don't send anything to that checkout, because Bearly may never see it. Select **Start a new checkout** instead. If you already sent a payment, email support@bearly.ai with the invoice ID on the page.
 
 ## Cancel, reactivate, or restore
 
@@ -758,7 +777,7 @@ If you subscribed in the iOS app, cancel from the iOS app. On other devices, Bea
 
 Paid plans get **Settings** → **Usage**. Free accounts don't have this pane.
 
-**Current Period** shows your plan badge, the percentage used, and when credits reset ("Credits reset in _N_ days"). It also shows **Used this month**, **Monthly limit**, **Today**, and **Boost remaining** when you have a boost. A **Billing** button opens **Settings** → **Billing**.
+**Current Period** shows your plan badge, the percentage used, and when credits reset (in your time zone). It also shows **Used this month**, **Monthly limit**, **Today**, and **Extra credits left** when you have extra credits. A **Billing** button opens **Settings** → **Billing**.
 
 **Usage by service** lists the models and paid data tools you used in a month, with **Service**, **Calls**, and **Cost** columns and a **Total** row. Paid data tools are named by what they did, such as "Maps · place search" or "Weather · daily forecast". Use the month arrows to go back as far as the month you joined. An empty month reads "No usage this month."
 
@@ -818,7 +837,7 @@ From top to bottom:
 
 ### The account menu
 
-Select the bottom row of the sidebar. The row shows your email, your plan, and how much of this month's plan you've used, plus "+boost" while a Credit Boost is active. The percentage turns red from 90%.
+Select the bottom row of the sidebar. The row shows your email, your plan, and how much of this month's plan you've used, plus "+extra" while you have extra credits. The percentage turns red from 90%.
 
 - **Settings** opens the Settings window where you left it (on a phone, at the list of panes).
 - **Turn on meeting mode** hides your chat and project names while you're on a call or sharing your screen, and becomes **Turn off meeting mode** while it's on. See [Meeting mode](https://bearly.ai/docs/manual/capabilities/meetings.md#hide-chat-names-on-a-call-meeting-mode).
@@ -877,7 +896,7 @@ The chat's title sits at the top center, and the thread scrolls up behind it. In
 - **Scroll to bottom.** A button that appears when you've scrolled up.
 - **Still waiting for a reply**, **Running on another device**, or **Stopped responding in another tab** (**window** in the desktop app). In most chats, if a running answer gets no updates for 2 minutes, a notice above the composer says so, with **Stop**.
 - **Working · step _N_ · $_X.XX_ so far.** On personal accounts (outside teams and incognito chats), during a multi-step reply after at least two completed steps and $0.01 settled, a quiet chip above the composer shows live settled spend for the turn. See [Thinking steps](https://bearly.ai/docs/manual/chat/answers.md#thinking-steps).
-- **Monthly allowance line.** On an active personal Pro account at 95% or more of monthly usage (and below 100%), a quiet line above the composer shows how much is left for the month with **Usage**, and **Claim free $5** or **View boosts** when available. See [Your usage at a glance](https://bearly.ai/docs/manual/plans-and-credits.md#your-usage-at-a-glance).
+- **Monthly allowance line.** On an active personal Pro account at 95% or more of monthly usage (and below 100%), a quiet line above the composer shows how much is left for the month and when it resets (in your time zone), with **Usage**, and **Claim free $5** or **Buy credits** when available. See [Your usage at a glance](https://bearly.ai/docs/manual/plans-and-credits.md#your-usage-at-a-glance).
 
 ### The side panel
 
@@ -937,7 +956,7 @@ Settings open in a window over the page you're on, which stays as it was underne
 What each pane holds:
 
 - **Profile** shows **Version**, **Lock all data**, **Change email**, **Delete account**, and **Log out**. When deletion is scheduled, it also shows the date and time. See [Delete your account](https://bearly.ai/docs/manual/privacy-and-security.md#delete-your-account).
-- **Billing**: **Current Plan**, **Credit Boost**, and the plan picker. **Usage**: **Current Period** and **Usage by service**.
+- **Billing**: **Current Plan**, **Extra credits**, and the plan picker. **Usage**: **Current Period** and **Usage by service**.
 - **This chat**: settings for this conversation only, under **Model** (**Model**, **Reasoning Effort**), **Responses** (**Language**, **Response Style**, **Temperature**), and **Context** (**Memories**, **Web Search**, **Instructions**), plus **Reset all to defaults**.
 - **New chats**: the same settings as defaults for new and existing chats that use the defaults, with **Recommended** as a model choice. Project chats use the project's settings instead.
 - **Permissions**: **Start new chats in Full access**, for this device only. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md).
@@ -1004,7 +1023,7 @@ Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. On iPhone and
 | Voice calls | Where the browser supports them; the screen can lock mid-call | The screen stays on during a call; keep the app in front |
 | PDFs | Preview in the app | Tapping a PDF opens it outside the app |
 | Downloads | A normal browser download | The iOS share sheet |
-| Billing | Web billing | App Store purchase and **Restore**; Credit Boost isn't offered in the iOS app |
+| Billing | Web billing | App Store purchase and **Restore**; extra credits aren't offered in the iOS app |
 | **Get desktop app** | **Choose a computer** | Same |
 
 The earlier iOS app has no share extension, widgets, or push notifications. Most Bearly updates reach it without an App Store update, because it loads the live Bearly app; changes to the app's own features, such as purchases, need a new App Store version.
@@ -1431,7 +1450,7 @@ On the web, GPT 6.3 Astra shows a **ZDR** badge when **Zero Data Retention only*
 
 ## When you run out of credits
 
-On a paid plan, using up your plan's credits doesn't end the conversation. A notice above the composer reads "You're out of credits. Chat continues with Bearly Fast or Bearly Pro. Features like transcription need credits." with **View billing**. If your organization's allowance for you is used up, it reads "You've used your team allowance. Chat continues with Bearly Fast until it resets." with **View usage**. While either notice shows, the picker offers only the models you can still use.
+On a paid plan, using up your plan's credits doesn't end the conversation. A notice above the composer reads "**You're out of credits.** Chat continues with Bearly Fast or Bearly Pro. Other models, images and transcription need credits." with **Buy credits** (or **View billing** when you can't buy credits there, such as in the iOS app). If your organization's allowance for you is used up, it reads "You've used your team allowance. Chat continues with Bearly Fast until it resets." with **View usage**. While either notice shows, the picker offers only the models you can still use.
 
 **Limits:** Paid tools still need credits. The Free plan has no fallback: when its allowance runs out, Bearly asks you to upgrade or wait for the reset. See [Plans and credits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
@@ -1549,6 +1568,7 @@ Controls sit under each message. On a computer they appear when you hover over t
 | Control | Under your message | Under Bearly's answer | What it does |
 |---|---|---|---|
 | **Copy** | Yes | Yes | Copies the message with its formatting, so bold text, lists, and links survive a paste into a document or email. |
+| **Not helpful** (thumbs-down) | No | On completed answers | Tells Bearly the answer didn't help. |
 | **Edit Query** (pencil) | Yes | No | Loads your message and its attachments back into the composer to change and resend. |
 | **Delete Query** | Yes | Yes | Removes that turn after you confirm. |
 | **Rerun with same model** (circular arrow) | Yes | No | Asks the same model again, as a new version. |
@@ -1558,7 +1578,15 @@ Controls sit under each message. On a computer they appear when you hover over t
 | **Read aloud** | No | On answers made only of text | Plays the answer as speech. |
 | **Edit in Canvas** | No | When Canvas is available | Opens the answer in the Canvas editor. |
 
-There's no thumbs-up or thumbs-down on messages. To send feedback about Bearly, use **Give feedback** in the account menu at the bottom of the sidebar.
+### Mark an answer as not helpful
+
+Under a completed answer, select **Not helpful** (the thumbs-down next to **Copy**). The thumb fills in as soon as you rate the answer. To withdraw your rating, select the filled thumb again (**Remove rating**). Reloading the page resets the icon and leaves the rating in place.
+
+Bearly records ratings and withdrawals with your account, the model and thinking level, the number of steps, and the number of earlier turns. Neither action sends your chat text, chat ID, or file names with the rating.
+
+You can rate answers in the desktop app and on the web, including in a phone browser. The button doesn't appear in the iOS or Android app, in read-only or Incognito chats, or when private usage is on. Only finished answers qualify. You won't see the button on failed, stopped, or imported answers, or in voice calls, Routines, or practice chats.
+
+For general feedback about Bearly, use **Give feedback** in the account menu at the bottom of the sidebar.
 
 ## Edit a message
 
@@ -1664,7 +1692,7 @@ If the connection to the AI breaks partway through an answer while you're online
 
 If nothing new arrives for 2 minutes, "Still waiting for a reply" appears above the message box. Keep waiting, or select **Stop**, then **Retry** on the stopped answer (or **Continue**, if the stopped reply included a **Send now** follow-up you added while it ran — **Continue** keeps that follow-up and completed tool results).
 
-A failed answer explains what happened when it can, such as "The connection dropped before the reply finished. Try again.", "The model service couldn’t finish this reply. Wait a moment, then try again.", "Bearly couldn’t finish this reply. Try again.", "The model’s response couldn’t be used. Try again.", or, if your organization's policy blocks the chat's model, "Your team’s policy blocks this model. Choose _models_." (naming up to four allowed models on your plan, or "Choose an available model from the model picker."). When Bearly couldn't save your message, **Message not sent** says "Bearly couldn’t save your message. Copy it from the message box, reopen the chat, and try sending it again." When there's no specific message, the answer shows "An error occurred. Please wait and try again." **Get help** next to it opens a support dialog. If an answer stopped because the page closed or reloaded, or because it reached its step limit, the latest answer also shows **Continue**, which picks up where it stopped, and **Retry**, which asks the question again. A message that can't be displayed shows "Unable to load message."
+A failed answer explains what happened when it can, such as "The connection dropped before the reply finished. Try again.", "The model service couldn’t finish this reply. Wait a moment, then try again.", "Bearly couldn’t finish this reply. Try again.", "The model’s response couldn’t be used. Try again.", or, if your organization's policy blocks the chat's model, "Your team’s policy blocks this model. Choose _models_." (naming up to four allowed models on your plan, or "Choose an available model from the model picker."). When Bearly couldn't save your message, **Message not sent** says "Bearly couldn’t save your message. Copy it from the message box, reopen the chat, and try sending it again." When there's no specific message, the answer shows "An error occurred. Please wait and try again." **Get help** next to it opens a support dialog. When Bearly itself failed and you can send the chat, the latest answer shows **Send to support** instead, which sends support a copy of the chat; see [Send a chat to support](https://bearly.ai/docs/manual/privacy-and-security.md#send-a-chat-to-support). If an answer stopped because the page closed or reloaded, or because it reached its step limit, the latest answer also shows **Continue**, which picks up where it stopped, and **Retry**, which asks the question again. A message that can't be displayed shows "Unable to load message."
 
 In most chats, if the chat itself can't open, the bar at the bottom of the message box says "Couldn't open this chat." or "Waiting for this chat to sync.", with **Retry**; a chat that's waiting to sync opens on its own once it catches up. "This chat has changes from a newer version of Bearly. Update Bearly to keep using it." means this copy of the app is out of date.
 
@@ -1672,7 +1700,7 @@ In most chats, if the chat itself can't open, the bar at the bottom of the messa
 
 1. Read the message — plan and usage-limit messages come with a button to upgrade or to open billing.
 2. Select **Rerun with same model** under your message, or pick another model from the **Rerun** menu — either one tries the turn again as a new version.
-3. If it keeps failing, select **Get help**.
+3. If it keeps failing, select **Send to support** or **Get help**.
 
 
 
@@ -4138,6 +4166,8 @@ Translate Document translates an attached document into another language and ret
 
 **You need:** any plan; each translation uses your plan allowance. It has no admin control of its own; attaching files needs **File uploads**. A chat you can edit.
 
+**Before you attach a scan** — Bearly can start reading the text in a scanned PDF as soon as you attach it, before you send your message. Reading the scan counts toward your plan separately, even if you skip the translation or it fails. Scans have no translation price card. Keep each scan to about 100,000 characters.
+
 
 
 1. Attach the file, or type `@` and pick it under **Assets**, then name the language — Bearly detects the source language unless you name it.
@@ -4146,15 +4176,23 @@ Translate Document translates an attached document into another language and ret
    Translate the attached employee handbook into Spanish and keep the formatting.
    ```
 
-2. Wait for the file card — a long document can take up to two minutes.
+2. If Bearly shows **Translate this document for about…?**, check the estimated price and the most you could pay for that file. Select **Allow** to translate it or **Deny** to skip it.
 
-3. Open the new file and select **Download**.
+3. Wait for the file card — a long document can take up to two minutes.
+
+4. Open the new file and select **Download**.
 
 
 
 **What you get:** a new Word file named after the original with the language added, shown as a file card in the chat.
 
-**Limits:** Word, PDF (scanned ones included), PowerPoint, Markdown, and plain text files; images, audio, video, and spreadsheets aren't translated. Only `.docx` keeps its formatting and layout—macro-enabled Word files (`.docm`) and Word templates (`.dotx`, `.dotm`) are translated from their extracted text. Up to 50 MB and about 100,000 characters of text (roughly 40 pages); documents with many formatting changes reach the limit sooner. A longer document is refused before anything is charged: split it into separate smaller files of at most about 100,000 characters each and translate each file. Translated text can wrap differently, so line breaks and page breaks may move. A read-only chat can't save the translation. When [**EU-hosted models only**](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only) is on (your personal setting or your organization's), Translate Document is refused and explains which setting blocked it, because it has no EU-hosted route. A translation that fails, that the model declines, or that runs too long to finish saves no file, isn't charged, and isn't retried automatically. Each translation counts toward the 5 paid lookups one answer makes before it asks; see [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
+**When Bearly asks** — Bearly adds up the cost of translations in one reply, including separate parts of a long document. If the next translation would bring the total above a small amount, Bearly shows its price before it runs. You may see a card for a short file even if the first file needed no approval.
+
+**Your answer covers that one translation.** The card shows the file's length, estimated cost, and maximum cost. If you select **Deny**, Bearly skips that file and charges nothing for the translation. You can still approve another file. **Always** and Full access never answer the price card for you. A routine can't stop to ask, so it translates without the card.
+
+Each translation counts as a [paid lookup](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits). **After 5 paid lookups** in one reply, Bearly may ask **Run more paid lookups?** Selecting **Deny** on that card stops further paid lookups in the reply. If Bearly shows the price card, your answer also covers that lookup.
+
+**Limits:** Word, PDF (scanned ones included), PowerPoint, Markdown, and plain text files; images, audio, video, and spreadsheets aren't translated. Only `.docx` keeps its formatting and layout—macro-enabled Word files (`.docm`) and Word templates (`.dotx`, `.dotm`) are translated from their extracted text. Up to 50 MB and about 300,000 characters of text (roughly 100 pages), or about 180,000 characters in Chinese, Japanese, or Korean; documents with many short lines or formatting changes reach the limit sooner. A longer document is refused before the translation is charged: split it into separate files of at most about 150,000 characters each and translate each file. Translated text can wrap differently, so line breaks and page breaks may move. A read-only chat can't save the translation. When [**EU-hosted models only**](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only) is on (your personal setting or your organization's), Translate Document is refused and explains which setting blocked it, because it has no EU-hosted route. A translation that fails, that the model declines, or that runs too long to finish saves no file, isn't charged, and isn't retried automatically.
 
 **Runs in:** every app platform. Routines: yes, on a supported file in the routine's chat. Council experts: no.
 
@@ -6813,7 +6851,7 @@ Each action still shows in **Steps** as it happens. Cards that always ask, and t
 | **Change files** | "Create, edit and save files on your computer." | Work locally writing, editing, or saving a file |
 | **Run commands** | "Run shell commands and skill scripts on your computer." | Work locally commands, shown on the card; [skill scripts](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#skills), on a card titled with the skill and the script's path |
 | **Control your computer** | "Move the pointer, type and click in your apps." | [Computer Use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#computer-use): **Use your computer**, **Confirm this computer action** before a consequential step your request didn't cover, and **Use your keyboard and pointer briefly** |
-| **Use websites in your browser** | "Open sites, fill in forms and click in your signed-in browser." | [Bearly Browser](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#bearly-browser): **Let this chat use this site?**, **Confirm this Browser action**, **Allow this visual Browser action?**, **Save this website file to chat?**, **Run this website tool?**. [Chrome](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#control-chrome): **Read your Chrome tabs**, **Control Chrome**, **Use Chrome DevTools**; a higher level covers the lower ones |
+| **Use websites in your browser** | "Open sites, click and type in any tab, signed in as you. Includes website tools and Chrome DevTools." | [Bearly Browser](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#bearly-browser): **Let this chat use this site?**, **Confirm this Browser action**, **Allow this visual Browser action?**, **Save this website file to chat?**, **Run this website tool?**. [Chrome](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#control-chrome): **Read your Chrome tabs**, **Control Chrome**, **Use Chrome DevTools**; a higher level covers the lower ones |
 | **Use connected apps** | "Read and change data in Gmail, Calendar and your other connected apps." | [Connectors](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#connectors): **Allow** plus the connector's name; Gmail, Google Calendar, Google Docs & Drive, and Microsoft connector cards such as **Create this Gmail draft?**, **Edit Google Doc?**, **Create this Outlook draft?**, **Read from SharePoint & OneDrive?**, or **Read from Microsoft Teams?** |
 | **Send messages** | "Send email and texts beyond 3 in one reply." | **Send more messages?**; see [Per-reply limits](#per-reply-limits) |
 | **Spend from your plan** | "Paid lookups, images, speech, video and model runs beyond a reply's allowance." | The per-reply limit cards |
@@ -6832,6 +6870,8 @@ In one reply, Bearly sends a few messages and makes a few paid items without ask
 
 The card says what the reply has done so far, such as "This reply has made 4 images or speech clips. More count against your plan." **Once** allows one more. **This chat** or **Always** for **Send messages** or **Spend from your plan** stops these cards for that kind. **Deny** refuses the rest of that reply's calls past the same limit, such as more images, without another card.
 
+For a document translation after 5 paid lookups, **Translate this document for about…?** also covers that lookup. Selecting **Deny** on the price card skips only that file. Selecting **Deny** on **Run more paid lookups?** stops further paid lookups in the reply.
+
 Each message you send starts a fresh count, including one you send while an answer is still running and each thing you say in a voice call. Work that Council of Experts' experts do counts toward the same reply's limits. Full access never answers these cards, and [routines](https://bearly.ai/docs/manual/capabilities/routines.md) don't count against them.
 
 ## What always asks
@@ -6843,6 +6883,7 @@ These cards have **Deny** and one confirm button, such as **Allow**, which is re
 - **Deleting** — **Delete this chat?** (or how many chats), and **Delete "file name"?** for a file Bearly made in the chat. Every deletion gets its own card.
 - **Reading your other chats** — listing your chats or reading another chat. The card also offers **This chat**.
 - **People Search lookups** — **Search for people?**, **Find work emails for…**, **Enrich… leads?**, and **Build the brief?**, with "Bearly will:" naming the lookup, such as **Search for people** or **Build a brief about a person**. Each shows what it will look up and asks every time.
+- **Document translations** — Bearly adds up translation costs in each reply. When it asks **Translate this document for about…?**, the estimate, maximum cost, and your answer cover [one translation](https://bearly.ai/docs/manual/capabilities/documents.md#translate-document).
 - **Connecting an account** — the **Connect** card for a connector, such as **Connect Linear?**.
 - **Unattended access** — turning on unattended local access or browser access for a [routine](https://bearly.ai/docs/manual/capabilities/routines.md).
 - **Computer Use safety checks** — a **Confirm this computer action** card raised by a safety check during the task.
@@ -7110,7 +7151,7 @@ Details: [Documents](https://bearly.ai/docs/manual/capabilities/documents.md).
 | **Read Doc** `/read-document` and **Scan Doc** `/find-in-document` | A document and the pages to read, or exact text to find in up to 20 documents | Page text, or each match with its page, line, and surrounding text, grouped by file | Any | All | Yes | Yes |
 | **Summarize Doc** `/summarize` | A long document | A **Deep Summary** in the reply | Any | All | Yes | No |
 | **Document editor** `/document` | A document task, plus any PDF, Word, PowerPoint, or Excel files in the chat to work on | New or edited files: filled PDF forms, .docx files with tracked changes, decks, spreadsheets with formulas | Any | All | No | No |
-| **Translate Document** (ask in words) | A Word, PDF, PowerPoint, Markdown, or plain text file in the chat, up to 50 MB and about 100,000 characters, and a target language | A new translated .docx (keeps layout for .docx; extracted text for other formats); the original stays as it was | Any | All | Yes | No |
+| **Translate Document** (ask in words) | A Word, PDF, PowerPoint, Markdown, or plain text file in the chat, up to 50 MB and about 300,000 characters (less for scans and for Chinese, Japanese, or Korean), and a target language | A new translated .docx (keeps layout for .docx; extracted text for other formats); the original stays as it was | Any | All | Yes | No |
 | **Fix Grammar** `/grammar` | A passage of text | An editor card with suggested fixes you accept one at a time or all at once | Any | All | No | No |
 | **Chat files** `/create-file`, `/edit-file`, `/read-file`, `/rename-file`, `/files` | Content the AI writes, or a file already in the chat | Pages (HTML), Markdown, plain text, CSV, and JSON files, with a new version on every edit; editing an uploaded text file saves an edited copy; or an existing file's card shown again, with no new version | Any | All | Yes | No |
 
@@ -7327,7 +7368,7 @@ With **EU-hosted models only** on, chats, OCR, and transcription use EU-hosted m
 - You answer for a kind of action: **Once**, **This chat** (this chat on this device), or **Always** (every chat, every device you're signed in on). None of them authorizes a routine.
 - One reply sends up to 3 messages and makes up to 4 images or speech clips, 1 video, 1 model run, and 5 paid lookups before it asks. A chain that emails each person separately, or makes a set of images, stops at the limit until you answer; **This chat** for **Send messages** or **Spend from your plan** lets it finish. See [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
 - In **Code Mode**, one card covers every kind of action a step will take, answered **Deny**, **Once**, **This chat**, or **Always** for the whole step. Deleting, reading your other chats, and the per-reply limits still ask on their own. See [One card for a whole step](https://bearly.ai/docs/manual/capabilities/permissions.md#one-card-for-a-whole-step).
-- **Full access** lets one chat on one device use your enabled tools without asking. It still asks before deleting, connecting a new service, reading your other chats, giving a routine browser access or unattended local access, sending or spending past a reply's limits, People Search lookups, and for Computer Use safety checks and certificate warnings.
+- **Full access** lets one chat on one device use your enabled tools without asking. It still asks before deleting, connecting a new service, reading your other chats, giving a routine browser access or unattended local access, sending or spending past a reply's limits, translations that show a price first, People Search lookups, and for Computer Use safety checks and certificate warnings.
 - On the web and phones, Full access covers connectors only.
 - Full access never covers a tool your organization's policy turned off; Bearly's servers refuse it with "Your organization does not allow this tool."
 - Routines have their own **Permission mode**, turned on from the desktop device that runs them.
@@ -10110,7 +10151,7 @@ Where two switches use the same service, the servers allow it while either one i
 | **Incognito chats** | Members can start chats locked to one device that delete themselves after a set time. Team admins and Bearly can't read or recover them. | Lets members on Pro and higher start [incognito chats](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats). Turning it off stops new ones; existing ones stay until they're deleted. Enforced by Bearly's servers. | — | Off, in either mode |
 | **Require local encryption** | Require new chats to use device-only encryption. | New chats can be opened only on the device that created them. Blocks end-to-end encryption. | — | Off |
 | **Lock existing chats** | Lock existing chats to local access. The keys are unrecoverable. | Converts members' existing chats to device-only. Asks you to confirm **Lock All Existing Users Chats** and can't be undone. | Require local encryption | Off |
-| **Send chats to support** | Let members send their chats and debug details to Bearly support. | Whether members can send a chat to Bearly support from the app | — | Follows default |
+| **Send chats to support** | Let members send their chats and debug details to Bearly support. | Whether members can [send a chat to Bearly support](https://bearly.ai/docs/manual/privacy-and-security.md#send-a-chat-to-support). Members of an organization that requires EU-hosted models only or Zero Data Retention only can't send one either way | — | Follows default |
 | **File uploads** | Allow members to upload and attach files. | Attachments, project file uploads (the **Files** tab), desktop folder sync, a meeting's **Ask about this meeting**, **Add to chat…**, and **Add to project**, the image editor's **Add** tile, the paperclip on prompt template file fields, and photos and other non-text files brought into a chat from Bearly's tool pages | — | Follows default |
 
 
@@ -10155,7 +10196,7 @@ Before the first purchase, **Give your organization Bearly** explains: "Every se
 
 
 
-1. Under **Choose a plan**, pick **Business**, **Analyst**, **Research**, or **Max**, and **Monthly** or **Yearly · 2 months free**. Business is $30 a seat a month or $300 a year, with everything in Pro; see [seat prices](https://bearly.ai/docs/manual/plans-and-credits.md#organization-seat-prices).
+1. Under **Choose a plan**, pick **Business**, **Analyst**, **Research**, or **Max**, and **Monthly** or **Yearly** (**save 20%** on Business, **2 months free** on the others). Business is $25 a seat a month or $240 a year for up to 25 seats, with everything in Pro. For more than 25, [ask for a quote](https://bearly.ai/schedule-demo?offer=quote). See [seat prices](https://bearly.ai/docs/manual/plans-and-credits.md#organization-seat-prices).
 2. Set the number of seats — the total appears before you continue.
 3. Select **Start checkout** and finish payment on the secure billing page — if you leave early, the tab shows "Billing setup didn't finish".
 4. Back in **Billing**, assign open seats to members.
@@ -10385,7 +10426,7 @@ Service-account requests spend the organization's prepaid API credit. Org admins
 
 
 
-API credit pays only for service-account requests. Organizations whose contract includes pooled usage have it set up by Bearly, and their **Usage** page shows the pool instead of API credit.
+API credit pays only for service-account requests, including from Claude Code and Codex. Each running request sets aside credit for the prompt and the longest reply it could write and gives back the rest when it finishes, so keep the balance well above what you expect to spend. Organizations whose contract includes pooled usage have it set up by Bearly, and their **Usage** page shows the pool instead of API credit.
 
 ## Spending limits
 
@@ -10453,7 +10494,7 @@ A scheduled job that calls Bearly with its own key, a $50 monthly cap, and a 30-
 
 ---
 title: "Privacy and security controls"
-description: "Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls."
+description: "Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, sending a chat to Bearly support, what organization admins can and can't see, and admin-only controls."
 canonical: "https://bearly.ai/docs/manual/privacy-and-security/"
 markdown: "https://bearly.ai/docs/manual/privacy-and-security.md"
 ---
@@ -10462,7 +10503,7 @@ markdown: "https://bearly.ai/docs/manual/privacy-and-security.md"
 
 HTML: [https://bearly.ai/docs/manual/privacy-and-security/](https://bearly.ai/docs/manual/privacy-and-security/)
 
-> Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
+> Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, sending a chat to Bearly support, what organization admins can and can't see, and admin-only controls.
 
 This page lists every control that changes what Bearly stores, what reaches an AI model, and who can open your work, with the exact path to each one.
 
@@ -10500,6 +10541,7 @@ What you type, attach, or let a tool read still goes to the model handling your 
 | **Change email** | **Settings** → **Profile** | Asks Bearly support to move your account to a new email after you confirm both addresses | **Cancel request** until support starts the change |
 | **Delete account** | **Settings** → **Account** → **Profile** | Schedules permanent deletion after email verification | **Cancel deletion** before the final reminder |
 | Text messages | **Settings** → **Phone and SMS** | Stops texts or deletes your number | Set it up again |
+| [**Send to support**](#send-a-chat-to-support) | The chat's title menu, or the **⋯** menu on phones | Sends support a copy of one chat, deleted after 30 days | Can't be unsent |
 | Browser data | **Settings** → **Browser** (desktop app) | Resets tabs and approvals, deletes cookies and site data, blocks trackers | — |
 
 ## Zero Data Retention only
@@ -10832,6 +10874,55 @@ Cancellation closes when Bearly sends the final reminder, about one hour before 
 
 **Settings** → **Phone and SMS** manages text messages. Set it up with a US or Canadian mobile number for verification codes and notifications. Once verified, the pane offers **Send test text**, **Change number**, **Turn off text messages** ("Stops codes and notifications. Same as replying STOP."), and **Remove phone number** ("Deletes the number from your Bearly account."). The pane appears when your organization's **Text messages** policy allows it. See [Email and text](https://bearly.ai/docs/manual/capabilities/email-and-text.md).
 
+## Send a chat to support
+
+**Send to support** gives Bearly's support team a copy of one chat, with technical details about what went wrong, so they can see exactly what happened. Nothing is sent until you confirm twice.
+
+**Use it when:** an answer failed or Bearly did something wrong, and you want support to look at that chat.
+
+**You need:** a standard chat that only you are in, on the web, in the desktop app, or in the iPhone or Android app. The option doesn't appear when you [can't send a chat](#who-cant-send-a-chat).
+
+- **Web and desktop app:** select the chat's title → **Send to support**. When Bearly fails to finish an answer, **Send to support** appears under the error in place of **Get help**, next to **Retry** when it's offered.
+- **iPhone and Android:** open the chat's **⋯** menu → **Send to support**, just above **Delete**. When Bearly fails to finish the latest answer, **Send to support** also appears under the error.
+
+It isn't offered under errors that aren't Bearly failing, such as a lost connection, a plan limit, or a model declining to answer.
+
+
+
+1. Open **Send to support**. It says "Bearly’s support team will be able to read this chat." and lists what's sent and what isn't.
+2. Optionally, describe the problem in **What went wrong? (optional)**, up to 4,000 characters.
+3. If the chat has files support can open, you can turn on **Include _N_ files from this chat**. It starts off each time. Only images, PDFs, and plain text go, up to 10 files and 25 MB together. Bearly leaves out any other file and sends the chat without it.
+4. Select **Continue**. "Send this chat to Bearly?" asks you to confirm: "Support will be able to read all of it. You can’t unsend it."
+5. Select **Send Chat**.
+
+
+
+**What you get:** **Sent to Bearly support**, with a **Reference** such as `BR-7K4Q2M` and a button to copy it, and "We’ll reply to _your email_." Support answers by email at your account address. Quote the reference if you write to support@bearly.ai about the same problem.
+
+### What's sent
+
+| What we send | What we don't send |
+| --- | --- |
+| Your messages and Bearly’s replies | Your other chats |
+| The steps Bearly took, with errors and timings | Saved memories |
+| Your account email, app version, and operating system (phone model in the phone apps) | Your Bearly sign-in |
+| Your note and any files you chose | |
+
+The chat goes as written. If you typed a password or other secret into it, it goes too, so don't send that chat. Support may use AI tools to look into the problem.
+
+Bearly deletes the copy after 30 days, or sooner if you delete your account. Deleting the chat doesn't delete the copy. Your note stays with Bearly's support email.
+
+### Who can't send a chat
+
+**Send to support** doesn't appear, or the send is refused, for:
+
+- End-to-end encrypted chats, including incognito chats, and chats locked to one device.
+- Chats shared with other people, and chats in a project other people can open.
+- Accounts whose organization requires **EU-hosted models only** or **Zero Data Retention only**, and accounts with their own **EU-hosted models only** switch on. Your own **Zero Data Retention only** switch doesn't stop you.
+- Members of an organization whose policy turns off **Send chats to support**. In a managed organization it [follows the policy's new-feature default](https://bearly.ai/docs/manual/organizations.md#privacy--security). Accounts on a team or a company domain that doesn't manage them with a policy can't send.
+
+**Limits:** 5 chats an hour and 20 a day. Offline, the sheet says "You’re offline. Connect to send this chat." and **Continue** is off; nothing waits to send later. If Bearly can't tell whether the chat arrived, it shows **Couldn’t confirm this was sent** ("Trying again won’t send it twice.") with **Try Again**. On the web, **Couldn’t send this chat** ("Sending to support isn’t available right now.") means this chat can't be sent.
+
 ## What organization admins can see
 
 Organization admins manage members, groups, policies, and billing. Being an admin doesn't let them open anyone's chats.
@@ -10865,6 +10956,7 @@ On a managed organization, admins can set these for members in a policy. The ful
 - **Require local encryption** makes new chats open only on the device that created them, and blocks end-to-end encryption.
 - **Lock existing chats** converts existing chats to device-only. It can't be undone.
 - **File uploads** and **Memory Recall** turn off attachments and Memories.
+- **Send chats to support** decides whether members can [send a chat to Bearly support](#send-a-chat-to-support).
 - **Model access** limits which models members can pick, and **Agent access** decides who may use Full access.
 - **Zero Data Retention only**, in the organization's settings rather than a policy, holds everyone on the managed domain to zero-retention models and locks their own switch on. See [Zero Data Retention](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
@@ -10948,11 +11040,11 @@ When a deletion is pending, **Account deletion scheduled** shows the date and ti
 
 ### Billing
 
-Your **Current Plan** card (**Manage billing**, **Restore**, **Cancel**, or **Reactivate**, and **Don't pause** or **Resume now** while a monthly plan is paused), **Credit Boost** on eligible plans, and the plan picker with **Monthly** and **Yearly** (**17% off**), hidden during a pause. On the web and in the desktop app, **Pay with crypto** opens the checkout for a year of Pro in Bitcoin or Monero, and **Redeem a code** adds a code you bought to this account; see [Pay with Bitcoin or Monero](https://bearly.ai/docs/manual/plans-and-credits.md#pay-with-bitcoin-or-monero). Seat holders also see their organization seat. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
+Your **Current Plan** card (**Manage billing**, **Restore**, **Cancel**, or **Reactivate**, and **Don't pause** or **Resume now** while a monthly plan is paused), [**Switch to yearly**](https://bearly.ai/docs/manual/plans-and-credits.md#switch-pro-from-monthly-to-yearly) on some monthly Pro plans, **Extra credits** on eligible plans, and the plan picker with **Monthly** and **Yearly** (**17% off**), hidden during a pause. On the web and in the desktop app, **Pay with crypto** opens the checkout for a year of Pro in Bitcoin or Monero, and **Redeem a code** adds a code you bought to this account; see [Pay with Bitcoin or Monero](https://bearly.ai/docs/manual/plans-and-credits.md#pay-with-bitcoin-or-monero). Seat holders also see their organization seat. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
 ### Usage
 
-Paid plans only. **Current Period** shows the percentage used, when credits reset, **Used this month**, **Monthly limit**, **Today**, and **Boost remaining**, with a **Billing** button. **Usage by service** lists each month's models and paid tools with **Service**, **Calls**, and **Cost**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
+Paid plans only. **Current Period** shows the percentage used, when credits reset, **Used this month**, **Monthly limit**, **Today**, and **Extra credits left**, with a **Billing** button. **Usage by service** lists each month's models and paid tools with **Service**, **Calls**, and **Cost**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
 ## Organizations
 
@@ -11229,7 +11321,7 @@ When a step needs something the user doesn't have, say so first and offer the cl
 - One action per step, and say what it does: "Select **Create Plan**, which drafts a research plan you can edit before anything runs."
 - Put text the user should type or paste in a code block, so they can copy it.
 - Name `/` and `@` references when they make a request reliable, for example `/deep-research` or `@web-search`. Typing `/` at the very start of a message, or `@` at the start of a word, opens the list.
-- Say when something costs money or asks for approval: a Deep Research run uses plan allowance, People Search asks you to confirm the person and approve the cost before it builds a brief, and agent actions ask for approval unless the person allowed that kind of action for the chat or always, or the chat is in **Full access**. One answer sends at most 3 messages and makes at most 4 images or speech clips, 1 video, 1 model run (a council or a Computer Use task), and 5 paid lookups before it asks, with a fresh count for each message.
+- Say when something costs money or asks for approval: a Deep Research run uses plan allowance, People Search asks you to confirm the person and approve the cost before it builds a brief, document translation costs add up across one reply and each price card covers one file, and agent actions ask for approval unless the person allowed that kind of action for the chat or always, or the chat is in **Full access**. One answer sends at most 3 messages and makes at most 4 images or speech clips, 1 video, 1 model run (a council or a Computer Use task), and 5 paid lookups before it asks, with a fresh count for each message.
 - Mark desktop-only steps.
 - Keep the user's goal in view; skip settings they don't need.
 
@@ -11370,7 +11462,7 @@ Call `GET https://api.bearly.ai/v1/models` for the current list; each model list
 - Only tools your own code defines and runs work. Tools hosted by a model provider, background mode, and priority processing return `400`.
 - Continuing from an earlier response with `previous_response_id`, or retrieving a past response, isn't available. Send the conversation history with each request.
 - A team's list of allowed models doesn't cover Jev or Mistral OCR. Turning off **Bearly API** does.
-- Organization API credit covers text requests and embeddings. It doesn't cover images, PDFs, Jev, or Mistral OCR yet.
+- Organization API credit covers text requests and embeddings, including [Claude Code](https://bearly.ai/docs/api-access/claude-code.md) and [Codex](https://bearly.ai/docs/api-access/codex.md) on a service-account key. It doesn't cover images, PDFs, Jev, or Mistral OCR yet. Each running request sets aside credit until it finishes.
 - The API covers model calls only. It doesn't offer image generation, audio, or file endpoints. Bearly doesn't offer a hosted MCP server or webhooks.
 
 ### Errors
@@ -11506,7 +11598,7 @@ HTML: [https://bearly.ai/docs/manual/troubleshooting/](https://bearly.ai/docs/ma
 
 These instructions cover Bearly on the web and desktop, including the web app in a phone browser.
 
-Find the message or symptom you see, then follow the fix. Text in quotes is exactly what Bearly shows; words in italics stand for a name or number that changes. If nothing here matches, select **Get help** under a failed answer, use **Give feedback** in the account menu, or email support@bearly.ai.
+Find the message or symptom you see, then follow the fix. Text in quotes is exactly what Bearly shows; words in italics stand for a name or number that changes. If nothing here matches, select **Send to support** or **Get help** under a failed answer ([Send a chat to support](https://bearly.ai/docs/manual/privacy-and-security.md#send-a-chat-to-support) explains what goes), use **Give feedback** in the account menu, or email support@bearly.ai.
 
 ## Files and attachments
 
@@ -11574,20 +11666,22 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | **Free AI isn't available for your domain** — "Your team's domain doesn't qualify for free AI requests. A paid seat removes this limit — ask your admin about adding one. If something seems wrong, contact support@bearly.ai." | Your managed-team account's domain isn't eligible for free AI requests | Select **Email admin** to ask about a paid seat, **View Allowance** to see your current allowance, or email support@bearly.ai if something looks wrong |
 | "Free AI doesn't work over a VPN or cloud network. Turn off your VPN to keep going free, or go Pro to use Bearly from any network." | Free requests can't come from a VPN or a cloud provider's network | Turn off the VPN and send the request again, or select **Go Pro** |
 | "This request tripped our free-plan checks. Go Pro to continue, or email support@bearly.ai if we've misread it." | Another Free-plan safety check flagged the request | Email support@bearly.ai if it's a mistake, or select **Go Pro** |
-| "You've used your plan credits. Buy a boost to keep going, or upgrade your plan." | Your paid plan's credits are used up | Choose a Credit Boost amount in the message, or **Upgrade Plan** |
-| "You've used your plan credits. Open billing to see your options." | Your credits are used up and a boost isn't offered here | Select **View Billing** |
-| "You're out of credits. Chat continues with Bearly Fast or Bearly Pro. Features like transcription need credits." | Your paid credits ran out. Chat keeps working on those two models; paid tools need credits | Keep chatting, or add a Credit Boost or upgrade for tools like transcription |
+| "That needs more credits than you have left. Buy more, or upgrade your plan." or "That needs more credits than you have left. Buy more to keep going." | Your paid plan's credits are used up | Choose an extra-credit amount in the message, or select **Upgrade Plan** or **View Billing** |
+| "That needs more credits than you have left. Open Billing to see your options." | Your credits are used up and extra credits aren't offered here | Select **View Billing** |
+| "You're out of credits. Chat continues with Bearly Fast or Bearly Pro. Other models, images and transcription need credits." | Your paid credits ran out. Chat keeps working on those two models; other models and paid tools need credits | Keep chatting on Bearly Fast or Bearly Pro, or select **Buy credits** (or **View billing**) to buy extra credits or upgrade |
 | "You've used your team allowance. Chat continues with Bearly Fast until it resets." | You reached your organization's spending limit | Keep chatting on Bearly Fast, or ask an admin to raise your limit |
-| "Your plan can’t make images." in the image editor | Your plan's allowance or credits don't cover the image run | Wait for your allowance to reset, or add a Credit Boost or upgrade |
+| "Your plan can’t make images." in the image editor | Your plan's allowance or credits don't cover the image run | Wait for your allowance to reset, buy extra credits, or upgrade |
 | New chats start on Bearly Fast instead of Bearly Pro | On a paid plan at 95% of your usage or more, the default model moves to Bearly Fast | Pick Bearly Pro in the model picker. A model you chose yourself doesn't change |
-| No **Credit Boost** card | Boosts aren't offered on Free, with billing managed by a team admin, or inside the iOS app | Buy the boost in the web app or the desktop app. App Store subscribers can buy boosts there too |
-| "Your plan ends on _date_. Extra credit only works while you're on a paid plan, so you can't buy it now." under **Credit Boost** | You canceled your plan and it ends before a boost would expire, so the boost would disappear with it | Select **Reactivate**, when shown, to keep your plan, then buy the boost. Otherwise, buy credits after you subscribe again |
-| A message about the outstanding-credit limit for your plan | You hold the most unused boost credit your plan allows | Use the credits you have, or upgrade. Contact support if it keeps happening |
+| No **Extra credits** card | Extra credits aren't offered on Free, with billing managed by a team admin, or inside the iOS app | Buy extra credits in the web app or the desktop app. App Store subscribers can buy them there too |
+| "Extra credits only work while you're on a paid plan, so you can't buy them now. Keep your plan to buy extra credits." or "Extra credits don't carry over a pause, so you can't buy them now." under **Extra credits** | You canceled your plan and it ends before the credits would expire, or your plan is pausing | Select **Reactivate**, **Don't pause**, or **Resume now**, when shown, to keep your plan active, then buy extra credits. Otherwise, buy them after you subscribe again |
+| "You've reached your plan's $_amount_ limit on extra credits. Need more? Email support@bearly.ai." | You've reached the most extra credits your plan allows this month | Use the credits you have, upgrade, or email support@bearly.ai if you need more |
+| "The smallest amount would pass your plan's $_limit_ limit on extra credits. You have $_amount_ this month. Need more? Email support@bearly.ai." | You still have room below your plan's monthly extra-credits limit, but the smallest amount sold would pass it | Use the credits you have, upgrade, or email support@bearly.ai if you need more |
 | **Manage in iOS App**, greyed out | Your plan was bought in the App Store | Change or cancel it in the iOS app |
 | "No subscription found for this account" and "Sign in with the account that has the subscription, or choose a plan." after **Restore** | This account has no subscription | Sign in with the account that bought the plan |
 | "This account's billing is managed by a team admin. Contact support for billing assistance." | A team admin controls your billing | Ask your admin, or select **Contact Support** |
 | "Your _Plan_ payment didn't go through, so _Plan_ is paused." | Your card was declined when your plan renewed | Select **Update card** and pay with a new card. The plan comes back as soon as it's paid |
 | "Your plan is paused. Resume it in Settings → Billing, then change plans." | You tried to change plans while a pause is scheduled or running | In **Settings** → **Billing**, select **Don't pause** or **Resume now**, or wait for the pause to end, then change plans |
+| "Your switch to yearly didn't open, and nothing was charged. Check your plan and try again." | The switch you saw no longer applies, for example because your plan changed or a new billing month started | Check **Current Plan** in **Settings** → **Billing**. If the row with today's estimate is still under it, check the new amount and select **Switch to yearly** there again |
 | "Your card was declined. Update it in Manage billing, then try again." after **Resume and pay** | The charge to end your pause early didn't go through, so the plan stays paused | Select **Manage billing**, update your card, then select **Resume now** again |
 | "Pausing isn't available for your plan right now. Refresh the page to see your options." | Your plan changed after **Before you go** opened | Close it and select **Cancel** again to see the current options |
 | "Your pause changed while this page was open, so nothing was changed or charged. Your options are up to date now." | The pause started, or was taken off on another device, while **Billing** was open | Use the button the **Current Plan** card shows now |
@@ -11793,7 +11887,7 @@ See [Research](https://bearly.ai/docs/manual/capabilities/research.md).
 | "Full access isn't available right now. Bearly asks before using tools until it is, then turns Full access back on." | A temporary block | Nothing to do; it turns back on by itself. You can also select **Resume full access** |
 | **Start new chats in Full access** shows "Full Access is not available yet.", "Full Access is unavailable for this account.", or "Your team administrator turned off Full Access." | Full access isn't available to your account here | Use **Ask first**, or ask your admin |
 | "Could not check Full Access availability. Try again when connected." | Bearly couldn't reach its server | Check your connection and try again |
-| Full access still asks before some actions | It never covers deleting, connecting a new service, reading your other chats, sending messages or spending past a reply's limits, People Search lookups, Computer Use safety checks, routine consent, or certificate warnings | Answer the card. For sending and spending, **This chat** or **Always** stops the cards |
+| Full access still asks before some actions | It never covers deleting, connecting a new service, reading your other chats, sending messages or spending past a reply's limits, translations that show a price first, People Search lookups, Computer Use safety checks, routine consent, or certificate warnings | Answer the card. For sending and spending, **This chat** or **Always** stops the cards |
 | You chose **This chat**, and another device asks again | **This chat** answers stay on the device where you gave them | Answer it there too, or choose **Always** to cover every device |
 | Cards offer only **Once**, with "Your team requires asking each time." | Your organization doesn't allow Full access for you, so **This chat** and **Always** aren't offered either | Answer each card, or ask your admin about [Agent access](https://bearly.ai/docs/manual/organizations.md) |
 | In **Code Mode**, you answered a step's card with **Once**, and cards still come up during the step | The step's card covers the kinds of action it lists. Deleting, reading your other chats, and the per-reply limits always ask on their own, and with "Your team requires asking each time." each action asks for itself | Answer each card. See [One card for a whole step](https://bearly.ai/docs/manual/capabilities/permissions.md#one-card-for-a-whole-step) |
@@ -11989,7 +12083,7 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **Building block**: This manual's word for a capability seen as a step: what it takes in, and what it leaves in the chat for the next step. See [Building blocks](https://bearly.ai/docs/manual/combine/building-blocks.md).
 
-**Business**: The organization seat that includes everything in Pro, at $30 a seat a month or $300 a year. See [Organization seat prices](https://bearly.ai/docs/manual/plans-and-credits.md#organization-seat-prices).
+**Business**: The organization seat that includes everything in Pro, at $25 a seat a month or $240 a year, for up to 25 seats. See [Organization seat prices](https://bearly.ai/docs/manual/plans-and-credits.md#organization-seat-prices).
 
 ## C
 
@@ -12021,8 +12115,6 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **Cowork**: Another name some screens use for **Work locally**.
 
-**Credit Boost**: One-time credits you can buy on a paid plan to add to this month's allowance. They expire at the end of the current month, or of your seat's period. Boosts aren't sold inside the iOS app. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
-
 **Credits**: The AI allowance that comes with your plan. Models and paid tools draw from it, and the account menu shows the percentage you've used. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
 ## D
@@ -12049,13 +12141,15 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **Execution Mode**: A per-chat setting in the sliders menu: **Classic** or **Code Mode**. New web chats default to Code Mode unless your organization has turned it off. A change applies from the next message. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
+**Extra credits**: Additional credits you can buy on a paid plan for the current month. Unused credits end when your plan resets at the end of the month, or of your seat's period. Extra credits aren't sold inside the iOS app. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
+
 ## F
 
 **Files**: The item in the chat's title menu, with a count, that opens the side panel's **Files** tab: every file in the chat, grouped by day, with **All**, **Uploaded**, **Generated**, and **Project** filters. A project's page also has a **Files** tab for the project's files, which every chat in the project can use. See [Documents](https://bearly.ai/docs/manual/capabilities/documents.md#find-files-again-with-files) and [Projects](https://bearly.ai/docs/manual/projects.md#files-tab).
 
 **Free**: The plan with no charge. It includes a small daily and monthly allowance, and new chats use Bearly Fast. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
-**Full access**: A permission mode for one chat on one device that lets Bearly use your enabled tools without asking each time. It still asks before deleting, connecting a new service, reading your other chats, sending messages or spending past a reply's limits, and People Search lookups. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md#full-access).
+**Full access**: A permission mode for one chat on one device that lets Bearly use your enabled tools without asking each time. It still asks before deleting, connecting a new service, reading your other chats, sending messages or spending past a reply's limits, translations that show a price first, and People Search lookups. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md#full-access).
 
 ## G
 

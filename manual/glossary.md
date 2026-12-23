@@ -59,7 +59,7 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **Building block**: This manual's word for a capability seen as a step: what it takes in, and what it leaves in the chat for the next step. See [Building blocks](https://bearly.ai/docs/manual/combine/building-blocks.md).
 
-**Business**: The organization seat that includes everything in Pro, at $30 a seat a month or $300 a year. See [Organization seat prices](https://bearly.ai/docs/manual/plans-and-credits.md#organization-seat-prices).
+**Business**: The organization seat that includes everything in Pro, at $25 a seat a month or $240 a year, for up to 25 seats. See [Organization seat prices](https://bearly.ai/docs/manual/plans-and-credits.md#organization-seat-prices).
 
 ## C
 
@@ -91,8 +91,6 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **Cowork**: Another name some screens use for **Work locally**.
 
-**Credit Boost**: One-time credits you can buy on a paid plan to add to this month's allowance. They expire at the end of the current month, or of your seat's period. Boosts aren't sold inside the iOS app. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
-
 **Credits**: The AI allowance that comes with your plan. Models and paid tools draw from it, and the account menu shows the percentage you've used. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
 ## D
@@ -119,13 +117,15 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **Execution Mode**: A per-chat setting in the sliders menu: **Classic** or **Code Mode**. New web chats default to Code Mode unless your organization has turned it off. A change applies from the next message. See [Execution Mode](https://bearly.ai/docs/manual/chat/settings.md#execution-mode).
 
+**Extra credits**: Additional credits you can buy on a paid plan for the current month. Unused credits end when your plan resets at the end of the month, or of your seat's period. Extra credits aren't sold inside the iOS app. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
+
 ## F
 
 **Files**: The item in the chat's title menu, with a count, that opens the side panel's **Files** tab: every file in the chat, grouped by day, with **All**, **Uploaded**, **Generated**, and **Project** filters. A project's page also has a **Files** tab for the project's files, which every chat in the project can use. See [Documents](https://bearly.ai/docs/manual/capabilities/documents.md#find-files-again-with-files) and [Projects](https://bearly.ai/docs/manual/projects.md#files-tab).
 
 **Free**: The plan with no charge. It includes a small daily and monthly allowance, and new chats use Bearly Fast. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
-**Full access**: A permission mode for one chat on one device that lets Bearly use your enabled tools without asking each time. It still asks before deleting, connecting a new service, reading your other chats, sending messages or spending past a reply's limits, and People Search lookups. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md#full-access).
+**Full access**: A permission mode for one chat on one device that lets Bearly use your enabled tools without asking each time. It still asks before deleting, connecting a new service, reading your other chats, sending messages or spending past a reply's limits, translations that show a price first, and People Search lookups. See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md#full-access).
 
 ## G
 

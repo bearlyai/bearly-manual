@@ -126,7 +126,7 @@ On the web, GPT 6.3 Astra shows a **ZDR** badge when **Zero Data Retention only*
 
 ## When you run out of credits
 
-On a paid plan, using up your plan's credits doesn't end the conversation. A notice above the composer reads "You're out of credits. Chat continues with Bearly Fast or Bearly Pro. Features like transcription need credits." with **View billing**. If your organization's allowance for you is used up, it reads "You've used your team allowance. Chat continues with Bearly Fast until it resets." with **View usage**. While either notice shows, the picker offers only the models you can still use.
+On a paid plan, using up your plan's credits doesn't end the conversation. A notice above the composer reads "**You're out of credits.** Chat continues with Bearly Fast or Bearly Pro. Other models, images and transcription need credits." with **Buy credits** (or **View billing** when you can't buy credits there, such as in the iOS app). If your organization's allowance for you is used up, it reads "You've used your team allowance. Chat continues with Bearly Fast until it resets." with **View usage**. While either notice shows, the picker offers only the models you can still use.
 
 **Limits:** Paid tools still need credits. The Free plan has no fallback: when its allowance runs out, Bearly asks you to upgrade or wait for the reset. See [Plans and credits](https://bearly.ai/docs/manual/plans-and-credits.md).
 

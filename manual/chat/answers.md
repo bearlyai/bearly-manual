@@ -34,6 +34,7 @@ Controls sit under each message. On a computer they appear when you hover over t
 | Control | Under your message | Under Bearly's answer | What it does |
 |---|---|---|---|
 | **Copy** | Yes | Yes | Copies the message with its formatting, so bold text, lists, and links survive a paste into a document or email. |
+| **Not helpful** (thumbs-down) | No | On completed answers | Tells Bearly the answer didn't help. |
 | **Edit Query** (pencil) | Yes | No | Loads your message and its attachments back into the composer to change and resend. |
 | **Delete Query** | Yes | Yes | Removes that turn after you confirm. |
 | **Rerun with same model** (circular arrow) | Yes | No | Asks the same model again, as a new version. |
@@ -43,7 +44,15 @@ Controls sit under each message. On a computer they appear when you hover over t
 | **Read aloud** | No | On answers made only of text | Plays the answer as speech. |
 | **Edit in Canvas** | No | When Canvas is available | Opens the answer in the Canvas editor. |
 
-There's no thumbs-up or thumbs-down on messages. To send feedback about Bearly, use **Give feedback** in the account menu at the bottom of the sidebar.
+### Mark an answer as not helpful
+
+Under a completed answer, select **Not helpful** (the thumbs-down next to **Copy**). The thumb fills in as soon as you rate the answer. To withdraw your rating, select the filled thumb again (**Remove rating**). Reloading the page resets the icon and leaves the rating in place.
+
+Bearly records ratings and withdrawals with your account, the model and thinking level, the number of steps, and the number of earlier turns. Neither action sends your chat text, chat ID, or file names with the rating.
+
+You can rate answers in the desktop app and on the web, including in a phone browser. The button doesn't appear in the iOS or Android app, in read-only or Incognito chats, or when private usage is on. Only finished answers qualify. You won't see the button on failed, stopped, or imported answers, or in voice calls, Routines, or practice chats.
+
+For general feedback about Bearly, use **Give feedback** in the account menu at the bottom of the sidebar.
 
 ## Edit a message
 
@@ -149,7 +158,7 @@ If the connection to the AI breaks partway through an answer while you're online
 
 If nothing new arrives for 2 minutes, "Still waiting for a reply" appears above the message box. Keep waiting, or select **Stop**, then **Retry** on the stopped answer (or **Continue**, if the stopped reply included a **Send now** follow-up you added while it ran — **Continue** keeps that follow-up and completed tool results).
 
-A failed answer explains what happened when it can, such as "The connection dropped before the reply finished. Try again.", "The model service couldn’t finish this reply. Wait a moment, then try again.", "Bearly couldn’t finish this reply. Try again.", "The model’s response couldn’t be used. Try again.", or, if your organization's policy blocks the chat's model, "Your team’s policy blocks this model. Choose _models_." (naming up to four allowed models on your plan, or "Choose an available model from the model picker."). When Bearly couldn't save your message, **Message not sent** says "Bearly couldn’t save your message. Copy it from the message box, reopen the chat, and try sending it again." When there's no specific message, the answer shows "An error occurred. Please wait and try again." **Get help** next to it opens a support dialog. If an answer stopped because the page closed or reloaded, or because it reached its step limit, the latest answer also shows **Continue**, which picks up where it stopped, and **Retry**, which asks the question again. A message that can't be displayed shows "Unable to load message."
+A failed answer explains what happened when it can, such as "The connection dropped before the reply finished. Try again.", "The model service couldn’t finish this reply. Wait a moment, then try again.", "Bearly couldn’t finish this reply. Try again.", "The model’s response couldn’t be used. Try again.", or, if your organization's policy blocks the chat's model, "Your team’s policy blocks this model. Choose _models_." (naming up to four allowed models on your plan, or "Choose an available model from the model picker."). When Bearly couldn't save your message, **Message not sent** says "Bearly couldn’t save your message. Copy it from the message box, reopen the chat, and try sending it again." When there's no specific message, the answer shows "An error occurred. Please wait and try again." **Get help** next to it opens a support dialog. When Bearly itself failed and you can send the chat, the latest answer shows **Send to support** instead, which sends support a copy of the chat; see [Send a chat to support](https://bearly.ai/docs/manual/privacy-and-security.md#send-a-chat-to-support). If an answer stopped because the page closed or reloaded, or because it reached its step limit, the latest answer also shows **Continue**, which picks up where it stopped, and **Retry**, which asks the question again. A message that can't be displayed shows "Unable to load message."
 
 In most chats, if the chat itself can't open, the bar at the bottom of the message box says "Couldn't open this chat." or "Waiting for this chat to sync.", with **Retry**; a chat that's waiting to sync opens on its own once it catches up. "This chat has changes from a newer version of Bearly. Update Bearly to keep using it." means this copy of the app is out of date.
 
@@ -157,7 +166,7 @@ In most chats, if the chat itself can't open, the bar at the bottom of the messa
 
 1. Read the message — plan and usage-limit messages come with a button to upgrade or to open billing.
 2. Select **Rerun with same model** under your message, or pick another model from the **Rerun** menu — either one tries the turn again as a new version.
-3. If it keeps failing, select **Get help**.
+3. If it keeps failing, select **Send to support** or **Get help**.
 
 
 

@@ -401,7 +401,7 @@ Where two switches use the same service, the servers allow it while either one i
 | **Incognito chats** | Members can start chats locked to one device that delete themselves after a set time. Team admins and Bearly can't read or recover them. | Lets members on Pro and higher start [incognito chats](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats). Turning it off stops new ones; existing ones stay until they're deleted. Enforced by Bearly's servers. | — | Off, in either mode |
 | **Require local encryption** | Require new chats to use device-only encryption. | New chats can be opened only on the device that created them. Blocks end-to-end encryption. | — | Off |
 | **Lock existing chats** | Lock existing chats to local access. The keys are unrecoverable. | Converts members' existing chats to device-only. Asks you to confirm **Lock All Existing Users Chats** and can't be undone. | Require local encryption | Off |
-| **Send chats to support** | Let members send their chats and debug details to Bearly support. | Whether members can send a chat to Bearly support from the app | — | Follows default |
+| **Send chats to support** | Let members send their chats and debug details to Bearly support. | Whether members can [send a chat to Bearly support](https://bearly.ai/docs/manual/privacy-and-security.md#send-a-chat-to-support). Members of an organization that requires EU-hosted models only or Zero Data Retention only can't send one either way | — | Follows default |
 | **File uploads** | Allow members to upload and attach files. | Attachments, project file uploads (the **Files** tab), desktop folder sync, a meeting's **Ask about this meeting**, **Add to chat…**, and **Add to project**, the image editor's **Add** tile, the paperclip on prompt template file fields, and photos and other non-text files brought into a chat from Bearly's tool pages | — | Follows default |
 
 
@@ -446,7 +446,7 @@ Before the first purchase, **Give your organization Bearly** explains: "Every se
 
 
 
-1. Under **Choose a plan**, pick **Business**, **Analyst**, **Research**, or **Max**, and **Monthly** or **Yearly · 2 months free**. Business is $30 a seat a month or $300 a year, with everything in Pro; see [seat prices](https://bearly.ai/docs/manual/plans-and-credits.md#organization-seat-prices).
+1. Under **Choose a plan**, pick **Business**, **Analyst**, **Research**, or **Max**, and **Monthly** or **Yearly** (**save 20%** on Business, **2 months free** on the others). Business is $25 a seat a month or $240 a year for up to 25 seats, with everything in Pro. For more than 25, [ask for a quote](https://bearly.ai/schedule-demo?offer=quote). See [seat prices](https://bearly.ai/docs/manual/plans-and-credits.md#organization-seat-prices).
 2. Set the number of seats — the total appears before you continue.
 3. Select **Start checkout** and finish payment on the secure billing page — if you leave early, the tab shows "Billing setup didn't finish".
 4. Back in **Billing**, assign open seats to members.

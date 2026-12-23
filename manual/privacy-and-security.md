@@ -1,6 +1,6 @@
 ---
 title: "Privacy and security controls"
-description: "Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls."
+description: "Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, sending a chat to Bearly support, what organization admins can and can't see, and admin-only controls."
 canonical: "https://bearly.ai/docs/manual/privacy-and-security/"
 markdown: "https://bearly.ai/docs/manual/privacy-and-security.md"
 ---
@@ -9,7 +9,7 @@ markdown: "https://bearly.ai/docs/manual/privacy-and-security.md"
 
 HTML: [https://bearly.ai/docs/manual/privacy-and-security/](https://bearly.ai/docs/manual/privacy-and-security/)
 
-> Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, what organization admins can and can't see, and admin-only controls.
+> Every privacy and security control in Bearly and what it changes, including Zero Data Retention only, EU-hosted models only, end-to-end encryption with recovery phrase, device approval, and passkeys, incognito chats that delete themselves, personalization, memories and web search, project passwords, tool permissions, signed-in devices, logging out, account deletion, text messages, sending a chat to Bearly support, what organization admins can and can't see, and admin-only controls.
 
 This page lists every control that changes what Bearly stores, what reaches an AI model, and who can open your work, with the exact path to each one.
 
@@ -47,6 +47,7 @@ What you type, attach, or let a tool read still goes to the model handling your 
 | **Change email** | **Settings** → **Profile** | Asks Bearly support to move your account to a new email after you confirm both addresses | **Cancel request** until support starts the change |
 | **Delete account** | **Settings** → **Account** → **Profile** | Schedules permanent deletion after email verification | **Cancel deletion** before the final reminder |
 | Text messages | **Settings** → **Phone and SMS** | Stops texts or deletes your number | Set it up again |
+| [**Send to support**](#send-a-chat-to-support) | The chat's title menu, or the **⋯** menu on phones | Sends support a copy of one chat, deleted after 30 days | Can't be unsent |
 | Browser data | **Settings** → **Browser** (desktop app) | Resets tabs and approvals, deletes cookies and site data, blocks trackers | — |
 
 ## Zero Data Retention only
@@ -379,6 +380,55 @@ Cancellation closes when Bearly sends the final reminder, about one hour before 
 
 **Settings** → **Phone and SMS** manages text messages. Set it up with a US or Canadian mobile number for verification codes and notifications. Once verified, the pane offers **Send test text**, **Change number**, **Turn off text messages** ("Stops codes and notifications. Same as replying STOP."), and **Remove phone number** ("Deletes the number from your Bearly account."). The pane appears when your organization's **Text messages** policy allows it. See [Email and text](https://bearly.ai/docs/manual/capabilities/email-and-text.md).
 
+## Send a chat to support
+
+**Send to support** gives Bearly's support team a copy of one chat, with technical details about what went wrong, so they can see exactly what happened. Nothing is sent until you confirm twice.
+
+**Use it when:** an answer failed or Bearly did something wrong, and you want support to look at that chat.
+
+**You need:** a standard chat that only you are in, on the web, in the desktop app, or in the iPhone or Android app. The option doesn't appear when you [can't send a chat](#who-cant-send-a-chat).
+
+- **Web and desktop app:** select the chat's title → **Send to support**. When Bearly fails to finish an answer, **Send to support** appears under the error in place of **Get help**, next to **Retry** when it's offered.
+- **iPhone and Android:** open the chat's **⋯** menu → **Send to support**, just above **Delete**. When Bearly fails to finish the latest answer, **Send to support** also appears under the error.
+
+It isn't offered under errors that aren't Bearly failing, such as a lost connection, a plan limit, or a model declining to answer.
+
+
+
+1. Open **Send to support**. It says "Bearly’s support team will be able to read this chat." and lists what's sent and what isn't.
+2. Optionally, describe the problem in **What went wrong? (optional)**, up to 4,000 characters.
+3. If the chat has files support can open, you can turn on **Include _N_ files from this chat**. It starts off each time. Only images, PDFs, and plain text go, up to 10 files and 25 MB together. Bearly leaves out any other file and sends the chat without it.
+4. Select **Continue**. "Send this chat to Bearly?" asks you to confirm: "Support will be able to read all of it. You can’t unsend it."
+5. Select **Send Chat**.
+
+
+
+**What you get:** **Sent to Bearly support**, with a **Reference** such as `BR-7K4Q2M` and a button to copy it, and "We’ll reply to _your email_." Support answers by email at your account address. Quote the reference if you write to support@bearly.ai about the same problem.
+
+### What's sent
+
+| What we send | What we don't send |
+| --- | --- |
+| Your messages and Bearly’s replies | Your other chats |
+| The steps Bearly took, with errors and timings | Saved memories |
+| Your account email, app version, and operating system (phone model in the phone apps) | Your Bearly sign-in |
+| Your note and any files you chose | |
+
+The chat goes as written. If you typed a password or other secret into it, it goes too, so don't send that chat. Support may use AI tools to look into the problem.
+
+Bearly deletes the copy after 30 days, or sooner if you delete your account. Deleting the chat doesn't delete the copy. Your note stays with Bearly's support email.
+
+### Who can't send a chat
+
+**Send to support** doesn't appear, or the send is refused, for:
+
+- End-to-end encrypted chats, including incognito chats, and chats locked to one device.
+- Chats shared with other people, and chats in a project other people can open.
+- Accounts whose organization requires **EU-hosted models only** or **Zero Data Retention only**, and accounts with their own **EU-hosted models only** switch on. Your own **Zero Data Retention only** switch doesn't stop you.
+- Members of an organization whose policy turns off **Send chats to support**. In a managed organization it [follows the policy's new-feature default](https://bearly.ai/docs/manual/organizations.md#privacy--security). Accounts on a team or a company domain that doesn't manage them with a policy can't send.
+
+**Limits:** 5 chats an hour and 20 a day. Offline, the sheet says "You’re offline. Connect to send this chat." and **Continue** is off; nothing waits to send later. If Bearly can't tell whether the chat arrived, it shows **Couldn’t confirm this was sent** ("Trying again won’t send it twice.") with **Try Again**. On the web, **Couldn’t send this chat** ("Sending to support isn’t available right now.") means this chat can't be sent.
+
 ## What organization admins can see
 
 Organization admins manage members, groups, policies, and billing. Being an admin doesn't let them open anyone's chats.
@@ -412,6 +462,7 @@ On a managed organization, admins can set these for members in a policy. The ful
 - **Require local encryption** makes new chats open only on the device that created them, and blocks end-to-end encryption.
 - **Lock existing chats** converts existing chats to device-only. It can't be undone.
 - **File uploads** and **Memory Recall** turn off attachments and Memories.
+- **Send chats to support** decides whether members can [send a chat to Bearly support](#send-a-chat-to-support).
 - **Model access** limits which models members can pick, and **Agent access** decides who may use Full access.
 - **Zero Data Retention only**, in the organization's settings rather than a policy, holds everyone on the managed domain to zero-retention models and locks their own switch on. See [Zero Data Retention](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 

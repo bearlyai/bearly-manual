@@ -68,11 +68,11 @@ When a deletion is pending, **Account deletion scheduled** shows the date and ti
 
 ### Billing
 
-Your **Current Plan** card (**Manage billing**, **Restore**, **Cancel**, or **Reactivate**, and **Don't pause** or **Resume now** while a monthly plan is paused), **Credit Boost** on eligible plans, and the plan picker with **Monthly** and **Yearly** (**17% off**), hidden during a pause. On the web and in the desktop app, **Pay with crypto** opens the checkout for a year of Pro in Bitcoin or Monero, and **Redeem a code** adds a code you bought to this account; see [Pay with Bitcoin or Monero](https://bearly.ai/docs/manual/plans-and-credits.md#pay-with-bitcoin-or-monero). Seat holders also see their organization seat. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
+Your **Current Plan** card (**Manage billing**, **Restore**, **Cancel**, or **Reactivate**, and **Don't pause** or **Resume now** while a monthly plan is paused), [**Switch to yearly**](https://bearly.ai/docs/manual/plans-and-credits.md#switch-pro-from-monthly-to-yearly) on some monthly Pro plans, **Extra credits** on eligible plans, and the plan picker with **Monthly** and **Yearly** (**17% off**), hidden during a pause. On the web and in the desktop app, **Pay with crypto** opens the checkout for a year of Pro in Bitcoin or Monero, and **Redeem a code** adds a code you bought to this account; see [Pay with Bitcoin or Monero](https://bearly.ai/docs/manual/plans-and-credits.md#pay-with-bitcoin-or-monero). Seat holders also see their organization seat. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
 ### Usage
 
-Paid plans only. **Current Period** shows the percentage used, when credits reset, **Used this month**, **Monthly limit**, **Today**, and **Boost remaining**, with a **Billing** button. **Usage by service** lists each month's models and paid tools with **Service**, **Calls**, and **Cost**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
+Paid plans only. **Current Period** shows the percentage used, when credits reset, **Used this month**, **Monthly limit**, **Today**, and **Extra credits left**, with a **Billing** button. **Usage by service** lists each month's models and paid tools with **Service**, **Calls**, and **Cost**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 
 ## Organizations
 

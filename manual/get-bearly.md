@@ -138,7 +138,7 @@ On iPhone and iPad running iOS/iPadOS 26 or later, Bearly has a native App Store
 Devices on iOS 17 through 25 keep the earlier web-based iOS app, which is the same Bearly workspace with a few differences:
 
 - **Sign-in is by email only.** Enter your email, select **Continue**, and type the code Bearly emails you. The account buttons shown on other platforms are hidden in the app.
-- **Plans are bought through the App Store.** Plan cards read **Purchase** followed by the plan name. **Restore** checks the App Store for a subscription you already have. **Manage billing** and **Cancel** open the App Store's subscription settings. If **Cancel** shows **Before you go** first, answer or skip the question and select **Continue**. One-time Credit Boosts aren't sold in the app; buy them from the web or desktop app. If you subscribed through the App Store, other platforms show **Manage in iOS App**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
+- **Plans are bought through the App Store.** Plan cards read **Purchase** followed by the plan name. **Restore** checks the App Store for a subscription you already have. **Manage billing** and **Cancel** open the App Store's subscription settings. If **Cancel** shows **Before you go** first, answer or skip the question and select **Continue**. Extra credits aren't sold in the app; buy them from the web or desktop app. If you subscribed through the App Store, other platforms show **Manage in iOS App**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
 - **Connectors that need a service sign-in** show **Web browser required**. Connect and use those in a regular browser. Custom servers that use a token, custom headers, or no sign-in work in the app.
 - **Desktop-only features** show a prompt to use Bearly on a computer. You can still create and edit routines in the app; they run in the desktop app.
 - **Downloads** open the iOS share sheet. Links Bearly opens go to Safari or the app that owns the link.
@@ -215,7 +215,7 @@ Bearly has no passwords. On the sign-in screen, enter your **Email** and select 
 | Send email and texts from a chat | Yes | Yes | Yes | Yes | No |
 | Summarize or ask about the page you're on | No | No | No | No | Yes |
 | Buy or change a plan | Yes | Yes | Yes | App Store | No |
-| Credit Boosts | Yes | Yes | Yes | No | No |
+| Extra credits | Yes | Yes | Yes | No | No |
 | API keys | Yes | Yes | Yes | Yes | No |
 | Global keyboard shortcut and tray icon | No | No | Yes | No | No |
 

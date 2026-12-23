@@ -52,7 +52,7 @@ Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, install the app 
 - Some features need a plan: Incognito chats, Routines, Best Pick, and Council of Experts need Pro; Deep Research and People Search need Analyst; Deep Research's deeper Ultra tier needs Research.
 - Organizations buy plan seats for their members on one company billing account.
 
-[Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) explains usage, boosts, and what happens at a limit.
+[Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md) explains usage, extra credits, and what happens at a limit.
 
 ## Privacy
 
