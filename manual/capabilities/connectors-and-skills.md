@@ -1,6 +1,6 @@
 ---
 title: "Connect apps and add skills"
-description: "How to connect Google Docs & Drive, Outlook, SharePoint, OneDrive, Microsoft Teams, other services, and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals."
+description: "Connect Google and Microsoft apps or your own MCP servers, check which tools work in Routines, and create, install, or run skills in Bearly."
 canonical: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills/"
 markdown: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md"
 ---
@@ -9,13 +9,13 @@ markdown: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md"
 
 HTML: [https://bearly.ai/docs/manual/capabilities/connectors-and-skills/](https://bearly.ai/docs/manual/capabilities/connectors-and-skills/)
 
-> How to connect Google Docs & Drive, Outlook, SharePoint, OneDrive, Microsoft Teams, other services, and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
+> Connect Google and Microsoft apps or your own MCP servers, check which tools work in Routines, and create, install, or run skills in Bearly.
 
 Connectors give a chat another app's own tools: find a page in your workspace, read an issue, check a deployment. Skills give Bearly a reusable method for a kind of work, with instructions and, sometimes, scripts it can run on your computer. Both are set up once in **Settings** and then used by name in chats and routines.
 
 ## Connectors
 
-A connector is an MCP server: a service that offers tools Bearly can call. Bearly comes with presets for common services, and you can add any server you trust.
+Connect a built-in service or add an MCP server you trust to give Bearly access to its tools.
 
 **Use it when:** you want answers from your own work apps, such as open issues, recent deployments, or a workspace page, or you want Bearly to make a change there that you've asked for.
 **You need:** your organization allows **MCP Connectors**; to add your own servers, it also allows **Personal MCP servers**. Connectors that need a service sign-in can't be connected in the iOS app (see [Where connectors work](#where-connectors-work)).
@@ -28,7 +28,7 @@ A connector goes through three states:
 
 ### Add a built-in connector
 
-The **Built-in connectors** list offers Google Docs & Drive, Gmail & Google Calendar, Outlook Mail & Calendar, SharePoint & OneDrive, Microsoft Teams, Notion, Linear, Calendly, Vercel, Cloudflare, GitHub, Stripe, Webflow, Atlassian, Sentry, and Intercom.
+The **Built-in connectors** list includes [Google connectors](#google-connectors), Outlook Mail & Calendar, SharePoint & OneDrive, Microsoft Teams, Notion, Linear, Calendly, Vercel, Cloudflare, GitHub, Stripe, Webflow, Atlassian, Sentry, and Intercom.
 
 
 
@@ -77,6 +77,32 @@ Tokens and header values you enter are stored in this Bearly profile on this dev
 **Combines with:** [Routines](https://bearly.ai/docs/manual/capabilities/routines.md#tools-and-skills) for scheduled digests; [Pages](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md) and `/visualize` to turn results into a page; [email](https://bearly.ai/docs/manual/capabilities/email-and-text.md) to send them.
 
 You can also ask Bearly to find and connect a service for you, in a typed chat or a voice call: "connect Linear and show my open issues". Bearly asks with a card such as **Connect Linear?**, and that card always asks, even in Full access. If the service needs a sign-in, Bearly then shows **Continue sign-in**.
+
+### Google connectors
+
+In **Settings** → **Connectors**, select **Add** beside each service you want, then **Connect**. Each connector asks only for its own Google permissions. In your chat, open **Connectors** and select the service to make it **Active**.
+
+All built-in Google connectors, including [Gmail & Google Calendar](https://bearly.ai/docs/features/connectors.md#connect-gmail--google-calendar) and [Google Docs & Drive](#google-docs--drive), work only in interactive chats. Routines can't use them.
+
+**Read and make changes**
+
+- **Google Contacts** lets you find and manage contacts and look up people you've emailed. With Google Workspace, you can also search your company directory.
+- **Google Tasks** lets you create and update task lists, add or edit tasks, and mark tasks complete.
+
+**Read-only connectors**
+
+These four connectors can't change or delete anything.
+
+- **Google Meet** lets you find past meetings and see who attended. You can also find recordings and transcripts if your Google Workspace plan supports them.
+- **Google Search Console** shows how your sites perform in Google Search and whether Google has indexed a page.
+- **Google Analytics** runs reports on your Google Analytics 4 (GA4) properties.
+- **YouTube** looks up your channel, videos, playlists, and their analytics.
+
+**Approvals**
+
+For these six connectors, **Ask first** shows a card under **Use connected apps** before each read unless you've already allowed it. Choose **Once** on a card like **Read from Google Meet?** to approve just that lookup.
+
+Every change in Contacts or Tasks needs its own approval, even with **Full access**. On a card like **Change something in Google Tasks?**, select **Show details** to review the change.
 
 ### Google Docs & Drive
 

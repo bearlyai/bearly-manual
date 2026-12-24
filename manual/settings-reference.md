@@ -216,7 +216,9 @@ The list refreshes on its own while it's open.
 | --- | --- |
 | **Your connectors** | "Connect services and MCP servers to use their tools in chats and Routines." Servers your organization supplies show "Managed by your team policy". |
 | **Add custom MCP server** | Adds a server by HTTPS address, or an npm package in the desktop app |
-| **Built-in connectors** | "Add a preconfigured service, then connect your account." Includes Notion, Linear, GitHub, Google Docs & Drive, Outlook Mail & Calendar, SharePoint & OneDrive, Microsoft Teams, and more, each with **Add**. Google Docs & Drive also has **Choose files** once connected |
+| **Built-in connectors** | "Add a preconfigured service, then connect your account." Includes Notion, Linear, GitHub, Gmail & Google Calendar, Google Docs & Drive, Outlook Mail & Calendar, SharePoint & OneDrive, Microsoft Teams, and more, each with **Add**. Google Docs & Drive also has **Choose files** once connected |
+
+Connect Google Contacts, Google Tasks, Google Meet, Google Search Console, Google Analytics, and YouTube separately. Each asks only for its own Google permissions. All built-in [Google connectors](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#google-connectors) work only in interactive chats. Bearly asks before every change in Google Contacts and Google Tasks, even with **Full access**.
 
 Use a work or school account to [connect Microsoft 365 files and Teams channels](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#read-microsoft-365-files-and-teams-channels). Each read-only connector requires a separate sign-in. Teams needs Microsoft 365 admin approval for channel membership and messages.
 

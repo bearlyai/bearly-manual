@@ -10,7 +10,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 
 - [Bearly Manual](https://bearly.ai/docs/manual.md): The complete guide to using Bearly, covering every setting and capability, how features connect, and step-by-step recipes that combine them, for people, AI assistants, and agents.
 - [What Bearly is](https://bearly.ai/docs/manual/what-is-bearly.md): The facts about Bearly in one place, including what it does, who it's for, which models and platforms it covers, how plans and privacy work, and where to go next.
-- [Get Bearly on every device](https://bearly.ai/docs/manual/get-bearly.md): Where Bearly runs (web app, phone browsers, desktop app, iOS and Android apps, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform.
+- [Get Bearly on every device](https://bearly.ai/docs/manual/get-bearly.md): Where Bearly runs (web app, phone browsers including Android, desktop app, iOS app, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform.
 - [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md): Bearly's plans and prices, which features each plan unlocks, how AI credits and the usage meter work, what you see at a limit, extra credits, how to change, switch to yearly, cancel, pause, or restore a plan bought on the web, in the iOS app, or as an organization seat, and how to pay for a year of Pro with Bitcoin or Monero, redeem the code, or recover a lost link.
 - [Tour the workspace](https://bearly.ai/docs/manual/workspace-tour.md): A map of Bearly's screens and where each control lives — the sidebar and account menu, the New Chat launcher, the chat's title menu and Share button, thread, side panel, composer, and context strip, the command menu, the Settings window, the other pages, and what changes in the desktop app, on phones, and in the iOS app.
 
@@ -34,7 +34,7 @@ Index: [https://bearly.ai/docs/manual.md](https://bearly.ai/docs/manual.md)
 - [Make images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md): How to generate and edit images, upscale a photo, remove a photo's background, make and edit short videos, turn text into speech with Read aloud and Voice Studio, make sound effects, transcribe audio and video, and have Bearly look at images and video, with each tool's options, limits, and admin controls.
 - [Record and use meetings](https://bearly.ai/docs/manual/capabilities/meetings.md): How to record calls, in-person meetings, and voice notes in Bearly's Meetings page, take notes while you record, get an automatic summary and speaker names, ask about a meeting, copy or download it, hand it to a chat or project, and hide chat names on a call with meeting mode.
 - [Let Bearly use a browser, your files, and your computer](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md): How a Bearly desktop chat browses sites in Bearly Browser, works in your signed-in Chrome tabs, offers to install the Chrome extension in chat, reads and edits files and runs commands with Work locally, and operates apps with Computer Use, including the approvals each asks for and how to choose between them.
-- [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md): How to connect Google Docs & Drive, Outlook, SharePoint, OneDrive, Microsoft Teams, other services, and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
+- [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md): Connect Google and Microsoft apps or your own MCP servers, check which tools work in Routines, and create, install, or run skills in Bearly.
 - [Automate with Routines](https://bearly.ai/docs/manual/capabilities/routines.md): How to create, schedule, equip, and deliver Bearly routines, including the Pro requirement, where routines run, exactly which tools a scheduled run can use, connectors, skills, Deep Research, permission mode, unattended local access, browser access, the notification filter, email and text delivery, and run history.
 - [Send email and texts](https://bearly.ai/docs/manual/capabilities/email-and-text.md): How Bearly emails you or your teammates and texts your verified phone from a chat or a routine, how to set up Phone and SMS, who can receive messages, attachment and rate limits, and what to do when a send fails.
 - [Approvals, permissions, and Full access](https://bearly.ai/docs/manual/capabilities/permissions.md): How Bearly asks before it acts outside the chat, answering a card Once, This chat, or Always for each kind of action, the one card that covers a whole Code Mode step, the per-reply limits on sending and spending, what always asks, reviewing and changing answers in the Permissions panel and Settings, Full access, organization Agent access, routine permission mode, and spoken approvals.
@@ -182,7 +182,7 @@ Each of these is a building block whose output the next step can use. [Building 
 
 ## Where it runs
 
-Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, install the app from Google Play or use Bearly in your phone's browser. Your chats sync across the web app, the desktop app, and the iOS app. The desktop app adds the features that need your computer: Bearly Browser, Work locally, Computer Use, installed skills, and running Routines. [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md) has the full platform table.
+Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, open [Bearly](/dashboard) in your phone's browser. Your chats sync across the web app, the desktop app, and the iOS app. The desktop app adds the features that need your computer: Bearly Browser, Work locally, Computer Use, installed skills, and running Routines. [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md) has the full platform table.
 
 ## Plans
 
@@ -226,7 +226,7 @@ Bearly first launched in November 2022. It is not open source. For help, use **G
 
 ---
 title: "Get Bearly on every device"
-description: "Where Bearly runs (web app, phone browsers, desktop app, iOS and Android apps, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform."
+description: "Where Bearly runs (web app, phone browsers including Android, desktop app, iOS app, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform."
 canonical: "https://bearly.ai/docs/manual/get-bearly/"
 markdown: "https://bearly.ai/docs/manual/get-bearly.md"
 ---
@@ -235,7 +235,7 @@ markdown: "https://bearly.ai/docs/manual/get-bearly.md"
 
 HTML: [https://bearly.ai/docs/manual/get-bearly/](https://bearly.ai/docs/manual/get-bearly/)
 
-> Where Bearly runs (web app, phone browsers, desktop app, iOS and Android apps, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform.
+> Where Bearly runs (web app, phone browsers including Android, desktop app, iOS app, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform.
 
 Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. Sign in with the same account everywhere and your chats and projects follow you. Most of Bearly works the same on every platform; the work that touches your own computer, such as local files, a built-in browser, desktop control, and scheduled runs, needs the desktop app.
 
@@ -245,7 +245,6 @@ Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. Sign in with 
 | Phone browser | The same web app on a phone or tablet, including Android | Open `https://bearly.ai/dashboard` in your phone's browser |
 | Desktop app | Bearly for Mac, Windows, and Linux, plus local and browser tools | **Settings** → **Get desktop app**, or `bearly.ai/download/mac`, `/windows`, or `/linux` |
 | iOS app | Bearly for iPhone and iPad (iOS/iPadOS 26 or later; older devices keep the earlier app) | Search for Bearly in the App Store, scan the QR code from **Get the phone app** in the account menu, or visit `bearly.ai/get`. On an iPhone on iOS 26 or later, the web app also offers **Get the app**, and the earlier iPhone app offers **Update** |
-| Android app | Bearly for Android phones (Android 12 or later), with the same account and chats | Search for Bearly in Google Play, scan the QR code from **Get the phone app** in the account menu, or visit `bearly.ai/get`. On an Android phone, the web app also offers **Get the app** |
 | Browser extension | **Bearly Companion** for Chrome: page summaries in a side panel, and the link that lets the desktop app control Chrome | Chrome Web Store, or **Install Chrome extension** in the desktop app |
 
 ## Web app
@@ -265,7 +264,6 @@ On a phone or a narrow window, the sidebar becomes a drawer: select **Show sideb
 **You need:** a current mobile browser.
 
 - Connectors that need a service sign-in work in a normal mobile browser. On Android, they don't work in the in-app browser another app opens when you tap a link; those show **Web browser required**. Open the link in your browser app instead.
-- On an Android phone browser, if you close the top "Bearly has an Android app. Same account, same chats." banner, Bearly shows it once more above the message box after a reply finishes on a later day. Closing or tapping it hides it for 30 days.
 - You can add Bearly to your home screen from your browser's menu. It still needs a connection.
 - The camera button **Take photo** appears on phones, tablets, and touch screens.
 
@@ -359,7 +357,7 @@ Desktop 5.2.16 and later need macOS 13 or later. Macs on macOS 12 or older stay 
 
 ## iOS app
 
-On iPhone and iPad running iOS/iPadOS 26 or later, Bearly has a native App Store app with the same account and chats. If you still have the earlier iPhone app installed on iOS 26 or later, a banner at the top ("The new Bearly app is in the App Store. Same account, same chats.") offers **Update**. On a computer, individual accounts can also open **Get the phone app** in the account menu to show **Bearly is on iPhone and Android** with a QR code to `bearly.ai/get` (**Dismiss** hides it; **Show me later** brings it back in 7 days).
+On iPhone and iPad running iOS/iPadOS 26 or later, Bearly has a native App Store app with the same account and chats. If you still have the earlier iPhone app installed on iOS 26 or later, a banner at the top ("The new Bearly app is in the App Store. Same account, same chats.") offers **Update**. On a computer, individual accounts can also open **Get the phone app** in the account menu to show a QR code to `bearly.ai/get` (**Dismiss** hides it; **Show me later** brings it back in 7 days).
 
 Devices on iOS 17 through 25 keep the earlier web-based iOS app, which is the same Bearly workspace with a few differences:
 
@@ -845,7 +843,7 @@ Select the bottom row of the sidebar. The row shows your email, your plan, and h
 - **Developers** opens **Settings** → **API keys**. It appears when API keys or personal remote modules are allowed for your account.
 - **Organizations** opens your organizations' pages. Your organizations are also listed in Settings, under **Organizations**.
 - **Bearly Platform** appears for organization admins and opens Bearly Platform in your browser.
-- **Get the phone app** appears for individual accounts on a computer and opens a QR code for the iPhone and Android apps.
+- **Get the phone app** appears for individual accounts on a computer and shows a QR code. Scan it on an iPhone to open the App Store or on Android to see Bearly’s list of apps.
 - **Follow us on X**, **Give feedback**, and **Log out**.
 
 On the Free plan, an **Unlock more AI — Go Pro** link above the account row opens **Billing**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
@@ -1001,7 +999,7 @@ See [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md).
 
 ## On phones and in the iOS app
 
-Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. On iPhone and iPad with iOS/iPadOS 26 or later, install the native app from the App Store; on Android, install the app from Google Play or use Bearly in your phone's browser. On a phone-sized screen, Bearly tells the AI you're on a phone and asks it to keep answers brief and prefer lists over tables. The table below compares phone browsers with the earlier web-based iOS app (iOS 17 through 25).
+Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. On iPhone and iPad with iOS/iPadOS 26 or later, install the native app from the App Store. On Android, open [Bearly](/dashboard) in your phone's browser. On a phone-sized screen, Bearly tells the AI you're on a phone and asks it to keep answers brief and prefer lists over tables. The table below compares phone browsers with the earlier web-based iOS app (iOS 17 through 25).
 
 | Area | Phone browser | iOS app |
 |---|---|---|
@@ -5144,7 +5142,7 @@ Rarely, a reading comes out too large for one file. It's then saved as numbered 
 
 **Limits:** a recording can be up to about 22,500 characters of English (about 7,500 in Chinese, Japanese or Korean), roughly 30 minutes of audio. Longer text is refused before anything is recorded or charged, with "Text this long would make more than about 30 minutes of audio. Split it into shorter parts." If the voice service fails partway through a long reading, the part already read is kept and the studio says "Only the first N of M characters were read aloud. Shorten the text or split it into parts."; when you asked in the chat, Bearly tells you the audio stops early and can read the rest. Voice Studio appears on the latest text-to-speech result in the chat; earlier results show a plain player. The word highlighting uses estimated timing. A failed recording isn't retried automatically; when a recording you asked for in the chat fails, you'll see "The audio could not be created." In read-only chats you get plain players only. The studio's model switch picks the voice engine: **Fast**, **Studio**, **OpenAI**, or **AssemblyAI**.
 
-When your organization's model policy doesn't allow the engine you picked, **Generate** shows "Your organization's model policy doesn't allow _engine_. Choose another speech model." With **Zero Data Retention only** on, **Fast** and **Studio** show "_Engine_ doesn't meet your Zero Data Retention only setting. Choose another speech model." When no engine is allowed at all, the studio shows "Your organization's model policy doesn't allow any speech model, so audio can't be created." or, with Zero Data Retention only on, "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created." When your organization requires Zero Data Retention only, the messages name it instead: "Your organization allows only Zero Data Retention models, and _engine_ isn't one. Choose another speech model." and "Your organization allows only Zero Data Retention models, and none of them is available for speech, so audio can't be created." Speech you ask for in the chat, and an unedited studio, use the first allowed engine instead of the default when the default isn't allowed.
+When your organization's model policy doesn't allow the engine you picked, **Generate** shows "Your organization's model policy doesn't allow _engine_. Choose another speech model." With **Zero Data Retention only** on, **Fast** shows "_Engine_ doesn't meet your Zero Data Retention only setting. Choose another speech model." When no engine is allowed at all, the studio shows "Your organization's model policy doesn't allow any speech model, so audio can't be created." or, with Zero Data Retention only on, "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created." When your organization requires Zero Data Retention only, the messages name it instead: "Your organization allows only Zero Data Retention models, and _engine_ isn't one. Choose another speech model." and "Your organization allows only Zero Data Retention models, and none of them is available for speech, so audio can't be created." Speech you ask for in the chat, and an unedited studio, use the first allowed engine instead of the default when the default isn't allowed.
 
 ## Sound effects
 
@@ -5227,7 +5225,7 @@ View Media lets Bearly look at images, watch video files, and see the pages of a
 
 - Organization admins turn these tools on or off with **Images**, **Video**, **Text to speech**, and **Transcription** under **Media & Creativity**. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 - An organization's **Model access** policy covers the image, video, text-to-speech, and transcription models too. A deny-list applies to them, and a provider group in it covers the image, video, speech, and transcription models that provider serves. An allow-list limits one of these tools only when it names one of that tool's models; allow-lists that name only chat models leave all four available. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
-- **Zero Data Retention only** applies to text to speech as well as chat models: Read aloud and Voice Studio use only the **OpenAI** and **AssemblyAI** engines, which have zero data retention. It also covers image, video, and transcription models; every transcription model has zero data retention, so transcription keeps working with it on. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
+- **Zero Data Retention only** applies to text to speech as well as chat models: Read aloud and Voice Studio use only the **Studio**, **OpenAI** and **AssemblyAI** engines, which have zero data retention. It also covers image, video, and transcription models; every transcription model has zero data retention, so transcription keeps working with it on. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
 - An organization can require **Zero Data Retention only** for everyone on its managed domain. It covers the same image, video, speech, and transcription models, and its refusals start "Your organization allows only Zero Data Retention models". See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 - [Routines](https://bearly.ai/docs/manual/capabilities/routines.md) can't generate images or video, run text to speech, or transcribe.
 
@@ -5973,7 +5971,7 @@ A chart of numbers that only exist in a native app's window.
 
 ---
 title: "Connect apps and add skills"
-description: "How to connect Google Docs & Drive, Outlook, SharePoint, OneDrive, Microsoft Teams, other services, and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals."
+description: "Connect Google and Microsoft apps or your own MCP servers, check which tools work in Routines, and create, install, or run skills in Bearly."
 canonical: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills/"
 markdown: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md"
 ---
@@ -5982,13 +5980,13 @@ markdown: "https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md"
 
 HTML: [https://bearly.ai/docs/manual/capabilities/connectors-and-skills/](https://bearly.ai/docs/manual/capabilities/connectors-and-skills/)
 
-> How to connect Google Docs & Drive, Outlook, SharePoint, OneDrive, Microsoft Teams, other services, and your own MCP servers to Bearly, turn a connector on for a chat or a routine, sign in on each device, and create, import, or install and run skills across web, mobile web, and desktop, including the built-in Visualize and Bearly AI Models skills, with platform limits and approvals.
+> Connect Google and Microsoft apps or your own MCP servers, check which tools work in Routines, and create, install, or run skills in Bearly.
 
 Connectors give a chat another app's own tools: find a page in your workspace, read an issue, check a deployment. Skills give Bearly a reusable method for a kind of work, with instructions and, sometimes, scripts it can run on your computer. Both are set up once in **Settings** and then used by name in chats and routines.
 
 ## Connectors
 
-A connector is an MCP server: a service that offers tools Bearly can call. Bearly comes with presets for common services, and you can add any server you trust.
+Connect a built-in service or add an MCP server you trust to give Bearly access to its tools.
 
 **Use it when:** you want answers from your own work apps, such as open issues, recent deployments, or a workspace page, or you want Bearly to make a change there that you've asked for.
 **You need:** your organization allows **MCP Connectors**; to add your own servers, it also allows **Personal MCP servers**. Connectors that need a service sign-in can't be connected in the iOS app (see [Where connectors work](#where-connectors-work)).
@@ -6001,7 +5999,7 @@ A connector goes through three states:
 
 ### Add a built-in connector
 
-The **Built-in connectors** list offers Google Docs & Drive, Gmail & Google Calendar, Outlook Mail & Calendar, SharePoint & OneDrive, Microsoft Teams, Notion, Linear, Calendly, Vercel, Cloudflare, GitHub, Stripe, Webflow, Atlassian, Sentry, and Intercom.
+The **Built-in connectors** list includes [Google connectors](#google-connectors), Outlook Mail & Calendar, SharePoint & OneDrive, Microsoft Teams, Notion, Linear, Calendly, Vercel, Cloudflare, GitHub, Stripe, Webflow, Atlassian, Sentry, and Intercom.
 
 
 
@@ -6050,6 +6048,32 @@ Tokens and header values you enter are stored in this Bearly profile on this dev
 **Combines with:** [Routines](https://bearly.ai/docs/manual/capabilities/routines.md#tools-and-skills) for scheduled digests; [Pages](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md) and `/visualize` to turn results into a page; [email](https://bearly.ai/docs/manual/capabilities/email-and-text.md) to send them.
 
 You can also ask Bearly to find and connect a service for you, in a typed chat or a voice call: "connect Linear and show my open issues". Bearly asks with a card such as **Connect Linear?**, and that card always asks, even in Full access. If the service needs a sign-in, Bearly then shows **Continue sign-in**.
+
+### Google connectors
+
+In **Settings** → **Connectors**, select **Add** beside each service you want, then **Connect**. Each connector asks only for its own Google permissions. In your chat, open **Connectors** and select the service to make it **Active**.
+
+All built-in Google connectors, including [Gmail & Google Calendar](https://bearly.ai/docs/features/connectors.md#connect-gmail--google-calendar) and [Google Docs & Drive](#google-docs--drive), work only in interactive chats. Routines can't use them.
+
+**Read and make changes**
+
+- **Google Contacts** lets you find and manage contacts and look up people you've emailed. With Google Workspace, you can also search your company directory.
+- **Google Tasks** lets you create and update task lists, add or edit tasks, and mark tasks complete.
+
+**Read-only connectors**
+
+These four connectors can't change or delete anything.
+
+- **Google Meet** lets you find past meetings and see who attended. You can also find recordings and transcripts if your Google Workspace plan supports them.
+- **Google Search Console** shows how your sites perform in Google Search and whether Google has indexed a page.
+- **Google Analytics** runs reports on your Google Analytics 4 (GA4) properties.
+- **YouTube** looks up your channel, videos, playlists, and their analytics.
+
+**Approvals**
+
+For these six connectors, **Ask first** shows a card under **Use connected apps** before each read unless you've already allowed it. Choose **Once** on a card like **Read from Google Meet?** to approve just that lookup.
+
+Every change in Contacts or Tasks needs its own approval, even with **Full access**. On a card like **Change something in Google Tasks?**, select **Show details** to review the change.
 
 ### Google Docs & Drive
 
@@ -6386,7 +6410,7 @@ Under **Repeats**, choose **Weekly** and pick the days, or **Monthly** and a **D
 Give each routine only what it needs. Under **Tools**, select **Plugin**:
 
 - **Bearly** → **Deep Research** ("Uses plan allowance") — each run does one full Deep Research report on the instructions and emails you the PDF. Choose the **Tier**: **Standard** needs the Analyst plan or higher, **Ultra** needs Research. The plan is checked when the run starts. See [Research](https://bearly.ai/docs/manual/capabilities/research.md).
-- **Connectors** — pick connected services. Each has a **Tools** setting: **All**, or **Read-only** to keep the run to tools that only look things up. Gmail & Google Calendar, Google Docs & Drive, Outlook Mail & Calendar, SharePoint & OneDrive, and Microsoft Teams are available only in chats. Selected connectors are used without asking during runs. Connect them on the device that runs the routine; a run notes when one isn't connected there.
+- **Connectors** — pick connected services. Each has a **Tools** setting: **All**, or **Read-only** to keep the run to tools that only look things up. The built-in [Google connectors](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#google-connectors) (including YouTube), Outlook Mail & Calendar, SharePoint & OneDrive, and Microsoft Teams work only in interactive chats. Selected connectors are used without asking during runs. Connect them on the device that runs the routine; a run notes when one isn't connected there.
 - **Skills** — pick skills saved in Bearly (personal or organization) or local skills installed on the desktop. A local skill with scripts has **Allow scripts** ("Runs this skill's scripts unattended, with your Bearly token."). Leave it off unless you trust the skill to run without you.
 - **Manage connectors…** and **Manage skills…** open their settings. See [Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
@@ -6852,7 +6876,7 @@ Each action still shows in **Steps** as it happens. Cards that always ask, and t
 | **Run commands** | "Run shell commands and skill scripts on your computer." | Work locally commands, shown on the card; [skill scripts](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#skills), on a card titled with the skill and the script's path |
 | **Control your computer** | "Move the pointer, type and click in your apps." | [Computer Use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#computer-use): **Use your computer**, **Confirm this computer action** before a consequential step your request didn't cover, and **Use your keyboard and pointer briefly** |
 | **Use websites in your browser** | "Open sites, click and type in any tab, signed in as you. Includes website tools and Chrome DevTools." | [Bearly Browser](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#bearly-browser): **Let this chat use this site?**, **Confirm this Browser action**, **Allow this visual Browser action?**, **Save this website file to chat?**, **Run this website tool?**. [Chrome](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#control-chrome): **Read your Chrome tabs**, **Control Chrome**, **Use Chrome DevTools**; a higher level covers the lower ones |
-| **Use connected apps** | "Read and change data in Gmail, Calendar and your other connected apps." | [Connectors](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#connectors): **Allow** plus the connector's name; Gmail, Google Calendar, Google Docs & Drive, and Microsoft connector cards such as **Create this Gmail draft?**, **Edit Google Doc?**, **Create this Outlook draft?**, **Read from SharePoint & OneDrive?**, or **Read from Microsoft Teams?** |
+| **Use connected apps** | "Read and change data in Gmail, Calendar and your other connected apps." | [Connector cards](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#connectors) show **Allow** and the connector's name or a specific action such as **Read from Google Meet?**, **Create this Gmail draft?**, **Edit Google Doc?**, **Create this Outlook draft?**, **Read from SharePoint & OneDrive?**, or **Read from Microsoft Teams?** |
 | **Send messages** | "Send email and texts beyond 3 in one reply." | **Send more messages?**; see [Per-reply limits](#per-reply-limits) |
 | **Spend from your plan** | "Paid lookups, images, speech, video and model runs beyond a reply's allowance." | The per-reply limit cards |
 
@@ -6885,6 +6909,7 @@ These cards have **Deny** and one confirm button, such as **Allow**, which is re
 - **People Search lookups** — **Search for people?**, **Find work emails for…**, **Enrich… leads?**, and **Build the brief?**, with "Bearly will:" naming the lookup, such as **Search for people** or **Build a brief about a person**. Each shows what it will look up and asks every time.
 - **Document translations** — Bearly adds up translation costs in each reply. When it asks **Translate this document for about…?**, the estimate, maximum cost, and your answer cover [one translation](https://bearly.ai/docs/manual/capabilities/documents.md#translate-document).
 - **Connecting an account** — the **Connect** card for a connector, such as **Connect Linear?**.
+- **Changes in [Google Contacts and Google Tasks](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#google-connectors)** each get a separate card, such as **Change something in Google Tasks?**. For these two connectors, a saved answer for **Use connected apps** covers only reads.
 - **Unattended access** — turning on unattended local access or browser access for a [routine](https://bearly.ai/docs/manual/capabilities/routines.md).
 - **Computer Use safety checks** — a **Confirm this computer action** card raised by a safety check during the task.
 - **Certificate warnings** in Bearly Browser — only you can decide.
@@ -7209,7 +7234,13 @@ Details: [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), [Co
 | Block | Takes | Produces | Plan | Where | In Routines | Council experts |
 |---|---|---|---|---|---|---|
 | **Routines** (sidebar **Routines**, or ask in a chat) | A prompt, a schedule, and the tools you allow | One run per scheduled time in the routine's own chat, optionally emailed or texted to you | Pro | Manage anywhere; runs only in the desktop app | — | — |
-| **Connectors** (**Connectors** chip in the composer) | A service you connect, turned on for this chat | That service's tool results, such as issues, pages, records, messages, or calendar events | Any | All; services that need a sign-in can't be set up in the iOS app; npm servers need the desktop app | Selected connectors only. Gmail & Google Calendar, Google Docs & Drive, Outlook Mail & Calendar, SharePoint & OneDrive, and Microsoft Teams are chat-only | No |
+| **Connectors** (**Connectors** chip in the composer) | A service you connect, turned on for this chat | That service's tool results, such as issues, pages, records, messages, or calendar events | Any | All; services that need a sign-in can't be set up in the iOS app; npm servers need the desktop app | Selected connectors only. Built-in Google and Microsoft connectors are chat-only | No |
+| [Google Contacts](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#google-connectors) | A name or email address | Contact details, people you've emailed, directory matches (Google Workspace), or changes to contacts | Any with connectors | Web, phone browsers, desktop | No | No |
+| [Google Tasks](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#google-connectors) | A task or list name and what to do | New or updated tasks and lists, or completed tasks | Any with connectors | Web, phone browsers, desktop | No | No |
+| [Google Meet](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#google-connectors) | A past meeting | Participants, recordings, and transcripts, read-only. Recordings and transcripts need a supported Google Workspace plan | Any with connectors | Web, phone browsers, desktop | No | No |
+| [Google Search Console](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#google-connectors) | A site or page | Search performance and indexing status, read-only | Any with connectors | Web, phone browsers, desktop | No | No |
+| [Google Analytics](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#google-connectors) | A GA4 property and date range | Analytics reports, read-only | Any with connectors | Web, phone browsers, desktop | No | No |
+| [YouTube](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#google-connectors) | Your channel, video, or playlist | Channel, video, and playlist details and analytics, read-only | Any with connectors | Web, phone browsers, desktop | No | No |
 | [SharePoint & OneDrive](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#sharepoint--onedrive) | A work or school account and a site, folder, or keyword | File listings and document text, read-only | Any with connectors | Web, phone browsers, desktop | No | No |
 | [Microsoft Teams](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#microsoft-teams) | A work or school account, admin approval, and a channel you belong to | Channel posts, replies, and files from the channel folder, read-only | Any with connectors | Web, phone browsers, desktop | No | No |
 | **Skills** (`@<name>` or `/skill-<name>`; built-ins **Visualize** and **Bearly AI Models**) | A skill's instructions, optional text reference files, and (on desktop) scripts | Whatever the skill makes; local scripts run on your computer | Any | Hosted skills (yours & org): Web, mobile web, Desktop; local skills & scripts: Desktop; built-ins: All | Yes, the ones you add to the routine | No |
@@ -7368,7 +7399,7 @@ With **EU-hosted models only** on, chats, OCR, and transcription use EU-hosted m
 - You answer for a kind of action: **Once**, **This chat** (this chat on this device), or **Always** (every chat, every device you're signed in on). None of them authorizes a routine.
 - One reply sends up to 3 messages and makes up to 4 images or speech clips, 1 video, 1 model run, and 5 paid lookups before it asks. A chain that emails each person separately, or makes a set of images, stops at the limit until you answer; **This chat** for **Send messages** or **Spend from your plan** lets it finish. See [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
 - In **Code Mode**, one card covers every kind of action a step will take, answered **Deny**, **Once**, **This chat**, or **Always** for the whole step. Deleting, reading your other chats, and the per-reply limits still ask on their own. See [One card for a whole step](https://bearly.ai/docs/manual/capabilities/permissions.md#one-card-for-a-whole-step).
-- **Full access** lets one chat on one device use your enabled tools without asking. It still asks before deleting, connecting a new service, reading your other chats, giving a routine browser access or unattended local access, sending or spending past a reply's limits, translations that show a price first, People Search lookups, and for Computer Use safety checks and certificate warnings.
+- **Full access** lets one chat on one device use your enabled tools without asking. It still asks before deleting, making changes in Google Contacts or Google Tasks, connecting a new service, reading your other chats, giving a routine browser access or unattended local access, sending or spending past a reply's limits, translations that show a price first, People Search lookups, and for Computer Use safety checks and certificate warnings.
 - On the web and phones, Full access covers connectors only.
 - Full access never covers a tool your organization's policy turned off; Bearly's servers refuse it with "Your organization does not allow this tool."
 - Routines have their own **Permission mode**, turned on from the desktop device that runs them.
@@ -8761,7 +8792,7 @@ Every Friday a Routine pulls the week's closed issues from a connected app, writ
 
 
 **Swap in:**
-- **Another connector for Linear:** Notion, GitHub, and most other built-in connectors work the same way, as does a server you add with **Add custom MCP server**. The **Plugin** menu lists only the connectors routines can use.
+- **Another connector for Linear:** You can use Notion, GitHub, or a server you add with **Add custom MCP server**. The **Plugin** menu leaves out chat-only connectors, including all built-in Google and Microsoft connectors.
 - **A skill for the formatting:** add a skill under **Plugin** → **Skills** and turn on its **Allow scripts** to run its scripts unattended.
 - **A text for the email:** turn on **Text each result**.
 
@@ -9901,7 +9932,7 @@ Under the switch, "Not available while this is on:" lists what members lose:
 
 - Chat models without a Zero Data Retention version. For example, on November 23, 2026, this read "Chat models: Fable 5.2, Muse Spark 1.3, Muse Ember, Gemini 4 Carbon and Gemini 4 Neon".
 - "Images from Muse Image"
-- "Gemini text-to-speech voices"
+- "Gemini Flash-Lite text-to-speech"
 - "Voice calls on GPT-Live, GPT Realtime and Gemini Live. On paid plans, calls use Grok Voice instead."
 
 **What members get:**
@@ -9909,7 +9940,7 @@ Under the switch, "Not available while this is on:" lists what members lose:
 - **Settings** → **Privacy and security** shows **Zero Data Retention only** on and locked, with "Your organization requires this." Their own choice is kept, and applies again if you turn the switch off.
 - The model picker says "Your organization allows only ZDR models · Some models hidden", with no **Change**. A chat set to a hidden model answers with an allowed one. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md#when-models-are-hidden-or-locked).
 - Images are made with zero-retention models, and the reply says why when you named another one. **GPT Image** switches to its zero-retention version, so transparent backgrounds, **Change area**, **Extend edges**, and masked edits keep working. If your policy blocks GPT Image, Bearly refuses a transparent background: "Your organization allows only Zero Data Retention models, and none of them can make a transparent background." If it also blocks **Nano Banana 3**, edits to just part of an image are refused too. See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md).
-- Read aloud and Voice Studio use only the **OpenAI** and **AssemblyAI** voice engines.
+- Read aloud and Voice Studio use only the **Studio**, **OpenAI** and **AssemblyAI** voice engines.
 - Voice calls use Grok Voice, whatever voice model the member picked. Grok Voice needs a paid plan, so members on the Free plan can't start a call. See [Voice calls](https://bearly.ai/docs/manual/chat/voice.md#voice-calls).
 - Deep Research runs as Bearly's own research on zero-retention models: it starts right away, with no plan to review, no tiers, and no PDF or email. A Deep Research card made before you turned the switch on, and a routine's **Deep Research**, can't run: "Your organization allows only zero-data-retention models, and this model isn't one." A run already going finishes. See [Deep Research under Zero Data Retention only](https://bearly.ai/docs/manual/capabilities/research.md#deep-research-under-zero-data-retention-only).
 - Web search, maps, and the other data tools keep working. So do dictation, meeting transcripts, and transcribing files, because every transcription model Bearly offers has zero data retention.
@@ -10563,7 +10594,7 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 
 - **Claude Opus 5.6** has a **Standard** badge. Anthropic retains its prompts and replies for 30 days when you use it through Bearly. The picker hides it when **Zero Data Retention only** is on. See [Anthropic's model-specific retention rules](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#model-specific-data-retention-requirements).
 - It covers the language models that write and work in your chats, including the models Bearly uses inside chat tools such as Council's experts, as well as scripts running inside Bearly with the **Bearly AI Models** token. Council can offer fewer experts when it's on.
-- It also covers text to speech: Read aloud and Voice Studio use only the **OpenAI** and **AssemblyAI** voice engines, which have zero data retention, and the other engines are refused. If your organization's policy doesn't allow either of those engines, speech isn't made: "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created."
+- It also covers text to speech: Read aloud and Voice Studio use only the **Studio**, **OpenAI** and **AssemblyAI** voice engines, which have zero data retention, and **Fast** is refused. If your organization's policy doesn't allow any of those engines, speech isn't made: "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created."
 - It also covers image and video models. Image tools and the image editor use only zero-retention models: if you or Bearly name one that isn't, such as Muse Image, the image is made with a zero-retention model and the reply says why, and the image editor names the model: "Muse Image 1.0 doesn't meet your Zero Data Retention only setting. Choose another model for this action." **GPT Image** switches to its zero-retention version when the setting is on, so transparent backgrounds still work. If that version is busy or fails, the chat's image tools can make the image with another zero-retention model, and the reply says which one. If it refuses the request, or you picked the model in the image editor, Bearly shows the error. Neither goes to a service that keeps data. Changing just part of an image works with **GPT Image** and **Nano Banana 3**: the chat uses Nano Banana 3 unless you name a model, and **Change area** and **Extend edges** offer both. If your organization's model policy blocks the models an action needs, Bearly says no model that meets the setting can do it. Remove background still works.
 - It also covers transcription: dictation, meeting transcripts, and transcribing audio and video files use only zero-retention transcription models. Every transcription model Bearly offers has zero data retention, so all of them keep working with the setting on.
 - It doesn't cover text extraction from files, voice calls, or other tool services. Deep Research, People Search, Scholar's academic web search, YouTube search, and reading web pages also reach their usual services.
@@ -11188,7 +11219,9 @@ The list refreshes on its own while it's open.
 | --- | --- |
 | **Your connectors** | "Connect services and MCP servers to use their tools in chats and Routines." Servers your organization supplies show "Managed by your team policy". |
 | **Add custom MCP server** | Adds a server by HTTPS address, or an npm package in the desktop app |
-| **Built-in connectors** | "Add a preconfigured service, then connect your account." Includes Notion, Linear, GitHub, Google Docs & Drive, Outlook Mail & Calendar, SharePoint & OneDrive, Microsoft Teams, and more, each with **Add**. Google Docs & Drive also has **Choose files** once connected |
+| **Built-in connectors** | "Add a preconfigured service, then connect your account." Includes Notion, Linear, GitHub, Gmail & Google Calendar, Google Docs & Drive, Outlook Mail & Calendar, SharePoint & OneDrive, Microsoft Teams, and more, each with **Add**. Google Docs & Drive also has **Choose files** once connected |
+
+Connect Google Contacts, Google Tasks, Google Meet, Google Search Console, Google Analytics, and YouTube separately. Each asks only for its own Google permissions. All built-in [Google connectors](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#google-connectors) work only in interactive chats. Bearly asks before every change in Google Contacts and Google Tasks, even with **Full access**.
 
 Use a work or school account to [connect Microsoft 365 files and Teams channels](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#read-microsoft-365-files-and-teams-channels). Each read-only connector requires a separate sign-in. Teams needs Microsoft 365 admin approval for channel membership and messages.
 
@@ -11708,8 +11741,8 @@ See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits
 | No model button in the composer, and no **Model** in **This chat** | Your organization or project fixed the model | Ask the project owner or your admin |
 | **Read Aloud isn't available**, or "Your organization's model policy doesn't allow any speech model, so audio can't be created." | Your organization's policy denies every voice engine | Ask your admin |
 | "Your organization's model policy doesn't allow _engine_. Choose another speech model." in Voice Studio | The engine you picked isn't allowed, but another is | Pick another engine in the studio's model switch |
-| "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created.", or "_Engine_ doesn't meet your Zero Data Retention only setting. Choose another speech model." | **Zero Data Retention only** allows only the **OpenAI** and **AssemblyAI** voice engines, and your organization's policy may deny them | Pick **OpenAI** or **AssemblyAI** in Voice Studio; if both are refused, ask your admin or turn the setting off |
-| "Your organization allows only Zero Data Retention models, and _engine_ isn't one. Choose another speech model.", or "… and none of them is available for speech, so audio can't be created." | Your organization requires **Zero Data Retention only**, which leaves only the **OpenAI** and **AssemblyAI** voice engines, and its policy may deny them too | Pick **OpenAI** or **AssemblyAI** in Voice Studio; if both are refused, ask your admin |
+| "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created.", or "_Engine_ doesn't meet your Zero Data Retention only setting. Choose another speech model." | **Zero Data Retention only** allows only the **Studio**, **OpenAI** and **AssemblyAI** voice engines, and your organization's policy may deny them | Pick **Studio**, **OpenAI** or **AssemblyAI** in Voice Studio; if all are refused, ask your admin or turn the setting off |
+| "Your organization allows only Zero Data Retention models, and _engine_ isn't one. Choose another speech model.", or "… and none of them is available for speech, so audio can't be created." | Your organization requires **Zero Data Retention only**, which leaves only the **Studio**, **OpenAI** and **AssemblyAI** voice engines, and its policy may deny them too | Pick **Studio**, **OpenAI** or **AssemblyAI** in Voice Studio; if all are refused, ask your admin |
 
 See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
 

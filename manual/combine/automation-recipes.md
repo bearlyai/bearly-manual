@@ -317,7 +317,7 @@ Every Friday a Routine pulls the week's closed issues from a connected app, writ
 
 
 **Swap in:**
-- **Another connector for Linear:** Notion, GitHub, and most other built-in connectors work the same way, as does a server you add with **Add custom MCP server**. The **Plugin** menu lists only the connectors routines can use.
+- **Another connector for Linear:** You can use Notion, GitHub, or a server you add with **Add custom MCP server**. The **Plugin** menu leaves out chat-only connectors, including all built-in Google and Microsoft connectors.
 - **A skill for the formatting:** add a skill under **Plugin** → **Skills** and turn on its **Allow scripts** to run its scripts unattended.
 - **A text for the email:** turn on **Text each result**.
 

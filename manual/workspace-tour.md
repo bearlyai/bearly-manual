@@ -51,7 +51,7 @@ Select the bottom row of the sidebar. The row shows your email, your plan, and h
 - **Developers** opens **Settings** → **API keys**. It appears when API keys or personal remote modules are allowed for your account.
 - **Organizations** opens your organizations' pages. Your organizations are also listed in Settings, under **Organizations**.
 - **Bearly Platform** appears for organization admins and opens Bearly Platform in your browser.
-- **Get the phone app** appears for individual accounts on a computer and opens a QR code for the iPhone and Android apps.
+- **Get the phone app** appears for individual accounts on a computer and shows a QR code. Scan it on an iPhone to open the App Store or on Android to see Bearly’s list of apps.
 - **Follow us on X**, **Give feedback**, and **Log out**.
 
 On the Free plan, an **Unlock more AI — Go Pro** link above the account row opens **Billing**. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md).
@@ -207,7 +207,7 @@ See [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md).
 
 ## On phones and in the iOS app
 
-Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. On iPhone and iPad with iOS/iPadOS 26 or later, install the native app from the App Store; on Android, install the app from Google Play or use Bearly in your phone's browser. On a phone-sized screen, Bearly tells the AI you're on a phone and asks it to keep answers brief and prefer lists over tables. The table below compares phone browsers with the earlier web-based iOS app (iOS 17 through 25).
+Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. On iPhone and iPad with iOS/iPadOS 26 or later, install the native app from the App Store. On Android, open [Bearly](/dashboard) in your phone's browser. On a phone-sized screen, Bearly tells the AI you're on a phone and asks it to keep answers brief and prefer lists over tables. The table below compares phone browsers with the earlier web-based iOS app (iOS 17 through 25).
 
 | Area | Phone browser | iOS app |
 |---|---|---|

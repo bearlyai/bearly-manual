@@ -1,6 +1,6 @@
 ---
 title: "Get Bearly on every device"
-description: "Where Bearly runs (web app, phone browsers, desktop app, iOS and Android apps, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform."
+description: "Where Bearly runs (web app, phone browsers including Android, desktop app, iOS app, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform."
 canonical: "https://bearly.ai/docs/manual/get-bearly/"
 markdown: "https://bearly.ai/docs/manual/get-bearly.md"
 ---
@@ -9,7 +9,7 @@ markdown: "https://bearly.ai/docs/manual/get-bearly.md"
 
 HTML: [https://bearly.ai/docs/manual/get-bearly/](https://bearly.ai/docs/manual/get-bearly/)
 
-> Where Bearly runs (web app, phone browsers, desktop app, iOS and Android apps, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform.
+> Where Bearly runs (web app, phone browsers including Android, desktop app, iOS app, Chrome extension), how to install and sign in on each, what the desktop app adds, and a table of which capabilities work on which platform.
 
 Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. Sign in with the same account everywhere and your chats and projects follow you. Most of Bearly works the same on every platform; the work that touches your own computer, such as local files, a built-in browser, desktop control, and scheduled runs, needs the desktop app.
 
@@ -19,7 +19,6 @@ Bearly runs on Mac, Windows, Linux, iOS, Android, web, and Chrome. Sign in with 
 | Phone browser | The same web app on a phone or tablet, including Android | Open `https://bearly.ai/dashboard` in your phone's browser |
 | Desktop app | Bearly for Mac, Windows, and Linux, plus local and browser tools | **Settings** → **Get desktop app**, or `bearly.ai/download/mac`, `/windows`, or `/linux` |
 | iOS app | Bearly for iPhone and iPad (iOS/iPadOS 26 or later; older devices keep the earlier app) | Search for Bearly in the App Store, scan the QR code from **Get the phone app** in the account menu, or visit `bearly.ai/get`. On an iPhone on iOS 26 or later, the web app also offers **Get the app**, and the earlier iPhone app offers **Update** |
-| Android app | Bearly for Android phones (Android 12 or later), with the same account and chats | Search for Bearly in Google Play, scan the QR code from **Get the phone app** in the account menu, or visit `bearly.ai/get`. On an Android phone, the web app also offers **Get the app** |
 | Browser extension | **Bearly Companion** for Chrome: page summaries in a side panel, and the link that lets the desktop app control Chrome | Chrome Web Store, or **Install Chrome extension** in the desktop app |
 
 ## Web app
@@ -39,7 +38,6 @@ On a phone or a narrow window, the sidebar becomes a drawer: select **Show sideb
 **You need:** a current mobile browser.
 
 - Connectors that need a service sign-in work in a normal mobile browser. On Android, they don't work in the in-app browser another app opens when you tap a link; those show **Web browser required**. Open the link in your browser app instead.
-- On an Android phone browser, if you close the top "Bearly has an Android app. Same account, same chats." banner, Bearly shows it once more above the message box after a reply finishes on a later day. Closing or tapping it hides it for 30 days.
 - You can add Bearly to your home screen from your browser's menu. It still needs a connection.
 - The camera button **Take photo** appears on phones, tablets, and touch screens.
 
@@ -133,7 +131,7 @@ Desktop 5.2.16 and later need macOS 13 or later. Macs on macOS 12 or older stay 
 
 ## iOS app
 
-On iPhone and iPad running iOS/iPadOS 26 or later, Bearly has a native App Store app with the same account and chats. If you still have the earlier iPhone app installed on iOS 26 or later, a banner at the top ("The new Bearly app is in the App Store. Same account, same chats.") offers **Update**. On a computer, individual accounts can also open **Get the phone app** in the account menu to show **Bearly is on iPhone and Android** with a QR code to `bearly.ai/get` (**Dismiss** hides it; **Show me later** brings it back in 7 days).
+On iPhone and iPad running iOS/iPadOS 26 or later, Bearly has a native App Store app with the same account and chats. If you still have the earlier iPhone app installed on iOS 26 or later, a banner at the top ("The new Bearly app is in the App Store. Same account, same chats.") offers **Update**. On a computer, individual accounts can also open **Get the phone app** in the account menu to show a QR code to `bearly.ai/get` (**Dismiss** hides it; **Show me later** brings it back in 7 days).
 
 Devices on iOS 17 through 25 keep the earlier web-based iOS app, which is the same Bearly workspace with a few differences:
 
