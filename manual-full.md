@@ -201,7 +201,7 @@ Compared with ChatGPT, Claude, Gemini, Microsoft Copilot, Microsoft 365 Copilot,
 - AI labs never learn who is asking: no name, account, or IP address reaches them. Anything you type about yourself is still part of your message.
 - Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It covers chat, text-to-speech, image, video, and transcription models.
 - Turn on end-to-end encryption and your new chats are encrypted on your devices. Bearly stores and syncs only the locked copies, and can't read those chats: not the messages, the titles, or the files. It's opt-in and in beta. Each message still goes to the model you chose to get an answer.
-- Start an **Incognito chat** (Pro and higher) for a chat that is end-to-end encrypted and locked to one device, answered only by models that keep nothing after they answer, and deletes itself after a timer (1 hour by default).
+- Start an **Incognito chat** (Pro and higher) for a chat that is end-to-end encrypted and locked to one device, answered only by models that run with zero data retention, and deletes itself after a timer (1 hour by default).
 - Chats and files are encrypted at rest, each with its own key.
 - Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers.
 - Computer use runs on your device.
@@ -10752,7 +10752,7 @@ Once this device is unlocked, the pane shows:
 
 ## Incognito chats
 
-An incognito chat opens only in the browser or desktop app you start it in, is answered only by models that keep nothing once they answer, and deletes itself 1 hour after your last message unless you change its timer. Memories, connectors, and sharing are off in it.
+An incognito chat opens only in the browser or desktop app you start it in, is answered only by models that run with zero data retention, and deletes itself 1 hour after your last message unless you change its timer. Memories, connectors, and sharing are off in it.
 
 **Use it when:** you want to ask something without it staying in your chat history, your memories, or on your other devices.
 
@@ -10768,7 +10768,7 @@ An incognito chat opens only in the browser or desktop app you start it in, is a
 
 **What's stored:** like Bearly's other [end-to-end encrypted](#end-to-end-encryption) chats, an incognito chat is encrypted on your device. The difference is its key, which never leaves the device you started the chat on. In the latest Mac and Windows apps, the key is kept in the system's secure storage; on the web, in that browser's storage. Your other devices, other browsers, and other accounts don't list the chat and can't open it.
 
-**What's only processed:** to answer you, each message goes through Bearly to the model unencrypted while the reply is written. End-to-end encryption covers the stored chat, not this step. Only models that keep nothing answer, for images and video too: the model's provider sees each message while it answers, then keeps nothing and doesn't train on it. An incognito chat never falls back to a model that keeps data.
+**What's only processed:** to answer you, each message goes through Bearly to the model unencrypted while the reply is written. End-to-end encryption covers the stored chat, not this step. Incognito only uses models that run with zero data retention, for images and video too, and nothing you write in it trains a model. Some providers keep a temporary cache to answer faster, never for training. Some clear it within 24 hours; others don't publish a limit. An incognito chat never falls back to a model outside zero data retention.
 
 ### The timer
 
@@ -10788,10 +10788,10 @@ Memories, connectors, and sharing are off in incognito because they save or shar
 | Tool | What it uses |
 | --- | --- |
 | **Web** | A search service that keeps no record of your searches. Opening whole pages stays off. |
-| **Images** | Only models that keep nothing. If you or Bearly name one that keeps requests, the image is made with one that doesn't and the reply says why. |
-| **Video** | Google's Gemini Omni only, which keeps nothing. Editing an existing video isn't available in incognito. |
+| **Images** | Only models that run with zero data retention. If you or Bearly name one that Incognito can't use, the image is made with one it can and the reply says why. |
+| **Video** | Google's Gemini Omni only, which runs with zero data retention. Editing an existing video isn't available in incognito. |
 | **Code** | Bearly's own service, not an outside company. Code it runs can reach the internet. |
-| **Read aloud** | Reads replies aloud and makes sound effects, only with models that keep nothing |
+| **Read aloud** | Reads replies aloud and makes sound effects, only with models that run with zero data retention |
 
 ### What changes in an incognito chat
 
@@ -12196,7 +12196,7 @@ Every term below is written the way the app shows it. Each definition links to t
 
 ## I
 
-**Incognito chat**: A chat, on Pro and higher plans, that opens only in the browser or desktop app you start it in, is answered only by models that keep nothing, and deletes itself on a timer, 1 hour after your last message by default. Start one with the incognito icon next to **New chat**. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats).
+**Incognito chat**: A chat, on Pro and higher plans, that opens only in the browser or desktop app you start it in, is answered only by models that run with zero data retention, and deletes itself on a timer, 1 hour after your last message by default. Start one with the incognito icon next to **New chat**. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats).
 
 **Imagine**: `/image` creates images from a description. Results open in an inline image editor. See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#imagine).
 

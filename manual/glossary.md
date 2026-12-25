@@ -139,7 +139,7 @@ Every term below is written the way the app shows it. Each definition links to t
 
 ## I
 
-**Incognito chat**: A chat, on Pro and higher plans, that opens only in the browser or desktop app you start it in, is answered only by models that keep nothing, and deletes itself on a timer, 1 hour after your last message by default. Start one with the incognito icon next to **New chat**. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats).
+**Incognito chat**: A chat, on Pro and higher plans, that opens only in the browser or desktop app you start it in, is answered only by models that run with zero data retention, and deletes itself on a timer, 1 hour after your last message by default. Start one with the incognito icon next to **New chat**. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#incognito-chats).
 
 **Imagine**: `/image` creates images from a description. Results open in an inline image editor. See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#imagine).
 
