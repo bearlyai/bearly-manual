@@ -7350,7 +7350,7 @@ In an organization, an admin's policy can turn off any block. The `/` label then
 - **Chat web search** off removes Web Search, Image Search, Deep Research, Best Pick, Scholar's search of journal sites, and YouTube's **Find** and **Check claims**. Read Site still works.
 - **File uploads** off removes attaching files, screen sharing, Get Video, viewing X videos, and the files YouTube saves; it also blocks uploads to a project's **Files** tab and **Sync a folder**. The image editor loses its **Add** tile, so it works only on images already in the chat, and prompt template file fields lose their paperclip. A photo or other non-text file sent from one of Bearly's tool pages is left out of the new chat; its text and any text files still arrive.
 - **Run Python** off removes both `/python` and `/document`. Charts then work only on a CSV that's already prepared, or one made with **Work locally** in the desktop app.
-- **Sharing** off removes Share. **Public links** and **Share with people and teams** decide who can open a published Page.
+- **Sharing** off removes Share. Pages already published stay open until the person who published them selects **Unpublish**. **Public links** and **Share with people and teams** decide who can open a published Page.
 - **Memory Recall** off turns off Recall and **Memories**.
 - **Bearly API** off stops members' and service accounts' API keys; **Bearly CLI** off stops signed-in CLI devices. In Bearly Platform, these two are switches at the top of **Policies**.
 
@@ -9345,7 +9345,7 @@ As an organization admin, you give one group a policy that allows only chat mode
 
 3. Under **Chat defaults**, turn on **Enable chat defaults**. Choose the **Model**, enter **Instructions**, and select the lock beside each so it reads "Members can't change this". — Members can't change them in chats outside projects.
 
-4. In the feature list, turn off **Public links**. — Members can still share Pages with named people and teams, if **Share with people and teams** stays on.
+4. In the feature list, turn off **Public links**. — Members can still share Pages with named people and teams, if **Share with people and teams** stays on. Links that are already public stay open.
 
 5. Select **Save**, which returns you to the policy list. Open the new policy again, select **Summarize policy**, read the **AI policy summary**, and select **Email me a copy**. — **Summarize policy** appears only on a policy that has been saved.
 
@@ -10168,8 +10168,8 @@ Where two switches use the same service, the servers allow it while either one i
 | **Screen Share** | Allow members to share a screen or window with their agent. | Screen sharing into a chat | File uploads | Follows default |
 | **Council** | Allow members to ask multiple models in parallel. | Council (also needs Pro) | — | Follows default |
 | **Meetings** | Allow members to record meetings and create live transcripts. | Meeting recording and live transcripts | — | Follows default |
-| **Sharing** | Allow members to publish Pages to a bearly.sh link. | Publishing Pages | — | Follows default |
-| **Public links** | Allow anyone with a Page link to open it without signing in. | Links anyone can open | Sharing | Follows default |
+| **Sharing** | Allow members to publish Pages to a bearly.sh link. | Publishing Pages. Pages already published stay open when it's off, until the person who published them selects **Unpublish** | — | Follows default |
+| **Public links** | Allow anyone with a Page link to open it without signing in. | Links anyone can open. Links that are already public stay open when it's off | Sharing | Follows default |
 | **Share with people and teams** | Allow members to restrict Page links to named people and teams. | Restricted Page links | Sharing | Follows default |
 
 ### Privacy & Security
