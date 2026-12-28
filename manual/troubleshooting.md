@@ -397,7 +397,7 @@ See [Meetings](https://bearly.ai/docs/manual/capabilities/meetings.md).
 | **Publish** is greyed out: "Use Share to add a preview image and conversation brief before publishing an update." | A Page must be prepared before it's published | Select **Share file** on the Page or **Share** in the chat's top-right corner; preparation starts right away |
 | "Choose a Page under 9 MB or a file under 300 MB." | The item is too large to share | Share a smaller version |
 | "Using simple artwork; review it before publishing" | Artwork couldn't be generated | Check the preview, then publish or **Prepare again** |
-| "Building stopped. Nothing was published." | You selected **Stop building** | Select **Prepare again** |
+| "Building stopped. Nothing was published." | You selected **Stop building** or stopped the reply from the chat | Select **Prepare again** |
 | "Your plan can't make a Page right now. The chat shows why and what to do next." | Your plan doesn't cover preparing a Page | Select **Back to chat** and follow the message there |
 | No **Share** button | The chat is read-only, or your organization turned off **Sharing** | Ask the project owner or your admin |
 | **Allow cookies to open this Page.** — "You signed in, but your browser didn't keep the cookie this Page needs. Allow cookies for bearly.sh, then open the Page's link again." | Private Pages sign in on `bearly.ai` and set a cookie for `bearly.sh`, which your browser blocked | Allow cookies for `bearly.sh` in your browser settings, then open the Page's link again |

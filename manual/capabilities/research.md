@@ -181,7 +181,7 @@ Deep Research is a long research run that ends in a cited report. You review and
 
 5. Select **Run Research** — this is your confirmation. There is no cancel button once a run starts. If your plan doesn't include **Ultra**, the button opens the upgrade instead. Saying "go ahead" in the chat before you've created the plan doesn't start anything; Bearly asks you to start it from the card: select **Create Plan**, then **Run Research**.
 
-6. Read the report — numbered citations and figures, a **Sources** list that starts folded to one line with its count (open it for the first four and **Show all** for the rest), and **Show research steps** to see what it did. **View PDF** opens the PDF, and **Sent to your inbox** shows when the email went out.
+6. Read the report — numbered citations and figures, a **Sources** list that starts folded to one line with its count (open it for the first four and **Show all** for the rest), and **Show research steps** to see what it did. **View PDF** opens the PDF, and **Sent to your inbox** shows when the email went out. The completed card shows the time since you started the run, including time with the chat closed.
 
 
 

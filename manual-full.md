@@ -2433,7 +2433,7 @@ Open **Settings** → **Voice** (in the **Chats** section). It reads "Voice call
 - Each model speaks in its own voice; there's no separate voice picker.
 - If a call switches to a backup model, the call bar adds "· fallback" after the model name.
 
-Your own **Zero Data Retention only** setting doesn't filter the voice models. When your organization requires **Zero Data Retention only**, calls use **Grok Voice Think Fast 2.0**, the voice model with zero data retention, whatever model you picked. It needs a paid plan, so on the Free plan calls can't start while your organization requires it. Dictation keeps working either way. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
+Your own **Zero Data Retention only** setting doesn't filter the voice models. When your organization requires **Zero Data Retention only**, calls use **Grok Voice**, the voice model with zero data retention, whatever model you picked. It needs a paid plan, so on the Free plan calls can't start while your organization requires it. Dictation keeps working either way. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 **Limits:**
 
@@ -2872,7 +2872,7 @@ Deep Research is a long research run that ends in a cited report. You review and
 
 5. Select **Run Research** — this is your confirmation. There is no cancel button once a run starts. If your plan doesn't include **Ultra**, the button opens the upgrade instead. Saying "go ahead" in the chat before you've created the plan doesn't start anything; Bearly asks you to start it from the card: select **Create Plan**, then **Run Research**.
 
-6. Read the report — numbered citations and figures, a **Sources** list that starts folded to one line with its count (open it for the first four and **Show all** for the rest), and **Show research steps** to see what it did. **View PDF** opens the PDF, and **Sent to your inbox** shows when the email went out.
+6. Read the report — numbered citations and figures, a **Sources** list that starts folded to one line with its count (open it for the first four and **Show all** for the rest), and **Show research steps** to see what it did. **View PDF** opens the PDF, and **Sent to your inbox** shows when the email went out. The completed card shows the time since you started the run, including time with the chat closed.
 
 
 
@@ -4706,7 +4706,7 @@ Publishing gives a Page its own link on bearly.sh. It happens in two stages: **p
 
 To share the whole conversation instead of one file, select **Share** in the top-right corner of the chat; preparation starts right away. Your full conversation isn't shared: Bearly writes a Page with the substance itself, such as the answer, plan, findings, or the finished version of a creative piece, and you review it before publishing. If you close the prepared Page, select the **Share** icon again: **Review and publish** reopens it, and **Make a new one** prepares a fresh version.
 
-**While it prepares:** **Stop building** cancels ("Building stopped. Nothing was published."). Closing the screen with its **×** returns you to the chat without cancelling. If the artwork can't be made, the popover says "The image model could not make artwork. Review the simple preview before publishing." If your organization turned off **Images**, Share uses the simple artwork from the start and shows no notice.
+**While it prepares:** **Stop building** cancels ("Building stopped. Nothing was published."). Closing the screen with **Back to chat** lets preparation continue. You can cancel it with **Stop** in the chat. If the artwork can't be made, the popover says "The image model could not make artwork. Review the simple preview before publishing." If your organization turned off **Images**, Share uses the simple artwork from the start and shows no notice.
 
 **After publishing:**
 
@@ -10168,8 +10168,8 @@ Where two switches use the same service, the servers allow it while either one i
 | **Screen Share** | Allow members to share a screen or window with their agent. | Screen sharing into a chat | File uploads | Follows default |
 | **Council** | Allow members to ask multiple models in parallel. | Council (also needs Pro) | — | Follows default |
 | **Meetings** | Allow members to record meetings and create live transcripts. | Meeting recording and live transcripts | — | Follows default |
-| **Sharing** | Allow members to publish Pages to a bearly.sh link. | Publishing Pages. Pages already published stay open when it's off, until the person who published them selects **Unpublish** | — | Follows default |
-| **Public links** | Allow anyone with a Page link to open it without signing in. | Links anyone can open. Links that are already public stay open when it's off | Sharing | Follows default |
+| **Sharing** | Allow members to publish Pages to a bearly.sh link. Turning this off doesn't close Pages already published; their publisher can still unpublish them. | Publishing Pages | — | Follows default |
+| **Public links** | Allow anyone with a Page link to open it without signing in. Turning this off doesn't close links that are already public. | Links anyone can open | Sharing | Follows default |
 | **Share with people and teams** | Allow members to restrict Page links to named people and teams. | Restricted Page links | Sharing | Follows default |
 
 ### Privacy & Security
@@ -12015,7 +12015,7 @@ See [Meetings](https://bearly.ai/docs/manual/capabilities/meetings.md).
 | **Publish** is greyed out: "Use Share to add a preview image and conversation brief before publishing an update." | A Page must be prepared before it's published | Select **Share file** on the Page or **Share** in the chat's top-right corner; preparation starts right away |
 | "Choose a Page under 9 MB or a file under 300 MB." | The item is too large to share | Share a smaller version |
 | "Using simple artwork; review it before publishing" | Artwork couldn't be generated | Check the preview, then publish or **Prepare again** |
-| "Building stopped. Nothing was published." | You selected **Stop building** | Select **Prepare again** |
+| "Building stopped. Nothing was published." | You selected **Stop building** or stopped the reply from the chat | Select **Prepare again** |
 | "Your plan can't make a Page right now. The chat shows why and what to do next." | Your plan doesn't cover preparing a Page | Select **Back to chat** and follow the message there |
 | No **Share** button | The chat is read-only, or your organization turned off **Sharing** | Ask the project owner or your admin |
 | **Allow cookies to open this Page.** — "You signed in, but your browser didn't keep the cookie this Page needs. Allow cookies for bearly.sh, then open the Page's link again." | Private Pages sign in on `bearly.ai` and set a cookie for `bearly.sh`, which your browser blocked | Allow cookies for `bearly.sh` in your browser settings, then open the Page's link again |

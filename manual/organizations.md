@@ -387,8 +387,8 @@ Where two switches use the same service, the servers allow it while either one i
 | **Screen Share** | Allow members to share a screen or window with their agent. | Screen sharing into a chat | File uploads | Follows default |
 | **Council** | Allow members to ask multiple models in parallel. | Council (also needs Pro) | — | Follows default |
 | **Meetings** | Allow members to record meetings and create live transcripts. | Meeting recording and live transcripts | — | Follows default |
-| **Sharing** | Allow members to publish Pages to a bearly.sh link. | Publishing Pages. Pages already published stay open when it's off, until the person who published them selects **Unpublish** | — | Follows default |
-| **Public links** | Allow anyone with a Page link to open it without signing in. | Links anyone can open. Links that are already public stay open when it's off | Sharing | Follows default |
+| **Sharing** | Allow members to publish Pages to a bearly.sh link. Turning this off doesn't close Pages already published; their publisher can still unpublish them. | Publishing Pages | — | Follows default |
+| **Public links** | Allow anyone with a Page link to open it without signing in. Turning this off doesn't close links that are already public. | Links anyone can open | Sharing | Follows default |
 | **Share with people and teams** | Allow members to restrict Page links to named people and teams. | Restricted Page links | Sharing | Follows default |
 
 ### Privacy & Security

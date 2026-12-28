@@ -123,7 +123,7 @@ Open **Settings** → **Voice** (in the **Chats** section). It reads "Voice call
 - Each model speaks in its own voice; there's no separate voice picker.
 - If a call switches to a backup model, the call bar adds "· fallback" after the model name.
 
-Your own **Zero Data Retention only** setting doesn't filter the voice models. When your organization requires **Zero Data Retention only**, calls use **Grok Voice Think Fast 2.0**, the voice model with zero data retention, whatever model you picked. It needs a paid plan, so on the Free plan calls can't start while your organization requires it. Dictation keeps working either way. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
+Your own **Zero Data Retention only** setting doesn't filter the voice models. When your organization requires **Zero Data Retention only**, calls use **Grok Voice**, the voice model with zero data retention, whatever model you picked. It needs a paid plan, so on the Free plan calls can't start while your organization requires it. Dictation keeps working either way. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 **Limits:**
 
