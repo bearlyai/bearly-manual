@@ -45,7 +45,7 @@ Asking is the go-ahead: up to 3 emails and texts in one answer go without an app
 ### Who can receive your email
 
 - **You.** With no recipient named, Bearly sends to your account email.
-- **Teammates.** On a managed organization, Bearly uses **Find Contacts** to search your organization's members by name or email (give it at least two characters), then sends only to exact matches. It can't email outside addresses. When you email teammates, you're copied and replies come to you.
+- **Teammates.** On a managed organization, Bearly uses **Find Contacts** to search active members of your own managed organization(s) by name or email (give it at least two characters)—not unrelated unmanaged organizations you belong to—then sends only to exact matches. It can't email outside addresses. When you email teammates, you're copied and replies come to you.
 - If your organization's administrator turned off the member directory for members, you can email only yourself.
 
 ```text

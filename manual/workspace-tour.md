@@ -102,7 +102,7 @@ The chat's title sits at the top center, and the thread scrolls up behind it. In
 - **Scroll to bottom.** A button that appears when you've scrolled up.
 - **Still waiting for a reply**, **Running on another device**, or **Stopped responding in another tab** (**window** in the desktop app). In most chats, if a running answer gets no updates for 2 minutes, a notice above the composer says so, with **Stop**.
 - **Working · step _N_ · $_X.XX_ so far.** On personal accounts (outside teams and incognito chats), during a multi-step reply after at least two completed steps and $0.01 settled, a quiet chip above the composer shows live settled spend for the turn. See [Thinking steps](https://bearly.ai/docs/manual/chat/answers.md#thinking-steps).
-- **Monthly allowance line.** On an active personal Pro account at 95% or more of monthly usage (and below 100%), a quiet line above the composer shows how much is left for the month and when it resets (in your time zone), with **Usage**, and **Claim free $5** or **Buy credits** when available. See [Your usage at a glance](https://bearly.ai/docs/manual/plans-and-credits.md#your-usage-at-a-glance).
+- **Monthly allowance line.** On an active personal Pro, Analyst, or Research account at 95% or more of monthly usage (and below 100%), a quiet line above the composer shows how much is left for the month and when it resets (in your time zone), with **Usage**, and **Claim free $5** (Pro), **Claim free $10** (Analyst), **Claim free $20** (Research), or **Buy credits** when available. See [Your usage at a glance](https://bearly.ai/docs/manual/plans-and-credits.md#your-usage-at-a-glance).
 
 ### The side panel
 

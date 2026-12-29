@@ -139,7 +139,7 @@ Bearly doesn't show the card:
    Read the CSV files in this folder and make one monthly summary workbook. Don't change the source files. Add the finished workbook to this chat.
    ```
 
-3. Review each card: it shows the command or the file, and "Bearly will:" names the kind of action: **Read files**, **Change files**, or **Run commands**. Select **Show details** for the working folder, the timeout, or whether a write overwrites a file, then answer **Once**, **This chat**, or **Always**. Each kind is answered separately, so allowing commands doesn't allow file changes.
+3. Review each card: it shows the command or the file (with local commands, working folders, and reasons quoted and escaped so what's shown matches what runs), and "Bearly will:" names the kind of action: **Read files**, **Change files**, or **Run commands**. On the device running the turn, select **Show details** for the working folder, timeout, whether a write overwrites a file, and full stdin and environment variable values (up to 20,000 characters each); on another device viewing the card, **Stdin and env values** reads "Shown only on the device that's running this turn." Then answer **Once**, **This chat**, or **Always**. Each kind is answered separately, so allowing commands doesn't allow file changes.
 4. Check the result. Ask Bearly to reopen a file it made, or to run a check. Ask it to "add it to this chat" to keep a file with the conversation.
 5. Select **Stop** to stop the response; a running command stops with it.
 

@@ -19,6 +19,7 @@ This page lists every control that changes what Bearly stores, what reaches an A
 - No ads. We don't sell your data.
 - Chats and files are encrypted at rest, each with its own key.
 - AI labs never learn who is asking: no name, account, or IP address reaches them. Anything you type about yourself is still part of your message.
+- In Bearly for Android 6.1.21 and later, OpenAI checks image requests, attached photos, and finished pictures for sexual content, whichever model you pick. It never receives your name, account, or IP address.
 - Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers.
 - Computer use runs on your device. It's in the desktop app only, and the screenshots you approve go to the model you picked.
 - We keep your email and plan, a usage record for each request (which model, how much, and your IP address), and server logs that include your IP. The full list, with who can read what, is in [How Bearly handles your chats](https://bearly.ai/docs/privacy-security.md).
@@ -106,7 +107,7 @@ Turn on **EU-hosted models only** to run chat models, OCR (reading text from PDF
 
 **Limits:**
 
-- Bearly's servers, database, files, and backups are in the US. Requests pass through the US, so this switch changes where models process requests and provides no EU data residency.
+- Bearly's main servers and database are in the US. We store files and backups with Cloudflare, which doesn't guarantee us a storage country, so we don't promise one. We also keep copies of chats, chat files and weekly database backups at AWS in Virginia. Requests pass through the US, so this switch changes where models process requests and provides no EU data residency.
 - Claude Opus 5.6, Fable, Gemini Helium, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Translating a document into a Word file, sound effects, and background removal are off for the same reason, under both your personal setting and an organization rule. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
 - Image generation and edits need an eligible EU-hosted image model. If none can run your request, Bearly explains whether your personal setting, your organization's rule, or unreadable privacy settings stopped it. See [Make images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#imagine).
 - Scripts running inside Bearly with the **Bearly AI Models** token follow your personal **EU-hosted models only** setting as well as any organization rule.
@@ -120,7 +121,7 @@ Turn on **EU-hosted models only** to run chat models, OCR (reading text from PDF
 
 ## End-to-end encryption
 
-End-to-end encryption is opt-in, applies to new chats only, and is labeled **Beta**. Turn on end-to-end encryption and your new chats are encrypted on your devices. Bearly stores and syncs only the locked copies. Bearly can't read your end-to-end encrypted chats: not the messages, the titles, or the files.
+End-to-end encryption is opt-in, applies to new chats only, and is labeled **Beta**. Turn on end-to-end encryption and your new chats are encrypted on your devices. Bearly stores and syncs only the locked copies. In those chats, your messages and titles are locked on your device, and we can't read what's saved. When our servers do a job for you, such as making an image, downloading a video or running Python, they can read those files while they work. They encrypt the files they make or fetch, with a key your device sends, before saving them to your chat.
 
 Signing in isn't enough to open your encrypted chats. A new device needs approval from one you already use, your recovery phrase, or a passkey.
 
@@ -444,11 +445,11 @@ Organization admins manage members, groups, policies, and billing. Being an admi
 | Whether you accepted the organization's access banner, when, and on which kind of device (web, desktop, or iPhone) | Yes, under **Access banner** on **Overview**, and in the **Audit log**. |
 
 - **Access comes from sharing, not from the admin role.** An admin sees a project only when it's shared with the organization or with a group they belong to. Admins can add themselves to a group, which gives them that group's shared projects like any other group member, and the change appears in the **Audit log**.
-- **Admins can change access without reading anything.** They can remove the organization's access to a shared project, and delete a project once none of its owners is still a member; its chats go back to the people who started them. Policies decide which models and features you can use, and **Lock existing chats** makes members' chats open only on the device that holds their key. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md).
+- **Admins can change access without reading anything.** They can remove the organization's access to a shared project, and delete a project only when it has no owners left anywhere; its chats go back to the people who started them. Policies decide which models and features you can use, and **Lock existing chats** makes members' chats open only on the device that holds their key. See [Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md).
 - **No admin export.** Admins have no way to export or download members' chats.
 - **Group admins** manage their own group's members and policy, and on a managed organization see the group's **Usage**.
 
-**End-to-end encrypted chats.** End-to-end encryption is optional: you choose it for each new chat, and on a managed organization an admin must allow it in your policy first. Neither your organization's admins nor Bearly can read your end-to-end encrypted chats: not the messages, the titles, or the files. If your organization later stops allowing it, your existing encrypted chats stay available to you. Each message you send still reaches the model that answers it. Standard chats are encrypted at rest with keys Bearly holds. See [End-to-end encryption](#end-to-end-encryption).
+**End-to-end encrypted chats.** End-to-end encryption is optional: you choose it for each new chat, and on a managed organization an admin must allow it in your policy first. Neither your organization's admins nor Bearly can read your saved end-to-end encrypted chats. When our servers do a job for you, such as making an image, they can read those files while they work. If your organization later stops allowing it, your existing encrypted chats stay available to you. Each message you send still reaches the model that answers it. We encrypt the messages and files in standard chats at rest, and Bearly holds the keys. Their titles aren't encrypted this way. See [End-to-end encryption](#end-to-end-encryption).
 
 **Incognito chats.** Your organization's admins and Bearly can't read or recover your [incognito chats](#incognito-chats). An admin decides with the **Incognito chats** switch in your policy whether you can start them.
 

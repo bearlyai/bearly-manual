@@ -51,7 +51,7 @@ To reuse something you sent earlier, press <kbd>↑</kbd> in an empty composer. 
 Attach documents, spreadsheets, images, audio, and video to a message, and Bearly works with them in that chat. What it can do with each kind of file is covered in [Documents](https://bearly.ai/docs/manual/capabilities/documents.md), [Data and code](https://bearly.ai/docs/manual/capabilities/data-and-code.md), and [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md).
 
 **Use it when:** asking about a contract, analyzing a spreadsheet, photographing a receipt or a whiteboard, or comparing several files at once.
-**You need:** File uploads allowed. If your organization turns off **File uploads**, attaching, drag and drop, pasting files, the camera, and screen sharing all disappear.
+**You need:** File uploads allowed. If your organization turns off **File uploads**, attaching, pasting files, the camera, and screen sharing all disappear, and a file you drop on the chat shows "Your team's policy turns off file uploads."
 
 
 
@@ -219,7 +219,7 @@ Stop an answer that's going the wrong way, or stop one slow or wrong step and le
 
 
 
-1. To stop the whole answer, select the square **Stop** button beside the composer — Bearly stops; whatever it already wrote stays in the chat, and any draft stays in the composer. In most chats, **Stop** also shows on your other devices while your answer runs, so you can stop it from any of them.
+1. To stop the whole answer, select the square **Stop** button beside the composer — Bearly stops; whatever it already wrote stays in the chat, and any draft stays in the composer. If you select **Stop** while your message is still being prepared (before the reply starts), Bearly returns your text and attached files to the composer. In most chats, **Stop** also shows on your other devices while your answer runs, so you can stop it from any of them.
 2. To stop one step, select the line under the answer that names what Bearly is doing to open the **Steps** tab, then select the square **Stop** beside the step that's running — that step ends, Bearly is told it was stopped, and the answer continues with the other steps.
 3. To start over with new directions, type your message and select **Send** once the answer has stopped.
 
@@ -236,13 +236,13 @@ In most chats, if a running answer stops updating for 2 minutes, a notice above 
 
 ## PII Blocker
 
-**PII Blocker** is an organization setting. When an admin turns it on, Bearly finds email addresses, phone numbers in 10-digit North American format, credit card numbers written as one run of digits, and US Social Security numbers in your message text and replaces each with a placeholder such as `[REDACTED: Email Address]` before the message is sent. A notice, **Personal Information Redacted**, names what it found: "Detected Email Address. Information has been automatically redacted."
+**PII Blocker** is an organization setting. When an admin turns it on, Bearly finds email addresses, phone numbers in 10-digit North American format, credit card numbers (written together or separated by spaces or dashes), and US Social Security numbers in your message text and replaces each with a placeholder such as `[REDACTED: Email Address]` before the message is sent. A notice, **Personal Information Redacted**, names what it found: "Detected Email Address. Information has been automatically redacted."
 
 **Use it when:** your organization wants a guard against people pasting personal or payment details into chats.
 **You need:** A managed organization. An admin turns it on in [Bearly Platform](https://bearly.ai/docs/platform.md) → **Policies** → policy name → **Privacy & Security** → **PII Blocker**. It's off by default.
 
 **What you get:** The message still sends, with the details replaced. Messages waiting in **Up next** show the redacted text.
-**Limits:** It replaces at most five matches of each kind in a message, and card numbers broken up by spaces or dashes aren't recognized as cards, so check long pastes yourself.
+**Limits:** It replaces at most five matches of each kind in a message, and recognizes standard 16-digit (4-4-4-4) and 15-digit Amex (4-6-5) card formats, so check long pastes and other formats yourself.
 **Combines with:** [Organizations](https://bearly.ai/docs/manual/organizations.md) and [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md) for the rest of the admin and privacy controls.
 
 ## Combinations to try

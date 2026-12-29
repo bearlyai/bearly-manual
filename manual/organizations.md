@@ -23,10 +23,10 @@ An organization holds your members, groups, and policies in one place. Admins ad
 | --- | --- | --- |
 | Who sets it up | Anyone can create one | Bearly sets it up for your email domain after you request it with **Upgrade to Managed** |
 | Members | Added by an admin. Someone whose email isn't on your organization's own domain gets an [invitation](#invitations) to accept | Added by an admin, active right away, plus people on your email domain can join automatically |
-| Groups, shared projects, access banner, audit log | Yes | Yes |
+| Groups, shared projects, audit log | Yes | Yes |
 | Seat billing | Yes, when offered | Yes, unless Bearly provides your plan directly |
 | Policies, spending limits, usage reports | No (**Policies** shows **Managed only**) | Yes |
-| Member directory, managed-domain access, member suspension | No | Yes |
+| Member directory, managed-domain access, access banner, member suspension | No | Yes |
 | Agent access, organization-wide Zero Data Retention only, Microsoft Entra sign-in and provisioning | No | Yes |
 
 Consumer email domains can't be managed. On a managed organization, most policy, agent access, and spending rules apply to members whose email is on the managed domain.
@@ -89,7 +89,7 @@ On a managed organization, admins see a **Settings** section. In Bearly Platform
 
 ## Access banner
 
-The access banner shows members a message they must accept before they can use Bearly, for example an acceptable-use notice. It's available on every organization.
+The access banner shows members a message they must accept before they can use Bearly, for example an acceptable-use notice. It's available on managed organizations only.
 
 
 
@@ -117,8 +117,6 @@ While the banner is on, **Who accepted version _N_** appears below it: "Counts t
 A new version's list starts empty. Each person's first acceptance of a version also appears in the [Audit log](#audit-log) as "Accepted the access banner (version _N_)". If the list doesn't load, it reads "Couldn't load acceptances." with **Retry**.
 
 **Limits:** the list counts acceptances from when it was added to Bearly. A member who accepted before then is listed the next time the banner asks them. An acceptance made while the device couldn't reach Bearly may not be listed, though the member still gets in.
-
-**Who accepted:** while a saved banner is on, its settings show **Who accepted version _N_** ("Counts this version only. Editing the banner starts a new version."): the members who accepted, with the time and device, and a **Not yet accepted** list. **Export CSV** downloads both lists. A person's first acceptance of each version also appears in the **Audit log**.
 
 ## Agent access
 
@@ -187,7 +185,7 @@ Under the switch, "Not available while this is on:" lists what members lose:
 
 
 
-You only provide the tenant ID, never an application secret. Microsoft sign-in works only for a verified email that exactly matches the managed domain. The card shows **Enabled** once it's set up. Members then sign in with **Continue with Microsoft (work or school)** on the sign-in screen. The iOS app doesn't offer that button and signs in with an emailed code.
+You only provide the tenant ID, never an application secret. Microsoft sign-in works only for a verified email that exactly matches the managed domain. The card shows **Enabled** once it's set up. Members then sign in with **Continue with Microsoft** on the sign-in screen. The iOS app doesn't offer that button and signs in with an emailed code.
 
 For one-click access from your intranet, SharePoint page, or Microsoft app tile, link to `https://bearly.ai/dashboard/sign-in/microsoft`. A member already signed in to Microsoft lands in Bearly without choosing an account, and someone already signed in to Bearly goes straight to the app. Microsoft doesn't let you change the address of the Bearly app it added to your tenant, so add a **Linked** app pointing at this link and hide the original; the [Microsoft Entra guide](https://bearly.ai/docs/platform/microsoft-entra.md#open-bearly-in-one-click-from-your-portal) has the steps.
 
@@ -285,7 +283,7 @@ Members who don't manage a group see only its **Shared projects**. Deleting a gr
 The **Projects** tab lists every project shared with the whole organization or one of its groups, with its audience, owners, and creation date.
 
 - **Remove organization access** (in the project's ⋯ menu) takes away the organization's and its groups' access. People the owner shared with directly keep access, and chats people started in the project stay in their chat lists.
-- **Delete project** appears in the same menu once none of the project's owners is still an active member. Its chats move back to the people who started them.
+- **Delete project** appears in the same menu only when the project has no owners left anywhere. While any owner remains—even outside the organization—only **Remove organization access** is offered. When deleted, its chats move back to the people who started them.
 
 Both actions appear in the **Audit log**. Admins see project titles, owners, and sharing here, not project content. To share a project, its owner uses the project's **Sharing** tab. See [Projects](https://bearly.ai/docs/manual/projects.md).
 
@@ -299,7 +297,7 @@ Both actions appear in the **Audit log**. Admins see project titles, owners, and
 
 | Section | Controls |
 | --- | --- |
-| **Policy** | **Policy name** (4 to 18 characters). **Monthly spend limit** in USD per month: "Applies per managed-domain member. Leave blank to use the plan allowance." A limit below $0.01 is refused with "A spend limit must be at least $0.01. Leave it blank to use the plan allowance." |
+| **Policy** | **Policy name** (4 to 18 characters). **Monthly spend limit** in USD per month: "Applies per managed-domain member. Leave blank to use the plan allowance." A limit below $0.01 is refused with "A spend limit must be at least $0.01. Leave it blank to use the plan allowance." On organizations whose plan Bearly provides directly (not seat-billed or invoiced), limits can't be raised above the organization's monthly allowance ceiling ("Monthly spend limit can't exceed this organization's $_ceiling_/month ceiling."); existing higher limits show a notice and can still be saved without raising them. On an organization without a paid plan, a spending limit can lower a member's allowance but never raises it above their own plan. |
 | **Chat defaults** | **Enable chat defaults** sets **Model**, **Instructions**, **Language**, and **Temperature** for members' chats outside projects. Select the lock beside a field to lock it ("Members can't change this") or unlock it ("Members can change this"). When off: "Chat defaults are off. Members use their own model, instructions, language, and temperature." |
 | **Models** | **Model access**: **Off**, **Allow-list**, or **Deny-list**. Search **Filter models** by model, provider, family, or ZDR to narrow both **Available models** and **Allowed models** or **Denied models**, and move entries between the lists. "A provider or model family also covers versions released later." An allow-list can't be empty. **Export CSV** below the lists downloads every model with its ID, maker, ZDR status, and whether it's allowed or denied, including unsaved edits. **Copy to other policies** lists the organization's other policies with their current model access; the ones you pick get this policy's saved model access ("Their current model settings are replaced; nothing else changes."). Save model edits first: until then it says "Save your model changes to copy them." It isn't offered in a group's policy. |
 | **Feature access** | **New feature default**: **Enabled by default** ("Features added later are available automatically.") or **Disabled by default** ("Features added later must be enabled here."), then the feature switches in the catalog below |

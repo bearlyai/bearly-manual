@@ -261,7 +261,7 @@ Council of Experts sends one self-contained question to two to five AI models at
 
 3. Read the synthesis under the panel — Bearly sees the answers labeled Expert A, B, and C in shuffled order, so it weighs arguments rather than model names.
 
-4. To change the lineup, select the panel's **Council settings** gear → **Council models**, and choose two to five models — the choice is saved to your account, syncs across devices, and applies to the next council.
+4. To change the lineup, select the panel's **Council settings** gear → **Council models**, and choose two to five models — the choice is saved to your account, syncs across devices, and applies to the next council. Makers whose own API runs in Asia carry **(Hosted in US)** beside their name, as in the model picker.
 
 
 
@@ -465,7 +465,7 @@ Weather reads current conditions, forecasts, official alerts, past weather, air 
 
 **What you get:** a card for current conditions, forecasts, alerts, air quality, or pollen; a forecast card shows up to 24 hours and an alerts card up to five alerts. Past weather comes back as text.
 
-**Limits:** forecasts default to the next 24 hours or 7 days; ask for a longer window when you need it. Alerts, air quality, and pollen aren't fetched with every forecast, so ask for them when you need them. Past weather covers one range (up to 366 days daily or 31 days hourly) or up to 20 separate dates. Air-quality forecasts reach 96 hours ahead and history 30 days back; pollen forecasts reach five days. If your organization allows only EU-hosted services and turns off outside tools, Weather gives current conditions and forecasts from MET Norway; alerts, air quality, pollen, and past weather are unavailable (refused with "Your organization allows only services hosted in the EU, and this outside tool isn't."), and the iOS app refuses Weather.
+**Limits:** forecasts default to the next 24 hours or 7 days; ask for a longer window when you need it. Alerts, air quality, and pollen aren't fetched with every forecast, so ask for them when you need them. Past weather covers one range (up to 366 days daily or 31 days hourly) or up to 20 separate dates. Air-quality forecasts reach 96 hours ahead and history 30 days back; pollen forecasts reach five days. If your organization allows only EU-hosted services and turns off outside tools, Weather gives current conditions and forecasts from MET Norway; alerts, air quality, and past weather are unavailable (refused with "Your organization allows only services hosted in the EU, and this outside tool isn't."), pollen is refused with "Your organization’s EU-hosted models only setting is on, with “Also turn off outside tools” enabled.", and the iOS app refuses Weather.
 
 **Runs in:** every app platform. Routines: no. Council experts: no.
 

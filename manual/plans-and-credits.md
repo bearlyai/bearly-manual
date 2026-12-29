@@ -79,7 +79,7 @@ Each request uses credits according to the work it takes. A long answer from a l
 
 The account row at the bottom of the sidebar shows your email and, under it, your plan and how much of your allowance you've used, such as "Pro · 42%". The number turns red at 90%. **+extra** appears after it while you have extra credits. On a paid plan, **Settings** → **Usage** has the full breakdown. On Free, the sidebar also shows **Unlock more AI — Go Pro**, which opens **Billing**.
 
-On an active, non-cancelling personal Pro plan (outside organizations and seats), once you reach 95% of your monthly allowance and are still below 100%, a quiet line appears above the composer when idle: "$X left of $Y this month · resets _date_ at _time_" (in your time zone), with **Usage**, and **Claim free $5** (when eligible, confirming "Free $5 added · expires at month end") or **Buy credits** when you can buy them. **Buy credits** opens **Settings** → **Billing** at **Extra credits** and is hidden in the iOS app, while a plan is ending or pausing, or when no extra-credit amount fits within your plan's limit. Selecting the **×** hides it for the rest of the UTC month.
+On an active, non-cancelling personal **Pro**, **Analyst**, or **Research** plan (outside organizations and seats), once you reach 95% of your monthly allowance and are still below 100%, a quiet line appears above the composer when idle: "$X left of $Y this month · resets _date_ at _time_" (in your time zone), with **Usage**, and **Claim free $5** (Pro, every 90 days), **Claim free $10** (Analyst, every 90 days), or **Claim free $20** (Research, every 60 days) when eligible—confirming "Free $_amount_ added · expires at month end"—or **Buy credits** when you can buy them. **Buy credits** opens **Settings** → **Billing** at **Extra credits**. Both the free-credit claim and **Buy credits** are hidden in the iOS app, while a plan is ending or pausing, or when no extra-credit amount fits within your plan's limit. Selecting the **×** hides the line for the rest of the UTC month.
 
 ### Which model new chats use
 
@@ -179,7 +179,7 @@ The row is for personal Pro plans bought on the web, and shows on the web and in
 
 ### The plan picker
 
-Choose **Monthly** or **Yearly**, then compare the cards for **Pro**, **Analyst**, and **Research**. A **Free** card appears when you're on a paid plan. Your plan is marked **CURRENT** and its button reads **Current Plan**. On the web and in the desktop app, if you bought your plan on the web and choose the other billing period, your own plan's button reads **Switch to yearly** or **Switch to monthly**. Other buttons read **Upgrade to _Plan_** (from Free), **Switch to _Plan_**, or **Purchase _Plan_** in the iOS app. Choosing **Free** on a plan you bought on the web cancels it. While a pause is scheduled or running, the plan picker is hidden.
+Choose **Monthly** or **Yearly**, then compare the cards for **Pro**, **Analyst**, and **Research**. A **Free** card appears when you're on a paid plan. Your plan is marked **CURRENT** and its button reads **Current Plan**. On the web and in the desktop app, if you bought your plan on the web and choose the other billing period, your own plan's button reads **Switch to yearly** or **Switch to monthly**. Other buttons read **Upgrade to _Plan_** (from Free), **Switch to _Plan_**, or **Purchase _Plan_** in the iOS app. Choosing **Free** on a plan you bought on the web (or on an organization seat, including in the iOS app) opens the cancel step instead of switching plans. While a pause is scheduled or running, the plan picker is hidden.
 
 ### Actions by where you bought the plan
 
@@ -291,7 +291,7 @@ A payment that's short, or that arrives after the checkout expires, can leave yo
 Selecting **Cancel** can open **Before you go** first. It asks **What's the main reason?** with six answers, and has a box for anything else you'd like to say. Both are optional. Then choose:
 
 - **Keep my plan** — closes it. Nothing changes.
-- **Cancel plan** — schedules the cancellation right there. It confirms "Cancelled. Your plan stays on until _date_." and **Billing** shows **Cancels on**.
+- **Cancel plan** — schedules the cancellation right there. It confirms "Cancelled. Your plan stays on until _date_." and **Billing** shows **Cancels on**. If cancelling a plan with a scheduled plan change fails partway through after removing that scheduled change, Bearly tells you ("Your plan wasn't cancelled, but your scheduled plan change was removed. Try again to cancel it." or "We couldn't confirm your plan was cancelled, and your scheduled plan change may have been removed. Try again to cancel it.").
 - **Pause for a month** — on plans that can pause (below), instead of cancelling.
 - **Continue** — replaces **Cancel plan** when you bought the plan in the App Store. It opens Apple's subscription settings, where you cancel.
 

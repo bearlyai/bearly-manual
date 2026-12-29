@@ -46,12 +46,14 @@ Imagine generates an image from your description. The result opens in an image e
    /image A matte black water bottle on wet slate, soft overcast light, shallow depth of field, studio product photo.
    ```
 
-2. Review the result in the editor — Bearly picks a model unless you name one.
+2. Review the result in the editor — Bearly uses Nano Banana 3 unless you name another model.
 3. Iterate in the editor or in the chat — see [The image editor](#the-image-editor).
 
 
 
 **What you get:** an image in the chat with **Copy image**, **Download**, and **View full size**. Full view shows the chat's images with arrows and thumbnails, plus **Copy image** and **Download**. Zoom by double-clicking, scrolling, or pinching, or with <kbd>+</kbd> and <kbd>-</kbd>; <kbd>0</kbd> resets the zoom, the arrow keys move between images, and <kbd>Esc</kbd> closes it.
+
+**Which model runs:** when you ask in the chat without naming a model, new images and edits run on **Nano Banana 3**. New images come out at 2K. It takes longer and uses more of your allowance than Nano Banana 2 Lite, so for a quick draft, name Nano Banana 2 Lite in your request or select **Fast** in [the image editor](#the-image-editor). Bearly uses another model when your organization's model rules or your privacy settings rule out Nano Banana 3, or when an edit has more than 14 source images. The iPhone and Android apps keep using Nano Banana 2 Lite until an app update brings this change.
 
 **Transparent backgrounds:** ask for one in the chat, for a logo, icon, sticker, or cutout, and Bearly makes a PNG with a transparent background. Only some models can do this, so Bearly switches to one that can, and the reply names the model it used. If you named a model that can't, the reply says so. If no model that can is available, Bearly tells you and offers the image on a plain background instead. This also works with **Zero Data Retention only** on, yours or your organization's: only GPT Image makes transparent backgrounds, and it switches to its zero-retention version. The image editor's model buttons run exactly the model you pick and don't add transparency.
 
@@ -86,7 +88,9 @@ Choose an action at the top of the editor:
 
 
 
-Each click starts its own run, so you can start several models at once and compare. Unfinished thumbnails show **Running** or **Pending**, and a failed run shows **Try again**; select one to see the reason, with **Cancel run**, **Try again**, or **Remove**. When your plan's allowance doesn't cover the run, the reason reads "Your plan can’t make images." **Re-run** repeats a result's original instructions and inputs. A click runs exactly the model you chose, with no automatic retry.
+Each click starts its own run, so you can start several models at once and compare. On **Create image** before any image exists, the card shows **"Creating your image…"** and **"You can keep working."** while the first run is in progress. Unfinished thumbnails show **Running** or **Pending**, and a failed run shows **Try again**; select one to see the reason, with **Cancel run**, **Try again**, or **Remove**. When your plan's allowance doesn't cover the run, the reason reads "Your plan can’t make images." **Re-run** repeats a result's original instructions and inputs. A click runs exactly the model you chose, with no automatic retry.
+
+**If you close Bearly while an image is being made:** reopen the chat. When you asked for the image in the chat, Bearly adds the finished picture if it was saved, without making it again. If there's no picture five minutes after the run started, the thumbnail shows that it failed. Select it for **Try again**, or **Remove** when Bearly can't repeat the run as you asked, such as an upscale, a background removal, or an image with a transparent background. Images in Incognito chats and runs you started with the editor's model buttons can't be picked up this way, so run those again.
 
 **Limits:** only some models support **Change area** and **Extend edges**, and the editor marks the others with "No area edits". Models are also marked "Edits only", "Create only", "One input image", or "Up to N input images" when they can't do the current action. For area edits, the model uses your selection as a guide; it isn't guaranteed to leave every other pixel untouched.
 
@@ -211,7 +215,7 @@ Ask for Gemini Omni by name to use it instead of the default model. It takes up 
 
 - One video per answer; a second asks **Make another video?** first. See [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
 - With the default model, a start image can be at most 2.5 times as wide as it is tall, or 2.5 times as tall as it is wide. Bearly refuses a wider or taller image before it starts, so crop or pad it first.
-- A failed attempt isn't retried on another model. On failure you'll see "The video model could not finish this request. Try again later."
+- A failed attempt isn't retried on another model. When Bearly knows why a request failed, it explains the cause—for example, "This video was blocked by the model's safety filters. Try a different prompt or remove explicit details.", "Gemini Omni can't add speech when it's given a reference video. Remove the video or the spoken lines and try again.", "Your plan can’t make videos right now.", "Your organization's or your own privacy settings don't allow this video model.", "This video request was cancelled.", or a specific input limit. For provider outages or timeouts where retrying can work, you'll see "The video model could not finish this request. Try again later."
 
 ## Edit Video
 
@@ -235,7 +239,7 @@ Edit Video changes a short clip you attach or one Bearly made, and saves the res
 
 **Options:** the original sound is kept by default. Resolution is 1080p by default, or 720p or 4K.
 
-**Limits:** the source clip must be 3 to 10 seconds long, measured exactly, so a 10.1-second clip is too long. Each side must be 720 to 2160 pixels, so a 16:9 clip from Make Video at 2K (2560 × 1440) is too large. Files over 50 MB are refused. Bearly checks the length and size before it starts, and a clip that doesn't fit is refused without counting usage.
+**Limits:** the source clip must be 3 to 10 seconds long, measured exactly, so a 10.1-second clip is too long. Each side must be 720 to 2160 pixels, so a 16:9 clip from Make Video at 2K (2560 × 1440) is too large. Files over 50 MB are refused. Bearly checks the length and size before it starts, and a clip that doesn't fit is refused without counting usage. If the source video can't be found, Bearly says "Couldn't find the video to edit. Try uploading it again."
 
 ## Text to speech
 

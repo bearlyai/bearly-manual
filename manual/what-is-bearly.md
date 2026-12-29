@@ -61,7 +61,7 @@ Compared with ChatGPT, Claude, Gemini, Microsoft Copilot, Microsoft 365 Copilot,
 - Bearly doesn't train AI models on your chats. No ads. We don't sell your data.
 - AI labs never learn who is asking: no name, account, or IP address reaches them. Anything you type about yourself is still part of your message.
 - Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It covers chat, text-to-speech, image, video, and transcription models.
-- Turn on end-to-end encryption and your new chats are encrypted on your devices. Bearly stores and syncs only the locked copies, and can't read those chats: not the messages, the titles, or the files. It's opt-in and in beta. Each message still goes to the model you chose to get an answer.
+- Turn on end-to-end encryption and your new chats are encrypted on your devices. Bearly stores and syncs only the locked copies, and can't read those saved chats. When our servers do a job for you, such as making an image, they can read those files while they work. It's opt-in and in beta. Each message still goes to the model you chose to get an answer.
 - Start an **Incognito chat** (Pro and higher) for a chat that is end-to-end encrypted and locked to one device, answered only by models that run with zero data retention, and deletes itself after a timer (1 hour by default).
 - Chats and files are encrypted at rest, each with its own key.
 - Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers.

@@ -30,10 +30,10 @@ You can also choose a model in three other places:
 
 The picker opens on a short list and expands on request:
 
-- **Favorites** — models you marked with the heart. With a mouse, hover a model to see its heart; on a touch screen it's always shown.
+- **Favorites** — models you marked with the heart. With a mouse, hover a model to see its heart; with a keyboard, move to the model and press <kbd>Tab</kbd>; on a touch screen it's always shown.
 - **Recently Used** — your two most recent models that aren't favorites.
 - **Featured** — a short list Bearly recommends, leaving out models already under **Favorites** or **Recently Used**.
-- **Show all models** — expands to every available model, grouped by the company that makes it. **Show featured models** goes back. The picker always reopens on the featured view.
+- **Show all models** — expands to every available model, grouped by the company that makes it. Makers whose own API runs in Asia (such as **DeepSeek (Hosted in US)**, **Moonshot AI (Hosted in US)**, **Z.AI (Hosted in US)**, and **MiniMax (Hosted in US)**) carry **(Hosted in US)** beside their name to show that Bearly serves their models only from US hosts. **Show featured models** goes back. The picker always reopens on the featured view.
 
 Each row shows the model's name, a one-line description, and a retention badge: **ZDR** (zero data retention) or **Standard**. Hover the badge for what it means for that model. Some rows carry a tag: **Featured**, **Recent**, or **Unavailable**. A model your plan doesn't include also shows a lock tag with the plan it needs, such as **Pro** or **Analyst**. A double check mark shows the model the chat is using now.
 
@@ -60,7 +60,7 @@ The default applies when you haven't chosen a model yourself. A model you picked
 
 ## This chat or every new chat
 
-A model you pick in the composer applies to the open chat only, and it's saved with that chat. In a shared project chat, each person's model choice is their own, so you and a collaborator can each use a different model in the same chat.
+A model you pick in the composer applies to the open chat only, and it's saved with that chat. In a shared chat, the model choice is shared by the chat (the latest change wins), while each person's own tool settings—such as Memories, Web Search, Scholar, Work locally, Execution Mode, and connectors—apply only to that person.
 
 **Use it when:** one chat needs a different model than your usual one, or you want every new chat to start on a model you prefer.
 **You need:** Nothing extra.
@@ -97,7 +97,7 @@ Your settings or your organization can narrow the picker. A line at the top of t
 | "ZDR on, managed account · Some models hidden" | Both at once. |
 | "Your organization allows only ZDR models · Some models hidden" | Your organization turned on **Zero Data Retention only** for its managed domain. It has no **Change**, because only an admin can turn it off. It replaces the other lines while it's on. |
 
-If a chat's saved model isn't allowed anymore, Bearly answers with the first available model in the picker instead. Your saved choice stays as it was, so the chat goes back to it if it becomes allowed again. If a request reaches a model your organization's policy blocks, Bearly stops and says "Your team’s policy blocks this model. Choose _models_." (naming up to four allowed models on your plan) or "Your team’s policy blocks this model. Choose an available model from the model picker."
+If a chat's saved model isn't allowed anymore, Bearly answers with the first available model in the picker instead. Your saved choice stays as it was, so the chat goes back to it if it becomes allowed again. When a completed turn answered on a different model than the one selected, the model button shows the model that actually answered with "This reply came from _Model_ instead." beside it (including on a locked model button) until you pick a different model for the next turn. If a request reaches a model your organization's policy blocks, Bearly stops and says "Your team’s policy blocks this model. Choose _models_." (naming up to four allowed models on your plan) or "Your team’s policy blocks this model. Choose an available model from the model picker."
 
 When an organization's allow-list names fewer than five models, every allowed model shows as featured. When an organization or project locks the model, most chats keep the model button, showing the model with a lock: it can't be changed, and its tooltip says "Set by your team's policy" or "Set by this project". In the other chats, the model button and the **Rerun** menu disappear, and **This chat** no longer shows **Model**.
 

@@ -70,7 +70,7 @@ Open a chat's **…** menu and select **Move to project...**. Search with **Sear
 | **Writer** | "Can view, participate, and create new chats within the project." | Everything a Reader can, plus add, rename, and delete project files, edit shared project settings, and add or remove project Skills when their policy allows adding Skills |
 | **Owner** | "Full access including managing project settings, permissions, and deletion." | Everything a Writer can, plus rename, delete, password protection, sharing, and the project icon |
 
-In most shared chats, only the person who sent a message can approve that answer's actions or add to it while it runs. Everyone else sees "Waiting for the person who sent this message" on its approval cards, and a message they send waits until the answer finishes.
+In most shared chats, only the person who sent a message can approve that answer's actions or add to it while it runs. Everyone else sees "Waiting for the person who sent this message" on its approval cards, and a message they send waits until the answer finishes. Each person's own tool settings—Memories, Web Search, Scholar, Work locally, Execution Mode, and connectors (with their read-only limits)—apply only to that person; model, reasoning, language, temperature, and response style remain shared for the chat. Even if you turned on **Start new chats in Full access**, Bearly asks once before Full access starts in a shared chat (see [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md#full-access)).
 
 Projects have no public link. Only people you share with can open them.
 
@@ -79,6 +79,7 @@ Projects have no public link. Only people you share with can open them.
 **Files** holds the project's files. Every chat in the project can search and read them without attaching them again.
 
 - **Upload** with the button, or drop files anywhere on the page ("Drop files here"). An empty project shows **Add files to this project** with **Upload**.
+- Files show color-coded icons by type. Rest the pointer on a file name (or long-press on touch) to preview its kind, size, added date, and the saved summary and topics Bearly captured when it read the file.
 - Each upload shows **Waiting…**, "Uploading" with a percentage, then **Added**. You can cancel one in progress or dismiss a failed one. After upload, Bearly reads the file so chats can search it: the file shows **Reading…**, or **Couldn't read** with **Retry**. A file Bearly couldn't read stays saved, but chats may not be able to search it. If your account reaches its credit limit while Bearly is reading uploaded or synced files, the files stay saved, Bearly pauses reading the rest, and the tab shows the same credit-limit notice as chat. A file over 200 MB shows **Too large to read (over 200 MB)**, and a type Bearly doesn't read shows **This file type can't be read**; neither offers **Retry**, since trying again can't change it. Images, audio, and video aren't read as text and show no status.
 - **Search files** filters by name.
 - To work on several files, hover a file and tick its checkbox, or use <kbd>⌘</kbd>-click or <kbd>Shift</kbd>-click (<kbd>Ctrl</kbd>-click on Windows and Linux). A bar shows how many are selected, with **Select all**, **Clear**, and **Delete**.
@@ -105,7 +106,7 @@ Keep a folder on your computer copied into the project.
 
 
 
-Synced folders are listed above the files, each with the device it syncs from and when it last synced. On this device, a folder has a sync-now button and **…** → **Edit…** or **Delete…** ("Delete this synced folder?"; files already synced stay in the project). Folders synced from another device show that device's name and can only be deleted from here.
+Synced folders are listed above the files, each with the device it syncs from and when it last synced. On this device, a folder has a sync-now button and **…** → **Edit…** or **Delete…** ("Delete this synced folder?"; files already synced stay in the project). In **Edit…** on Desktop 5.3.0 or later, **Choose folder again…** lets you re-select the same folder to restore folder access ("Folder access restored.") while keeping the sync's settings and pause state; picking a different folder shows "Choose the folder shown above to restore access." Folders synced from another device show that device's name and can only be deleted from here.
 
 A synced folder only runs automatically on the device that set it up. After you sign out and back in, or if a collaborator added a synced folder row matching this computer, Bearly holds it and shows **A folder sync is waiting** ("A folder sync for _path_ on this computer is waiting. Resume only if you set this up yourself — its files will upload to this project.") with **Resume** (which starts a pass right away) and **Not now**.
 
@@ -117,7 +118,7 @@ A synced folder only runs automatically on the device that set it up. After you 
 - **Groups** — your organization's groups. "Everyone in a group gets the access you choose." An inactive group shows **Unavailable**. The section is hidden when your organizations have no groups.
 - **Organization access** — give everyone in an organization the same access.
 
-Give each row a role: **No Access**, **Reader**, **Writer**, or **Owner**. Changes apply right away, and once someone else has access the header reads **Shared**. You can share with individuals only inside your own organizations. Organization admins can see and remove organization and group access from the [Projects tab](https://bearly.ai/docs/manual/organizations.md).
+Give each row a role: **No Access**, **Reader**, **Writer**, or **Owner**. Changes apply right away, and once someone else has access the header reads **Shared**. You can share only with individuals, groups, and organizations you belong to (trying to share with an organization you're not a member of returns "You can only share with organizations you're a member of. Nothing was shared."). Organization admins can see and remove organization and group access from the [Projects tab](https://bearly.ai/docs/manual/organizations.md).
 
 ### Encryption
 
@@ -299,6 +300,6 @@ Recall stays within one client's chats, and nothing about you rides along.
 - [Previous: Recipes for teams and projects](https://bearly.ai/docs/manual/combine/team-recipes.md)
 - [Next: Run Bearly for an organization](https://bearly.ai/docs/manual/organizations.md)
 - [Related: Organize, find, share, and export chats](https://bearly.ai/docs/manual/chat/organize.md)
+- [Related: Approvals, permissions, and Full access](https://bearly.ai/docs/manual/capabilities/permissions.md)
 - [Related: Work with files and documents](https://bearly.ai/docs/manual/capabilities/documents.md)
 - [Related: Get Bearly on every device](https://bearly.ai/docs/manual/get-bearly.md)
-- [Related: Connect apps and add skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md)

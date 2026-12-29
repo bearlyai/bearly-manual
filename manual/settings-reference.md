@@ -107,7 +107,7 @@ Each organization you belong to has a row here. Selecting one closes Settings an
 | Control | Options and default | What it does |
 | --- | --- | --- |
 | **Read files**, **Change files**, **Run commands**, **Control your computer**, **Use websites in your browser**, **Use connected apps**, **Send messages**, **Spend from your plan** | **Ask** (default) or **Always** | **Always** lets Bearly do that kind of action without asking, in every chat. Choosing it asks you to confirm, such as **Always allow reading files**. Below the list: "Bearly asks every time before it deletes chats or files, publishes or shares, changes who pays, connects an account, or sets up unattended access. Reading your other chats can be allowed for one chat, never always." When your team requires asking, the menus are off and read **Ask**. |
-| **Start new chats in Full access** | Switch, off by default. This device only. | "New chats on this device use your enabled tools without asking. Not recommended unless you know what you're doing." Asks you to confirm first ("Start every new chat in Full access?"). Unavailable when your organization doesn't allow Full access. |
+| **Start new chats in Full access** | Switch, off by default. This device only. | "New chats on this device use your enabled tools without asking. Not recommended unless you know what you're doing." Asks you to confirm first ("Start every new chat in Full access?"). In a chat with other people, Bearly asks once before Full access starts by itself. On the web, it starts automatically once the chat's connectors finish loading. Unavailable when your organization doesn't allow Full access. |
 
 See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md).
 
@@ -130,7 +130,7 @@ See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md).
 
 | Control | Options and default | What it does |
 | --- | --- | --- |
-| **Model** | Voice models available on your plan | The model for your next voice call ("Takes effect on your next call."). On Free it reads "Choosing a voice model needs a paid plan." |
+| **Model** | **GPT-Live 1.1** (default), **Gemini 3.8 Live**, **Gemini 3.8 Live Extended Thinking**, **Gemini 4 Live**, or **GPT-Live 1.2** | The model for your next voice call ("Takes effect on your next call."). On Free, calls use GPT-Live 1.1 and the menu reads "Choosing a voice model needs a paid plan." |
 
 See [Voice](https://bearly.ai/docs/manual/chat/voice.md).
 
@@ -153,7 +153,7 @@ If your organization blocks it, the pane reads "Your team has disabled audio tra
 
 ### Skills
 
-Manage Skills saved in Bearly (**New skill**, **Import SKILL.md**, edit, or **Delete**) and view Skills shared by your organization on the web, mobile web, and desktop app. In the desktop app, this pane also lists local Skills (**This computer**), lets you copy a local Skill to Bearly (**Use on all your devices**), and offers **Add from this computer** for Skill repositories, Git, URL ZIP, and folders. See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
+Manage Skills saved in Bearly (**New skill**, **Import SKILL.md**, edit, or **Delete**) and view Skills shared by your organization on the web, mobile web, and desktop app. Under **Organization skills**, members whose email isn't on an organization's domain can **Turn on** or **Turn off** its skills; if an admin added you directly instead of inviting you, its skills wait until you select **Turn on** on the notice above your skills. In the desktop app, this pane also lists local Skills (**This computer**), lets you copy a local Skill to Bearly (**Use on all your devices**), and offers **Add from this computer** for Skill repositories, Git, URL ZIP, and folders. See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
 ## Preferences
 
@@ -275,7 +275,7 @@ Bearly may also offer an [install card in a desktop chat](https://bearly.ai/docs
 
 ### Get desktop app
 
-**Get Bearly for desktop**, with **Download for macOS**, **Windows**, or **Linux** for the computer you're on and **Other platforms**. On a phone or the iOS app it lists the computers to choose from. Downloads open in your browser. Under **Links**, **Open Bearly links in the desktop app** sends your organization's Bearly sign-in link, such as its Microsoft tile, to the desktop app on this computer instead of this browser. The desktop app must be version 5.2.13 or later to open the link. The setting turns on by itself after you sign in to the desktop app through this browser, and choosing **Always use the browser** on the opening page turns it off. This pane doesn't appear inside the desktop app. See [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md).
+**Get Bearly for desktop**, with **Download for macOS**, **Windows**, or **Linux** for the computer you're on and **Other platforms**. On a phone or the iOS app it lists the computers to choose from. Downloads open in your browser; once a download starts, the card shows install and sign-in steps ("Download started. Next:"), switches the button to **Download again**, and on Mac and Windows adds **Already installed? Open Bearly**. Under **Links**, **Open Bearly links in the desktop app** sends your organization's Bearly sign-in link, such as its Microsoft tile, to the desktop app on this computer instead of this browser. The desktop app must be version 5.2.13 or later to open the link. The setting turns on by itself after you sign in to the desktop app through this browser, and choosing **Always use the browser** on the opening page turns it off. This pane doesn't appear inside the desktop app. See [Get Bearly](https://bearly.ai/docs/manual/get-bearly.md).
 
 ## Developer
 

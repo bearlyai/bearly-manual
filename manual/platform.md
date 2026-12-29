@@ -93,7 +93,7 @@ Organization admins write a skill once under **Shared resources** → **Organiza
 
 
 
-**What you get:** members see the skill in **Chat Settings** → **Skills** under your organization's name, read-only, and can type `@` and its name or let the agent load it. **Usage** on the skill's page shows its loads over the last 30 days, as totals. Publishing, restoring, withdrawing, deleting, and changing who gets a skill appear in the **Audit log**.
+**What you get:** members see the skill in **Chat Settings** → **Skills** under your organization's name, read-only, and can type `@` and its name or let the agent load it. **Everyone** covers members on the organization's email domain, members who joined by accepting an invitation, and the admin who created the organization; a member an admin added directly whose address isn't on the domain doesn't receive organization skills until they select **Turn on** in **Chat Settings** → **Skills**, and any member outside the domain can turn them off or on there under **Organization skills**. **Usage** on the skill's page shows its loads over the last 30 days, as totals. Publishing, restoring, withdrawing, deleting, and changing who gets a skill appear in the **Audit log**. Deleting an organization skill removes all of its versions.
 
 **Limits:** a version that contains a key or token, hidden characters, a download piped into a shell, or scripts can't be published. Organization skills don't run scripts. They work on the web, in phone browsers, and in the desktop app. Turning **Organization skills** off in **Access** stops every published skill for members right away, and nothing is deleted. Until an admin switches it, it follows the default policy's **Feature access**: on with **Enabled by default**, off with **Disabled by default**.
 
@@ -103,7 +103,7 @@ For every step and its messages, see [Share skills with your organization](https
 
 ## Give a script or service its own key
 
-**Keys & access** ("Let scripts, services and the Bearly CLI use your organization's models, within limits you set.") holds the organization's keys. If the page reads "Organization keys aren't turned on", contact Bearly to turn them on for your organization.
+**Keys & access** ("Let scripts, services and the Bearly CLI use your organization's models, within limits you set.") holds the organization's keys. Bearly Platform and organization keys are on by default for new organizations; if the page reads "Organization keys aren't turned on", contact Bearly to turn them on for your organization.
 
 ### Service accounts
 
@@ -166,7 +166,7 @@ Service-account requests spend the organization's prepaid API credit. Org admins
 
 
 
-API credit pays only for service-account requests, including from Claude Code and Codex. Each running request sets aside credit for the prompt and the longest reply it could write and gives back the rest when it finishes, so keep the balance well above what you expect to spend. Organizations whose contract includes pooled usage have it set up by Bearly, and their **Usage** page shows the pool instead of API credit.
+API credit pays only for service-account requests, including from Claude Code and Codex. Each running request sets aside credit for the prompt and the longest reply it could write and gives back the rest when it finishes, so keep the balance well above what you expect to spend. Organizations whose contract includes pooled usage have it set up by Bearly, and their **Usage** page shows the pool instead of API credit. In a pooled-usage organization, admins can set pool limits for **Everyone**, groups, or individual members to a monthly dollar amount, **No limit**, or **No pool use** ("Can't draw from the pool."). Once a member's seat allowance is used up, the pool covers chat, API, and web, image, news, and video search.
 
 ## Spending limits
 

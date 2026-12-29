@@ -209,7 +209,7 @@ You can save skills directly in your Bearly account so they work across the web 
 
 
 
-Skills published by your organization in **Bearly Platform** → **Shared resources** appear in the same list with your organization's name and open read-only. See [Share skills with your organization](https://bearly.ai/docs/manual/platform.md#share-skills-with-your-organization).
+Skills published by your organization in **Bearly Platform** → **Shared resources** appear in the same list with your organization's name and open read-only. If your email address isn't on an organization's email domain, you decide whether its skills reach you: they're on if you created the organization or accepted its invitation, and wait if an admin added you directly. When an organization you didn't join by invitation shares skills, a notice above your skills ("_Organization_ shares _N_ skills with you" / "Organization created by _admin email_") offers **Turn on** so you can allow them only if you know the organization. You can turn any outside-domain organization's skills off or back on anytime under **Organization skills**. See [Share skills with your organization](https://bearly.ai/docs/manual/platform.md#share-skills-with-your-organization).
 
 ### Install local skills and copy them to Bearly (desktop app)
 

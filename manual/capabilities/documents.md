@@ -24,7 +24,7 @@ You can attach files in four ways. All of them need uploads to be allowed.
 - Paste files or screenshots into the message box. Pasting more than 200,000 characters of text attaches it as `pasted.txt` instead.
 - On a phone or tablet, tap **Take photo** in the composer toolbar to open the camera.
 
-**You need:** any plan. Admin control: **File uploads** (under **Privacy & Security**). When it's off, attaching, dropping, pasting files, and the camera are all hidden.
+**You need:** any plan. Admin control: **File uploads** (under **Privacy & Security**). When it's off, attaching, pasting files, and the camera are unavailable, and a file you drop on the chat shows "Your team's policy turns off file uploads."
 
 **Limits:** 1000 MB per file; a larger file isn't attached. In an end-to-end encrypted chat the limit is 100 MB, and a larger file shows "Encrypted chats take files up to 100 MB. Use a standard chat for files up to 1 GB." While a file is being prepared, its chip shows a spinner (hover it for "Checking PDF.", "Uploading" with progress, or "Analyzing."), and you can't send until it finishes. If a chip shows a warning icon with "Unable to upload and process.", remove it with its **×** and attach the file again; you can't send while it's there.
 
@@ -48,7 +48,7 @@ Bearly detects a locked PDF when you attach it and asks for the password before 
 
 **What you get:** an ordinary PDF in the chat that Bearly can read, search, and cite.
 
-**Limits:** a wrong password shows "That password didn't work." and you can try again. If the file can't be unlocked at all you'll see "Unable to unlock this PDF." Cancelling removes the file from the message.
+**Limits:** a wrong password shows "That password didn't work." and you can try again. If you attach several locked PDFs at once, Bearly unlocks them one at a time. If a file can't be unlocked you'll see "Unable to unlock this PDF."; remove it and attach it again once before you make an unlocked copy. Cancelling removes the file from the message.
 
 ## What Bearly can open and read
 

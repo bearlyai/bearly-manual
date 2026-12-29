@@ -61,6 +61,7 @@ Make a one-page trip summary with the three photos I attached as a header strip 
 - A Page is saved to the chat. To save it into the chat's project, ask for that explicitly; you need write access to the project.
 - In a read-only chat you can view and download Pages but not change them.
 - A Page can save a file it makes, such as a CSV export, only when you select a button in it. For an ordinary export, Bearly shows **Save _file name_?** and the file's size; select **Save** to save it to your device. If the file can run commands when opened, Bearly shows **Download _file name_?** and explains the risk; select **Download** only if you know who made the file and why. Hidden format characters are stripped from the saved name. A file over 25 MB shows **Can't save _file name_** instead. Copying to your clipboard also works only from a click in the Page.
+- Clicking an ordinary `http` or `https` link inside a Page or a published preview opens it in your browser instead of inside the sandboxed frame, unless the Page handles the click itself.
 
 **Combines with:** [Run Python](https://bearly.ai/docs/manual/capabilities/data-and-code.md#run-python), which cleans and aggregates data that Bearly then bakes into the Page; [Charts](https://bearly.ai/docs/manual/capabilities/data-and-code.md#charts) for a quick chart without a full Page; [Visualize](https://bearly.ai/docs/manual/capabilities/data-and-code.md#visualize) to let Bearly choose between a Page and a static visual.
 

@@ -98,7 +98,7 @@ On a phone-sized screen, 480 pixels wide or less, Bearly also asks the AI to kee
 While the model reasons, the line under the answer reads "Thinking", and the reasoning itself is in the answer's **Steps**; see [Work with answers](https://bearly.ai/docs/manual/chat/answers.md#thinking-steps).
 
 **Use it when:** a multi-step problem, math, or code needs more care (raise it), or you want faster replies to simple questions (lower it).
-**Limits:** Your reasoning choice is your own, even in a shared chat. A reasoning level set by your organization or project overrides yours.
+**Limits:** A chat's reasoning choice is shared by everyone in it (the latest change wins), along with the model, language, temperature, and response style. A reasoning level set by your organization or project overrides the chat's.
 
 ## Execution Mode
 
@@ -129,11 +129,13 @@ Approvals work the same way in both modes. When a step needs actions that ask fi
 
 **Limits:**
 - The code can use only Bearly's tools: it reaches the web, your files, and your apps only through the same tools, approvals, and per-reply limits as Classic.
+- Each Code Mode script has a 5-minute wall-time limit. The timer pauses while Bearly waits for your approval or runs a nested job such as Council of Experts or Computer Use.
 - Results Bearly keeps between steps last until the answer ends. The next message starts fresh, apart from what's in the chat.
 - On a device that can't run this kind of code, such as an iPhone or iPad in Lockdown Mode, Code Mode still works, but Bearly looks up and calls tools one at a time.
 - If your organization turns **Code Mode** off, **Execution Mode** shows **Classic** with a lock and can't be changed. You can't change it in a chat you can only read.
 - **Execution Mode** appears in most chats. A chat that doesn't show it uses Classic.
 - Where new chats start in Code Mode, chats you created before that keep **Classic** until you change them, and a device that can't run this kind of code starts new chats in **Classic**.
+- In a shared chat, each person's **Execution Mode**—along with Memories, Web Search, Scholar, Work locally, and connectors (and their read-only limits)—applies only to that person.
 
 **Combines with:** [Ask Bearly to manage your chats](https://bearly.ai/docs/manual/chat/organize.md#ask-bearly-to-manage-your-chats) to read many chats in one step; [Projects](https://bearly.ai/docs/manual/projects.md) to work across a project's chats and files.
 
@@ -151,7 +153,7 @@ Approvals work the same way in both modes. When a step needs actions that ask fi
 I'm preparing a board update. Use plain language, round numbers to one decimal place, and end every answer with the one decision I need to make.
 ```
 
-**Limits:** Project instructions are added to every chat in that project too. An organization or project can lock instructions.
+**Limits:** In a shared chat, instructions set by someone else (or saved before Bearly recorded who wrote them) still reach everyone as outside instructions that shape answers and never authorize sending data or acting on your behalf. Project instructions are added to every chat in that project too. An organization or project can lock instructions.
 
 ## Language
 

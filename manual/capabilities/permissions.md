@@ -15,7 +15,7 @@ When a chat wants to reach outside itself, such as reading a local file, opening
 
 ## Approval cards
 
-A card's title says what Bearly is about to do, such as **Let this chat use this site?** or **Make more images or speech?**. Under it, "Bearly will:" names the kind of action, such as **Change files** or **Spend from your plan**, then the reason. A command or file path shows on the card itself, and **Show details** opens the specifics, such as the site, connector, or tool.
+A card's title says what Bearly is about to do, such as **Let this chat use this site?** or **Make more images or speech?**. Under it, "Bearly will:" names the kind of action, such as **Change files** or **Spend from your plan**, then the reason. A command or file path shows on the card itself, and **Show details** opens the specifics, such as the site, connector, or tool. Local command cards quote and escape the command, working folder, and reason so what's shown matches what runs. On the device running the turn, **Show details** also shows full stdin and environment variable values (up to 20,000 characters each); on another device viewing the same card, **Stdin and env values** reads "Shown only on the device that's running this turn."
 
 The buttons are **Deny**, **Stop** where offered, **Once**, **This chat**, and **Always**:
 
@@ -167,7 +167,9 @@ To turn it off, open the control and select **Ask first**. Bearly stops current 
 
 **Settings** → **Permissions** → **Start new chats in Full access**: "New chats on this device use your enabled tools without asking. Not recommended unless you know what you're doing."
 
-Turning it on asks **Start every new chat in Full access?**, which warns that agents make mistakes and that "instructions hidden in web pages, files, or emails can steer them", and notes it "Applies on this device only. You can switch any chat back to Ask first from Permissions." Select **Turn on**. It doesn't change existing chats, chats where you chose **Ask first**, or routines. If Full access isn't available, the setting says why, for example "Your team administrator turned off Full Access."
+Turning it on asks **Start every new chat in Full access?**, which warns that agents make mistakes and that "instructions hidden in web pages, files, or emails can steer them", and notes it "Applies on this device only. In a chat with other people, Bearly asks you once first. You can switch any chat back to Ask first from Permissions." Select **Turn on**. It doesn't change existing chats, chats where you chose **Ask first**, or routines. If Full access isn't available, the setting says why, for example "Your team administrator turned off Full Access."
+
+In a shared chat—or when someone else joins a chat the default already covered—Full access waits until you choose: Bearly shows "Other people are in this chat, so Full access didn't start by itself." (or "Other people are in this chat now, so Full access is off until you choose.") with **Turn on Full access** and **Keep asking** (in the iOS app, inside the **Permissions** panel). Answering in another window is respected without asking again. On the web, **Start new chats in Full access** waits for a chat's connectors to finish loading and then starts automatically (unless the chat is shared, you already picked for that chat, or you already sent a message).
 
 ## Approvals in a voice call
 
