@@ -35,6 +35,8 @@ Chats live in the left sidebar, grouped by what needs you, pins, projects, and d
 
 Bearly titles each chat automatically from your first message, in the background. If titling fails, it tries again later, and it repairs a chat still named "New Chat" with a number when you open it.
 
+If you reach your Free limit before the title is ready, Bearly gives the chat a temporary title based on your request, leaving out skill mentions.
+
 
 
 1. Select the chat's title at the top of the chat → **Rename**, and type a new one — <kbd>Enter</kbd> saves, <kbd>Esc</kbd> puts back the old title.

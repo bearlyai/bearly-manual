@@ -153,7 +153,7 @@ If your organization blocks it, the pane reads "Your team has disabled audio tra
 
 ### Skills
 
-Manage Skills saved in Bearly (**New skill**, **Import SKILL.md**, edit, or **Delete**) and view Skills shared by your organization on the web, mobile web, and desktop app. Under **Organization skills**, members whose email isn't on an organization's domain can **Turn on** or **Turn off** its skills; if an admin added you directly instead of inviting you, its skills wait until you select **Turn on** on the notice above your skills. In the desktop app, this pane also lists local Skills (**This computer**), lets you copy a local Skill to Bearly (**Use on all your devices**), and offers **Add from this computer** for Skill repositories, Git, URL ZIP, and folders. See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
+Manage Skills saved in Bearly (**New skill**, **Import SKILL.md**, edit, or **Delete**) and view Skills shared by your organization on the web, mobile web, and desktop app. Under **Organization skills**, if no organization manages your account, you can **Turn on** or **Turn off** the skills of each organization you're in; if an admin added you directly instead of inviting you, its skills wait until you select **Turn on** on the notice above your skills. In the desktop app, this pane also lists local Skills (**This computer**), lets you copy a local Skill to Bearly (**Use on all your devices**), and offers **Add from this computer** for Skill repositories, Git, URL ZIP, and folders. See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
 ## Preferences
 

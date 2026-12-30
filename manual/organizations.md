@@ -235,7 +235,7 @@ Otherwise, people whose addresses fall outside your organization's verified doma
 
 
 1. Look for the invitation on the **Organizations** page in Bearly. You may also get an email titled "You're invited to an organization on Bearly". Select **View invitation** in the email to open that page. If an admin cancels and invites you again within 24 hours, check Bearly for the new invitation. You won't get a second email from that organization during that time.
-2. When Bearly opens, a dialog asks **Join _organization_?** with what joining means: "If you join, its members can see your name and email address and share chats and projects with you. Your own chats stay private. You can leave at any time." An admin invitation adds that they could manage its members, billing, and settings. Several invitations show as a list, each with **Decline** and **Join**.
+2. When Bearly opens, a dialog asks **Join _organization_?** with what joining means: "If you join, its members can see your name and email address and share chats and projects with you. Your own chats stay private. You can leave at any time." An admin invitation adds that they could manage its members, billing, and settings. Several invitations show as a list, each with **Decline** and **Join**. On the web, the dialog can still appear when you reconnect if a connection problem interrupted the first check.
 3. Select **Join organization** (or **Join**) to become a member, or **Decline**. Closing the dialog answers nothing: the invitations stay at the top of the **Organizations** page under **Invitations** ("You're only added to the ones you join. You can leave at any time.").
 
 

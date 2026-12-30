@@ -1688,11 +1688,13 @@ Details for each are on [Research](https://bearly.ai/docs/manual/capabilities/re
 
 ## When an answer fails
 
-If the connection to the AI breaks partway through an answer while you're online, Bearly tries again on its own. Text you've already seen can change, because the new attempt replaces it. If the retries don't work, the answer shows an error.
+If the connection to the AI breaks partway through an answer while you're online, Bearly tries again on its own. Text you've already seen can change, because the new attempt replaces it. If the retries don't work, the answer shows an error. If part of the latest answer is still visible, select **Retry** below it to ask the question again. If you added a follow-up with **Send now**, select **Continue** to pick up without repeating it.
+
+If Bearly closes or reloads mid-answer, reopen the chat in the same browser or desktop app. Any text Bearly saved appears above the notice "This answer stopped when Bearly closed or reloaded." On the latest answer, select **Continue** to pick up where it stopped or **Retry** to ask the question again. You also get these choices when an answer reaches its step limit.
 
 If nothing new arrives for 2 minutes, "Still waiting for a reply" appears above the message box. Keep waiting, or select **Stop**, then **Retry** on the stopped answer (or **Continue**, if the stopped reply included a **Send now** follow-up you added while it ran — **Continue** keeps that follow-up and completed tool results).
 
-A failed answer explains what happened when it can, such as "The connection dropped before the reply finished. Try again.", "The model service couldn’t finish this reply. Wait a moment, then try again.", "Bearly couldn’t finish this reply. Try again.", "The model’s response couldn’t be used. Try again.", or, if your organization's policy blocks the chat's model, "Your team’s policy blocks this model. Choose _models_." (naming up to four allowed models on your plan, or "Choose an available model from the model picker."). When a model declines a request on its own, the card reads "_Model_ declined this request." with **Run again** and **Edit message**, and that refusal isn't sent back to the model on later turns. When a provider's content filter stops a reply, the card reads "A content filter stopped this reply." with **Edit message** first and **Run again** second. When Bearly couldn't save your message, **Message not sent** says "Bearly couldn’t save your message. Copy it from the message box, reopen the chat, and try sending it again." When there's no specific message, the answer shows "An error occurred. Please wait and try again." **Get help** next to it opens a support dialog. When Bearly itself failed and you can send the chat, the latest answer shows **Send to support** instead, which sends support a copy of the chat; see [Send a chat to support](https://bearly.ai/docs/manual/privacy-and-security.md#send-a-chat-to-support). If an answer stopped because the page closed or reloaded, or because it reached its step limit, the latest answer also shows **Continue**, which picks up where it stopped, and **Retry**, which asks the question again. A message that can't be displayed shows "Unable to load message."
+A failed answer explains what happened when it can, such as "The connection dropped before the reply finished. Try again.", "The model service couldn’t finish this reply. Wait a moment, then try again.", "Bearly couldn’t finish this reply. Try again.", "The model’s response couldn’t be used. Try again.", or, if your organization's policy blocks the chat's model, "Your team’s policy blocks this model. Choose _models_." (naming up to four allowed models on your plan, or "Choose an available model from the model picker."). When a model declines a request on its own, the card reads "_Model_ declined this request." with **Run again** and **Edit message**, and that refusal isn't sent back to the model on later turns. When a provider's content filter stops a reply, the card reads "A content filter stopped this reply." with **Edit message** first and **Run again** second. When Bearly couldn't save your message, **Message not sent** says "Bearly couldn’t save your message. Copy it from the message box, reopen the chat, and try sending it again." When there's no specific message, the answer shows "An error occurred. Please wait and try again." **Get help** next to it opens a support dialog. When Bearly itself failed and you can send the chat, the latest answer shows **Send to support** instead, which sends support a copy of the chat; see [Send a chat to support](https://bearly.ai/docs/manual/privacy-and-security.md#send-a-chat-to-support). A message that can't be displayed shows "Unable to load message."
 
 In most chats, if the chat itself can't open, the bar at the bottom of the message box says "Couldn't open this chat." or "Waiting for this chat to sync.", with **Retry**; a chat that's waiting to sync opens on its own once it catches up. "This chat has changes from a newer version of Bearly. Update Bearly to keep using it." means this copy of the app is out of date.
 
@@ -1786,6 +1788,8 @@ Chats live in the left sidebar, grouped by what needs you, pins, projects, and d
 ## Name and rename chats
 
 Bearly titles each chat automatically from your first message, in the background. If titling fails, it tries again later, and it repairs a chat still named "New Chat" with a number when you open it.
+
+If you reach your Free limit before the title is ready, Bearly gives the chat a temporary title based on your request, leaving out skill mentions.
 
 
 
@@ -2498,7 +2502,9 @@ For a worked example that ends with a written summary, see [Talk with someone in
 
 ## Read aloud
 
-Under any answer that's all text, select **Read aloud** to hear it. It skips the source markers shown in the answer. It uses a standard voice unless you turn on **Use for Read Aloud** in Voice Studio, which switches Read aloud to the voice, engine, and delivery you picked there.
+Under any answer that's all text, select **Read aloud** to hear it; it skips the source markers shown in the answer and, when the answer has more than one part, reads only the first part that still has text. It uses a standard voice unless you turn on **Use for Read Aloud** in Voice Studio to use your preferred engine and voice; if that engine isn't available, Read aloud uses another one and switches voices if needed. Delivery settings apply only when the engine supports them.
+
+Long answers can take longer to start. Select **Read aloud** again to stop while Bearly prepares the audio or while it plays.
 
 **You need:** any plan. Admin control: **Text to speech**. Your organization's **Model access** policy and **Zero Data Retention only** also decide which voice engines it can use; when none is left, a notice reads **Read Aloud isn't available** with the reason.
 
@@ -2994,7 +3000,7 @@ Best Pick reads expert reviews, store listings, and owner reviews, then recommen
 
 **What you get:** a card with the product photos, price, **View at** the store, when the price was checked (the store's checkout price applies), a short evidence summary from experts and owners, a price-versus-quality chart of everything it weighed, cheaper and pricier alternatives, **Why this one**, **What owners say**, **How Bearly chose**, and its sources. **How Bearly chose** says how many products and expert reviews Bearly weighed, what each publication said about the pick, and why up to four alternatives lost. When owners rated the pick but Bearly couldn't read their reviews, **What owners say** reads "Couldn't read owner reviews." and links the store where most owners rated it. **Check current price** re-checks a stale price.
 
-**Limits:** a pick stops after 90 seconds. The country comes from what you say, then the chat's last pick, then your device's time zone, then the United States. Prices stay in that country's currency and are never converted; thin store data shows **Limited store coverage in** and the country. Best Pick doesn't pick medications, supplements, infant car seats, or firearms, and doesn't cover services, travel, cars, homes, or used items. It recommends; it doesn't buy.
+**Limits:** a pick stops after 90 seconds. If Bearly can recommend a product with the information it has, the card shows which price checks timed out; select **Try again** to check them again, and if it still shows no price, check it against your budget before buying. If the run itself timed out or hit an error before finishing, **Try again** retries it; if nothing qualifies, loosen a requirement instead. The country comes from what you say, then the chat's last pick, then your device's time zone, then the United States. Prices stay in that country's currency and are never converted; thin store data shows **Limited store coverage in** and the country. Best Pick doesn't pick medications, supplements, infant car seats, or firearms, and doesn't cover services, travel, cars, homes, or used items. It recommends; it doesn't buy.
 
 **Runs in:** every app platform. Routines: no. Council experts: no.
 
@@ -6171,7 +6177,7 @@ A skill is a reusable set of instructions—and optional supporting text files�
 You can save skills directly in your Bearly account so they work across the web (desktop and mobile browsers) and the desktop app, or install local skills with scripts in the desktop app.
 
 **Use it when:** you want the same method every time, such as a weekly update format, a review checklist, a house style guide, or a workflow your organization shares.
-**You need:** any Bearly plan (including Free) on the web, mobile web, or desktop app for skills saved in Bearly; the desktop app to install local skills from repositories or folders and run scripts; your organization allows **Skills** (and **Add Skills** to create, edit, or import your own). Organization skills require Bearly Platform and **Policies** → **Access** → **Organization skills** to be on. Built-in skills work on every platform.
+**You need:** any Bearly plan to save skills. To use them on Free, you need a personal or school email; with a work email, upgrade first. Skills saved in Bearly work on the web, mobile web, and desktop app; installing local skills from repositories or folders and running scripts needs the desktop app. Your organization allows **Skills** (and **Add Skills** to create, edit, or import your own). Organization skills require Bearly Platform and **Policies** → **Access** → **Organization skills** to be on. Built-in skills work on every platform.
 
 ### Built-in skills
 
@@ -6185,11 +6191,13 @@ You can save skills directly in your Bearly account so they work across the web 
 1. Open a chat on the web, mobile web, or desktop app, select the sliders icon beside the message box, and choose **Chat Settings** → **Skills**.
 2. Select **New skill** to write one directly, or **Import SKILL.md** to upload a Markdown skill file.
 3. Enter **Name** (lowercase letters, numbers, and single hyphens, such as `weekly-report`; fixed after the first save), **When to use it** (one line), and **Instructions**, then select **Save skill**.
-4. The skill appears under **Yours** and is ready in chats and routines across the web, mobile web, and desktop app.
+4. The skill appears under **Yours** and is ready in chats on the web, mobile web, and desktop app. To use it in a [routine](https://bearly.ai/docs/manual/capabilities/routines.md#tools-and-skills), select it under that routine's **Tools**. Routines need Pro or higher and run in the desktop app while it's open.
 
 
 
-Skills published by your organization in **Bearly Platform** → **Shared resources** appear in the same list with your organization's name and open read-only. If your email address isn't on an organization's email domain, you decide whether its skills reach you: they're on if you created the organization or accepted its invitation, and wait if an admin added you directly. When an organization you didn't join by invitation shares skills, a notice above your skills ("_Organization_ shares _N_ skills with you" / "Organization created by _admin email_") offers **Turn on** so you can allow them only if you know the organization. You can turn any outside-domain organization's skills off or back on anytime under **Organization skills**. See [Share skills with your organization](https://bearly.ai/docs/manual/platform.md#share-skills-with-your-organization).
+If you save a skill on another device or browser tab, return to the open **Skills** list to see the change.
+
+Skills published by your organization in **Bearly Platform** → **Shared resources** appear in the same list with your organization's name and open read-only. If an organization manages your account, you get only its skills. Otherwise, you decide whether an organization's skills reach you: they're on if you created the organization or accepted its invitation, and wait if an admin added you directly. When an organization you didn't join by invitation shares skills, a notice above your skills ("_Organization_ shares _N_ skills with you" / "Organization created by _admin email_") offers **Turn on** so you can allow them only if you know the organization. You can turn any outside-domain organization's skills off or back on anytime under **Organization skills**. See [Share skills with your organization](https://bearly.ai/docs/manual/platform.md#share-skills-with-your-organization).
 
 ### Install local skills and copy them to Bearly (desktop app)
 
@@ -6222,16 +6230,16 @@ Your organization can also turn off **Skill scripts** separately from **Work loc
 A scannable Friday update under 300 words, formatted the same way every week from web, desktop, or mobile web.
 
 **Why it works:** a skill saved in Bearly travels with your account, so you import `SKILL.md` once and invoke it with `@` on any browser without installing the desktop app.
-**You need:** any Bearly plan on the web, mobile web, or desktop app; your organization allows **Skills** and **Add Skills**.
+**You need:** Free with a personal or school email, or any paid plan; the web, mobile web, or desktop app; your organization allows **Skills** and **Add Skills**.
 
 
 
 1. Open a chat → sliders icon → **Chat Settings** → **Skills**, select **New skill** (or **Import SKILL.md**), name it `weekly-report`, set **When to use it** to `Turn rough weekly notes into a crisp Friday leadership update with outcomes, metrics, risks, and next week's priorities.`, paste your update structure into **Instructions**, and select **Save skill**.
 2. Start a new chat on the web or your phone's browser.
-3. Type `@weekly-report`, pick the skill from the list, and paste your raw notes:
+3. Type `@weekly-report`, pick the skill from the list, and paste your raw notes after it:
 
    ```text
-   @weekly-report Turn these notes into this week's leadership update:
+   Turn these notes into this week's leadership update:
    - Checkout retry logic shipped Tuesday; failed card recoveries rose from 18% to 31%.
    - Fixed mobile Safari cart reset after sign-in redirect.
    - 3 of 4 mid-market prospects asked for ACH invoicing; finance needs to decide by Monday.
@@ -6240,7 +6248,7 @@ A scannable Friday update under 300 words, formatted the same way every week fro
 
 
 
-**Swap in:** a `brand-voice` skill published by an admin in **Bearly Platform** → **Shared resources** so the whole team applies the same editorial rules; `/share` afterward to publish the update as a Page; a [routine](https://bearly.ai/docs/manual/capabilities/routines.md#tools-and-skills) to run the skill on a schedule.
+**Swap in:** a `brand-voice` skill published by an admin in **Bearly Platform** → **Shared resources** so the whole team applies the same editorial rules; `/share` afterward to turn the update into a Page; on Pro or higher, a [routine](https://bearly.ai/docs/manual/capabilities/routines.md#tools-and-skills) to run the skill on a schedule in the desktop app, if the routine can get each week's notes itself, such as from a connector.
 **If it stalls:** if `@weekly-report` does not appear, confirm the skill is saved under **Chat Settings** → **Skills** and that you are not inside an organization chat app (where personal skills are off).
 
 ### Get a weekly issue digest by email
@@ -7153,7 +7161,7 @@ Details: [Research](https://bearly.ai/docs/manual/capabilities/research.md).
 | **Deep Research** `/deep-research` | A text question, then a plan you review and can edit | A cited report with sources and figures, a PDF in the chat, the PDF by email, and in most chats (for a very long report) the full text as a chat file | Analyst (Standard), Research (Ultra). When your organization requires Zero Data Retention only, Bearly's own research runs instead, still on Analyst, with no plan to review, tiers, PDF, or email | All | Only through a routine's Deep Research plugin, and not when your organization requires Zero Data Retention only | No |
 | **Scholar** `/scholar` | A question about research literature | An answer with superscript citations, a paper-results card, and open-access PDF links when they exist | Any | All | Yes | Yes |
 | **Council of Experts** `/council` (listed as Ask Experts) | One self-contained question that names any files it should use | Answers from 2 to 5 models side by side, then one combined reply | Pro | All | No | — |
-| **Best Pick** `/bestpick` | A shopping question, such as the best stick vacuum for pet hair under a price | A card with one product to buy, a store link, the evidence, and follow-up chips | Pro | All | No | No |
+| **Best Pick** `/bestpick` | A shopping question, such as the best stick vacuum for pet hair under a price | A card with one product to buy, the evidence, follow-up chips, and a store link when Bearly has a price | Pro | All | No | No |
 | **People Search** `/people-search`, `/find-people`, `/work-emails`, `/lead-enrichment` | A named person plus one detail, a description of the people you want, names with a company domain, or known profiles | A candidate card, then a cited brief; lists and email lookups as tables in the reply | Analyst | All | No | No |
 | **Recall** `/recall` | A mention of earlier work or a past decision | Matching excerpts from your past chats | Any | All | No | No |
 | **Maps** `/maps` | Places, an area, or a route | A place or route card on the final answer; gas prices and EV charger availability in the reply when you ask | Any | All | No | No |
@@ -8921,7 +8929,7 @@ You get one product recommendation backed by expert and owner reviews, refine it
 - **A text for the email:** ask "Text me the pick."
 - **A different country:** "Show me stores in the UK instead." Bearly searches again in that country's currency, so say your budget again in it.
 
-**If it stalls:** A pick stops after about 90 seconds; select **Try again**. "Limited store coverage" means Bearly has less store data for that country, so it checks fewer stores there. Best Pick doesn't cover medications, supplements, infant car seats, firearms, services, travel, cars, homes, or used items.
+**If it stalls:** A pick stops after about 90 seconds; select **Try again**. If your pick has no confirmed price, select **Try again** to check it before you email it or compare costs; if it's still unpriced, check it against your budget before buying. When nothing is worth recommending, loosen a requirement instead of retrying. "Limited store coverage" means Bearly has less store data for that country, so it checks fewer stores there. Best Pick doesn't cover medications, supplements, infant car seats, firearms, services, travel, cars, homes, or used items.
 
 ## Plan a day in a new city as a Page you can carry
 
@@ -9541,7 +9549,7 @@ Select a project in the sidebar to open its page. It opens on the **Chats** tab.
 
 In the sidebar, each project has one row. The arrow at the end of the row (**Show chats** or **Hide chats**) shows or hides its chats under it, pinned chats first. Opening a project, or a chat in it, unfolds it. Chats you archived individually don't appear there. While a project's chats are hidden, a mark on its row tells you a chat in it is working, waiting for your approval, or unread. A people icon after the name marks a shared project; hover it to see with how many people. Select the **Projects** heading to fold the whole section; it then reads, for example, "4 projects". The heading has **New project**, and **Collapse all projects** once any project is expanded.
 
-The project's **…** menu in the sidebar offers **Pin** or **Unpin**, **Move to folder**, **Rename** (owners), **Archive** or **Unarchive**, and **Delete** (owners). An archived project shows **Delete · unarchive first**.
+The project's **…** menu in the sidebar offers **Pin** or **Unpin**, **Move to folder**, **Rename** (owners), **Archive** or **Unarchive**, and **Delete** (owners). In a project somebody else owns, **Archive** is called **Remove from my list**. An archived project shows **Delete · unarchive first**.
 
 **Pin** moves the project from **Projects** to **Pinned**, above it, so it stays in view when **Projects** is folded. **Move to folder** puts the project in one of your folders or in a **New folder**, and **Take out of folder** moves it back. Folders sit at the top of **Projects**, sorted by name, and fold on their own. Pins and folders are yours alone: people you share the project with don't see them. See [Pin chats and projects](https://bearly.ai/docs/manual/chat/organize.md#pin-chats-and-projects) and [Group projects into folders](https://bearly.ai/docs/manual/chat/organize.md#group-projects-into-folders).
 
@@ -9705,6 +9713,8 @@ A project password adds a lock to the project's files and settings. While the pr
 ## Archive or delete a project
 
 **Archive** hides a project from the sidebar without deleting anything. Archived items are listed under **Archives** at the bottom of the sidebar, where you can open the project's chats or select **Unarchive**.
+
+**Remove from my list** is the same action for a project that somebody shared with you. It takes the project off your list only: everyone else still has it, and you keep your access. Select **Undo** in the note that follows, or **Unarchive** in **Archives**, to bring it back.
 
 **Delete** (owners only) asks you to confirm **Delete Project**: "This action cannot be undone. The project and its settings will be permanently deleted." The **Also delete all chats in this project** switch decides what happens to the chats:
 
@@ -10028,7 +10038,7 @@ Otherwise, people whose addresses fall outside your organization's verified doma
 
 
 1. Look for the invitation on the **Organizations** page in Bearly. You may also get an email titled "You're invited to an organization on Bearly". Select **View invitation** in the email to open that page. If an admin cancels and invites you again within 24 hours, check Bearly for the new invitation. You won't get a second email from that organization during that time.
-2. When Bearly opens, a dialog asks **Join _organization_?** with what joining means: "If you join, its members can see your name and email address and share chats and projects with you. Your own chats stay private. You can leave at any time." An admin invitation adds that they could manage its members, billing, and settings. Several invitations show as a list, each with **Decline** and **Join**.
+2. When Bearly opens, a dialog asks **Join _organization_?** with what joining means: "If you join, its members can see your name and email address and share chats and projects with you. Your own chats stay private. You can leave at any time." An admin invitation adds that they could manage its members, billing, and settings. Several invitations show as a list, each with **Decline** and **Join**. On the web, the dialog can still appear when you reconnect if a connection problem interrupted the first check.
 3. Select **Join organization** (or **Join**) to become a member, or **Decline**. Closing the dialog answers nothing: the invitations stay at the top of the **Organizations** page under **Invitations** ("You're only added to the ones you join. You can leave at any time.").
 
 
@@ -10379,7 +10389,7 @@ The switches set your default policy. The same two controls appear in the policy
 
 ## Share skills with your organization
 
-Organization admins write a skill once under **Shared resources** → **Organization skills**, choose who gets it, and publish it. Members then use it in their chats and routines alongside their own skills.
+Organization admins write a skill once under **Shared resources** → **Organization skills**, choose who gets it, and publish it. Members then use it in their chats alongside their own skills.
 
 **Use it when:** several people should follow the same instructions, such as a brand voice, a report format, or a review checklist.
 
@@ -10389,16 +10399,16 @@ Organization admins write a skill once under **Shared resources** → **Organiza
 
 1. **Shared resources** → **Organization skills** → **New skill**. Enter a **Name** (lowercase letters, numbers, and single hyphens; it can't change later), **When to use it** (the agent reads it to decide when to load the skill), and **Instructions**, then **Save draft**.
 2. Under **Who gets it**, choose **Everyone** or **Specific groups**, then **Save who gets it**.
-3. Select **Publish**. Members you chose get it right away.
+3. Select **Publish**. **What you get** below says which members have to turn on your organization's skills first.
 4. To change it, select **Edit** and save. That makes a new version, and members keep the published one until you publish the new one. Under **Versions**, **Publish this version** restores an earlier one.
 
 
 
-**What you get:** members see the skill in **Chat Settings** → **Skills** under your organization's name, read-only, and can type `@` and its name or let the agent load it. **Everyone** covers members on the organization's email domain, members who joined by accepting an invitation, and the admin who created the organization; a member an admin added directly whose address isn't on the domain doesn't receive organization skills until they select **Turn on** in **Chat Settings** → **Skills**, and any member outside the domain can turn them off or on there under **Organization skills**. **Usage** on the skill's page shows its loads over the last 30 days, as totals. Publishing, restoring, withdrawing, deleting, and changing who gets a skill appear in the **Audit log**. Deleting an organization skill removes all of its versions.
+**What you get:** members see the skill in **Chat Settings** → **Skills** under your organization's name, read-only, and can type `@` and its name or let the agent load it. **Everyone** covers members on the organization's email domain, members who joined by accepting an invitation, and the admin who created the organization. A member whose account another organization manages gets only that organization's skills, with no switch for yours. Otherwise, a member an admin added directly whose address isn't on the domain doesn't receive organization skills until they select **Turn on** in **Chat Settings** → **Skills**, and members outside the domain can turn them off or on there under **Organization skills**. **Usage** on the skill's page shows its loads over the last 30 days, as totals. Publishing, restoring, withdrawing, deleting, and changing who gets a skill appear in the **Audit log**. Deleting an organization skill removes all of its versions.
 
-**Limits:** a version that contains a key or token, hidden characters, a download piped into a shell, or scripts can't be published. Organization skills don't run scripts. They work on the web, in phone browsers, and in the desktop app. Turning **Organization skills** off in **Access** stops every published skill for members right away, and nothing is deleted. Until an admin switches it, it follows the default policy's **Feature access**: on with **Enabled by default**, off with **Disabled by default**.
+**Limits:** a version can't be published if Bearly finds a key or token, hidden characters, a download piped into a shell, or scripts in it. The check doesn't catch every secret, so keep passwords and keys out of skills. Organization skills don't run scripts. They work on the web, in phone browsers, and in the desktop app. Turning **Organization skills** off in **Access** stops every published skill for members right away, and nothing is deleted. Until an admin switches it, it follows the default policy's **Feature access**: on with **Enabled by default**, off with **Disabled by default**.
 
-**Combines with:** [Groups](https://bearly.ai/docs/manual/organizations.md#groups) to give a skill to one team first; the policy's **Skills** and **Add Skills** controls, which govern members' own skills, not the organization's (see [Policy control catalog](https://bearly.ai/docs/manual/organizations.md#skills)); [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), whose skill picker lists them.
+**Combines with:** [Groups](https://bearly.ai/docs/manual/organizations.md#groups) to give a skill to one team first; the policy's **Skills** and **Add Skills** controls, which govern members' own skills, not the organization's (see [Policy control catalog](https://bearly.ai/docs/manual/organizations.md#skills)); [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), whose skill picker lists them. Routines need Pro or higher and run in the desktop app while it's open.
 
 For every step and its messages, see [Share skills with your organization](https://bearly.ai/docs/platform/skill-stores.md).
 
@@ -11167,7 +11177,7 @@ If your organization blocks it, the pane reads "Your team has disabled audio tra
 
 ### Skills
 
-Manage Skills saved in Bearly (**New skill**, **Import SKILL.md**, edit, or **Delete**) and view Skills shared by your organization on the web, mobile web, and desktop app. Under **Organization skills**, members whose email isn't on an organization's domain can **Turn on** or **Turn off** its skills; if an admin added you directly instead of inviting you, its skills wait until you select **Turn on** on the notice above your skills. In the desktop app, this pane also lists local Skills (**This computer**), lets you copy a local Skill to Bearly (**Use on all your devices**), and offers **Add from this computer** for Skill repositories, Git, URL ZIP, and folders. See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
+Manage Skills saved in Bearly (**New skill**, **Import SKILL.md**, edit, or **Delete**) and view Skills shared by your organization on the web, mobile web, and desktop app. Under **Organization skills**, if no organization manages your account, you can **Turn on** or **Turn off** the skills of each organization you're in; if an admin added you directly instead of inviting you, its skills wait until you select **Turn on** on the notice above your skills. In the desktop app, this pane also lists local Skills (**This computer**), lets you copy a local Skill to Bearly (**Use on all your devices**), and offers **Add from this computer** for Skill repositories, Git, URL ZIP, and folders. See [Connectors and Skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
 ## Preferences
 
@@ -11590,7 +11600,7 @@ Your editor's AI assistant, or any tool that accepts a custom base URL, running 
 
 
 1. Create a key under **Developers** → **API keys**.
-2. In the tool's model settings, set the base URL to `https://api.bearly.ai/v1` for Chat Completions or Responses, or `https://api.bearly.ai` for Messages, and paste the key. For Claude Code, Codex, or OpenCode, follow its own page instead: [Claude Code](https://bearly.ai/docs/api-access/claude-code.md) runs only Claude models, [Codex](https://bearly.ai/docs/api-access/codex.md) only models that support Responses, and [OpenCode](https://bearly.ai/docs/api-access/opencode.md) needs one provider for each format.
+2. In the tool's model settings, set the base URL to `https://api.bearly.ai/v1` for Chat Completions or Responses, or `https://api.bearly.ai` for Messages, and paste the key. For Claude Code, Codex, or OpenCode, follow its own page instead: [Claude Code](https://bearly.ai/docs/api-access/claude-code.md) runs only Claude models, [Codex](https://bearly.ai/docs/api-access/codex.md) only models that support Responses, and [OpenCode](https://bearly.ai/docs/api-access/opencode.md) needs one provider for each format. For Claude Opus 5.5 in OpenCode, add `claude-opus-5-5` to `bearly-claude` and leave thinking on its default setting.
 3. Set the model to `bearly-pro`, or pick one from `GET https://api.bearly.ai/v1/models` that supports the tool's format.
 4. Send a test prompt and check **Settings** → **Usage** for the request (paid plans).
 
@@ -11673,6 +11683,7 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | "The connection dropped before the reply finished. Try again.", "The model service couldn’t finish this reply. Wait a moment, then try again.", "Bearly couldn’t finish this reply. Try again.", or "The model’s response couldn’t be used. Try again." | The connection, model service, or response failed before the reply finished | Wait a moment and select **Retry**, or rerun on another model from the **Rerun** menu |
 | "A content filter stopped this reply." or "_Model_ declined this request." | A provider's content filter stopped the reply, or the model itself declined the request | Select **Edit message** to rephrase your prompt, or **Run again** (or try another model from the **Rerun** menu). A model's own refusal isn't sent back on later turns |
 | "Image from _hostname_ not shown: this address isn't in your messages or anything Bearly read." | Bearly holds remote images in replies whose exact address hasn't appeared in your messages, a search result, or a page it read | Select **Show** if you recognize and trust the site |
+| "Something went wrong" when opening a chat | The chat page could not finish loading | If the page failed to download, Bearly can try again when you return to its window or reconnect. If the error stays, select **Reload**, then open the chat again |
 | "Unable to load message." | That message couldn't be shown | Open the command menu (<kbd>⌘</kbd> <kbd>K</kbd> or <kbd>Ctrl</kbd> <kbd>K</kbd>) and choose **Refresh Chat** |
 | "Queue paused — the last message failed." | Bearly stops the queue instead of sending into an error | Deal with the failed message, then select **Send now** on the next waiting one. The queue also restarts after a later answer finishes cleanly |
 | "Queue paused — usage limit reached." | You hit a usage limit | Wait for the reset or add credits (see [Usage limits and credits](#usage-limits-and-credits)), then select **Send now** |

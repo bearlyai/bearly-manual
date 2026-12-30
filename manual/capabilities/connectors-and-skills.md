@@ -191,7 +191,7 @@ A skill is a reusable set of instructions—and optional supporting text files�
 You can save skills directly in your Bearly account so they work across the web (desktop and mobile browsers) and the desktop app, or install local skills with scripts in the desktop app.
 
 **Use it when:** you want the same method every time, such as a weekly update format, a review checklist, a house style guide, or a workflow your organization shares.
-**You need:** any Bearly plan (including Free) on the web, mobile web, or desktop app for skills saved in Bearly; the desktop app to install local skills from repositories or folders and run scripts; your organization allows **Skills** (and **Add Skills** to create, edit, or import your own). Organization skills require Bearly Platform and **Policies** → **Access** → **Organization skills** to be on. Built-in skills work on every platform.
+**You need:** any Bearly plan to save skills. To use them on Free, you need a personal or school email; with a work email, upgrade first. Skills saved in Bearly work on the web, mobile web, and desktop app; installing local skills from repositories or folders and running scripts needs the desktop app. Your organization allows **Skills** (and **Add Skills** to create, edit, or import your own). Organization skills require Bearly Platform and **Policies** → **Access** → **Organization skills** to be on. Built-in skills work on every platform.
 
 ### Built-in skills
 
@@ -205,11 +205,13 @@ You can save skills directly in your Bearly account so they work across the web 
 1. Open a chat on the web, mobile web, or desktop app, select the sliders icon beside the message box, and choose **Chat Settings** → **Skills**.
 2. Select **New skill** to write one directly, or **Import SKILL.md** to upload a Markdown skill file.
 3. Enter **Name** (lowercase letters, numbers, and single hyphens, such as `weekly-report`; fixed after the first save), **When to use it** (one line), and **Instructions**, then select **Save skill**.
-4. The skill appears under **Yours** and is ready in chats and routines across the web, mobile web, and desktop app.
+4. The skill appears under **Yours** and is ready in chats on the web, mobile web, and desktop app. To use it in a [routine](https://bearly.ai/docs/manual/capabilities/routines.md#tools-and-skills), select it under that routine's **Tools**. Routines need Pro or higher and run in the desktop app while it's open.
 
 
 
-Skills published by your organization in **Bearly Platform** → **Shared resources** appear in the same list with your organization's name and open read-only. If your email address isn't on an organization's email domain, you decide whether its skills reach you: they're on if you created the organization or accepted its invitation, and wait if an admin added you directly. When an organization you didn't join by invitation shares skills, a notice above your skills ("_Organization_ shares _N_ skills with you" / "Organization created by _admin email_") offers **Turn on** so you can allow them only if you know the organization. You can turn any outside-domain organization's skills off or back on anytime under **Organization skills**. See [Share skills with your organization](https://bearly.ai/docs/manual/platform.md#share-skills-with-your-organization).
+If you save a skill on another device or browser tab, return to the open **Skills** list to see the change.
+
+Skills published by your organization in **Bearly Platform** → **Shared resources** appear in the same list with your organization's name and open read-only. If an organization manages your account, you get only its skills. Otherwise, you decide whether an organization's skills reach you: they're on if you created the organization or accepted its invitation, and wait if an admin added you directly. When an organization you didn't join by invitation shares skills, a notice above your skills ("_Organization_ shares _N_ skills with you" / "Organization created by _admin email_") offers **Turn on** so you can allow them only if you know the organization. You can turn any outside-domain organization's skills off or back on anytime under **Organization skills**. See [Share skills with your organization](https://bearly.ai/docs/manual/platform.md#share-skills-with-your-organization).
 
 ### Install local skills and copy them to Bearly (desktop app)
 
@@ -242,16 +244,16 @@ Your organization can also turn off **Skill scripts** separately from **Work loc
 A scannable Friday update under 300 words, formatted the same way every week from web, desktop, or mobile web.
 
 **Why it works:** a skill saved in Bearly travels with your account, so you import `SKILL.md` once and invoke it with `@` on any browser without installing the desktop app.
-**You need:** any Bearly plan on the web, mobile web, or desktop app; your organization allows **Skills** and **Add Skills**.
+**You need:** Free with a personal or school email, or any paid plan; the web, mobile web, or desktop app; your organization allows **Skills** and **Add Skills**.
 
 
 
 1. Open a chat → sliders icon → **Chat Settings** → **Skills**, select **New skill** (or **Import SKILL.md**), name it `weekly-report`, set **When to use it** to `Turn rough weekly notes into a crisp Friday leadership update with outcomes, metrics, risks, and next week's priorities.`, paste your update structure into **Instructions**, and select **Save skill**.
 2. Start a new chat on the web or your phone's browser.
-3. Type `@weekly-report`, pick the skill from the list, and paste your raw notes:
+3. Type `@weekly-report`, pick the skill from the list, and paste your raw notes after it:
 
    ```text
-   @weekly-report Turn these notes into this week's leadership update:
+   Turn these notes into this week's leadership update:
    - Checkout retry logic shipped Tuesday; failed card recoveries rose from 18% to 31%.
    - Fixed mobile Safari cart reset after sign-in redirect.
    - 3 of 4 mid-market prospects asked for ACH invoicing; finance needs to decide by Monday.
@@ -260,7 +262,7 @@ A scannable Friday update under 300 words, formatted the same way every week fro
 
 
 
-**Swap in:** a `brand-voice` skill published by an admin in **Bearly Platform** → **Shared resources** so the whole team applies the same editorial rules; `/share` afterward to publish the update as a Page; a [routine](https://bearly.ai/docs/manual/capabilities/routines.md#tools-and-skills) to run the skill on a schedule.
+**Swap in:** a `brand-voice` skill published by an admin in **Bearly Platform** → **Shared resources** so the whole team applies the same editorial rules; `/share` afterward to turn the update into a Page; on Pro or higher, a [routine](https://bearly.ai/docs/manual/capabilities/routines.md#tools-and-skills) to run the skill on a schedule in the desktop app, if the routine can get each week's notes itself, such as from a connector.
 **If it stalls:** if `@weekly-report` does not appear, confirm the skill is saved under **Chat Settings** → **Skills** and that you are not inside an organization chat app (where personal skills are off).
 
 ### Get a weekly issue digest by email

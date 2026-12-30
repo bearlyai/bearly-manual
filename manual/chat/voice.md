@@ -184,7 +184,9 @@ For a worked example that ends with a written summary, see [Talk with someone in
 
 ## Read aloud
 
-Under any answer that's all text, select **Read aloud** to hear it. It skips the source markers shown in the answer. It uses a standard voice unless you turn on **Use for Read Aloud** in Voice Studio, which switches Read aloud to the voice, engine, and delivery you picked there.
+Under any answer that's all text, select **Read aloud** to hear it; it skips the source markers shown in the answer and, when the answer has more than one part, reads only the first part that still has text. It uses a standard voice unless you turn on **Use for Read Aloud** in Voice Studio to use your preferred engine and voice; if that engine isn't available, Read aloud uses another one and switches voices if needed. Delivery settings apply only when the engine supports them.
+
+Long answers can take longer to start. Select **Read aloud** again to stop while Bearly prepares the audio or while it plays.
 
 **You need:** any plan. Admin control: **Text to speech**. Your organization's **Model access** policy and **Zero Data Retention only** also decide which voice engines it can use; when none is left, a notice reads **Read Aloud isn't available** with the reason.
 

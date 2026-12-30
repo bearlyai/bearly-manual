@@ -101,7 +101,7 @@ You get one product recommendation backed by expert and owner reviews, refine it
 - **A text for the email:** ask "Text me the pick."
 - **A different country:** "Show me stores in the UK instead." Bearly searches again in that country's currency, so say your budget again in it.
 
-**If it stalls:** A pick stops after about 90 seconds; select **Try again**. "Limited store coverage" means Bearly has less store data for that country, so it checks fewer stores there. Best Pick doesn't cover medications, supplements, infant car seats, firearms, services, travel, cars, homes, or used items.
+**If it stalls:** A pick stops after about 90 seconds; select **Try again**. If your pick has no confirmed price, select **Try again** to check it before you email it or compare costs; if it's still unpriced, check it against your budget before buying. When nothing is worth recommending, loosen a requirement instead of retrying. "Limited store coverage" means Bearly has less store data for that country, so it checks fewer stores there. Best Pick doesn't cover medications, supplements, infant car seats, firearms, services, travel, cars, homes, or used items.
 
 ## Plan a day in a new city as a Page you can carry
 

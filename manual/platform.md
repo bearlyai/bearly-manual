@@ -78,7 +78,7 @@ The switches set your default policy. The same two controls appear in the policy
 
 ## Share skills with your organization
 
-Organization admins write a skill once under **Shared resources** → **Organization skills**, choose who gets it, and publish it. Members then use it in their chats and routines alongside their own skills.
+Organization admins write a skill once under **Shared resources** → **Organization skills**, choose who gets it, and publish it. Members then use it in their chats alongside their own skills.
 
 **Use it when:** several people should follow the same instructions, such as a brand voice, a report format, or a review checklist.
 
@@ -88,16 +88,16 @@ Organization admins write a skill once under **Shared resources** → **Organiza
 
 1. **Shared resources** → **Organization skills** → **New skill**. Enter a **Name** (lowercase letters, numbers, and single hyphens; it can't change later), **When to use it** (the agent reads it to decide when to load the skill), and **Instructions**, then **Save draft**.
 2. Under **Who gets it**, choose **Everyone** or **Specific groups**, then **Save who gets it**.
-3. Select **Publish**. Members you chose get it right away.
+3. Select **Publish**. **What you get** below says which members have to turn on your organization's skills first.
 4. To change it, select **Edit** and save. That makes a new version, and members keep the published one until you publish the new one. Under **Versions**, **Publish this version** restores an earlier one.
 
 
 
-**What you get:** members see the skill in **Chat Settings** → **Skills** under your organization's name, read-only, and can type `@` and its name or let the agent load it. **Everyone** covers members on the organization's email domain, members who joined by accepting an invitation, and the admin who created the organization; a member an admin added directly whose address isn't on the domain doesn't receive organization skills until they select **Turn on** in **Chat Settings** → **Skills**, and any member outside the domain can turn them off or on there under **Organization skills**. **Usage** on the skill's page shows its loads over the last 30 days, as totals. Publishing, restoring, withdrawing, deleting, and changing who gets a skill appear in the **Audit log**. Deleting an organization skill removes all of its versions.
+**What you get:** members see the skill in **Chat Settings** → **Skills** under your organization's name, read-only, and can type `@` and its name or let the agent load it. **Everyone** covers members on the organization's email domain, members who joined by accepting an invitation, and the admin who created the organization. A member whose account another organization manages gets only that organization's skills, with no switch for yours. Otherwise, a member an admin added directly whose address isn't on the domain doesn't receive organization skills until they select **Turn on** in **Chat Settings** → **Skills**, and members outside the domain can turn them off or on there under **Organization skills**. **Usage** on the skill's page shows its loads over the last 30 days, as totals. Publishing, restoring, withdrawing, deleting, and changing who gets a skill appear in the **Audit log**. Deleting an organization skill removes all of its versions.
 
-**Limits:** a version that contains a key or token, hidden characters, a download piped into a shell, or scripts can't be published. Organization skills don't run scripts. They work on the web, in phone browsers, and in the desktop app. Turning **Organization skills** off in **Access** stops every published skill for members right away, and nothing is deleted. Until an admin switches it, it follows the default policy's **Feature access**: on with **Enabled by default**, off with **Disabled by default**.
+**Limits:** a version can't be published if Bearly finds a key or token, hidden characters, a download piped into a shell, or scripts in it. The check doesn't catch every secret, so keep passwords and keys out of skills. Organization skills don't run scripts. They work on the web, in phone browsers, and in the desktop app. Turning **Organization skills** off in **Access** stops every published skill for members right away, and nothing is deleted. Until an admin switches it, it follows the default policy's **Feature access**: on with **Enabled by default**, off with **Disabled by default**.
 
-**Combines with:** [Groups](https://bearly.ai/docs/manual/organizations.md#groups) to give a skill to one team first; the policy's **Skills** and **Add Skills** controls, which govern members' own skills, not the organization's (see [Policy control catalog](https://bearly.ai/docs/manual/organizations.md#skills)); [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), whose skill picker lists them.
+**Combines with:** [Groups](https://bearly.ai/docs/manual/organizations.md#groups) to give a skill to one team first; the policy's **Skills** and **Add Skills** controls, which govern members' own skills, not the organization's (see [Policy control catalog](https://bearly.ai/docs/manual/organizations.md#skills)); [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), whose skill picker lists them. Routines need Pro or higher and run in the desktop app while it's open.
 
 For every step and its messages, see [Share skills with your organization](https://bearly.ai/docs/platform/skill-stores.md).
 
