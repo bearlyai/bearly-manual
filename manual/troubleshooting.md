@@ -430,7 +430,8 @@ See [Projects](https://bearly.ai/docs/manual/projects.md).
 
 | You see | Why | What to do |
 |---|---|---|
-| Only an email field on the sign-in screen in the iOS app | The iOS app signs in with an emailed code only | Enter your email, then the code |
+| The Loading page says “Your organization allows Bearly only on its own network. Connect to it, then reload.” | Your organization requires you to use its network to open Bearly | Connect to your organization’s network, then select **Reload** |
+| Only an email field on the sign-in screen in the earlier web-based iOS app | The earlier app signs in with an emailed code only | Enter your email, then the code |
 | "Codewords invalid. Make sure you typed them in correctly." | The three-word code didn't match | Paste or type the three words exactly as emailed |
 | "This code has expired. Send another code below, …" | A code works for 30 minutes after it's sent | Select **Send another code** and use the code from the newest email, or sign in with Microsoft or Google where they're offered |
 | "Too many sign-in attempts. Wait a few minutes and try again." | Too many wrong codes were entered in a short time | Wait a few minutes, then enter the code again |

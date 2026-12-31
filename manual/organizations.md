@@ -148,7 +148,9 @@ Turn on **Zero Data Retention only** to hold everyone on your managed domain to 
 Under the switch, "Not available while this is on:" lists what members lose:
 
 - Chat models without a Zero Data Retention version. For example, on November 23, 2026, this read "Chat models: Fable 5.2, Muse Spark 1.3, Muse Ember, Gemini 4 Carbon and Gemini 4 Neon".
-- "Images from Muse Image"
+- "Images from Seedream 4.5, Flux 2 Pro, Flux 3.1 Fast, Qwen Image 3 Pro and Muse Image"
+- "Videos from MiniMax H3, including square and 2K videos. New videos use Gemini Omni instead, in 16:9 or 9:16 at up to 1080p."
+- "Editing an existing video, which only Kling Video 3.0 Omni does."
 - "Gemini Flash-Lite text-to-speech"
 - "Voice calls on GPT-Live, GPT Realtime and Gemini Live. On paid plans, calls use Grok Voice instead."
 
@@ -185,7 +187,7 @@ Under the switch, "Not available while this is on:" lists what members lose:
 
 
 
-You only provide the tenant ID, never an application secret. Microsoft sign-in works only for a verified email that exactly matches the managed domain. The card shows **Enabled** once it's set up. Members then sign in with **Continue with Microsoft** on the sign-in screen. The iOS app doesn't offer that button and signs in with an emailed code.
+You only provide the tenant ID, never an application secret. Microsoft sign-in works only for a verified email that exactly matches the managed domain. The card shows **Enabled** once it's set up. Members then sign in with **Continue with Microsoft** on the sign-in screen. On iPhone, the native app on iOS 26 or later also offers **Continue with Microsoft** when Microsoft sign-in is enabled. The earlier web-based iOS app uses an emailed code only.
 
 For one-click access from your intranet, SharePoint page, or Microsoft app tile, link to `https://bearly.ai/dashboard/sign-in/microsoft`. A member already signed in to Microsoft lands in Bearly without choosing an account, and someone already signed in to Bearly goes straight to the app. Microsoft doesn't let you change the address of the Bearly app it added to your tenant, so add a **Linked** app pointing at this link and hide the original; the [Microsoft Entra guide](https://bearly.ai/docs/platform/microsoft-entra.md#open-bearly-in-one-click-from-your-portal) has the steps.
 
@@ -317,9 +319,9 @@ A member's **Individual monthly spend limit** beats the policy's limit. When a m
 
 **Model access** also covers image, video, text-to-speech, and transcription models. A deny-list applies to them, and a provider group in it covers the media models that provider serves. An allow-list limits one of those tools only when it names one of its models, so an allow-list of chat models leaves images, video, speech, and transcription available. When the default voice engine isn't allowed, Read aloud and Voice Studio use the first allowed one; when none is, they say "Your organization's model policy doesn't allow any speech model, so audio can't be created."
 
-Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced by Bearly's servers. So are the switches for **Web**, **Chat web search**, **Image search**, **Deep Research**, **Scholar**, **Best Pick**, **X (Twitter)**, **SEO Data**, **Domain research**, **Maps**, **Weather**, **People Search** and its contact routes and public records, **Images**, **Video**, **Voice**, **Dictation**, **Cloud dictation**, **Transcription**, **Text to speech**, and **Meetings**. Those hold for every request from a managed-domain member: in the app, in scripts that use the Bearly AI Models skill, and in calls made with an API key. A request for a feature that's off is refused before it runs or is charged, with one sentence such as "Your team's policy turns off image generation." Bearly's servers also enforce **Live interpreter**, **Sharing**, **Public links**, **Share with people and teams**, **End-to-end encryption**, **Incognito chats**, **Require local encryption**, and **Routines** and **Browser in Routines** for Full access. The remaining switches are enforced in the Bearly app.
+Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced by Bearly's servers. So are the switches for **Web**, **Chat web search**, **Hotel search**, **Image search**, **Deep Research**, **Scholar**, **Best Pick**, **X (Twitter)**, **SEO Data**, **Domain research**, **Maps**, **Weather**, **People Search** and its contact routes and public records, **Images**, **Video**, **Voice**, **Dictation**, **Cloud dictation**, **Transcription**, **Text to speech**, and **Meetings**. Those hold for every request from a managed-domain member: in the app, in scripts that use the Bearly AI Models skill, and in calls made with an API key. A request for a feature that's off is refused before it runs or is charged, with one sentence such as "Your team's policy turns off image generation." Bearly's servers also enforce **Live interpreter**, **Sharing**, **Public links**, **Share with people and teams**, **End-to-end encryption**, **Incognito chats**, **Require local encryption**, and **Routines** and **Browser in Routines** for Full access. The remaining switches are enforced in the Bearly app.
 
-Where two switches use the same service, the servers allow it while either one is on. Transcribing audio stays available to scripts while **Transcription**, **Meetings**, or **Dictation** with **Cloud dictation** is on, so to stop it everywhere, turn all of them off. Live voice and transcription sessions stay available while **Voice** or any of those is on. **People Search** keeps web search, page reads, and X reads working for its briefs, **Weather** keeps finding a location working for its forecasts, **Best Pick** keeps image search open when **Web** and **Chat web search** are on, and **Chat web search** keeps Scholar search open when **Web** is on.
+Where two switches use the same service, the servers allow it while either one is on. Transcribing audio stays available to scripts while **Transcription**, **Meetings**, or **Dictation** with **Cloud dictation** is on, so to stop it everywhere, turn all of them off. Live voice and transcription sessions stay available while **Voice** or any of those is on. **People Search** keeps web search, page reads, and X reads working for its briefs, **Weather** keeps finding a location working for its forecasts, **Best Pick** keeps image search open when **Web** and **Chat web search** are on, and **Chat web search** keeps Scholar search open when **Web** is on. Until you set **Hotel search**, **People Search** also keeps hotel search open to scripts, even with **Web** off.
 
 ## Policy control catalog
 
@@ -329,8 +331,9 @@ Where two switches use the same service, the servers allow it while either one i
 
 | Control | Description in the editor | What it changes | Needs | Starts |
 | --- | --- | --- | --- | --- |
-| **Web** | Allow members to use web tools in chat. | Web search, image search, reading web pages, Deep Research, Scholar, YouTube, Best Pick, hotel search, company filings and economic data, property, sanctions, and package lookups, and everyday lookups | — | Follows default |
+| **Web** | Allow members to use web tools in chat. | Web search, image search, reading web pages, Deep Research, Scholar, YouTube, Best Pick, company filings and economic data, property, sanctions, and package lookups, and everyday lookups. Also hotel search, until you set **Hotel search** | — | Follows default |
 | **Chat web search** | Allow web search inside chats. | Web search in chat. Reading a web page still works with it off. Image search, Deep Research, Best Pick, Scholar's academic web search, and YouTube's Find and Check claims depend on it | — | Follows default |
+| **Hotel search** | Allow chats to find hotels and their nightly prices. | Hotel search in chat. Once you set it, it decides by itself, whatever the other switches say | — | On while **Web** and either **Chat web search** or **People Search** are on, until you set it |
 | **Image search** | Allow chats to find and display images from the public web. | Image results in chat | Web, Chat web search | Follows default |
 | **Deep Research** | Allow members to run Deep Research. | Long-form research reports (also needs the Analyst plan) | Web, Chat web search | Follows default |
 | **Scholar** | Allow chats to search academic papers and cite passages from them. | Academic paper search | Web | Follows default |

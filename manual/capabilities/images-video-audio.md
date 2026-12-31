@@ -94,7 +94,7 @@ Each click starts its own run, so you can start several models at once and compa
 
 **Limits:** only some models support **Change area** and **Extend edges**, and the editor marks the others with "No area edits". Models are also marked "Edits only", "Create only", "One input image", or "Up to N input images" when they can't do the current action. For area edits, the model uses your selection as a guide; it isn't guaranteed to leave every other pixel untouched.
 
-When **Zero Data Retention only** is on (your own setting or your organization's), the editor refuses models without zero data retention—for example, "Muse Image 1.0 doesn't meet your Zero Data Retention only setting. Choose another model for this action." or "Your organization allows only Zero Data Retention models, and _model_ isn't one. Choose another model for this action." **GPT Image** switches to its zero-retention version, so **Change area** and **Extend edges** work with it and with **Nano Banana 3** (under **Featured** for **Change area**, and under **All models** for **Extend edges**). If your organization's model policy also blocks every zero-retention model that supports area edits, the editor refuses them: "Your organization allows only Zero Data Retention models, and none of them can change just part of an image." or "… none of them can extend an image's edges."
+When **Zero Data Retention only** is on (your own setting or your organization's), the editor refuses models without zero data retention—for example, "Seedream 4.5 doesn't meet your Zero Data Retention only setting. Choose another model for this action." or "Your organization allows only Zero Data Retention models, and _model_ isn't one. Choose another model for this action." **GPT Image** switches to its zero-retention version, so **Change area** and **Extend edges** work with it and with **Nano Banana 3** (under **Featured** for **Change area**, and under **All models** for **Extend edges**). If your organization's model policy also blocks every zero-retention model that supports area edits, the editor refuses them: "Your organization allows only Zero Data Retention models, and none of them can change just part of an image." or "… none of them can extend an image's edges."
 
 To edit from the chat instead, type `/edit-image` (**Touch Up**) and describe the change. If the chat has several images, type `@` and pick the one you mean under **Assets**.
 
@@ -196,7 +196,7 @@ Make Video generates a short video with sound, from a description alone or by an
 
 
 
-Ask for Gemini Omni by name to use it instead of the default model. It takes up to 10 reference images or a reference video (people, objects, places, a style) for the clip to follow, and Bearly picks it on its own when you give either. It makes 720p or 1080p clips of 4 to 15 seconds (up to 10 with a first and last frame) in 16:9 or 9:16. Reference media and a start frame can't go in the same clip.
+Ask for Gemini Omni by name to use it instead of the default model. With **Zero Data Retention only** on, yours or your organization's, new videos always use Gemini Omni. It takes up to 10 reference images or a reference video (people, objects, places, a style) for the clip to follow, and Bearly picks it on its own when you give either. It makes 720p or 1080p clips of 4 to 15 seconds (up to 10 with a first and last frame) in 16:9 or 9:16. Reference media and a start frame can't go in the same clip.
 
 ```text
 /video Use Gemini Omni: the woman in the first photo walks through the market in the second photo at dusk. 9:16, 8 seconds.
@@ -238,6 +238,8 @@ Edit Video changes a short clip you attach or one Bearly made, and saves the res
 
 
 **Options:** the original sound is kept by default. Resolution is 1080p by default, or 720p or 4K.
+
+**Zero Data Retention only:** with this setting on, yours or your organization's, Edit Video isn't available, because the model that edits videos doesn't have zero data retention. Nothing is sent or counted, and the reply gives the setting as the reason. You can still make new videos.
 
 **Limits:** the source clip must be 3 to 10 seconds long, measured exactly, so a 10.1-second clip is too long. Each side must be 720 to 2160 pixels, so a 16:9 clip from Make Video at 2K (2560 × 1440) is too large. Files over 50 MB are refused. Bearly checks the length and size before it starts, and a clip that doesn't fit is refused without counting usage. If the source video can't be found, Bearly says "Couldn't find the video to edit. Try uploading it again."
 

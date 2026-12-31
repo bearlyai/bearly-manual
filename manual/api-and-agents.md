@@ -92,7 +92,7 @@ Most chat models read images, and GPT, Claude, Bearly Pro, and Bearly Ultra also
 
 ### Models
 
-Call `GET https://api.bearly.ai/v1/models` for the current list; each model lists the formats it supports. Use a model only with a format it supports. `bearly-fast`, `bearly-pro`, and `bearly-ultra` are the app's **Bearly Fast**, **Bearly Pro**, and **Bearly Ultra**. Those names stay stable while the model behind them may improve, so they're the safest choice for code you don't want to update. A model that's removed returns `model_not_found`. Before a model retires, Bearly emails the accounts that call it; see [When a model retires](https://bearly.ai/docs/manual/chat/models.md#when-a-model-retires).
+Call `GET https://api.bearly.ai/v1/models` for the current list; each model lists the formats it supports. Use a model only with a format it supports. `bearly-fast`, `bearly-pro`, and `bearly-ultra` are the app's **Bearly Fast**, **Bearly Pro**, and **Bearly Ultra**. Those names stay stable while the model behind them may improve, so they're the safest choice for code you don't want to update. When the host that runs `bearly-pro` fails before it answers, or is slow to start a streamed Responses request, Bearly can send the request to a backup host that runs the same model with zero data retention. A reply a backup serves costs 10% more and may leave out reasoning items. Service accounts stay on the first host. So do keys under a spending cap, their own or their organization's, unless the request can cost at most 1¢. A model that's removed returns `model_not_found`. Before a model retires, Bearly emails the accounts that call it; see [When a model retires](https://bearly.ai/docs/manual/chat/models.md#when-a-model-retires).
 
 ### Billing and limits
 
