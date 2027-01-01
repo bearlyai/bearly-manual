@@ -70,7 +70,7 @@ In one reply, Bearly sends a few messages and makes a few paid items without ask
 
 | Limit in one reply | What counts | Card |
 |---|---|---|
-| 3 messages | [Send Email and Send SMS](https://bearly.ai/docs/manual/capabilities/email-and-text.md), together | **Send more messages?** |
+| 3 send attempts | [Send Email and Send SMS](https://bearly.ai/docs/manual/capabilities/email-and-text.md), together, including failed or declined attempts | **Send more messages?** |
 | 4 images or speech clips | [Imagine](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#imagine), Touch Up, [Upscale](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#upscale), [Remove background](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#remove-background), and [Read aloud](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#read-aloud), together | **Make more images or speech?** |
 | 1 video | [Make Video and Edit Video](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#make-video) | **Make another video?** |
 | 1 model run | [Council of Experts](https://bearly.ai/docs/manual/capabilities/research.md#council-of-experts) and [Computer Use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#computer-use) tasks, together | **Start another model run?** |

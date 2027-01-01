@@ -207,7 +207,7 @@ Ask for Gemini Omni by name to use it instead of the default model. With **Zero 
 **Options:**
 
 - **Length:** 4 to 15 seconds. The default is 5.
-- **Resolution:** standard 768p by default, or 2K, which costs more; with Gemini Omni, 720p or 1080p. A 16:9 clip at 2K is 2560 × 1440, too large for Edit Video, so make a clip you plan to edit at standard resolution.
+- **Resolution:** standard 768p by default, or 2K, which costs more; with Gemini Omni, 720p or 1080p. Edit Video takes only 16:9 and 9:16 clips, so make a clip you plan to edit in one of those shapes.
 - **Shape:** 16:9 by default, 9:16, or 1:1. With a start image, the default model keeps the image's shape. Gemini Omni makes 16:9 or 9:16 only, and picks one from your description when you don't say.
 - **Sound:** every video includes generated sound.
 
@@ -237,11 +237,13 @@ Edit Video changes a short clip you attach or one Bearly made, and saves the res
 
 
 
-**Options:** the original sound is kept by default. Resolution is 1080p by default, or 720p or 4K.
+**Options:** resolution is 1080p by default, or 720p. The edited clip is 16:9 or 9:16, like its source.
 
-**Zero Data Retention only:** with this setting on, yours or your organization's, Edit Video isn't available, because the model that edits videos doesn't have zero data retention. Nothing is sent or counted, and the reply gives the setting as the reason. You can still make new videos.
+**Sound:** Gemini Omni makes the sound again to match the source, so it's close but not an exact copy. A silent MP4 or MOV clip stays silent. If you need the exact original sound, or none, say so: with a code tool such as Run Python on, Bearly can put it back or remove it after the edit.
 
-**Limits:** the source clip must be 3 to 10 seconds long, measured exactly, so a 10.1-second clip is too long. Each side must be 720 to 2160 pixels, so a 16:9 clip from Make Video at 2K (2560 × 1440) is too large. Files over 50 MB are refused. Bearly checks the length and size before it starts, and a clip that doesn't fit is refused without counting usage. If the source video can't be found, Bearly says "Couldn't find the video to edit. Try uploading it again."
+**Privacy:** Gemini Omni keeps no data, so Edit Video works with **Zero Data Retention only** on, yours or your organization's, and in an incognito chat with **Video** on. It isn't available with **EU-hosted models only** on. If your organization's model policy blocks Gemini Omni, nothing is sent and the reply gives the reason.
+
+**Limits:** the source clip must be 1 to 15 seconds long, measured exactly, so a 15.1-second clip is too long. Each side must be 240 to 3840 pixels, and files over 50 MB are refused. The clip must be 16:9 or 9:16: one that's slightly off can lose up to 2% at its edges, and Bearly asks whether to crop or add bars to any other shape. It checks all this before it starts, and a clip that doesn't fit is refused without counting usage. Stopping an edit that's under way still counts, for about as much as the finished edit would. If the source video can't be found, Bearly says "Couldn't find the video to edit. Try uploading it again."
 
 ## Text to speech
 
@@ -364,7 +366,8 @@ View Media lets Bearly look at images, watch video files, and see the pages of a
 
 - Organization admins turn these tools on or off with **Images**, **Video**, **Text to speech**, and **Transcription** under **Media & Creativity**. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 - An organization's **Model access** policy covers the image, video, text-to-speech, and transcription models too. A deny-list applies to them, and a provider group in it covers the image, video, speech, and transcription models that provider serves. An allow-list limits one of these tools only when it names one of that tool's models; allow-lists that name only chat models leave all four available. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
-- **Zero Data Retention only** applies to text to speech as well as chat models: Read aloud and Voice Studio use only the **Studio**, **OpenAI** and **AssemblyAI** engines, which have zero data retention. It also covers image, video, and transcription models; every transcription model has zero data retention, so transcription keeps working with it on. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
+- **Image, video and speech models** in a policy turns off whole companies or single models for these four tools and dictation. Bearly then uses a model that's on, and the image card lists only those. See [Organizations](https://bearly.ai/docs/manual/organizations.md#the-policy-editor).
+- **Zero Data Retention only** applies to text to speech as well as chat models: Read aloud and Voice Studio use only the **Studio**, **OpenAI** and **AssemblyAI** engines, which have zero data retention. It also covers image, video, and transcription models, and transcription keeps working with it on. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
 - An organization can require **Zero Data Retention only** for everyone on its managed domain. It covers the same image, video, speech, and transcription models, and its refusals start "Your organization allows only Zero Data Retention models". See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 - [Routines](https://bearly.ai/docs/manual/capabilities/routines.md) can't generate images or video, run text to speech, or transcribe.
 
@@ -470,7 +473,7 @@ You get a short summary of the episode's main points, recorded in a voice you ch
 
 You get a corrected clip after Bearly reviews its own video.
 
-**Why it works:** View Media lets Bearly watch any video in the chat, and Edit Video works on clips of 3 to 10 seconds, 720 to 2160 pixels on each side, and under 50 MB. A clip Bearly makes at standard resolution fits that size.
+**Why it works:** View Media lets Bearly watch any video in the chat, and Edit Video works on 16:9 and 9:16 clips of 1 to 15 seconds and up to 50 MB. A clip Bearly makes in one of those shapes fits.
 
 **You need:** any plan. Admin control **Video**.
 
@@ -487,9 +490,9 @@ You get a corrected clip after Bearly reviews its own video.
 
 
 
-**Swap in:** your own phone video, as long as it's 3 to 10 seconds, 720 to 2160 pixels on each side, and under 50 MB; ask for a new clip with `/video` when the problem is the whole shot.
+**Swap in:** your own phone video, as long as it's 16:9 or 9:16, 1 to 15 seconds, and up to 50 MB; ask for a new clip with `/video` when the problem is the whole shot.
 
-**If it stalls:** if Edit Video says the clip is too long, even at 10.1 seconds, trim it to 10 seconds or less with Run Python first. If it says the clip is too large, as a 16:9 clip at 2K is, scale it down with Run Python or make the clip again at standard resolution.
+**If it stalls:** if Edit Video says the clip is too long, even at 15.1 seconds, trim it to 15 seconds or less with Run Python first. If it says the clip's shape doesn't fit, as a square one doesn't, crop it or add bars with Run Python, or make the clip again in 16:9 or 9:16.
 
 ## Related
 

@@ -63,7 +63,7 @@ You get a generated product image, a short video animated from it, a recorded vo
 - **An end frame:** name a second image as the last frame. Make Video then animates from the first image to the second.
 - **Reference images:** to keep the same bottle across several shots, ask for Gemini Omni and name the product images as references instead of a start frame. It follows up to 10 of them, in 16:9 or 9:16.
 - **Subtitles:** send `/transcribe` on the merged clip, then select **Download subtitles** in the transcript viewer for an `.srt` file to upload with the clip.
-- **A fix pass:** ask "Watch the clip and list anything inconsistent." Bearly views the video, and `/edit-video` can change a clip of 3 to 10 seconds, 720 to 2160 pixels on each side, and under 50 MB, which a standard-resolution clip fits.
+- **A fix pass:** ask "Watch the clip and list anything inconsistent." Bearly views the video, and `/edit-video` can change a 16:9 or 9:16 clip of 1 to 15 seconds and up to 50 MB.
 
 **If it stalls:**
 - Make Video doesn't retry on its own, and every attempt counts as usage. If one fails, read the reason: for a provider outage ("The video model could not finish this request. Try again later."), ask again; for a safety refusal or unsupported option (such as speech with a reference video in Gemini Omni), change the prompt or inputs.

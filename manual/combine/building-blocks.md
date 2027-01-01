@@ -127,7 +127,7 @@ Details: [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/i
 | **Upscale** (ask in words) | One image in the chat | A new 2K copy, or 4K when you ask; a transparent background stays transparent | Any | All | No | No |
 | **Remove background** (ask in words) | One JPEG, PNG, or GIF photo in the chat, up to 20 MB, and optionally what to keep | A new PNG of the subject on a transparent background, at the photo's original size, named with `-cutout` | Any | All | No | No |
 | **Make Video** `/video` | A description, and optionally an image as the start frame (with the default model, at most 2.5 times as wide as tall, or as tall as wide) plus an end frame; with Gemini Omni, up to 10 reference images or a reference video instead | A 4 to 15-second MP4 with generated sound, saved in the chat | Any | All | No | No |
-| **Edit Video** `/edit-video` | A clip of 3 to 10 seconds, 720 to 2160 pixels on each side, under 50 MB | A separate edited clip; the original stays as it was | Any | All | No | No |
+| **Edit Video** `/edit-video` | A 16:9 or 9:16 clip of 1 to 15 seconds, 240 to 3840 pixels on each side, up to 50 MB | A separate edited clip; the original stays as it was | Any | All | No | No |
 | **Read Aloud** `/say`, and Voice Studio | Text: a reply, your message, or a script, up to about 22,500 characters of English (about 7,500 in Chinese, Japanese or Korean) | Spoken audio saved as a chat file; Voice Studio for voices, delivery, and takes | Any | All | No | No |
 | **Transcribe** `/transcribe` | Audio or video files in the chat; attachment limit 1000 MB, with separate transcription processing limits | A transcript with speaker names and timestamps, plus a `.srt` transcript file in the chat | Any | All | No | No |
 | **View Media** `/analyze-media` | Image or video files in the chat, or pages of a PDF | What the AI sees, in the conversation; up to 10 minutes of video or 4 PDF pages per look | Any | All | Yes | No |
@@ -187,7 +187,7 @@ Details: [Email and text](https://bearly.ai/docs/manual/capabilities/email-and-t
 
 | Block | Takes | Produces | Plan | Where | In Routines | Council experts |
 |---|---|---|---|---|---|---|
-| **Send Email** `/email` | A message in Markdown, up to 10 chat files as attachments, and recipients | An email to you, or to teammates in a managed organization; you're copied on it | Any | All | Yes | No |
+| **Send Email** `/email` | A message in Markdown, up to 10 chat files as attachments, and recipients | An email to you, or to teammates in a managed organization; you're copied on it. A [confirmation can apply to teammates](https://bearly.ai/docs/manual/capabilities/email-and-text.md#send-email) after outside content in a web or desktop chat. | Any | All | Yes | No |
 | **Send SMS** `/sms` | Plain text | A text to your verified US or Canadian mobile number | Any | All | Yes, up to 3 routine texts in 24 hours | No |
 
 ## Hand-off rules
@@ -205,7 +205,7 @@ Each rule names an output type and the blocks that can take it next. These conne
 - **Any image in the chat**, whether uploaded, generated, or saved by Read Site → **Touch Up** as a source, **Upscale**, **Remove background**, or **Make Video** as the start or end frame.
 - **An upscaled image** → **Remove background** for a sharp cutout. Either order works: upscaling a cutout keeps its transparent background.
 - **A Word, PDF, PowerPoint, Markdown, or text file**, uploaded or made by the **Document editor** → **Translate Document** → a new .docx in the chat → **Send Email** as an attachment.
-- **A generated video** → **View Media** watches it → **Edit Video** changes it, if the clip is 3 to 10 seconds, 720 to 2160 pixels on each side, and under 50 MB. A 16:9 clip at 2K is too large, so make clips to edit at standard resolution.
+- **A generated video** → **View Media** watches it → **Edit Video** changes it, if the clip is 16:9 or 9:16, 1 to 15 seconds, and up to 50 MB. A square clip doesn't fit, so make clips to edit in 16:9 or 9:16.
 - **Audio or video files**, whether uploaded, saved by **Get Video**, or a post's video from **X** → **Transcribe**. Video files also → **View Media**, which looks at images and video but not audio-only files.
 - **A transcript** → **Transcribe** also saves it in the chat as an `.srt` file named after the original → later turns read it, summarize it, or hand the summary to **Read Aloud**.
 - **PDF and Office files** → **Document editor** fills forms, adds tracked changes to .docx files, or builds decks and spreadsheets → new files in the chat.

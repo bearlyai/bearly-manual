@@ -191,7 +191,7 @@ A skill is a reusable set of instructions—and optional supporting text files�
 You can save skills directly in your Bearly account so they work across the web (desktop and mobile browsers) and the desktop app, or install local skills with scripts in the desktop app.
 
 **Use it when:** you want the same method every time, such as a weekly update format, a review checklist, a house style guide, or a workflow your organization shares.
-**You need:** any Bearly plan to save skills. To use them on Free, you need a personal or school email; with a work email, upgrade first. Skills saved in Bearly work on the web, mobile web, and desktop app; installing local skills from repositories or folders and running scripts needs the desktop app. Your organization allows **Skills** (and **Add Skills** to create, edit, or import your own). Organization skills require Bearly Platform and **Policies** → **Access** → **Organization skills** to be on. Built-in skills work on every platform.
+**You need:** any Bearly plan, Free included. If Free doesn't cover your email address, go Pro or use an address it covers. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md#what-you-see-at-a-limit). Skills saved in Bearly work on the web, mobile web, and desktop app; installing local skills from repositories or folders and running scripts needs the desktop app. Your organization allows **Skills** (and **Add Skills** to create, edit, or import your own). Organization skills require Bearly Platform and **Policies** → **Access** → **Organization skills** to be on. Built-in skills work on every platform.
 
 ### Built-in skills
 
@@ -244,7 +244,7 @@ Your organization can also turn off **Skill scripts** separately from **Work loc
 A scannable Friday update under 300 words, formatted the same way every week from web, desktop, or mobile web.
 
 **Why it works:** a skill saved in Bearly travels with your account, so you import `SKILL.md` once and invoke it with `@` on any browser without installing the desktop app.
-**You need:** Free with a personal or school email, or any paid plan; the web, mobile web, or desktop app; your organization allows **Skills** and **Add Skills**.
+**You need:** any Bearly plan, Free included; the web, mobile web, or desktop app; your organization allows **Skills** and **Add Skills**.
 
 
 
@@ -358,4 +358,4 @@ A `labels.csv` that tags hundreds of text files, made by a script that calls Bea
 - [Related: Make Pages and edit in Canvas](https://bearly.ai/docs/manual/capabilities/pages-and-canvas.md)
 - [Related: Send email and texts](https://bearly.ai/docs/manual/capabilities/email-and-text.md)
 - [Related: Connect services and MCP servers](https://bearly.ai/docs/features/connectors.md)
-- [Related: Run your organization in Bearly Platform](https://bearly.ai/docs/manual/platform.md)
+- [Related: Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md)

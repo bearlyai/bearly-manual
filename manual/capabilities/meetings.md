@@ -50,6 +50,19 @@ While you record, the recorder shows the elapsed time and an editable title, and
 - Bearly needs at least 250 MB of free storage on the device before it starts.
 - If your allowance runs out mid-meeting, the audio keeps recording and the transcript pauses: "Live transcript paused at the account limit. Audio recording continues."
 - In the desktop app, recording continues while you move around Bearly or the window reloads. In a browser, keep the tab open: a refresh stops the capture, but audio already saved survives.
+- Nothing records while the computer sleeps. On a phone, nothing records while the phone is locked or you're in another app. In a browser, Bearly keeps the screen on while it records, where the browser allows it, but the power button still locks the phone.
+
+### If part of the meeting wasn't recorded
+
+A recording's length is the audio it holds, not the time since you started it. When 5 seconds or more are missing, Bearly says how much and where. Older recordings can still show a longer time than they hold.
+
+| You see | What it means |
+| --- | --- |
+| "14 min wasn’t recorded, because this device was locked or asleep, or Bearly was in the background. Recording is on again. Keep Bearly open with the screen on." | You're still recording. The compact card and the floating bar say "14 min not recorded" |
+| "Recording stopped because this device was asleep, or Bearly was in the background, for 5 hr 9 min. The 2:43:38 before that is saved." | The sleep ended the recording. This can happen after any sleep in a browser on Windows. Elsewhere, it happens when you come back after at least 10 minutes away to a recording you started 3 hours ago or more |
+| "Recording stopped because the microphone was disconnected or turned off. The 12:48 before that is saved." | Bearly tried to open a microphone again and couldn't. When the desktop app is also recording the call's audio, it keeps going with that and picks up the microphone again once it's back |
+| "14 min of this meeting wasn’t recorded, from 12:48." on a paused or finished recording, or after the message that a recording stopped | The gap starts 12:48 into the audio. With several gaps, it gives the total, how many, and where the first one starts |
+| "Recording stopped at 8:41, when Bearly was closed or reloaded. Anything said after that wasn’t recorded." on a finished recording | The audio up to 8:41 is saved |
 
 > **Caution — Consent**
 > Only record people with their permission. Recording laws vary by place, and getting consent is your responsibility.

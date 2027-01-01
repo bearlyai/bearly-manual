@@ -15,11 +15,15 @@ Ask Bearly to email or text you from any chat, and it sends the message as part 
 
 **You need:** your organization allows **Email notifications** and **Text messages**. Both work in the web app, phone browsers, the desktop app, and the iOS app.
 
-Asking is the go-ahead: up to 3 emails and texts in one answer go without an approval card. A fourth asks **Send more messages?** ("This reply has sent 3 messages."); select **Once** for one more, or **This chat** or **Always** to stop asking. See [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits). Bearly sends when that step of the answer runs, and a sent message can't be edited or recalled from Bearly. Check the recipient and the contents in your request.
+The first three send attempts in one answer fit within the message allowance. Bearly can ask **Send more messages?** on the fourth attempt, even if a previous message failed or was declined. Select **Once** for one more, or **This chat** or **Always** to stop asking about the allowance. See [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
 
 ## Send Email
 
-**Send Email** writes a formatted email and sends it to your account address, or to teammates you name.
+In a web or desktop chat, Bearly can show **Send this email?** before emailing teammates after it has read content from someone else. This also applies in **Full access**. Check **To** and **Attachments** on the card. Open **Show details** to review the subject and what the chat read. Choose **Allow** to send this email or **Deny** to stop it.
+
+If your organization permits it, **Always allow** skips this teammate-email check across your devices. To restore the check, open **Permissions** and set **Email teammates after outside content** to **Ask**. The message allowance still applies, including when you email yourself.
+
+**Send Email** writes a formatted email and sends it to your account address, or to teammates you name. Bearly sends when that step of the answer runs. You can't edit or recall a sent message from Bearly.
 
 **Use it when:** you want a summary, checklist, or file from a chat in your inbox; you want to hand action items to colleagues; or a routine should deliver its result.
 **You need:** to email teammates, a managed organization whose members share your work email domain.

@@ -186,7 +186,7 @@ Mac, Windows, Linux, iOS, Android, web, and Chrome. On Android, open [Bearly](/d
 
 ## Plans
 
-- Free to start with a personal email, with a small daily allowance and no credit card.
+- Free to start, with a small daily allowance and no credit card.
 - Pro is $20 a month or $200 a year. Analyst is $60 a month, and Research is $100 a month (prices as of October 2026). Each paid plan gives you its price in AI credits every month, with no rate limits in the app.
 - Some features need a plan: Incognito chats, Routines, Best Pick, and Council of Experts need Pro; Deep Research and People Search need Analyst; Deep Research's deeper Ultra tier needs Research.
 - Organizations buy plan seats for their members on one company billing account.
@@ -559,7 +559,7 @@ Once you've used three quarters of the day's free allowance, a line under the co
 | Free daily allowance used up (organizations and older versions) | "You've used today's free allowance. It resets tomorrow. Go Pro to keep going now." | **Go Pro** |
 | Free daily allowance used up (current version) | "Free AI is back at _time_." or "Free AI is back tomorrow at _time_.", with the time left and the Pro line | **Go Pro** or **Wait until _time_** (or **Wait until tomorrow at _time_**) |
 | Free monthly allowance used up (current version) | "Free AI is back on _date_ at _time_.", with the Pro line | **Go Pro** or **Wait until _date_, _time_** |
-| A Free account signed up with an email address Free doesn't cover, such as a work address | "Free AI works with personal email addresses like Gmail, iCloud, Outlook and Proton. Go Pro for $20 a month to use Bearly with this address." | **Go Pro** |
+| A Free account signed up with an email address Free doesn't cover. Free covers personal email, school addresses, and established company domains on Google Workspace or Microsoft 365 | "Free AI works with personal email addresses like Gmail, iCloud, Outlook and Proton. Go Pro for $20 a month to use Bearly with this address." | **Go Pro** |
 | A managed-team member's domain doesn't qualify for free AI requests | **Free AI isn't available for your domain** — "Your team's domain doesn't qualify for free AI requests. A paid seat removes this limit — ask your admin about adding one. If something seems wrong, contact support@bearly.ai." | **Email admin** and **View Allowance** |
 | A Free request comes from a VPN or cloud network | "Free AI doesn't work over a VPN or cloud network. Turn off your VPN to keep going free, or go Pro to use Bearly from any network." | **Go Pro** |
 | A Free account's email address uses a "+" | "Free AI doesn't work with email addresses that use a "+". Sign in with your main address to keep going free, or go Pro to use this one." | **Go Pro** |
@@ -1442,8 +1442,6 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 
 
 **What you get:** The setting is saved to your account and applies on every device. While your settings load, or if they can't sync, Bearly treats Zero Data Retention only as on and the switch can't be changed until it reconnects.
-
-On the web, GPT 6.3 Astra shows a **ZDR** badge when **Zero Data Retention only** is on and a **Standard** badge when the setting is off. In Standard mode, Astra can listen to attached audio files directly (up to 25 MB and 20 minutes); in ZDR mode, it uses transcription to read audio attachments instead.
 
 **Limits:** Fewer models to choose from. A chat set to a model without zero retention answers with the first allowed model instead. If your organization requires Zero Data Retention only, the switch is on and locked, with "Your organization requires this." See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 **Combines with:** [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md) for the other privacy controls.
@@ -5085,7 +5083,7 @@ Ask for Gemini Omni by name to use it instead of the default model. With **Zero 
 **Options:**
 
 - **Length:** 4 to 15 seconds. The default is 5.
-- **Resolution:** standard 768p by default, or 2K, which costs more; with Gemini Omni, 720p or 1080p. A 16:9 clip at 2K is 2560 × 1440, too large for Edit Video, so make a clip you plan to edit at standard resolution.
+- **Resolution:** standard 768p by default, or 2K, which costs more; with Gemini Omni, 720p or 1080p. Edit Video takes only 16:9 and 9:16 clips, so make a clip you plan to edit in one of those shapes.
 - **Shape:** 16:9 by default, 9:16, or 1:1. With a start image, the default model keeps the image's shape. Gemini Omni makes 16:9 or 9:16 only, and picks one from your description when you don't say.
 - **Sound:** every video includes generated sound.
 
@@ -5115,11 +5113,13 @@ Edit Video changes a short clip you attach or one Bearly made, and saves the res
 
 
 
-**Options:** the original sound is kept by default. Resolution is 1080p by default, or 720p or 4K.
+**Options:** resolution is 1080p by default, or 720p. The edited clip is 16:9 or 9:16, like its source.
 
-**Zero Data Retention only:** with this setting on, yours or your organization's, Edit Video isn't available, because the model that edits videos doesn't have zero data retention. Nothing is sent or counted, and the reply gives the setting as the reason. You can still make new videos.
+**Sound:** Gemini Omni makes the sound again to match the source, so it's close but not an exact copy. A silent MP4 or MOV clip stays silent. If you need the exact original sound, or none, say so: with a code tool such as Run Python on, Bearly can put it back or remove it after the edit.
 
-**Limits:** the source clip must be 3 to 10 seconds long, measured exactly, so a 10.1-second clip is too long. Each side must be 720 to 2160 pixels, so a 16:9 clip from Make Video at 2K (2560 × 1440) is too large. Files over 50 MB are refused. Bearly checks the length and size before it starts, and a clip that doesn't fit is refused without counting usage. If the source video can't be found, Bearly says "Couldn't find the video to edit. Try uploading it again."
+**Privacy:** Gemini Omni keeps no data, so Edit Video works with **Zero Data Retention only** on, yours or your organization's, and in an incognito chat with **Video** on. It isn't available with **EU-hosted models only** on. If your organization's model policy blocks Gemini Omni, nothing is sent and the reply gives the reason.
+
+**Limits:** the source clip must be 1 to 15 seconds long, measured exactly, so a 15.1-second clip is too long. Each side must be 240 to 3840 pixels, and files over 50 MB are refused. The clip must be 16:9 or 9:16: one that's slightly off can lose up to 2% at its edges, and Bearly asks whether to crop or add bars to any other shape. It checks all this before it starts, and a clip that doesn't fit is refused without counting usage. Stopping an edit that's under way still counts, for about as much as the finished edit would. If the source video can't be found, Bearly says "Couldn't find the video to edit. Try uploading it again."
 
 ## Text to speech
 
@@ -5242,7 +5242,8 @@ View Media lets Bearly look at images, watch video files, and see the pages of a
 
 - Organization admins turn these tools on or off with **Images**, **Video**, **Text to speech**, and **Transcription** under **Media & Creativity**. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
 - An organization's **Model access** policy covers the image, video, text-to-speech, and transcription models too. A deny-list applies to them, and a provider group in it covers the image, video, speech, and transcription models that provider serves. An allow-list limits one of these tools only when it names one of that tool's models; allow-lists that name only chat models leave all four available. See [Organizations](https://bearly.ai/docs/manual/organizations.md).
-- **Zero Data Retention only** applies to text to speech as well as chat models: Read aloud and Voice Studio use only the **Studio**, **OpenAI** and **AssemblyAI** engines, which have zero data retention. It also covers image, video, and transcription models; every transcription model has zero data retention, so transcription keeps working with it on. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
+- **Image, video and speech models** in a policy turns off whole companies or single models for these four tools and dictation. Bearly then uses a model that's on, and the image card lists only those. See [Organizations](https://bearly.ai/docs/manual/organizations.md#the-policy-editor).
+- **Zero Data Retention only** applies to text to speech as well as chat models: Read aloud and Voice Studio use only the **Studio**, **OpenAI** and **AssemblyAI** engines, which have zero data retention. It also covers image, video, and transcription models, and transcription keeps working with it on. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md).
 - An organization can require **Zero Data Retention only** for everyone on its managed domain. It covers the same image, video, speech, and transcription models, and its refusals start "Your organization allows only Zero Data Retention models". See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 - [Routines](https://bearly.ai/docs/manual/capabilities/routines.md) can't generate images or video, run text to speech, or transcribe.
 
@@ -5348,7 +5349,7 @@ You get a short summary of the episode's main points, recorded in a voice you ch
 
 You get a corrected clip after Bearly reviews its own video.
 
-**Why it works:** View Media lets Bearly watch any video in the chat, and Edit Video works on clips of 3 to 10 seconds, 720 to 2160 pixels on each side, and under 50 MB. A clip Bearly makes at standard resolution fits that size.
+**Why it works:** View Media lets Bearly watch any video in the chat, and Edit Video works on 16:9 and 9:16 clips of 1 to 15 seconds and up to 50 MB. A clip Bearly makes in one of those shapes fits.
 
 **You need:** any plan. Admin control **Video**.
 
@@ -5365,9 +5366,9 @@ You get a corrected clip after Bearly reviews its own video.
 
 
 
-**Swap in:** your own phone video, as long as it's 3 to 10 seconds, 720 to 2160 pixels on each side, and under 50 MB; ask for a new clip with `/video` when the problem is the whole shot.
+**Swap in:** your own phone video, as long as it's 16:9 or 9:16, 1 to 15 seconds, and up to 50 MB; ask for a new clip with `/video` when the problem is the whole shot.
 
-**If it stalls:** if Edit Video says the clip is too long, even at 10.1 seconds, trim it to 10 seconds or less with Run Python first. If it says the clip is too large, as a 16:9 clip at 2K is, scale it down with Run Python or make the clip again at standard resolution.
+**If it stalls:** if Edit Video says the clip is too long, even at 15.1 seconds, trim it to 15 seconds or less with Run Python first. If it says the clip's shape doesn't fit, as a square one doesn't, crop it or add bars with Run Python, or make the clip again in 16:9 or 9:16.
 
 ## Related
 
@@ -5436,6 +5437,19 @@ While you record, the recorder shows the elapsed time and an editable title, and
 - Bearly needs at least 250 MB of free storage on the device before it starts.
 - If your allowance runs out mid-meeting, the audio keeps recording and the transcript pauses: "Live transcript paused at the account limit. Audio recording continues."
 - In the desktop app, recording continues while you move around Bearly or the window reloads. In a browser, keep the tab open: a refresh stops the capture, but audio already saved survives.
+- Nothing records while the computer sleeps. On a phone, nothing records while the phone is locked or you're in another app. In a browser, Bearly keeps the screen on while it records, where the browser allows it, but the power button still locks the phone.
+
+### If part of the meeting wasn't recorded
+
+A recording's length is the audio it holds, not the time since you started it. When 5 seconds or more are missing, Bearly says how much and where. Older recordings can still show a longer time than they hold.
+
+| You see | What it means |
+| --- | --- |
+| "14 min wasn’t recorded, because this device was locked or asleep, or Bearly was in the background. Recording is on again. Keep Bearly open with the screen on." | You're still recording. The compact card and the floating bar say "14 min not recorded" |
+| "Recording stopped because this device was asleep, or Bearly was in the background, for 5 hr 9 min. The 2:43:38 before that is saved." | The sleep ended the recording. This can happen after any sleep in a browser on Windows. Elsewhere, it happens when you come back after at least 10 minutes away to a recording you started 3 hours ago or more |
+| "Recording stopped because the microphone was disconnected or turned off. The 12:48 before that is saved." | Bearly tried to open a microphone again and couldn't. When the desktop app is also recording the call's audio, it keeps going with that and picks up the microphone again once it's back |
+| "14 min of this meeting wasn’t recorded, from 12:48." on a paused or finished recording, or after the message that a recording stopped | The gap starts 12:48 into the audio. With several gaps, it gives the total, how many, and where the first one starts |
+| "Recording stopped at 8:41, when Bearly was closed or reloaded. Anything said after that wasn’t recorded." on a finished recording | The audio up to 8:41 is saved |
 
 > **Caution — Consent**
 > Only record people with their permission. Recording laws vary by place, and getting consent is your responsibility.
@@ -6179,7 +6193,7 @@ A skill is a reusable set of instructions—and optional supporting text files�
 You can save skills directly in your Bearly account so they work across the web (desktop and mobile browsers) and the desktop app, or install local skills with scripts in the desktop app.
 
 **Use it when:** you want the same method every time, such as a weekly update format, a review checklist, a house style guide, or a workflow your organization shares.
-**You need:** any Bearly plan to save skills. To use them on Free, you need a personal or school email; with a work email, upgrade first. Skills saved in Bearly work on the web, mobile web, and desktop app; installing local skills from repositories or folders and running scripts needs the desktop app. Your organization allows **Skills** (and **Add Skills** to create, edit, or import your own). Organization skills require Bearly Platform and **Policies** → **Access** → **Organization skills** to be on. Built-in skills work on every platform.
+**You need:** any Bearly plan, Free included. If Free doesn't cover your email address, go Pro or use an address it covers. See [Plans, credits, and limits](https://bearly.ai/docs/manual/plans-and-credits.md#what-you-see-at-a-limit). Skills saved in Bearly work on the web, mobile web, and desktop app; installing local skills from repositories or folders and running scripts needs the desktop app. Your organization allows **Skills** (and **Add Skills** to create, edit, or import your own). Organization skills require Bearly Platform and **Policies** → **Access** → **Organization skills** to be on. Built-in skills work on every platform.
 
 ### Built-in skills
 
@@ -6232,7 +6246,7 @@ Your organization can also turn off **Skill scripts** separately from **Work loc
 A scannable Friday update under 300 words, formatted the same way every week from web, desktop, or mobile web.
 
 **Why it works:** a skill saved in Bearly travels with your account, so you import `SKILL.md` once and invoke it with `@` on any browser without installing the desktop app.
-**You need:** Free with a personal or school email, or any paid plan; the web, mobile web, or desktop app; your organization allows **Skills** and **Add Skills**.
+**You need:** any Bearly plan, Free included; the web, mobile web, or desktop app; your organization allows **Skills** and **Add Skills**.
 
 
 
@@ -6666,11 +6680,15 @@ Ask Bearly to email or text you from any chat, and it sends the message as part 
 
 **You need:** your organization allows **Email notifications** and **Text messages**. Both work in the web app, phone browsers, the desktop app, and the iOS app.
 
-Asking is the go-ahead: up to 3 emails and texts in one answer go without an approval card. A fourth asks **Send more messages?** ("This reply has sent 3 messages."); select **Once** for one more, or **This chat** or **Always** to stop asking. See [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits). Bearly sends when that step of the answer runs, and a sent message can't be edited or recalled from Bearly. Check the recipient and the contents in your request.
+The first three send attempts in one answer fit within the message allowance. Bearly can ask **Send more messages?** on the fourth attempt, even if a previous message failed or was declined. Select **Once** for one more, or **This chat** or **Always** to stop asking about the allowance. See [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
 
 ## Send Email
 
-**Send Email** writes a formatted email and sends it to your account address, or to teammates you name.
+In a web or desktop chat, Bearly can show **Send this email?** before emailing teammates after it has read content from someone else. This also applies in **Full access**. Check **To** and **Attachments** on the card. Open **Show details** to review the subject and what the chat read. Choose **Allow** to send this email or **Deny** to stop it.
+
+If your organization permits it, **Always allow** skips this teammate-email check across your devices. To restore the check, open **Permissions** and set **Email teammates after outside content** to **Ask**. The message allowance still applies, including when you email yourself.
+
+**Send Email** writes a formatted email and sends it to your account address, or to teammates you name. Bearly sends when that step of the answer runs. You can't edit or recall a sent message from Bearly.
 
 **Use it when:** you want a summary, checklist, or file from a chat in your inbox; you want to hand action items to colleagues; or a routine should deliver its result.
 **You need:** to email teammates, a managed organization whose members share your work email domain.
@@ -6905,7 +6923,7 @@ In one reply, Bearly sends a few messages and makes a few paid items without ask
 
 | Limit in one reply | What counts | Card |
 |---|---|---|
-| 3 messages | [Send Email and Send SMS](https://bearly.ai/docs/manual/capabilities/email-and-text.md), together | **Send more messages?** |
+| 3 send attempts | [Send Email and Send SMS](https://bearly.ai/docs/manual/capabilities/email-and-text.md), together, including failed or declined attempts | **Send more messages?** |
 | 4 images or speech clips | [Imagine](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#imagine), Touch Up, [Upscale](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#upscale), [Remove background](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#remove-background), and [Read aloud](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#read-aloud), together | **Make more images or speech?** |
 | 1 video | [Make Video and Edit Video](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#make-video) | **Make another video?** |
 | 1 model run | [Council of Experts](https://bearly.ai/docs/manual/capabilities/research.md#council-of-experts) and [Computer Use](https://bearly.ai/docs/manual/capabilities/browser-and-computer.md#computer-use) tasks, together | **Start another model run?** |
@@ -7232,7 +7250,7 @@ Details: [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/i
 | **Upscale** (ask in words) | One image in the chat | A new 2K copy, or 4K when you ask; a transparent background stays transparent | Any | All | No | No |
 | **Remove background** (ask in words) | One JPEG, PNG, or GIF photo in the chat, up to 20 MB, and optionally what to keep | A new PNG of the subject on a transparent background, at the photo's original size, named with `-cutout` | Any | All | No | No |
 | **Make Video** `/video` | A description, and optionally an image as the start frame (with the default model, at most 2.5 times as wide as tall, or as tall as wide) plus an end frame; with Gemini Omni, up to 10 reference images or a reference video instead | A 4 to 15-second MP4 with generated sound, saved in the chat | Any | All | No | No |
-| **Edit Video** `/edit-video` | A clip of 3 to 10 seconds, 720 to 2160 pixels on each side, under 50 MB | A separate edited clip; the original stays as it was | Any | All | No | No |
+| **Edit Video** `/edit-video` | A 16:9 or 9:16 clip of 1 to 15 seconds, 240 to 3840 pixels on each side, up to 50 MB | A separate edited clip; the original stays as it was | Any | All | No | No |
 | **Read Aloud** `/say`, and Voice Studio | Text: a reply, your message, or a script, up to about 22,500 characters of English (about 7,500 in Chinese, Japanese or Korean) | Spoken audio saved as a chat file; Voice Studio for voices, delivery, and takes | Any | All | No | No |
 | **Transcribe** `/transcribe` | Audio or video files in the chat; attachment limit 1000 MB, with separate transcription processing limits | A transcript with speaker names and timestamps, plus a `.srt` transcript file in the chat | Any | All | No | No |
 | **View Media** `/analyze-media` | Image or video files in the chat, or pages of a PDF | What the AI sees, in the conversation; up to 10 minutes of video or 4 PDF pages per look | Any | All | Yes | No |
@@ -7292,7 +7310,7 @@ Details: [Email and text](https://bearly.ai/docs/manual/capabilities/email-and-t
 
 | Block | Takes | Produces | Plan | Where | In Routines | Council experts |
 |---|---|---|---|---|---|---|
-| **Send Email** `/email` | A message in Markdown, up to 10 chat files as attachments, and recipients | An email to you, or to teammates in a managed organization; you're copied on it | Any | All | Yes | No |
+| **Send Email** `/email` | A message in Markdown, up to 10 chat files as attachments, and recipients | An email to you, or to teammates in a managed organization; you're copied on it. A [confirmation can apply to teammates](https://bearly.ai/docs/manual/capabilities/email-and-text.md#send-email) after outside content in a web or desktop chat. | Any | All | Yes | No |
 | **Send SMS** `/sms` | Plain text | A text to your verified US or Canadian mobile number | Any | All | Yes, up to 3 routine texts in 24 hours | No |
 
 ## Hand-off rules
@@ -7310,7 +7328,7 @@ Each rule names an output type and the blocks that can take it next. These conne
 - **Any image in the chat**, whether uploaded, generated, or saved by Read Site → **Touch Up** as a source, **Upscale**, **Remove background**, or **Make Video** as the start or end frame.
 - **An upscaled image** → **Remove background** for a sharp cutout. Either order works: upscaling a cutout keeps its transparent background.
 - **A Word, PDF, PowerPoint, Markdown, or text file**, uploaded or made by the **Document editor** → **Translate Document** → a new .docx in the chat → **Send Email** as an attachment.
-- **A generated video** → **View Media** watches it → **Edit Video** changes it, if the clip is 3 to 10 seconds, 720 to 2160 pixels on each side, and under 50 MB. A 16:9 clip at 2K is too large, so make clips to edit at standard resolution.
+- **A generated video** → **View Media** watches it → **Edit Video** changes it, if the clip is 16:9 or 9:16, 1 to 15 seconds, and up to 50 MB. A square clip doesn't fit, so make clips to edit in 16:9 or 9:16.
 - **Audio or video files**, whether uploaded, saved by **Get Video**, or a post's video from **X** → **Transcribe**. Video files also → **View Media**, which looks at images and video but not audio-only files.
 - **A transcript** → **Transcribe** also saves it in the chat as an `.srt` file named after the original → later turns read it, summarize it, or hand the summary to **Read Aloud**.
 - **PDF and Office files** → **Document editor** fills forms, adds tracked changes to .docx files, or builds decks and spreadsheets → new files in the chat.
@@ -7941,7 +7959,7 @@ You get a generated product image, a short video animated from it, a recorded vo
 - **An end frame:** name a second image as the last frame. Make Video then animates from the first image to the second.
 - **Reference images:** to keep the same bottle across several shots, ask for Gemini Omni and name the product images as references instead of a start frame. It follows up to 10 of them, in 16:9 or 9:16.
 - **Subtitles:** send `/transcribe` on the merged clip, then select **Download subtitles** in the transcript viewer for an `.srt` file to upload with the clip.
-- **A fix pass:** ask "Watch the clip and list anything inconsistent." Bearly views the video, and `/edit-video` can change a clip of 3 to 10 seconds, 720 to 2160 pixels on each side, and under 50 MB, which a standard-resolution clip fits.
+- **A fix pass:** ask "Watch the clip and list anything inconsistent." Bearly views the video, and `/edit-video` can change a 16:9 or 9:16 clip of 1 to 15 seconds and up to 50 MB.
 
 **If it stalls:**
 - Make Video doesn't retry on its own, and every attempt counts as usage. If one fails, read the reason: for a provider outage ("The video model could not finish this request. Try again later."), ask again; for a safety refusal or unsupported option (such as speech with a reference video in Gemini Omni), change the prompt or inputs.
@@ -9589,7 +9607,7 @@ Projects have no public link. Only people you share with can open them.
 - Each upload shows **Waiting…**, "Uploading" with a percentage, then **Added**. You can cancel one in progress or dismiss a failed one. After upload, Bearly reads the file so chats can search it: the file shows **Reading…**, or **Couldn't read** with **Retry**. A file Bearly couldn't read stays saved, but chats may not be able to search it. If your account reaches its credit limit while Bearly is reading uploaded or synced files, the files stay saved, Bearly pauses reading the rest, and the tab shows the same credit-limit notice as chat. A file over 200 MB shows **Too large to read (over 200 MB)**, and a type Bearly doesn't read shows **This file type can't be read**; neither offers **Retry**, since trying again can't change it. Images, audio, and video aren't read as text and show no status.
 - **Search files** filters by name.
 - To work on several files, hover a file and tick its checkbox, or use <kbd>⌘</kbd>-click or <kbd>Shift</kbd>-click (<kbd>Ctrl</kbd>-click on Windows and Linux). A bar shows how many are selected, with **Select all**, **Clear**, and **Delete**.
-- Each file's **…** offers **Details**, **Download**, **Rename**, **Select**, and **Delete…**. **Details** opens a panel beside the list (a sheet on phones) with the file's size, type, and when it was added; **About this file** (topics, people, dates, and its text); its reading status, with **Get help** if a step failed; where it was synced from; **Download**; and delete. In a shared project, downloading a runnable file (such as an installer, script, shortcut, or disk image; not source files like `.py` or `.sh`) asks **Download _file name_?** (**Cancel** or **Download**), naming the real extension and warning if a double extension or hidden characters make it look like a document.
+- Each file's **…** offers **Details**, **Download**, **Rename**, **Select**, and **Delete…**. **Details** opens a panel beside the list (a sheet on phones) with the file's size, type, and when it was added; **About this file** (topics, people, dates, and its text); its reading status, with **Get help** if a step failed; where it was synced from; **Download**; and delete. In a shared project, downloading a runnable file (such as an installer, script, shortcut, or disk image; not source files like `.py` or `.sh`) asks **Download _file name_?** (**Cancel** or **Download**), naming the real extension and warning if a double extension or hidden characters make it look like a document. Opening a runnable file's own link in a browser tab also asks first: **Download this _type_ file?**, with a **Download** button.
 
 To keep a file from a chat in the project, ask in a chat that's in the project, for example "Copy budget.xlsx into this project". Bearly saves a copy on the **Files** tab and shows it in the chat with the project's name under the file. The original stays in the chat. You need Writer access, and each file can be up to 100 MB. Project files aren't end-to-end encrypted, so when you copy a file out of an end-to-end encrypted chat, Bearly tells you the project copy is a regular project file.
 
@@ -9955,7 +9973,6 @@ Under the switch, "Not available while this is on:" lists what members lose:
 - Chat models without a Zero Data Retention version. For example, on November 23, 2026, this read "Chat models: Fable 5.2, Muse Spark 1.3, Muse Ember, Gemini 4 Carbon and Gemini 4 Neon".
 - "Images from Seedream 4.5, Flux 2 Pro, Flux 3.1 Fast, Qwen Image 3 Pro and Muse Image"
 - "Videos from MiniMax H3, including square and 2K videos. New videos use Gemini Omni instead, in 16:9 or 9:16 at up to 1080p."
-- "Editing an existing video, which only Kling Video 3.0 Omni does."
 - "Gemini Flash-Lite text-to-speech"
 - "Voice calls on GPT-Live, GPT Realtime and Gemini Live. On paid plans, calls use Grok Voice instead."
 
@@ -9967,7 +9984,7 @@ Under the switch, "Not available while this is on:" lists what members lose:
 - Read aloud and Voice Studio use only the **Studio**, **OpenAI** and **AssemblyAI** voice engines.
 - Voice calls use Grok Voice, whatever voice model the member picked. Grok Voice needs a paid plan, so members on the Free plan can't start a call. See [Voice calls](https://bearly.ai/docs/manual/chat/voice.md#voice-calls).
 - Deep Research runs as Bearly's own research on zero-retention models: it starts right away, with no plan to review, no tiers, and no PDF or email. A Deep Research card made before you turned the switch on, and a routine's **Deep Research**, can't run: "Your organization allows only zero-data-retention models, and this model isn't one." A run already going finishes. See [Deep Research under Zero Data Retention only](https://bearly.ai/docs/manual/capabilities/research.md#deep-research-under-zero-data-retention-only).
-- Web search, maps, and the other data tools keep working. So do dictation, meeting transcripts, and transcribing files, because every transcription model Bearly offers has zero data retention.
+- Web search, maps, and the other data tools keep working. So do dictation, meeting transcripts, and transcribing files.
 
 **Limits:**
 
@@ -10063,7 +10080,7 @@ Select a member's row to open their settings in a drawer at the side of the page
 | --- | --- |
 | **Name** | Display name. **Email** is read-only. |
 | **Organization admin** | "Full management permissions across the organization." |
-| **Account access** (managed) | Turn off to suspend: "Suspension blocks Bearly immediately and keeps the membership for recovery." |
+| **Account access** (managed) | Turn off to suspend: "Suspension blocks Bearly immediately and keeps the membership for recovery." Turn on to [restore them](https://bearly.ai/docs/platform/members.md#restore-a-member) |
 | **Individual policy** (managed) | "Overrides group and organization policies for this member." **Use group or organization policy** clears it. |
 | **Full access** (managed) | The member's [Agent access](#agent-access) exception |
 | **Individual monthly spend limit** (managed) | "Overrides the policy's spend limit for this member. Leave blank to use the policy limit." |
@@ -10106,7 +10123,8 @@ Both actions appear in the **Audit log**. Admins see project titles, owners, and
 | --- | --- |
 | **Policy** | **Policy name** (4 to 18 characters). **Monthly spend limit** in USD per month: "Applies per managed-domain member. Leave blank to use the plan allowance." A limit below $0.01 is refused with "A spend limit must be at least $0.01. Leave it blank to use the plan allowance." On organizations whose plan Bearly provides directly (not seat-billed or invoiced), limits can't be raised above the organization's monthly allowance ceiling ("Monthly spend limit can't exceed this organization's $_ceiling_/month ceiling."); existing higher limits show a notice and can still be saved without raising them. On an organization without a paid plan, a spending limit can lower a member's allowance but never raises it above their own plan. |
 | **Chat defaults** | **Enable chat defaults** sets **Model**, **Instructions**, **Language**, and **Temperature** for members' chats outside projects. Select the lock beside a field to lock it ("Members can't change this") or unlock it ("Members can change this"). When off: "Chat defaults are off. Members use their own model, instructions, language, and temperature." |
-| **Models** | **Model access**: **Off**, **Allow-list**, or **Deny-list**. Search **Filter models** by model, provider, family, or ZDR to narrow both **Available models** and **Allowed models** or **Denied models**, and move entries between the lists. "A provider or model family also covers versions released later." An allow-list can't be empty. **Export CSV** below the lists downloads every model with its ID, maker, ZDR status, and whether it's allowed or denied, including unsaved edits. **Copy to other policies** lists the organization's other policies with their current model access; the ones you pick get this policy's saved model access ("Their current model settings are replaced; nothing else changes."). Save model edits first: until then it says "Save your model changes to copy them." It isn't offered in a group's policy. |
+| **Models** | **Model access**: **Off**, **Allow-list**, or **Deny-list**. Search **Filter models** by model, provider, family, or ZDR to narrow both **Available models** and **Allowed models** or **Denied models**, and move entries between the lists. "A provider or model family also covers versions released later." An allow-list can't be empty. **Export CSV** below the lists downloads every model with its ID, maker, ZDR status, and whether it's allowed or denied, including unsaved edits. **Copy to other policies** lists the organization's other policies with their current model access; the ones you pick get this policy's saved model access and its image, video and speech models ("Their current model settings are replaced; nothing else changes."). Save model edits first: until then it says "Save your model changes to copy them." It isn't offered in a group's policy. |
+| **Image, video and speech models** | A switch for each company that can receive these requests. "A provider you turn off gets nothing from members on this policy, including models it adds later." **Show models** has a switch for each model. **Replicate** starts off in new policies. A model that **Model access** blocks says "Blocked by Model access above." |
 | **Feature access** | **New feature default**: **Enabled by default** ("Features added later are available automatically.") or **Disabled by default** ("Features added later must be enabled here."), then the feature switches in the catalog below |
 | **Skills** extras | **Policy Skills**: "Skills available in free chats for users on this policy. Project skills add to these." |
 | **Code & Automation** extras | **Team MCP servers**: "Servers added here appear automatically for members on this policy. Members provide their own authentication values." **Add server** takes an HTTPS address or an npm package. |
@@ -10124,7 +10142,9 @@ A member's **Individual monthly spend limit** beats the policy's limit. When a m
 
 **Model access** also covers image, video, text-to-speech, and transcription models. A deny-list applies to them, and a provider group in it covers the media models that provider serves. An allow-list limits one of those tools only when it names one of its models, so an allow-list of chat models leaves images, video, speech, and transcription available. When the default voice engine isn't allowed, Read aloud and Voice Studio use the first allowed one; when none is, they say "Your organization's model policy doesn't allow any speech model, so audio can't be created."
 
-Model access, spending limits, **Bearly API**, and **Bearly CLI** are enforced by Bearly's servers. So are the switches for **Web**, **Chat web search**, **Hotel search**, **Image search**, **Deep Research**, **Scholar**, **Best Pick**, **X (Twitter)**, **SEO Data**, **Domain research**, **Maps**, **Weather**, **People Search** and its contact routes and public records, **Images**, **Video**, **Voice**, **Dictation**, **Cloud dictation**, **Transcription**, **Text to speech**, and **Meetings**. Those hold for every request from a managed-domain member: in the app, in scripts that use the Bearly AI Models skill, and in calls made with an API key. A request for a feature that's off is refused before it runs or is charged, with one sentence such as "Your team's policy turns off image generation." Bearly's servers also enforce **Live interpreter**, **Sharing**, **Public links**, **Share with people and teams**, **End-to-end encryption**, **Incognito chats**, **Require local encryption**, and **Routines** and **Browser in Routines** for Full access. The remaining switches are enforced in the Bearly app.
+**Image, video and speech models** works alongside **Model access**, in any of its modes: a model has to be allowed by both. It covers images, video, text to speech, transcription, and dictation, but not live voice. A request for a model that's off is refused with "Your organization turned this model off. Choose another one, or ask an admin." In chats, Bearly picks a model that's on instead. New organizations and new policies start with **Replicate**, **Best Pick**, and **People Search** off, and the editor says why beside each one. Policies made before this setting keep everything on until an admin changes them.
+
+Model access, **Image, video and speech models**, spending limits, **Bearly API**, and **Bearly CLI** are enforced by Bearly's servers. So are the switches for **Web**, **Chat web search**, **Hotel search**, **Image search**, **Deep Research**, **Scholar**, **Best Pick**, **X (Twitter)**, **SEO Data**, **Domain research**, **Maps**, **Weather**, **People Search** and its contact routes and public records, **Images**, **Video**, **Voice**, **Dictation**, **Cloud dictation**, **Transcription**, **Text to speech**, and **Meetings**. Those hold for every request from a managed-domain member: in the app, in scripts that use the Bearly AI Models skill, and in calls made with an API key. A request for a feature that's off is refused before it runs or is charged, with one sentence such as "Your team's policy turns off image generation." Bearly's servers also enforce **Live interpreter**, **Sharing**, **Public links**, **Share with people and teams**, **End-to-end encryption**, **Incognito chats**, **Require local encryption**, and **Routines** and **Browser in Routines** for Full access. The remaining switches are enforced in the Bearly app.
 
 Where two switches use the same service, the servers allow it while either one is on. Transcribing audio stays available to scripts while **Transcription**, **Meetings**, or **Dictation** with **Cloud dictation** is on, so to stop it everywhere, turn all of them off. Live voice and transcription sessions stay available while **Voice** or any of those is on. **People Search** keeps web search, page reads, and X reads working for its briefs, **Weather** keeps finding a location working for its forecasts, **Best Pick** keeps image search open when **Web** and **Chat web search** are on, and **Chat web search** keeps Scholar search open when **Web** is on. Until you set **Hotel search**, **People Search** also keeps hotel search open to scripts, even with **Web** off.
 
@@ -10143,13 +10163,13 @@ Where two switches use the same service, the servers allow it while either one i
 | **Deep Research** | Allow members to run Deep Research. | Long-form research reports (also needs the Analyst plan) | Web, Chat web search | Follows default |
 | **Scholar** | Allow chats to search academic papers and cite passages from them. | Academic paper search | Web | Follows default |
 | **YouTube** | Allow chats to watch, summarize and cut YouTube videos. Finding what a video names and checking its figures also need Chat web search. | YouTube video tools | Web | Follows default |
-| **Best Pick** | Allow chats to research products and recommend one to buy. Needs Chat web search. | Product research (also needs Pro) | Web, Chat web search | Follows default |
+| **Best Pick** | Allow chats to research products and recommend one to buy. Needs Chat web search. | Product research (also needs Pro) | Web, Chat web search | Off in new policies; follows default in older ones |
 | **X (Twitter)** | Allow chats and Routines to read public posts on X. | Reading public X posts | — | Follows default |
 | **SEO Data** | Allow chats to research keywords, sites, backlinks, and page performance. | SEO research tools | — | Follows default |
 | **Domain research** | Allow chats to suggest domain names and check whether a domain is available to register. | Domain ideas and availability checks | — | Follows default |
 | **Maps** | Allow chats to search places, read place details, and calculate routes. | Place search and routes | — | Follows default |
 | **Weather** | Allow chats to read weather, public alerts, air quality, and pollen data. | Weather data | — | Follows default |
-| **People Search** | Allow members to identify a person and build a brief from public sources. | Person briefs (also needs Analyst) | — | Follows default |
+| **People Search** | Allow members to identify a person and build a brief from public sources. | Person briefs (also needs Analyst) | — | Off in new policies; follows default in older ones |
 | **People Search contact routes** | Allow People Search to look up and show a person's email and other contact details. | Contact details in People Search | People Search | Follows default |
 | **People Search public records** | Allow the On the record section to check court filings, registries, and other public records. | The On the record section | People Search | Follows default |
 
@@ -10621,8 +10641,8 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 - **Claude Opus 5.6** has a **Standard** badge. Anthropic retains its prompts and replies for 30 days when you use it through Bearly. The picker hides it when **Zero Data Retention only** is on. See [Anthropic's model-specific retention rules](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#model-specific-data-retention-requirements).
 - It covers the language models that write and work in your chats, including the models Bearly uses inside chat tools such as Council's experts, as well as scripts running inside Bearly with the **Bearly AI Models** token. Council can offer fewer experts when it's on.
 - It also covers text to speech: Read aloud and Voice Studio use only the **Studio**, **OpenAI** and **AssemblyAI** voice engines, which have zero data retention, and **Fast** is refused. If your organization's policy doesn't allow any of those engines, speech isn't made: "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created."
-- It also covers image and video models. Image tools and the image editor use only zero-retention models: if you or Bearly name one that isn't, such as Seedream 4.5 or Muse Image, the image is made with a zero-retention model and the reply says which one and why, and the image editor names the model: "Seedream 4.5 doesn't meet your Zero Data Retention only setting. Choose another model for this action." **Seedream 4.5**, **Flux 2 Pro**, **Flux 3.1 Fast** and **Qwen Image 3 Pro** switch to **Nano Banana 2 Lite**, or to **MAI Image 2.6 Flash** when your organization's model policy blocks it or it fails. If the policy blocks both, no image is made. **GPT Image** switches to its zero-retention version when the setting is on, so transparent backgrounds still work. If that version is busy or fails, the chat's image tools can make the image with another zero-retention model, and the reply says which one. If it refuses the request, or you picked the model in the image editor, Bearly shows the error. Neither goes to a service that keeps data. Changing just part of an image works with **GPT Image** and **Nano Banana 3**: the chat uses Nano Banana 3 unless you name a model, and **Change area** and **Extend edges** offer both. If your organization's model policy blocks the models an action needs, Bearly says no model that meets the setting can do it. Remove background still works. New videos use Gemini Omni, and editing an existing video isn't available.
-- It also covers transcription: dictation, meeting transcripts, and transcribing audio and video files use only zero-retention transcription models. Every transcription model Bearly offers has zero data retention, so all of them keep working with the setting on.
+- It also covers image and video models. Image tools and the image editor use only zero-retention models: if you or Bearly name one that isn't, such as Seedream 4.5 or Muse Image, the image is made with a zero-retention model and the reply says which one and why, and the image editor names the model: "Seedream 4.5 doesn't meet your Zero Data Retention only setting. Choose another model for this action." **Seedream 4.5**, **Flux 2 Pro**, **Flux 3.1 Fast** and **Qwen Image 3 Pro** switch to **Nano Banana 2 Lite**, or to **MAI Image 2.6 Flash** when your organization's model policy blocks it or it fails. If the policy blocks both, no image is made. **GPT Image** switches to its zero-retention version when the setting is on, so transparent backgrounds still work. If that version is busy or fails, the chat's image tools can make the image with another zero-retention model, and the reply says which one. If it refuses the request, or you picked the model in the image editor, Bearly shows the error. Neither goes to a service that keeps data. Changing just part of an image works with **GPT Image** and **Nano Banana 3**: the chat uses Nano Banana 3 unless you name a model, and **Change area** and **Extend edges** offer both. If your organization's model policy blocks the models an action needs, Bearly says no model that meets the setting can do it. Remove background still works. New videos and video edits use Gemini Omni.
+- It also covers transcription: dictation, meeting transcripts, and transcribing audio and video files use only zero-retention transcription models. All of them keep working with the setting on.
 - It doesn't cover text extraction from files, voice calls, or other tool services. Deep Research, People Search, Scholar's academic web search, YouTube search, and reading web pages also reach their usual services.
 - The [live interpreter](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter) doesn't need it: every session runs on a zero-retention model, with the setting on or off.
 - If settings can't sync, Bearly keeps the rule on and the switch is unavailable: "Settings sync is unavailable. Zero Data Retention routes remain required until Bearly reconnects." The banner reads **ZDR on until settings sync**.
@@ -10661,7 +10681,6 @@ Turn on **EU-hosted models only** to run chat models, OCR (reading text from PDF
 - Claude Opus 5.6, Fable, Gemini Helium, GLM, Kimi, DeepSeek, Muse, Grok, Ergo, video models, real-time voice calls, and System One have no EU option. Translating a document into a Word file, sound effects, and background removal are off for the same reason, under both your personal setting and an organization rule. Google's hosted Deep Research is off. Bearly's own research can still run, subject to your tool settings. Google Search and Maps built into Gemini are unavailable on its EU models.
 - Image generation and edits need an eligible EU-hosted image model. If none can run your request, Bearly explains whether your personal setting, your organization's rule, or unreadable privacy settings stopped it. See [Make images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md#imagine).
 - Scripts running inside Bearly with the **Bearly AI Models** token follow your personal **EU-hosted models only** setting as well as any organization rule.
-- GPT 6.3 Astra can't listen to attached audio files on its EU host. It uses transcription to read them instead.
 - Only the organization switch moves Memory processing to the EU. Outside tools such as web search can still run in the US unless an organization admin turns on **Also turn off outside tools**.
 - With **Also turn off outside tools** on, outside tools without an EU or EEA source are refused. Maps and Weather keep working: Maps comes from TomTom's EU service and covers finding places and addresses, place details, and driving, walking, and cycling routes and travel times. Weather comes from MET Norway, the Norwegian Meteorological Institute in Oslo, and covers current conditions and forecasts. Place reviews and ratings, transit directions, fuel prices and EV charger availability, search along a route, weather alerts, air quality, pollen, and past weather are unavailable. The iOS app refuses Maps and Weather under this option.
 - While settings load, the switch stays on and you can't change it. If sync fails, you see "Settings sync is unavailable. EU-hosted models remain required until Bearly reconnects." If your organization turns it on for you, the switch is locked on and reads "Your organization requires this."
@@ -10815,7 +10834,7 @@ Memories, connectors, and sharing are off in incognito because they save or shar
 | --- | --- |
 | **Web** | A search service that keeps no record of your searches. Opening whole pages stays off. |
 | **Images** | Only models that run with zero data retention. If you or Bearly name one that Incognito can't use, the image is made with one it can and the reply says why. |
-| **Video** | Google's Gemini Omni only, which runs with zero data retention. Editing an existing video isn't available in incognito. |
+| **Video** | Google's Gemini Omni only, which runs with zero data retention, for new videos and for editing one. |
 | **Code** | Bearly's own service, not an outside company. Code it runs can reach the internet. |
 | **Read aloud** | Reads replies aloud and makes sound effects, only with models that run with zero data retention |
 
@@ -11136,6 +11155,7 @@ Each organization you belong to has a row here. Selecting one closes Settings an
 | Control | Options and default | What it does |
 | --- | --- | --- |
 | **Read files**, **Change files**, **Run commands**, **Control your computer**, **Use websites in your browser**, **Use connected apps**, **Send messages**, **Spend from your plan** | **Ask** (default) or **Always** | **Always** lets Bearly do that kind of action without asking, in every chat. Choosing it asks you to confirm, such as **Always allow reading files**. Below the list: "Bearly asks every time before it deletes chats or files, publishes or shares, changes who pays, connects an account, or sets up unattended access. Reading your other chats can be allowed for one chat, never always." When your team requires asking, the menus are off and read **Ask**. |
+| **Email teammates after outside content** | **Ask** (default) or **Always** | Controls the [teammate email confirmation](https://bearly.ai/docs/manual/capabilities/email-and-text.md#send-email). **Always** syncs to your devices when your organization permits it. Choose **Ask** to restore the confirmation. |
 | **Start new chats in Full access** | Switch, off by default. This device only. | "New chats on this device use your enabled tools without asking. Not recommended unless you know what you're doing." Asks you to confirm first ("Start every new chat in Full access?"). In a chat with other people, Bearly asks once before Full access starts by itself. On the web, it starts automatically once the chat's connectors finish loading. Unavailable when your organization doesn't allow Full access. |
 
 See [Permissions](https://bearly.ai/docs/manual/capabilities/permissions.md).
@@ -11676,7 +11696,7 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | "You need writer access to add files to this Project." | Your role in the project can't add files | Ask the project's owner for writer access |
 | A recording is too large to transcribe | The recording exceeds an attachment or transcription processing limit | Split or compress the recording, then transcribe each part |
 | "Some assets could not be transcribed" | One or more files in the request failed | Ask Bearly to transcribe the files that failed again |
-| Edit Video turns down your clip | Edit Video takes a clip of 3 to 10 seconds, measured exactly, 720 to 2160 pixels on each side, and under 50 MB. A 10.1-second clip or a 16:9 clip from Make Video at 2K doesn't fit | Trim, scale down, or compress the clip, or make it again at standard resolution, then ask again |
+| Edit Video turns down your clip | Edit Video takes a 16:9 or 9:16 clip of 1 to 15 seconds, measured exactly, 240 to 3840 pixels on each side, and up to 50 MB. A 15.1-second clip or a square one doesn't fit | Trim, crop, or compress the clip, or add bars to change its shape, then ask again |
 | "This video was blocked by the model's safety filters…", "Gemini Omni can't add speech when it's given a reference video…", "Couldn't find the video to edit. Try uploading it again.", or "The video model could not finish this request. Try again later." | Bearly names why a video request failed instead of always advising a retry | Reword the prompt for safety filters, remove speech or the reference video for Gemini Omni, re-upload a missing source video, or retry for a provider outage ("Try again later.") |
 
 ## Answers, the queue, and long chats
@@ -11724,7 +11744,7 @@ Find the message or symptom you see, then follow the fix. Text in quotes is exac
 | "Free AI is back at _time_." or "Free AI is back tomorrow at _time_." | The Free plan's daily allowance is used up. It resets at 04:00 UTC, shown in your time zone | Wait for the time shown, or select **Go Pro** |
 | "Free AI is back on _date_ at _time_." | The Free plan's monthly allowance is used up. It resets at 00:00 UTC on the 1st, shown in your time zone | Wait for the date shown, or select **Go Pro** |
 | "You've used most of today's free AI. It's back at _time_." | You've used three quarters or more of today's Free allowance | Keep going until the limit, or select **Go Pro** |
-| "Free AI works with personal email addresses like Gmail, iCloud, Outlook and Proton. Go Pro for $20 a month to use Bearly with this address." | Free covers personal email providers and school addresses, and this account's address is neither | Select **Go Pro**, or use Free from an account with a personal or school address |
+| "Free AI works with personal email addresses like Gmail, iCloud, Outlook and Proton. Go Pro for $20 a month to use Bearly with this address." | Free covers personal email, school addresses, and established company domains on Google Workspace or Microsoft 365, and this account's address didn't qualify | Select **Go Pro**, or use Free from an account with a personal address (like Gmail, iCloud, Outlook, or Proton) or a school address |
 | **Free AI isn't available for your domain** — "Your team's domain doesn't qualify for free AI requests. A paid seat removes this limit — ask your admin about adding one. If something seems wrong, contact support@bearly.ai." | Your managed-team account's domain isn't eligible for free AI requests | Select **Email admin** to ask about a paid seat, **View Allowance** to see your current allowance, or email support@bearly.ai if something looks wrong |
 | "Free AI doesn't work over a VPN or cloud network. Turn off your VPN to keep going free, or go Pro to use Bearly from any network." | Free requests can't come from a VPN or a cloud provider's network | Turn off the VPN and send the request again, or select **Go Pro** |
 | "This request tripped our free-plan checks. Go Pro to continue, or email support@bearly.ai if we've misread it." | Another Free-plan safety check flagged the request | Email support@bearly.ai if it's a mistake, or select **Go Pro** |
@@ -12028,10 +12048,14 @@ See [Voice](https://bearly.ai/docs/manual/chat/voice.md).
 | "Microphone is off for Bearly. Turn it on in your phone’s Settings, under Bearly, then try again." | The iOS app doesn't have microphone access | Turn on **Microphone** in iOS **Settings** → **Bearly**, then select **Try again** |
 | "Your microphone couldn’t start." or "Bearly couldn’t find a microphone." | Another app is using the microphone, or none is connected | Close the other app or pick another input in your system settings, or connect a microphone, then select **Try again** |
 | "Recording stopped at 3 hours, the longest a recording can run." | Recordings are capped at 3 hours; everything recorded is kept | Start a new recording to continue |
+| "14 min wasn’t recorded, because this device was locked or asleep, or Bearly was in the background." while recording, or "14 min not recorded" beside the timer | A sleeping computer, a locked phone, or a phone showing another app can't record | Recording is on again. Keep Bearly open with the screen on |
+| "14 min of this meeting wasn’t recorded, from 12:48." on a recording | The same, found after the meeting; the time is where the gap starts in the audio | The missing part can't be recovered. The rest is saved. See [Meetings](https://bearly.ai/docs/manual/capabilities/meetings.md#if-part-of-the-meeting-wasnt-recorded) |
+| "Recording stopped because this device was asleep, or Bearly was in the background, for 5 hr 9 min." | The sleep ended the recording. In a browser on Windows, any sleep can do this. Elsewhere, Bearly stops a recording started 3 hours ago or more when you've been away at least 10 minutes | What came before is saved. Start a new recording to continue |
+| "Recording stopped because the microphone was disconnected or turned off." | The microphone went away and Bearly couldn't open another | What came before is saved. Connect a microphone, then start a new recording |
 | "This device needs at least 250 MB free before starting a recording." | Recording needs at least 250 MB free on the device | Free up space, then start again |
 | "Live transcript paused at the account limit. Audio recording continues." | Your allowance ran out | Keep recording; the audio is saved. Add credits or wait for the reset before the next recording |
 | **Retry upload** on a recording | The upload didn't finish; the audio is still on this device | Select **Retry upload** |
-| A browser refresh stopped the recording | Refreshing stops capture in a browser; what was saved stays | Avoid refreshing while recording, or use the desktop app, which keeps recording across reloads |
+| A browser refresh stopped the recording: "Recording stopped at 8:41, when Bearly was closed or reloaded." | Refreshing stops capture in a browser; what was saved stays | Avoid refreshing while recording, or use the desktop app, which keeps recording across reloads |
 | "You’ve used today’s free AI." or "You’ve used this month’s free AI." on a recording | The Free plan's allowance ran out before the final transcript was done; the recording is saved | Select **Go Pro** to finish it now, or wait until free AI is back and select **Finish transcript** |
 | "The summary couldn’t be written. Your transcript is unchanged." | Writing the summary failed | Select **Try again** |
 | A recording has **Create summary** instead of a summary | Automatic summaries come from the device that made the recording, once its final transcript is ready; older recordings don't have one | Select **Create summary** |
