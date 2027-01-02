@@ -259,7 +259,7 @@ See [Routines](https://bearly.ai/docs/manual/capabilities/routines.md).
 | **Retry** next to a connector | The connection failed | Select **Retry** |
 | "Managed by your team policy" | Your admin added this server for you | Ask your admin to change it |
 | Your installed skills aren't in the `@` or `/` menu | Local desktop-installed skills work only in the desktop app | Use the desktop app, or copy a text-only local skill with **Use on all your devices** in **Chat Settings** → **Skills**. Skills saved in Bearly and built-ins (**Visualize**, **Bearly AI Models**) work on the web, mobile web, and desktop app |
-| An organization's shared skills don't appear in your chats | If your email isn't on the organization's domain and an admin added you directly instead of inviting you, its skills wait for your approval | Open **Chat Settings** → **Skills**, check the organization's name and creator email on the notice above your skills, and select **Turn on** if you know it (or toggle it under **Organization skills**) |
+| An organization's shared skills don't appear in your chats | Accounts managed by another organization receive only that organization's skills. Otherwise, if your email isn't on the organization's domain and an admin added you directly instead of inviting you, its skills wait for your approval | If another organization manages your account, you receive only that organization's skills. Otherwise, open **Chat Settings** → **Skills**, check the organization's name and creator email on the notice above your skills, and select **Turn on** if you know it (or toggle each organization sharing skills with you under **Organization skills**) |
 
 See [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
@@ -350,6 +350,7 @@ See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browse
 | "Voice is temporarily unavailable in Firefox. Use Chrome or the desktop app." | Voice calls don't work in that browser | Use another browser or the desktop app |
 | **Call failed** — "Voice connection failed." | You started a voice call while offline or Bearly couldn't reach the voice service | Check your connection and start a new call |
 | "Choosing a voice model needs a paid plan." | Free calls always use GPT-Live 1.1 | Upgrade to Pro or higher to choose the model |
+| "Your team's model settings leave no voice for calls." | Your organization's model list leaves out OpenAI, and allows neither GPT 6 Luna on Azure nor, on a paid plan, Grok Voice | Ask a team admin to allow **All models served by Azure AI Foundry** |
 | A call ended by itself | Calls end after 30 seconds of silence, including while muted, or with "Voice connection stalled." | Start a new call |
 | "This voice session reached its limit. Start a fresh one anytime." | Each call has a usage limit | Start a new call |
 | "Voice can start once this reply finishes." on **Start voice call** | In most chats, a call can't start while an answer runs or messages wait to send | Wait for the answer, or select **Stop**, then start the call |

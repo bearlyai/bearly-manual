@@ -151,7 +151,7 @@ Under the switch, "Not available while this is on:" lists what members lose:
 - "Images from Seedream 4.5, Flux 2 Pro, Flux 3.1 Fast, Qwen Image 3 Pro and Muse Image"
 - "Videos from MiniMax H3, including square and 2K videos. New videos use Gemini Omni instead, in 16:9 or 9:16 at up to 1080p."
 - "Gemini Flash-Lite text-to-speech"
-- "Voice calls on GPT-Live, GPT Realtime and Gemini Live. On paid plans, calls use Grok Voice instead."
+- "Voice calls on GPT Realtime and Gemini Live. Calls use GPT-Live 1.1 with zero data retention instead, or Grok Voice 3.0 where a model list leaves out GPT-Live 1.1 or GPT 6 Luna on Azure. Grok Voice needs a paid plan and a list that allows it. Otherwise calls don't start."
 
 **What members get:**
 
@@ -159,7 +159,7 @@ Under the switch, "Not available while this is on:" lists what members lose:
 - The model picker says "Your organization allows only ZDR models · Some models hidden", with no **Change**. A chat set to a hidden model answers with an allowed one. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md#when-models-are-hidden-or-locked).
 - Images are made with zero-retention models, and the reply says why when you named another one. **GPT Image** switches to its zero-retention version, so transparent backgrounds, **Change area**, **Extend edges**, and masked edits keep working. If your policy blocks GPT Image, Bearly refuses a transparent background: "Your organization allows only Zero Data Retention models, and none of them can make a transparent background." If it also blocks **Nano Banana 3**, edits to just part of an image are refused too. See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md).
 - Read aloud and Voice Studio use only the **Studio**, **OpenAI** and **AssemblyAI** voice engines.
-- Voice calls use Grok Voice, whatever voice model the member picked. Grok Voice needs a paid plan, so members on the Free plan can't start a call. See [Voice calls](https://bearly.ai/docs/manual/chat/voice.md#voice-calls).
+- Voice calls run with zero data retention: on GPT-Live 1.2 if the member picked it, and on GPT-Live 1.1 otherwise. If your model list leaves out GPT-Live 1.1 or GPT 6 Luna on Azure, they use Grok Voice instead, where the member has a paid plan and the list allows it. Otherwise the call doesn't start and says your team's model settings leave no private voice. See [Voice calls](https://bearly.ai/docs/manual/chat/voice.md#voice-calls).
 - Deep Research runs as Bearly's own research on zero-retention models: it starts right away, with no plan to review, no tiers, and no PDF or email. A Deep Research card made before you turned the switch on, and a routine's **Deep Research**, can't run: "Your organization allows only zero-data-retention models, and this model isn't one." A run already going finishes. See [Deep Research under Zero Data Retention only](https://bearly.ai/docs/manual/capabilities/research.md#deep-research-under-zero-data-retention-only).
 - Web search, maps, and the other data tools keep working. So do dictation, meeting transcripts, and transcribing files.
 
@@ -318,6 +318,14 @@ Both actions appear in the **Audit log**. Admins see project titles, owners, and
 A member's **Individual monthly spend limit** beats the policy's limit. When a member reaches it, chat continues on **Bearly Fast** only until the limit resets. See [After paid credits run out](https://bearly.ai/docs/manual/plans-and-credits.md).
 
 **Model access** also covers image, video, text-to-speech, and transcription models. A deny-list applies to them, and a provider group in it covers the media models that provider serves. An allow-list limits one of those tools only when it names one of its models, so an allow-list of chat models leaves images, video, speech, and transcription available. When the default voice engine isn't allowed, Read aloud and Voice Studio use the first allowed one; when none is, they say "Your organization's model policy doesn't allow any speech model, so audio can't be created."
+
+**Voice calls follow the model list too.** The list has no voice models to pick, so calls go by which companies' services it allows:
+
+- **The list leaves out OpenAI:** calls never run on OpenAI. An allow-list does this when nothing on it is served by OpenAI, and a deny-list when it includes **All models served by OpenAI**.
+- **To keep voice working without OpenAI:** allow **All models served by Azure AI Foundry**, or at least **GPT 6 Luna (Azure)**, which writes the answers on a call. Without it, members' calls use Grok Voice, which needs a paid plan and a list that allows it, or don't start.
+- **The list allows any OpenAI model:** calls can run on Azure or OpenAI, unless **Zero Data Retention only** is on.
+
+To turn voice calls off entirely, use the **Voice** switch.
 
 **Image, video and speech models** works alongside **Model access**, in any of its modes: a model has to be allowed by both. It covers images, video, text to speech, transcription, and dictation, but not live voice. A request for a model that's off is refused with "Your organization turned this model off. Choose another one, or ask an admin." In chats, Bearly picks a model that's on instead. New organizations and new policies start with **Replicate**, **Best Pick**, and **People Search** off, and the editor says why beside each one. Policies made before this setting keep everything on until an admin changes them.
 

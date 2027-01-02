@@ -1359,7 +1359,7 @@ The picker opens on a short list and expands on request:
 - **Featured** — a short list Bearly recommends, leaving out models already under **Favorites** or **Recently Used**.
 - **Show all models** — expands to every available model, grouped by the company that makes it. Makers whose own API runs in Asia (such as **DeepSeek (Hosted in US)**, **Moonshot AI (Hosted in US)**, **Z.AI (Hosted in US)**, and **MiniMax (Hosted in US)**) carry **(Hosted in US)** beside their name to show that Bearly serves their models only from US hosts. **Show featured models** goes back. The picker always reopens on the featured view.
 
-Each row shows the model's name, a one-line description, and a retention badge: **ZDR** (zero data retention) or **Standard**. Hover the badge for what it means for that model. Some rows carry a tag: **Featured**, **Recent**, or **Unavailable**. A model your plan doesn't include also shows a lock tag with the plan it needs, such as **Pro** or **Analyst**. A double check mark shows the model the chat is using now.
+Each row shows the model's name, a one-line description, and a retention badge: **ZDR** (zero data retention) or **Standard**. Hover the badge for what it means for that model. A model you can't use right now says **Unavailable**. A model your plan doesn't include also shows a lock tag with the plan it needs, such as **Pro** or **Analyst**. A double check mark shows the model the chat is using now.
 
 Favorites and recent models are saved to your account, so they follow you to every device.
 
@@ -1421,7 +1421,7 @@ Your settings or your organization can narrow the picker. A line at the top of t
 | "ZDR on, managed account · Some models hidden" | Both at once. |
 | "Your organization allows only ZDR models · Some models hidden" | Your organization turned on **Zero Data Retention only** for its managed domain. It has no **Change**, because only an admin can turn it off. It replaces the other lines while it's on. |
 
-If a chat's saved model isn't allowed anymore, Bearly answers with the first available model in the picker instead. Your saved choice stays as it was, so the chat goes back to it if it becomes allowed again. When a completed turn answered on a different model than the one selected, the model button shows the model that actually answered with "This reply came from _Model_ instead." beside it (including on a locked model button) until you pick a different model for the next turn. If a request reaches a model your organization's policy blocks, Bearly stops and says "Your team’s policy blocks this model. Choose _models_." (naming up to four allowed models on your plan) or "Your team’s policy blocks this model. Choose an available model from the model picker."
+If a chat's saved model isn't allowed anymore, Bearly answers with the first available model in the picker instead. Your saved choice stays as it was, so the chat goes back to it if it becomes allowed again. When a completed turn answered on a different model than the one selected, the model button shows the model that actually answered (including on a locked model button) until you pick a different model for the next turn. If a request reaches a model your organization's policy blocks, Bearly stops and says "Your team’s policy blocks this model. Choose _models_." (naming up to four allowed models on your plan) or "Your team’s policy blocks this model. Choose an available model from the model picker."
 
 When an organization's allow-list names fewer than five models, every allowed model shows as featured. When an organization or project locks the model, most chats keep the model button, showing the model with a lock: it can't be changed, and its tooltip says "Set by your team's policy" or "Set by this project". In the other chats, the model button and the **Rerun** menu disappear, and **This chat** no longer shows **Model**.
 
@@ -2439,7 +2439,13 @@ Open **Settings** → **Voice** (in the **Chats** section). It reads "Voice call
 - Each model speaks in its own voice; there's no separate voice picker.
 - If a call switches to a backup model, the call bar adds "· fallback" after the model name.
 
-Your own **Zero Data Retention only** setting doesn't filter the voice models. When your organization requires **Zero Data Retention only**, calls use **Grok Voice**, the voice model with zero data retention, whatever model you picked. It needs a paid plan, so on the Free plan calls can't start while your organization requires it. Dictation keeps working either way. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
+With your own **Zero Data Retention only** setting on, **GPT-Live 1.1** and **GPT-Live 1.2** calls run with zero data retention. The Gemini voice models keep standard retention, and you can still pick them. When your organization requires **Zero Data Retention only**, every call runs with zero data retention: on **GPT-Live 1.2** if you picked it, and on **GPT-Live 1.1** otherwise. With either on, each model in the list shows "Zero data retention" or "Standard retention".
+
+If the private service has no room for **GPT-Live 1.2**, the call uses **GPT-Live 1.1** there instead. If that's full too, the call doesn't start and says "Private voice is busy. Try again in a minute." Bearly never moves it to a service that keeps data. GPT 6 Luna writes the answers. If your organization's model list leaves out GPT-Live or GPT 6 Luna on Azure, calls use **Grok Voice** instead, which also has zero data retention, if you have a paid plan and the list allows it. Otherwise the call doesn't start and says your team's model settings leave no private voice. A team admin can fix that by allowing **All models served by Azure AI Foundry** in the model list. Dictation keeps working either way. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
+
+The iPhone and Android apps don't show these labels yet. There, your own setting covers GPT-Live calls once you've opened Bearly on the web or in the desktop app with the setting on. Voice calls can't start in those apps while your organization requires **Zero Data Retention only**.
+
+Calls also follow your organization's model list, whatever your privacy settings. If the list leaves out OpenAI, calls never run on OpenAI. They run on Azure when the list allows GPT 6 Luna there. If it doesn't, a call in the web or desktop app uses **Grok Voice** when you have a paid plan and the list allows it, or doesn't start and says "Your team's model settings leave no voice for calls." A team admin can fix that by allowing **All models served by Azure AI Foundry**. See [how model lists cover voice](https://bearly.ai/docs/manual/organizations.md#which-policy-applies).
 
 **Limits:**
 
@@ -5091,6 +5097,7 @@ Ask for Gemini Omni by name to use it instead of the default model. With **Zero 
 
 - One video per answer; a second asks **Make another video?** first. See [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
 - With the default model, a start image can be at most 2.5 times as wide as it is tall, or 2.5 times as tall as it is wide. Bearly refuses a wider or taller image before it starts, so crop or pad it first.
+- If Bearly closes, reloads or loses its connection while MiniMax H3 is making a video, open the same chat again within an hour, on the web or in the desktop app. The video appears in the reply, and you aren't charged again. After about an hour it can't be recovered.
 - A failed attempt isn't retried on another model. When Bearly knows why a request failed, it explains the cause—for example, "This video was blocked by the model's safety filters. Try a different prompt or remove explicit details.", "Gemini Omni can't add speech when it's given a reference video. Remove the video or the spoken lines and try again.", "Your plan can’t make videos right now.", "Your organization's or your own privacy settings don't allow this video model.", "This video request was cancelled.", or a specific input limit. For provider outages or timeouts where retrying can work, you'll see "The video model could not finish this request. Try again later."
 
 ## Edit Video
@@ -5119,7 +5126,7 @@ Edit Video changes a short clip you attach or one Bearly made, and saves the res
 
 **Privacy:** Gemini Omni keeps no data, so Edit Video works with **Zero Data Retention only** on, yours or your organization's, and in an incognito chat with **Video** on. It isn't available with **EU-hosted models only** on. If your organization's model policy blocks Gemini Omni, nothing is sent and the reply gives the reason.
 
-**Limits:** the source clip must be 1 to 15 seconds long, measured exactly, so a 15.1-second clip is too long. Each side must be 240 to 3840 pixels, and files over 50 MB are refused. The clip must be 16:9 or 9:16: one that's slightly off can lose up to 2% at its edges, and Bearly asks whether to crop or add bars to any other shape. It checks all this before it starts, and a clip that doesn't fit is refused without counting usage. Stopping an edit that's under way still counts, for about as much as the finished edit would. If the source video can't be found, Bearly says "Couldn't find the video to edit. Try uploading it again."
+**Limits:** the source clip must be 1 to 15 seconds long, measured exactly, so a 15.1-second clip is too long. Each side must be 240 to 3840 pixels, and files over 50 MB are refused. The clip must be 16:9 or 9:16: one that's slightly off can lose up to 2% at its edges, and Bearly asks whether to crop or add bars to any other shape. It checks all this before it starts, and a clip that doesn't fit is refused without counting usage. Stopping an edit before its clip arrives costs nothing. Once the clip has started to arrive, it counts for about as much as the finished edit would. If the source video can't be found, Bearly says "Couldn't find the video to edit. Try uploading it again."
 
 ## Text to speech
 
@@ -6206,7 +6213,7 @@ You can save skills directly in your Bearly account so they work across the web 
 
 1. Open a chat on the web, mobile web, or desktop app, select the sliders icon beside the message box, and choose **Chat Settings** → **Skills**.
 2. Select **New skill** to write one directly, or **Import SKILL.md** to upload a Markdown skill file.
-3. Enter **Name** (lowercase letters, numbers, and single hyphens, such as `weekly-report`; fixed after the first save), **When to use it** (one line), and **Instructions**, then select **Save skill**.
+3. Enter **Name** ("Weekly report" becomes `weekly-report`; fixed after the first save), **When to use it** (one line), and **Instructions**, then select **Save skill**.
 4. The skill appears under **Yours** and is ready in chats on the web, mobile web, and desktop app. To use it in a [routine](https://bearly.ai/docs/manual/capabilities/routines.md#tools-and-skills), select it under that routine's **Tools**. Routines need Pro or higher and run in the desktop app while it's open.
 
 
@@ -7261,7 +7268,7 @@ Details: [Voice](https://bearly.ai/docs/manual/chat/voice.md) and [Meetings](htt
 
 | Block | Takes | Produces | Plan | Where | In Routines | Council experts |
 |---|---|---|---|---|---|---|
-| **Voice call** (**Start voice call**) | Your voice; the call can use the chat's tools | Spoken answers and a call transcript (audio isn't saved). In standard chats on the web, [pictures shown during the call](https://bearly.ai/docs/manual/chat/voice.md#ask-bearly-to-show-you-pictures) stay in the chat. | Any; choosing the voice model needs Pro, and so does any call when your organization requires Zero Data Retention only | All, except Firefox | No | — |
+| **Voice call** (**Start voice call**) | Your voice; the call can use the chat's tools | Spoken answers and a call transcript (audio isn't saved). In standard chats on the web, [pictures shown during the call](https://bearly.ai/docs/manual/chat/voice.md#ask-bearly-to-show-you-pictures) stay in the chat. | Any; choosing the voice model needs Pro | All, except Firefox | No | — |
 | **Live interpreter** (ask, for example "Interpret for me, English and Spanish") | Two people's voices in two languages | Each line spoken aloud in the other language, and a card in the chat with every line in both languages (audio isn't saved) | Any | Web app, phone browsers (Firefox included), and the desktop app | No | No |
 | **Dictation** (microphone in the composer) | Your voice | Text in the composer, or a message sent right away | Any | All | — | — |
 | **Meetings** (sidebar **Meetings**) | Your microphone; in the desktop app, also the call's computer audio (**Call + microphone**); notes you type in **Your notes** | Live and final transcripts with speaker names, an automatic summary that follows your notes, a Markdown download, and the audio file | Any | All; computer audio needs the desktop app on Windows or macOS 13 or later | — | — |
@@ -7282,7 +7289,7 @@ Details: [Routines](https://bearly.ai/docs/manual/capabilities/routines.md), [Co
 | [YouTube](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#google-connectors) | Your channel, video, or playlist | Channel, video, and playlist details and analytics, read-only | Any with connectors | Web, phone browsers, desktop | No | No |
 | [SharePoint & OneDrive](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#sharepoint--onedrive) | A work or school account and a site, folder, or keyword | File listings and document text, read-only | Any with connectors | Web, phone browsers, desktop | No | No |
 | [Microsoft Teams](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md#microsoft-teams) | A work or school account, admin approval, and a channel you belong to | Channel posts, replies, and files from the channel folder, read-only | Any with connectors | Web, phone browsers, desktop | No | No |
-| **Skills** (`@<name>` or `/skill-<name>`; built-ins **Visualize** and **Bearly AI Models**) | A skill's instructions, optional text reference files, and (on desktop) scripts | Whatever the skill makes; local scripts run on your computer | Any | Hosted skills (yours & org): Web, mobile web, Desktop; local skills & scripts: Desktop; built-ins: All | Yes, the ones you add to the routine | No |
+| **Skills** (type `@` or `/` and pick the skill under **Skills**; built-ins **Visualize** and **Bearly AI Models**) | A skill's instructions, optional text reference files, and (on desktop) scripts | Whatever the skill makes; local scripts run on your computer | Any | Hosted skills (yours & org): Web, mobile web, Desktop; local skills & scripts: Desktop; built-ins: All | Yes, the ones you add to the routine | No |
 | **Bearly Browser** | Sites you approve | Page text, screenshots, clicks, typing, form submissions, and downloads saved to the chat (one file up to 50 MiB) | Any | Desktop | Only with the routine's **Browser access**, on the sites you list | No |
 | **Chrome control** | Your open Chrome tabs | Page text, screenshots, clicks, typing and form fills, console and network detail | Any | Desktop app (5.2.14 or later on Windows), with Chrome and the Bearly extension | No | No |
 | **Computer Use** `/computer` | A task in an app that's open on screen | The task done by clicking and typing, and a **Computer Use** step listing the actions | Any | Desktop; a Mac needs macOS 13 or later | No | No |
@@ -7426,7 +7433,7 @@ See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md
 
 Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It governs chat, text-to-speech, image, video, and transcription models. Council of Experts uses only models you're allowed, so its lineup can get shorter. It doesn't govern voice-call models, text extraction from files, or research services such as Web Search, Deep Research, People Search, and Read Site. Web search sends the search provider your query, never your name, account, or IP address. Image search runs on a provider that keeps nothing after it answers. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
 
-An organization admin can also require **Zero Data Retention only** for everyone on the organization's managed domain. Members' own switch is then locked on. The organization's switch covers the same models and voice calls too, which then use Grok Voice and need a paid plan, and Deep Research runs as Bearly's own research on zero-retention models. Web Search and the other data tools keep working. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
+An organization admin can also require **Zero Data Retention only** for everyone on the organization's managed domain. Members' own switch is then locked on. The organization's switch covers the same models and every voice call, which then runs on a zero-retention voice model, and Deep Research runs as Bearly's own research on zero-retention models. Web Search and the other data tools keep working. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 ### EU-hosted models only
 
@@ -9404,6 +9411,7 @@ As an organization admin, you give one group a policy that allows only chat mode
 **If it stalls:**
 - An empty allow-list can't be saved: "Add at least one model, provider, or model family to the allow-list, or switch model access off."
 - An allow-list that names only chat models leaves image, video, text-to-speech, and transcription models available. It limits one of those tools only when it names one of that tool's models. A deny-list applies to all of them.
+- If members' voice calls stop starting after you save an allow-list, the list leaves out both OpenAI and Azure. Add **All models served by Azure AI Foundry**.
 - Policies apply to members whose email is on your managed domain. If a member is in two groups with the same top **Priority**, their policy can't be resolved; give one group a higher priority.
 
 ## Find an old decision and file the chats where they belong
@@ -9623,7 +9631,7 @@ Keep a folder on your computer copied into the project.
 
 
 
-1. On the **Files** tab, select **Sync a folder** — "Files in the folder are added to this project and kept up to date while the desktop app is open on this device."
+1. On the **Files** tab, select **Sync a folder** — "Files in the folder are added to this project and kept up to date while the desktop app is open on this device. Hidden files like .env are included unless git ignores them."
 2. Select **Choose folder…** and pick the folder.
 3. Optional: list **Only these file types** as comma-separated extensions (leave it empty to sync every file), set **Skip files larger than** (1 to 1000 MB, default 100 MB), and turn on **Remove files deleted from the folder** so a file deleted from the folder is removed from the project too.
 4. Select **Start syncing** — Bearly runs the first sync pass right away, then keeps checking every 10 minutes while the desktop app is open on this device.
@@ -9974,7 +9982,7 @@ Under the switch, "Not available while this is on:" lists what members lose:
 - "Images from Seedream 4.5, Flux 2 Pro, Flux 3.1 Fast, Qwen Image 3 Pro and Muse Image"
 - "Videos from MiniMax H3, including square and 2K videos. New videos use Gemini Omni instead, in 16:9 or 9:16 at up to 1080p."
 - "Gemini Flash-Lite text-to-speech"
-- "Voice calls on GPT-Live, GPT Realtime and Gemini Live. On paid plans, calls use Grok Voice instead."
+- "Voice calls on GPT Realtime and Gemini Live. Calls use GPT-Live 1.1 with zero data retention instead, or Grok Voice 3.0 where a model list leaves out GPT-Live 1.1 or GPT 6 Luna on Azure. Grok Voice needs a paid plan and a list that allows it. Otherwise calls don't start."
 
 **What members get:**
 
@@ -9982,7 +9990,7 @@ Under the switch, "Not available while this is on:" lists what members lose:
 - The model picker says "Your organization allows only ZDR models · Some models hidden", with no **Change**. A chat set to a hidden model answers with an allowed one. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md#when-models-are-hidden-or-locked).
 - Images are made with zero-retention models, and the reply says why when you named another one. **GPT Image** switches to its zero-retention version, so transparent backgrounds, **Change area**, **Extend edges**, and masked edits keep working. If your policy blocks GPT Image, Bearly refuses a transparent background: "Your organization allows only Zero Data Retention models, and none of them can make a transparent background." If it also blocks **Nano Banana 3**, edits to just part of an image are refused too. See [Images, video, and audio](https://bearly.ai/docs/manual/capabilities/images-video-audio.md).
 - Read aloud and Voice Studio use only the **Studio**, **OpenAI** and **AssemblyAI** voice engines.
-- Voice calls use Grok Voice, whatever voice model the member picked. Grok Voice needs a paid plan, so members on the Free plan can't start a call. See [Voice calls](https://bearly.ai/docs/manual/chat/voice.md#voice-calls).
+- Voice calls run with zero data retention: on GPT-Live 1.2 if the member picked it, and on GPT-Live 1.1 otherwise. If your model list leaves out GPT-Live 1.1 or GPT 6 Luna on Azure, they use Grok Voice instead, where the member has a paid plan and the list allows it. Otherwise the call doesn't start and says your team's model settings leave no private voice. See [Voice calls](https://bearly.ai/docs/manual/chat/voice.md#voice-calls).
 - Deep Research runs as Bearly's own research on zero-retention models: it starts right away, with no plan to review, no tiers, and no PDF or email. A Deep Research card made before you turned the switch on, and a routine's **Deep Research**, can't run: "Your organization allows only zero-data-retention models, and this model isn't one." A run already going finishes. See [Deep Research under Zero Data Retention only](https://bearly.ai/docs/manual/capabilities/research.md#deep-research-under-zero-data-retention-only).
 - Web search, maps, and the other data tools keep working. So do dictation, meeting transcripts, and transcribing files.
 
@@ -10141,6 +10149,14 @@ Both actions appear in the **Audit log**. Admins see project titles, owners, and
 A member's **Individual monthly spend limit** beats the policy's limit. When a member reaches it, chat continues on **Bearly Fast** only until the limit resets. See [After paid credits run out](https://bearly.ai/docs/manual/plans-and-credits.md).
 
 **Model access** also covers image, video, text-to-speech, and transcription models. A deny-list applies to them, and a provider group in it covers the media models that provider serves. An allow-list limits one of those tools only when it names one of its models, so an allow-list of chat models leaves images, video, speech, and transcription available. When the default voice engine isn't allowed, Read aloud and Voice Studio use the first allowed one; when none is, they say "Your organization's model policy doesn't allow any speech model, so audio can't be created."
+
+**Voice calls follow the model list too.** The list has no voice models to pick, so calls go by which companies' services it allows:
+
+- **The list leaves out OpenAI:** calls never run on OpenAI. An allow-list does this when nothing on it is served by OpenAI, and a deny-list when it includes **All models served by OpenAI**.
+- **To keep voice working without OpenAI:** allow **All models served by Azure AI Foundry**, or at least **GPT 6 Luna (Azure)**, which writes the answers on a call. Without it, members' calls use Grok Voice, which needs a paid plan and a list that allows it, or don't start.
+- **The list allows any OpenAI model:** calls can run on Azure or OpenAI, unless **Zero Data Retention only** is on.
+
+To turn voice calls off entirely, use the **Voice** switch.
 
 **Image, video and speech models** works alongside **Model access**, in any of its modes: a model has to be allowed by both. It covers images, video, text to speech, transcription, and dictation, but not live voice. A request for a model that's off is refused with "Your organization turned this model off. Choose another one, or ask an admin." In chats, Bearly picks a model that's on instead. New organizations and new policies start with **Replicate**, **Best Pick**, and **People Search** off, and the editor says why beside each one. Policies made before this setting keep everything on until an admin changes them.
 
@@ -10643,11 +10659,12 @@ Turn on **Zero Data Retention only** and Bearly shows only zero-retention models
 - It also covers text to speech: Read aloud and Voice Studio use only the **Studio**, **OpenAI** and **AssemblyAI** voice engines, which have zero data retention, and **Fast** is refused. If your organization's policy doesn't allow any of those engines, speech isn't made: "No speech model that meets your Zero Data Retention only setting is available, so audio can't be created."
 - It also covers image and video models. Image tools and the image editor use only zero-retention models: if you or Bearly name one that isn't, such as Seedream 4.5 or Muse Image, the image is made with a zero-retention model and the reply says which one and why, and the image editor names the model: "Seedream 4.5 doesn't meet your Zero Data Retention only setting. Choose another model for this action." **Seedream 4.5**, **Flux 2 Pro**, **Flux 3.1 Fast** and **Qwen Image 3 Pro** switch to **Nano Banana 2 Lite**, or to **MAI Image 2.6 Flash** when your organization's model policy blocks it or it fails. If the policy blocks both, no image is made. **GPT Image** switches to its zero-retention version when the setting is on, so transparent backgrounds still work. If that version is busy or fails, the chat's image tools can make the image with another zero-retention model, and the reply says which one. If it refuses the request, or you picked the model in the image editor, Bearly shows the error. Neither goes to a service that keeps data. Changing just part of an image works with **GPT Image** and **Nano Banana 3**: the chat uses Nano Banana 3 unless you name a model, and **Change area** and **Extend edges** offer both. If your organization's model policy blocks the models an action needs, Bearly says no model that meets the setting can do it. Remove background still works. New videos and video edits use Gemini Omni.
 - It also covers transcription: dictation, meeting transcripts, and transcribing audio and video files use only zero-retention transcription models. All of them keep working with the setting on.
-- It doesn't cover text extraction from files, voice calls, or other tool services. Deep Research, People Search, Scholar's academic web search, YouTube search, and reading web pages also reach their usual services.
+- It also covers [voice calls](https://bearly.ai/docs/manual/chat/voice.md#voice-calls) on **GPT-Live 1.1** and **GPT-Live 1.2**, but not on the Gemini voice models.
+- It doesn't cover text extraction from files or other tool services. Deep Research, People Search, Scholar's academic web search, YouTube search, and reading web pages also reach their usual services.
 - The [live interpreter](https://bearly.ai/docs/manual/chat/voice.md#live-interpreter) doesn't need it: every session runs on a zero-retention model, with the setting on or off.
 - If settings can't sync, Bearly keeps the rule on and the switch is unavailable: "Settings sync is unavailable. Zero Data Retention routes remain required until Bearly reconnects." The banner reads **ZDR on until settings sync**.
 - If your organization also limits models, you see only models allowed by both, and the banner notes **managed account**.
-- If your organization turns on **Zero Data Retention only** for its managed domain, the switch here is on and locked, with "Your organization requires this." Your own choice is kept and applies again if the organization turns its switch off. The organization's switch goes further than this setting: voice calls use Grok Voice, and Deep Research runs as Bearly's own research on zero-retention models. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
+- If your organization turns on **Zero Data Retention only** for its managed domain, the switch here is on and locked, with "Your organization requires this." Your own choice is kept and applies again if the organization turns its switch off. The organization's switch goes further than this setting: every voice call runs on a zero-retention voice model, whatever you picked, and Deep Research runs as Bearly's own research on zero-retention models. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 **Combines with:** [Models](https://bearly.ai/docs/manual/chat/models.md) to pick among zero-retention models, and the [organization model allow-list](https://bearly.ai/docs/manual/organizations.md) for a team-wide rule. An organization admin can also turn on **Zero Data Retention only** for everyone on the company's managed domain in [Platform settings](https://bearly.ai/docs/platform/settings.md#zero-data-retention-only).
 
@@ -11432,7 +11449,7 @@ Prefer the shortest chain that reaches the result. When you show a combination, 
 - Use only what this manual and the app say. If the app shows something different from the manual, the app is right; suggest **Give feedback** in the account menu so the page gets fixed.
 - Don't promise features, models, platforms, prices, or limits that aren't described here.
 - For **EU-hosted models only**, point to **Settings** → **Privacy and security**. Chat models, OCR, and transcription run in the EU. Only the organization switch moves Memory processing to the EU, and requests still pass through Bearly's servers in the US. The setting provides no EU data residency. See [EU-hosted models only](https://bearly.ai/docs/manual/privacy-and-security.md#eu-hosted-models-only).
-- Keep privacy statements exactly as the manual states them, with their scope. For example, **Zero Data Retention only** covers chat, text-to-speech, image, video, and transcription models but not text extraction from files or voice calls (an organization's **Zero Data Retention only** also limits voice calls to a zero-retention model), and end-to-end encryption protects stored chats, not the message sent to the model to get an answer.
+- Keep privacy statements exactly as the manual states them, with their scope. For example, **Zero Data Retention only** covers chat, text-to-speech, image, video, and transcription models and voice calls on GPT-Live 1.1 and 1.2, but not text extraction from files or voice calls on another model you pick (an organization's **Zero Data Retention only** limits every voice call to a zero-retention model), and end-to-end encryption protects stored chats, not the message sent to the model to get an answer.
 - Bearly's plans and models change. For current prices, models, and labels, prefer the live app, [/manual.md](https://bearly.ai/docs/manual.md), and the [model catalog](https://bearly.ai/dashboard/model-catalog.json) over anything you remember.
 
 ---
@@ -11923,7 +11940,7 @@ See [Routines](https://bearly.ai/docs/manual/capabilities/routines.md).
 | **Retry** next to a connector | The connection failed | Select **Retry** |
 | "Managed by your team policy" | Your admin added this server for you | Ask your admin to change it |
 | Your installed skills aren't in the `@` or `/` menu | Local desktop-installed skills work only in the desktop app | Use the desktop app, or copy a text-only local skill with **Use on all your devices** in **Chat Settings** → **Skills**. Skills saved in Bearly and built-ins (**Visualize**, **Bearly AI Models**) work on the web, mobile web, and desktop app |
-| An organization's shared skills don't appear in your chats | If your email isn't on the organization's domain and an admin added you directly instead of inviting you, its skills wait for your approval | Open **Chat Settings** → **Skills**, check the organization's name and creator email on the notice above your skills, and select **Turn on** if you know it (or toggle it under **Organization skills**) |
+| An organization's shared skills don't appear in your chats | Accounts managed by another organization receive only that organization's skills. Otherwise, if your email isn't on the organization's domain and an admin added you directly instead of inviting you, its skills wait for your approval | If another organization manages your account, you receive only that organization's skills. Otherwise, open **Chat Settings** → **Skills**, check the organization's name and creator email on the notice above your skills, and select **Turn on** if you know it (or toggle each organization sharing skills with you under **Organization skills**) |
 
 See [Connectors and skills](https://bearly.ai/docs/manual/capabilities/connectors-and-skills.md).
 
@@ -12014,6 +12031,7 @@ See [Browser and computer use](https://bearly.ai/docs/manual/capabilities/browse
 | "Voice is temporarily unavailable in Firefox. Use Chrome or the desktop app." | Voice calls don't work in that browser | Use another browser or the desktop app |
 | **Call failed** — "Voice connection failed." | You started a voice call while offline or Bearly couldn't reach the voice service | Check your connection and start a new call |
 | "Choosing a voice model needs a paid plan." | Free calls always use GPT-Live 1.1 | Upgrade to Pro or higher to choose the model |
+| "Your team's model settings leave no voice for calls." | Your organization's model list leaves out OpenAI, and allows neither GPT 6 Luna on Azure nor, on a paid plan, Grok Voice | Ask a team admin to allow **All models served by Azure AI Foundry** |
 | A call ended by itself | Calls end after 30 seconds of silence, including while muted, or with "Voice connection stalled." | Start a new call |
 | "This voice session reached its limit. Start a fresh one anytime." | Each call has a usage limit | Start a new call |
 | "Voice can start once this reply finishes." on **Start voice call** | In most chats, a call can't start while an answer runs or messages wait to send | Wait for the answer, or select **Stop**, then start the call |
@@ -12438,6 +12456,6 @@ Every term below is written the way the app shows it. Each definition links to t
 
 **ZDR**: Short for zero data retention. In the model picker, the **ZDR** badge marks zero-retention models. See [Choose and compare models](https://bearly.ai/docs/manual/chat/models.md).
 
-**Zero Data Retention only**: An account setting in **Settings** → **Privacy and security**. Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It applies to chat, text-to-speech, image, video, and transcription models. An organization admin can also require it for everyone on the managed domain, which locks the setting on and also covers voice calls and Deep Research. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#zero-data-retention-only) and [Organizations](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
+**Zero Data Retention only**: An account setting in **Settings** → **Privacy and security**. Turn on **Zero Data Retention only** and Bearly shows only zero-retention models, and automatic fallbacks stay on them too. It applies to chat, text-to-speech, image, video, and transcription models, and to voice calls on GPT-Live 1.1 and 1.2. An organization admin can also require it for everyone on the managed domain, which locks the setting on and also covers every voice call and Deep Research. See [Privacy and security](https://bearly.ai/docs/manual/privacy-and-security.md#zero-data-retention-only) and [Organizations](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
 
 ---

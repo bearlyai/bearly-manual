@@ -99,7 +99,7 @@ Keep a folder on your computer copied into the project.
 
 
 
-1. On the **Files** tab, select **Sync a folder** — "Files in the folder are added to this project and kept up to date while the desktop app is open on this device."
+1. On the **Files** tab, select **Sync a folder** — "Files in the folder are added to this project and kept up to date while the desktop app is open on this device. Hidden files like .env are included unless git ignores them."
 2. Select **Choose folder…** and pick the folder.
 3. Optional: list **Only these file types** as comma-separated extensions (leave it empty to sync every file), set **Skip files larger than** (1 to 1000 MB, default 100 MB), and turn on **Remove files deleted from the folder** so a file deleted from the folder is removed from the project too.
 4. Select **Start syncing** — Bearly runs the first sync pass right away, then keeps checking every 10 minutes while the desktop app is open on this device.

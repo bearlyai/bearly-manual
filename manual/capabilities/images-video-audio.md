@@ -215,6 +215,7 @@ Ask for Gemini Omni by name to use it instead of the default model. With **Zero 
 
 - One video per answer; a second asks **Make another video?** first. See [Per-reply limits](https://bearly.ai/docs/manual/capabilities/permissions.md#per-reply-limits).
 - With the default model, a start image can be at most 2.5 times as wide as it is tall, or 2.5 times as tall as it is wide. Bearly refuses a wider or taller image before it starts, so crop or pad it first.
+- If Bearly closes, reloads or loses its connection while MiniMax H3 is making a video, open the same chat again within an hour, on the web or in the desktop app. The video appears in the reply, and you aren't charged again. After about an hour it can't be recovered.
 - A failed attempt isn't retried on another model. When Bearly knows why a request failed, it explains the cause—for example, "This video was blocked by the model's safety filters. Try a different prompt or remove explicit details.", "Gemini Omni can't add speech when it's given a reference video. Remove the video or the spoken lines and try again.", "Your plan can’t make videos right now.", "Your organization's or your own privacy settings don't allow this video model.", "This video request was cancelled.", or a specific input limit. For provider outages or timeouts where retrying can work, you'll see "The video model could not finish this request. Try again later."
 
 ## Edit Video
@@ -243,7 +244,7 @@ Edit Video changes a short clip you attach or one Bearly made, and saves the res
 
 **Privacy:** Gemini Omni keeps no data, so Edit Video works with **Zero Data Retention only** on, yours or your organization's, and in an incognito chat with **Video** on. It isn't available with **EU-hosted models only** on. If your organization's model policy blocks Gemini Omni, nothing is sent and the reply gives the reason.
 
-**Limits:** the source clip must be 1 to 15 seconds long, measured exactly, so a 15.1-second clip is too long. Each side must be 240 to 3840 pixels, and files over 50 MB are refused. The clip must be 16:9 or 9:16: one that's slightly off can lose up to 2% at its edges, and Bearly asks whether to crop or add bars to any other shape. It checks all this before it starts, and a clip that doesn't fit is refused without counting usage. Stopping an edit that's under way still counts, for about as much as the finished edit would. If the source video can't be found, Bearly says "Couldn't find the video to edit. Try uploading it again."
+**Limits:** the source clip must be 1 to 15 seconds long, measured exactly, so a 15.1-second clip is too long. Each side must be 240 to 3840 pixels, and files over 50 MB are refused. The clip must be 16:9 or 9:16: one that's slightly off can lose up to 2% at its edges, and Bearly asks whether to crop or add bars to any other shape. It checks all this before it starts, and a clip that doesn't fit is refused without counting usage. Stopping an edit before its clip arrives costs nothing. Once the clip has started to arrive, it counts for about as much as the finished edit would. If the source video can't be found, Bearly says "Couldn't find the video to edit. Try uploading it again."
 
 ## Text to speech
 

@@ -123,7 +123,13 @@ Open **Settings** → **Voice** (in the **Chats** section). It reads "Voice call
 - Each model speaks in its own voice; there's no separate voice picker.
 - If a call switches to a backup model, the call bar adds "· fallback" after the model name.
 
-Your own **Zero Data Retention only** setting doesn't filter the voice models. When your organization requires **Zero Data Retention only**, calls use **Grok Voice**, the voice model with zero data retention, whatever model you picked. It needs a paid plan, so on the Free plan calls can't start while your organization requires it. Dictation keeps working either way. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
+With your own **Zero Data Retention only** setting on, **GPT-Live 1.1** and **GPT-Live 1.2** calls run with zero data retention. The Gemini voice models keep standard retention, and you can still pick them. When your organization requires **Zero Data Retention only**, every call runs with zero data retention: on **GPT-Live 1.2** if you picked it, and on **GPT-Live 1.1** otherwise. With either on, each model in the list shows "Zero data retention" or "Standard retention".
+
+If the private service has no room for **GPT-Live 1.2**, the call uses **GPT-Live 1.1** there instead. If that's full too, the call doesn't start and says "Private voice is busy. Try again in a minute." Bearly never moves it to a service that keeps data. GPT 6 Luna writes the answers. If your organization's model list leaves out GPT-Live or GPT 6 Luna on Azure, calls use **Grok Voice** instead, which also has zero data retention, if you have a paid plan and the list allows it. Otherwise the call doesn't start and says your team's model settings leave no private voice. A team admin can fix that by allowing **All models served by Azure AI Foundry** in the model list. Dictation keeps working either way. See [Zero Data Retention for an organization](https://bearly.ai/docs/manual/organizations.md#zero-data-retention).
+
+The iPhone and Android apps don't show these labels yet. There, your own setting covers GPT-Live calls once you've opened Bearly on the web or in the desktop app with the setting on. Voice calls can't start in those apps while your organization requires **Zero Data Retention only**.
+
+Calls also follow your organization's model list, whatever your privacy settings. If the list leaves out OpenAI, calls never run on OpenAI. They run on Azure when the list allows GPT 6 Luna there. If it doesn't, a call in the web or desktop app uses **Grok Voice** when you have a paid plan and the list allows it, or doesn't start and says "Your team's model settings leave no voice for calls." A team admin can fix that by allowing **All models served by Azure AI Foundry**. See [how model lists cover voice](https://bearly.ai/docs/manual/organizations.md#which-policy-applies).
 
 **Limits:**
 

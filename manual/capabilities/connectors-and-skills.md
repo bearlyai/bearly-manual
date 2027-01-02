@@ -204,7 +204,7 @@ You can save skills directly in your Bearly account so they work across the web 
 
 1. Open a chat on the web, mobile web, or desktop app, select the sliders icon beside the message box, and choose **Chat Settings** → **Skills**.
 2. Select **New skill** to write one directly, or **Import SKILL.md** to upload a Markdown skill file.
-3. Enter **Name** (lowercase letters, numbers, and single hyphens, such as `weekly-report`; fixed after the first save), **When to use it** (one line), and **Instructions**, then select **Save skill**.
+3. Enter **Name** ("Weekly report" becomes `weekly-report`; fixed after the first save), **When to use it** (one line), and **Instructions**, then select **Save skill**.
 4. The skill appears under **Yours** and is ready in chats on the web, mobile web, and desktop app. To use it in a [routine](https://bearly.ai/docs/manual/capabilities/routines.md#tools-and-skills), select it under that routine's **Tools**. Routines need Pro or higher and run in the desktop app while it's open.
 
 
